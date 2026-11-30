@@ -1,31 +1,31 @@
 {
  "fonte": "MAPA · SIPEAGRO, dados abertos (estabelecimentos de fertilizantes, inoculantes e corretivos)",
  "url": "https://dados.agricultura.gov.br/dataset/52a01565-72d6-410e-b21b-64035831a7be/resource/e0bbc9d5-f161-448b-a6d4-c7beb312ec33/download/sipeagrofertilizante.csv",
- "arquivoAtualizadoEm": "22/11/2026",
- "lidoEm": "23/11/2026 15h56",
- "lidoIso": "2026-11-23T15:56:01-03:00",
- "linhas": 16021,
- "registrosAtivos": 10659,
+ "arquivoAtualizadoEm": "29/11/2026",
+ "lidoEm": "30/11/2026 07h49",
+ "lidoIso": "2026-11-30T07:49:17-03:00",
+ "linhas": 16069,
+ "registrosAtivos": 10687,
  "porAtividade": [
   [
    "Comerciante",
-   7809
+   7825
   ],
   [
    "Produtor",
-   2298
+   2309
   ],
   [
    "Importador",
-   1074
+   1078
   ],
   [
    "Exportador",
-   204
+   205
   ]
  ],
  "inoculante": {
-  "estabelecimentos": 109,
+  "estabelecimentos": 110,
   "uf": [
    [
     "SP",
@@ -41,7 +41,7 @@
    ],
    [
     "MT",
-    10
+    11
    ],
    [
     "RS",
@@ -98,16 +98,12 @@
     2
    ],
    [
-    "Vittia",
-    2
-   ],
-   [
     "Lallemand",
     2
    ],
    [
-    "Chr. Hansen",
-    1
+    "Vittia",
+    2
    ],
    [
     "Imeve- Medicamentos",
@@ -143,6 +139,10 @@
    ],
    [
     "Elo Simbiotica",
+    1
+   ],
+   [
+    "Bom Futuro",
     1
    ]
   ]
@@ -261,41 +261,41 @@
     1
    ],
    [
-    "Meruoca Materias-Primas",
-    1
-   ],
-   [
     "Verdemar Fazenda",
     1
    ],
    [
     "Acadian Brasil",
     1
+   ],
+   [
+    "Agrocete Fertilizantes",
+    1
    ]
   ]
  },
  "comerciantes": {
-  "total": 7809,
+  "total": 7825,
   "uf": [
    [
     "SP",
-    1651
+    1653
    ],
    [
     "MG",
-    983
+    984
    ],
    [
     "MT",
-    760
+    761
    ],
    [
     "RS",
-    621
+    622
    ],
    [
     "SC",
-    521
+    522
    ],
    [
     "BA",
@@ -303,11 +303,11 @@
    ],
    [
     "GO",
-    477
+    480
    ],
    [
     "ES",
-    325
+    328
    ],
    [
     "RO",
@@ -331,7 +331,7 @@
    ],
    [
     "PB",
-    116
+    117
    ],
    [
     "TO",
@@ -339,15 +339,15 @@
    ],
    [
     "RJ",
-    100
+    101
+   ],
+   [
+    "MA",
+    99
    ],
    [
     "PR",
     99
-   ],
-   [
-    "MA",
-    98
    ],
    [
     "DF",
@@ -371,7 +371,7 @@
    ],
    [
     "AC",
-    32
+    33
    ],
    [
     "PI",
@@ -483,24 +483,24 @@
     29
    ],
    [
+    "MG",
+    "Patos de Minas",
+    29
+   ],
+   [
     "BA",
     "Juazeiro",
     28
    ],
    [
-    "MG",
-    "Patos de Minas",
-    28
+    "MA",
+    "Balsas",
+    27
    ],
    [
     "GO",
     "Catalão",
     27
-   ],
-   [
-    "MA",
-    "Balsas",
-    26
    ],
    [
     "MT",
@@ -563,14 +563,14 @@
     20
    ],
    [
-    "MG",
-    "Unaí",
-    20
-   ],
-   [
     "MT",
     "Água Boa",
     20
+   ],
+   [
+    "MG",
+    "Unaí",
+    19
    ],
    [
     "BA",
