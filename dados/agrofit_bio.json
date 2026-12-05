@@ -1,10 +1,10 @@
 {
  "fonte": "MAPA · Agrofit, dados abertos (produtos formulados)",
  "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/d30b30d7-e256-484e-9ab8-cd40974e1238/download/agrofitprodutosformulados.csv",
- "arquivoAtualizadoEm": "04/12/2026",
- "lidoEm": "04/12/2026 07h24",
- "lidoIso": "2026-12-04T07:24:57-03:00",
- "tamanhoMB": 398.4,
+ "arquivoAtualizadoEm": "05/12/2026",
+ "lidoEm": "05/12/2026 07h14",
+ "lidoIso": "2026-12-05T07:14:29-03:00",
+ "tamanhoMB": 399.0,
  "codificacao": "utf-8-sig",
  "colunas": {
   "registro": "NR_REGISTRO",
@@ -19,8 +19,8 @@
   "formulacao": "FORMULACAO"
  },
  "delimitador": ";",
- "linhasLidas": 282015,
- "produtosFormulados": 4434,
+ "linhasLidas": 282095,
+ "produtosFormulados": 4435,
  "biologicos": 948,
  "criterio": "agente biológico no ingrediente ativo",
  "organicos": 465,
@@ -361,6 +361,6 @@
  "entraramHoje": 0,
  "saíramHoje": 0,
  "movimentosRecentes": [],
- "movimentosDesde": "04/12/2026",
+ "movimentosDesde": "05/12/2026",
  "arquivoProdutos": "dados/agrofit_bio_produtos.json"
 }
