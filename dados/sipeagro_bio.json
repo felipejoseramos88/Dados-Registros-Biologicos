@@ -1,23 +1,23 @@
 {
  "fonte": "MAPA · SIPEAGRO, dados abertos (estabelecimentos de fertilizantes, inoculantes e corretivos)",
  "url": "https://dados.agricultura.gov.br/dataset/52a01565-72d6-410e-b21b-64035831a7be/resource/e0bbc9d5-f161-448b-a6d4-c7beb312ec33/download/sipeagrofertilizante.csv",
- "arquivoAtualizadoEm": "29/11/2026",
- "lidoEm": "30/11/2026 07h49",
- "lidoIso": "2026-11-30T07:49:17-03:00",
- "linhas": 16069,
- "registrosAtivos": 10687,
+ "arquivoAtualizadoEm": "06/12/2026",
+ "lidoEm": "07/12/2026 07h47",
+ "lidoIso": "2026-12-07T07:47:39-03:00",
+ "linhas": 16100,
+ "registrosAtivos": 10711,
  "porAtividade": [
   [
    "Comerciante",
-   7825
+   7842
   ],
   [
    "Produtor",
-   2309
+   2313
   ],
   [
    "Importador",
-   1078
+   1081
   ],
   [
    "Exportador",
@@ -275,23 +275,23 @@
   ]
  },
  "comerciantes": {
-  "total": 7825,
+  "total": 7842,
   "uf": [
    [
     "SP",
-    1653
+    1663
    ],
    [
     "MG",
-    984
+    986
    ],
    [
     "MT",
-    761
+    762
    ],
    [
     "RS",
-    622
+    624
    ],
    [
     "SC",
@@ -319,7 +319,7 @@
    ],
    [
     "CE",
-    233
+    234
    ],
    [
     "SE",
@@ -327,7 +327,7 @@
    ],
    [
     "PA",
-    151
+    152
    ],
    [
     "PB",
@@ -335,18 +335,18 @@
    ],
    [
     "TO",
-    114
+    113
    ],
    [
     "RJ",
     101
    ],
    [
-    "MA",
-    99
+    "PR",
+    100
    ],
    [
-    "PR",
+    "MA",
     99
    ],
    [
@@ -390,7 +390,7 @@
    [
     "BA",
     "Luís Eduardo Magalhães",
-    89
+    90
    ],
    [
     "MT",
@@ -410,7 +410,7 @@
    [
     "MT",
     "Cuiabá",
-    59
+    60
    ],
    [
     "GO",
@@ -444,13 +444,13 @@
    ],
    [
     "MT",
-    "Primavera do Leste",
+    "Sinop",
     43
    ],
    [
     "MT",
-    "Sinop",
-    42
+    "Primavera do Leste",
+    43
    ],
    [
     "MS",
@@ -473,9 +473,9 @@
     32
    ],
    [
-    "MT",
-    "Querência",
-    29
+    "MG",
+    "Patos de Minas",
+    30
    ],
    [
     "MA",
@@ -483,13 +483,13 @@
     29
    ],
    [
-    "MG",
-    "Patos de Minas",
-    29
-   ],
-   [
     "BA",
     "Juazeiro",
+    28
+   ],
+   [
+    "MT",
+    "Querência",
     28
    ],
    [
