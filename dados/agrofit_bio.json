@@ -1,9 +1,9 @@
 {
  "fonte": "MAPA · Agrofit, dados abertos (produtos formulados)",
  "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/d30b30d7-e256-484e-9ab8-cd40974e1238/download/agrofitprodutosformulados.csv",
- "arquivoAtualizadoEm": "11/12/2026",
- "lidoEm": "11/12/2026 07h58",
- "lidoIso": "2026-12-11T07:58:49-03:00",
+ "arquivoAtualizadoEm": "12/12/2026",
+ "lidoEm": "12/12/2026 07h37",
+ "lidoIso": "2026-12-12T07:37:47-03:00",
  "tamanhoMB": 399.4,
  "codificacao": "utf-8-sig",
  "colunas": {
@@ -39,7 +39,7 @@
   ],
   [
    "Macrobiológicos",
-   117
+   116
   ],
   [
    "Semioquímicos",
@@ -55,7 +55,7 @@
   ],
   [
    "Outros",
-   2
+   3
   ],
   [
    "Outros fungos",
@@ -65,7 +65,7 @@
  "classes": [
   [
    "Inseticida Microbiológico",
-   422
+   421
   ],
   [
    "Fungicida microbiológico",
@@ -77,11 +77,11 @@
   ],
   [
    "Agente Biológico de Controle",
-   111
+   112
   ],
   [
    "Inseticida biológico",
-   100
+   103
   ],
   [
    "Acaricida Microbiológico",
@@ -93,7 +93,7 @@
   ],
   [
    "Inseticida",
-   28
+   26
   ],
   [
    "Fungicida",
@@ -361,6 +361,6 @@
  "entraramHoje": 0,
  "saíramHoje": 0,
  "movimentosRecentes": [],
- "movimentosDesde": "11/12/2026",
+ "movimentosDesde": "12/12/2026",
  "arquivoProdutos": "dados/agrofit_bio_produtos.json"
 }
