@@ -1,23 +1,23 @@
 {
  "fonte": "MAPA · SIPEAGRO, dados abertos (estabelecimentos de fertilizantes, inoculantes e corretivos)",
  "url": "https://dados.agricultura.gov.br/dataset/52a01565-72d6-410e-b21b-64035831a7be/resource/e0bbc9d5-f161-448b-a6d4-c7beb312ec33/download/sipeagrofertilizante.csv",
- "arquivoAtualizadoEm": "06/12/2026",
- "lidoEm": "07/12/2026 07h47",
- "lidoIso": "2026-12-07T07:47:39-03:00",
- "linhas": 16100,
- "registrosAtivos": 10711,
+ "arquivoAtualizadoEm": "13/12/2026",
+ "lidoEm": "14/12/2026 08h32",
+ "lidoIso": "2026-12-14T08:32:21-03:00",
+ "linhas": 16142,
+ "registrosAtivos": 10728,
  "porAtividade": [
   [
    "Comerciante",
-   7842
+   7852
   ],
   [
    "Produtor",
-   2313
+   2316
   ],
   [
    "Importador",
-   1081
+   1088
   ],
   [
    "Exportador",
@@ -275,19 +275,19 @@
   ]
  },
  "comerciantes": {
-  "total": 7842,
+  "total": 7852,
   "uf": [
    [
     "SP",
-    1663
+    1666
    ],
    [
     "MG",
-    986
+    985
    ],
    [
     "MT",
-    762
+    764
    ],
    [
     "RS",
@@ -295,15 +295,15 @@
    ],
    [
     "SC",
-    522
+    524
    ],
    [
     "BA",
-    497
+    498
    ],
    [
     "GO",
-    480
+    482
    ],
    [
     "ES",
@@ -311,11 +311,11 @@
    ],
    [
     "RO",
-    281
+    280
    ],
    [
     "MS",
-    256
+    257
    ],
    [
     "CE",
@@ -339,7 +339,7 @@
    ],
    [
     "RJ",
-    101
+    102
    ],
    [
     "PR",
@@ -415,7 +415,7 @@
    [
     "GO",
     "Rio Verde",
-    54
+    56
    ],
    [
     "GO",
@@ -455,7 +455,7 @@
    [
     "MS",
     "Campo Grande",
-    40
+    41
    ],
    [
     "MT",
@@ -505,7 +505,7 @@
    [
     "MT",
     "Campo Novo do Parecis",
-    26
+    27
    ],
    [
     "MS",
