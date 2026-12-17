@@ -37,7 +37,22 @@ JS = """async (ids) => {
         const pg = await m.getHyperCubeData('/qHyperCubeDef', [{qTop: top, qLeft: 0, qWidth: nc, qHeight: Math.min(passo, nr - top)}]);
         for (const r of pg[0].qMatrix) rows.push(r.map(c => c.qText));
       }
-      out[id] = {titulo: L.title || '', tipo: L.qInfo && L.qInfo.qType, linhas: nr, colunas: cols, dados: rows};
+      const P = await m.getProperties();
+      const hd = P.qHyperCubeDef || {};
+      const dims = (hd.qDimensions || []).map(d => ({campo: (d.qDef.qFieldDefs || []).join('|'), rotulo: (d.qDef.qFieldLabels || []).join('|'), lib: d.qLibraryId || ''}));
+      const meds = (hd.qMeasures || []).map(x => ({def: x.qDef.qDef, rotulo: x.qDef.qLabel || ''}));
+      let cubo = null;
+      if (!nr && dims.length) {
+        const defs = dims.filter(d => d.campo).map(d => ({qDef: {qFieldDefs: [d.campo]}, qNullSuppression: false}));
+        const cm = await app.createCube({qDimensions: defs, qMeasures: [], qInitialDataFetch: [{qTop: 0, qLeft: 0, qWidth: defs.length, qHeight: 20}]});
+        const CL = await cm.getLayout();
+        cubo = {campos: defs.map(d => d.qDef.qFieldDefs[0]), linhas: CL.qHyperCube.qSize.qcy,
+                amostra: (CL.qHyperCube.qDataPages[0] || {qMatrix: []}).qMatrix.map(r => r.map(c => c.qText))};
+        await app.destroySessionObject(cm.id);
+      }
+      out[id] = {titulo: L.title || '', tipo: L.qInfo && L.qInfo.qType, linhas: nr, colunas: cols, dados: rows,
+                 condicao: hd.qCalcCondition || hd.qCalcCond || null, msgCond: hc.qCalcCondMsg || null, erro: hc.qError || null,
+                 dims, meds, cubo};
     } catch (e) { out[id] = {erro: String(e).slice(0, 300)}; }
   }
   return out;
@@ -70,4 +85,4 @@ with sync_playwright() as p:
     b.close()
 
 json.dump(rel, open(f"{OUT}/relatorio.json", "w"), ensure_ascii=False, indent=1)
-print(json.dumps(rel, ensure_ascii=False, indent=1)[:4000])
+print(json.dumps(rel, ensure_ascii=False)[:20000])
