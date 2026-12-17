@@ -66,4 +66,4 @@ try:
 except Exception as e:
     saida["sipeagro"]["erro"] = str(e)[:400]
 
-print("RESULTADO_JSON_INICIO"); print(json.dumps(saida, ensure_ascii=False)); print("RESULTADO_JSON_FIM")
+print("RESULTADO_JSON_INICIO"); print(json.dumps(saida, ensure_ascii=False, indent=1)); print("RESULTADO_JSON_FIM")
