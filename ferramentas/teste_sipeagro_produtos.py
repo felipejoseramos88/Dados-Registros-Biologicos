@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 
 PAINEL = "https://mapa-indicadores.agricultura.gov.br/publico/extensions/Fertilizantes/Fertilizantes.html"
 SIPEAGRO = "https://sistemasweb.agricultura.gov.br/sipeagro/"
-OBJETOS = ["xqyQpmR"]   # tabelas com botão "Exportar dados" no painel
+OBJETOS = []   # tabelas com botão "Exportar dados" no painel
 OUT = "saida_teste"
 os.makedirs(OUT, exist_ok=True)
 rel = {}
@@ -55,6 +55,16 @@ JS = """async (ids) => {
                  dims, meds, cubo};
     } catch (e) { out[id] = {erro: String(e).slice(0, 300)}; }
   }
+  const cnt = async (dims) => {
+    const cm = await app.createCube({qDimensions: dims.map(f => ({qDef: {qFieldDefs: [f]}, qNullSuppression: false})),
+      qMeasures: [{qDef: {qDef: 'Count(DISTINCT FERTILIZANTE_PROD_SIPE_NUM_PRODUTO)'}}],
+      qInitialDataFetch: [{qTop: 0, qLeft: 0, qWidth: dims.length + 1, qHeight: 300}]});
+    const L = await cm.getLayout(); await app.destroySessionObject(cm.id);
+    return {n: L.qHyperCube.qSize.qcy, linhas: (L.qHyperCube.qDataPages[0] || {qMatrix: []}).qMatrix.map(r => r.map(c => c.qText))};
+  };
+  out._situacao = await cnt(['FERTILIZANTE_PROD_SIPE_SITUACAO_REGISTRO']);
+  out._categoria_situacao = await cnt(['FERTILIZANTE_PROD_SIPE_DS_CLASSIFICACA', 'FERTILIZANTE_PROD_SIPE_SITUACAO_REGISTRO']);
+  out._campos = (await app.getList('FieldList')).layout ? null : null;
   return out;
 }"""
 
@@ -75,9 +85,9 @@ with sync_playwright() as p:
         rel["aba_produtos"] = str(e)[:200]
     try:
         dados = pg.evaluate(JS, OBJETOS)
-        rel["objetos"] = {k: {kk: vv for kk, vv in v.items() if kk != "dados"} | {"amostra": v.get("dados", [])[:5]} for k, v in dados.items()}
+        rel["objetos"] = dados
         for k, v in dados.items():
-            if v.get("dados"):
+            if isinstance(v, dict) and v.get("dados"):
                 json.dump({"colunas": v["colunas"], "dados": v["dados"]}, open(f"{OUT}/{k}.json", "w"), ensure_ascii=False)
     except Exception as e:
         rel["leitura"] = str(e)[:500]
