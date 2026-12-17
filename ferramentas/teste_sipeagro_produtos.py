@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 
 PAINEL = "https://mapa-indicadores.agricultura.gov.br/publico/extensions/Fertilizantes/Fertilizantes.html"
 SIPEAGRO = "https://sistemasweb.agricultura.gov.br/sipeagro/"
-OBJETOS = ["ZESJf", "PxQpTe", "xqyQpmR"]   # tabelas com botão "Exportar dados" no painel
+OBJETOS = ["xqyQpmR"]   # tabelas com botão "Exportar dados" no painel
 OUT = "saida_teste"
 os.makedirs(OUT, exist_ok=True)
 rel = {}
@@ -44,7 +44,7 @@ JS = """async (ids) => {
       let cubo = null;
       if (!nr && dims.length) {
         const defs = dims.filter(d => d.campo).map(d => ({qDef: {qFieldDefs: [d.campo]}, qNullSuppression: false}));
-        const cm = await app.createCube({qDimensions: defs, qMeasures: [], qInitialDataFetch: [{qTop: 0, qLeft: 0, qWidth: defs.length, qHeight: 20}]});
+        const cm = await app.createCube({qDimensions: defs, qMeasures: [], qInitialDataFetch: [{qTop: 0, qLeft: 0, qWidth: defs.length, qHeight: 8}]});
         const CL = await cm.getLayout();
         cubo = {campos: defs.map(d => d.qDef.qFieldDefs[0]), linhas: CL.qHyperCube.qSize.qcy,
                 amostra: (CL.qHyperCube.qDataPages[0] || {qMatrix: []}).qMatrix.map(r => r.map(c => c.qText))};
