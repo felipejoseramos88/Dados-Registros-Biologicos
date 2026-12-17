@@ -3,15 +3,16 @@ name: Teste SIPEAGRO produtos (painel MAPA)
 on:
   push:
     branches: [teste-sipeagro-produtos]
+    paths: [ferramentas/coleta_sipeagro_produtos.py, .github/workflows/teste_sipeagro_produtos.yml]
   workflow_dispatch: {}
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   teste:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,12 +22,12 @@ jobs:
         run: |
           pip install playwright
           python -m playwright install --with-deps chromium
-      - name: Ler o painel SIPEAGRO - Fertilizantes
-        run: python ferramentas/teste_sipeagro_produtos.py
-      - name: Guardar resultado do teste
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: teste-sipeagro-produtos
-          path: saida_teste/
-          retention-days: 7
+      - name: Ler produtos (inoculantes e biofertilizantes) no painel SIPEAGRO
+        run: python ferramentas/coleta_sipeagro_produtos.py
+      - name: Gravar no ramo de teste
+        run: |
+          git config user.name "coleta-sipeagro-produtos"
+          git config user.email "coleta-sipeagro-produtos@users.noreply.github.com"
+          git add dados/sipeagro_produtos_bio.json
+          git diff --cached --quiet || git commit -m "SIPEAGRO produtos (teste): coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git push
