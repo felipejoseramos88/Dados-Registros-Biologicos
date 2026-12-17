@@ -10,7 +10,7 @@ F = "FERTILIZANTE_PROD_SIPE_"
 CAB = {"cnpj": "FERTILIZANTE_ESTAB_SIPE_CNPJ_MARCARADO", "empresa": "FERTILIZANTE_ESTAB_SIPE_RAZAO_SOCIAL",
        "uf": "FERTILIZANTE_ESTAB_SIPE_SG_UF", "municipio": "FERTILIZANTE_ESTAB_SIPE_NM_MUNICIPIO",
        "regEstab": F + "CD_REGISTRO_ESTABELECIMENTO", "registro": F + "NUM_PRODUTO", "categoria": F + "DS_CLASSIFICACA",
-       "nome": F + "NM_PRODUTO_SIPE", "marca": F + "DS_MARCA_COMERCIAL", "natureza": F + "NATUREZA_FISICA",
+       "nome": F + "NM_PRODUTO_SIPE", "natureza": F + "NATUREZA_FISICA",
        "situacao": F + "SITUACAO_REGISTRO", "dataRegistro": F + "DT_CONCESSAO_REGISTRO", "solicitacao": F + "NUM_SOLICITACAO_PRODUTO"}
 DET = {"registro": F + "NUM_PRODUTO", "microrganismo": "DS_MATERIA_PRIMA_INOCULANTE", "colecao": "DS_COLECAO_OFICIAL_INOCULANTE",
        "garantia": F + "DS_GARANTIA", "valor": F + "VL_GARANTIA_COMPONENTE_PROD", "unidade": F + "SG_UNIDADE_MEDIDA_SIPE"}
