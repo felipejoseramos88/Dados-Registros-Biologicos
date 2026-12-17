@@ -1,6 +1,6 @@
-"""Exploração (só leitura) do painel público SIPEAGRO - Fertilizantes: campos disponíveis, registros sem situação,
-dados da BioCAZ e de Azospirillum/Nitrospirillum, para avaliar se há informação de pedidos em andamento."""
-import json
+"""Exploração (só leitura) do painel público SIPEAGRO - Fertilizantes: nº da solicitação x data de concessão de todos os
+produtos registrados, para estimar o ritmo de numeração e o tempo entre pedido e registro por categoria e UF (SFA)."""
+import json, re, statistics as st, datetime as dt, collections
 from playwright.sync_api import sync_playwright
 PAINEL = "https://mapa-indicadores.agricultura.gov.br/publico/extensions/Fertilizantes/Fertilizantes.html"
 JS = r"""async () => {
@@ -8,37 +8,15 @@ JS = r"""async () => {
   const app = qlik.openApp('76ef621a-8dc4-48de-8fe0-0aa7e5a47181', {host: location.hostname,
      prefix: location.pathname.substr(0, location.pathname.toLowerCase().lastIndexOf('/extensions') + 1),
      port: location.port, isSecure: location.protocol === 'https:'});
-  const out = {};
-  const fl = await new Promise(ok => app.getList('FieldList', r => ok(r)));
-  out.campos = (fl.qFieldList.qItems || []).map(x => x.qName);
-  const cubo = async (dims, n = 400) => {
-    const cm = await app.createCube({qDimensions: dims.map(f => ({qDef: {qFieldDefs: [f]}, qNullSuppression: false})), qMeasures: [],
-      qInitialDataFetch: [{qTop: 0, qLeft: 0, qWidth: dims.length, qHeight: Math.min(n, Math.floor(9000 / dims.length))}]});
-    const L = await cm.getLayout(); await app.destroySessionObject(cm.id);
-    return {n: L.qHyperCube.qSize.qcy, linhas: (L.qHyperCube.qDataPages[0] || {qMatrix: []}).qMatrix.map(r => r.map(c => c.qText))};
-  };
   const F = 'FERTILIZANTE_PROD_SIPE_';
-  const P = ['FERTILIZANTE_ESTAB_SIPE_RAZAO_SOCIAL', 'FERTILIZANTE_ESTAB_SIPE_SG_UF', F + 'NUM_PRODUTO', F + 'DS_CLASSIFICACA', F + 'SITUACAO_REGISTRO', F + 'DT_CONCESSAO_REGISTRO', F + 'NUM_SOLICITACAO_PRODUTO'];
-  const datas = out.campos.filter(c => /^FERTILIZANTE_PROD_SIPE_.*(DT_|DATA|SOLIC|SITUA|STATUS|ANALISE|PROTOCOLO)/i.test(c));
-  out.camposProdutoDataSituacao = datas;
-  // 1) registros de produto sem situação
-  await app.field(F + 'SITUACAO_REGISTRO').selectExcluded();
-  out.semSituacao = await cubo([...P, ...datas.filter(d => !P.includes(d))], 60);
-  await app.clearAll();
-  // 2) tudo da BioCAZ (qualquer categoria e situação)
-  await app.field('FERTILIZANTE_ESTAB_SIPE_RAZAO_SOCIAL').selectMatch('*BIOCAZ*', false);
-  out.biocazProdutos = await cubo([...P, ...datas.filter(d => !P.includes(d))], 200);
-  const est = out.campos.filter(c => /^FERTILIZANTE_ESTAB_SIPE_/.test(c));
-  out.camposEstab = est;
-  out.biocazEstab = await cubo(est.slice(0, 30), 100);
-  await app.clearAll();
-  // 3) Azospirillum e Nitrospirillum por situação
-  for (const g of ['*zospirillum*', '*itrospirillum*']) {
-    await app.field('DS_MATERIA_PRIMA_INOCULANTE').selectMatch(g, false);
-    out['mp_' + g] = await cubo(['DS_MATERIA_PRIMA_INOCULANTE', ...P], 400);
-    await app.clearAll();
+  const dims = [F + 'NUM_SOLICITACAO_PRODUTO', F + 'DT_CONCESSAO_REGISTRO', F + 'DS_CLASSIFICACA', F + 'CD_REGISTRO_ESTABELECIMENTO'];
+  const cm = await app.createCube({qDimensions: dims.map(f => ({qDef: {qFieldDefs: [f]}, qNullSuppression: true})), qMeasures: []});
+  const L = await cm.getLayout(); const nr = L.qHyperCube.qSize.qcy, nc = dims.length, passo = Math.floor(9000 / nc); const rows = [];
+  for (let top = 0; top < nr; top += passo) {
+    const pg = await cm.getHyperCubeData('/qHyperCubeDef', [{qTop: top, qLeft: 0, qWidth: nc, qHeight: Math.min(passo, nr - top)}]);
+    for (const r of pg[0].qMatrix) rows.push(r.map(c => c.qText));
   }
-  return out;
+  return rows;
 }"""
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page()
@@ -47,5 +25,29 @@ with sync_playwright() as p:
         except Exception:
             if t == 2: raise
     pg.wait_for_timeout(20000)
-    r = pg.evaluate(JS); b.close()
-print("RESULTADO_JSON_INICIO"); print(json.dumps(r, ensure_ascii=False)); print("RESULTADO_JSON_FIM")
+    rows = pg.evaluate(JS); b.close()
+D = lambda s: dt.datetime.strptime(s, "%d/%m/%Y").date()
+reg = []
+for sol, data, cat, est in rows:
+    m = re.match(r"(\d+)/(\d{4})$", sol or "")
+    if not m or not re.match(r"\d\d/\d\d/\d{4}$", data or ""): continue
+    reg.append((int(m.group(2)), int(m.group(1)), D(data), cat, (est or "")[:2]))
+print("linhas:", len(rows), "validas:", len(reg))
+saida = {}
+for ano in (2024, 2025, 2026):
+    xs = sorted((r for r in reg if r[0] == ano), key=lambda r: r[2])
+    # fronteira: maior nº de solicitação do ano já concedido até cada semana
+    fr = []; mx = 0; sem = collections.OrderedDict()
+    for r in xs:
+        mx = max(mx, r[1]); k = r[2].isocalendar()[:2]; sem[k] = (r[2].isoformat(), mx)
+    saida[f"fronteira_{ano}"] = list(sem.values())
+    saida[f"maxnum_{ano}"] = max((r[1] for r in xs), default=0)
+# mês de concessão x nº: percentis por categoria INOCULANTE e UF MG
+for cat in ("INOCULANTE", None):
+    for uf in ("MG", None):
+        k = f"{cat or 'TODAS'}_{uf or 'BR'}"
+        xs = [r for r in reg if r[0] == 2026 and (cat is None or r[3] == cat) and (uf is None or r[4] == uf)]
+        por_mes = collections.defaultdict(list)
+        for r in xs: por_mes[r[2].strftime("%Y-%m")].append(r[1])
+        saida[k] = {m: [len(v), min(v), int(st.median(v)), max(v)] for m, v in sorted(por_mes.items())}
+print("RESULTADO_JSON_INICIO"); print(json.dumps(saida, ensure_ascii=False)); print("RESULTADO_JSON_FIM")
