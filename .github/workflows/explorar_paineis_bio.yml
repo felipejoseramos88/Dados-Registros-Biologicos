@@ -1,0 +1,18 @@
+name: Explorar painéis Bioinsumos e Produtos Biológicos (teste)
+on:
+  push:
+    branches: [teste-sipeagro-produtos]
+    paths: [ferramentas/explorar_paineis_bio.py, .github/workflows/explorar_paineis_bio.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  explorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python ferramentas/explorar_paineis_bio.py
