@@ -18,7 +18,7 @@ JS_LISTA = r"""() => {
     const i = ls.findIndex(s => s.startsWith('Registro do Produto'));
     const reg = (c.querySelector('strong') || {}).innerText || ls[i + 1] || '';
     const fim = ls.lastIndexOf('Acesse');
-    const cult = ls.slice(ls.indexOf(reg) + 1, fim > 0 ? fim : undefined).filter(s => !s.startsWith('Registro')).join('; ');
+    const cult = ls.slice(i + 1, fim > 0 ? fim : undefined).filter(s => !s.startsWith('Registro') && s !== reg.trim()).join('; ');
     return {empresa: (c.querySelector('h3') || {}).innerText || '', registro: reg.trim(), cultura: cult, url: a.href};
   }).filter(Boolean);
   return {total: total ? +total : null, itens};
@@ -74,6 +74,8 @@ saida = {
     "lidoEm": agora.strftime("%d/%m/%Y %Hh%M"), "totalListagem": total, "linhasLidas": len(itens), "registrosUnicos": len(e_reg),
     "cruzamento": {
         "baseSipeagro": sip.get("lidoEm"), "emAmbas": sum(1 for k in e_reg if k in s_reg),
+        "sipeagroInoculanteRegistrado": sum(1 for v in s_reg.values() if v["categoria"] == "INOCULANTE" and v["situacao"] == "Registrado"),
+        "emAmbasPorCategoria": dict(collections.Counter(s_reg[k]["categoria"] + " " + s_reg[k]["situacao"] for k in e_reg if k in s_reg)),
         "soEmbrapa": [e_reg[k] for k in so_embrapa],
         "soSipeagroInoculanteRegistrado": [{"registro": k, "empresa": s_reg[k]["empresa"], "dataRegistro": s_reg[k]["dataRegistro"],
                                             "microrganismos": s_reg[k]["microrganismos"]} for k in so_sipeagro],
