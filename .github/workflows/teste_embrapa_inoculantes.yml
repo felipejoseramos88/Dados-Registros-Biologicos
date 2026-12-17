@@ -1,0 +1,34 @@
+name: Teste Embrapa inoculantes (conferência com SIPEAGRO)
+
+on:
+  push:
+    branches: [teste-sipeagro-produtos]
+    paths: [ferramentas/coleta_embrapa_inoculantes.py, .github/workflows/teste_embrapa_inoculantes.yml]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar navegador
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Ler catálogo de inoculantes da Embrapa e cruzar com SIPEAGRO
+        run: python ferramentas/coleta_embrapa_inoculantes.py
+      - name: Gravar no ramo de teste
+        run: |
+          git config user.name "coleta-embrapa-inoculantes"
+          git config user.email "coleta-embrapa-inoculantes@users.noreply.github.com"
+          git add dados/embrapa_inoculantes.json
+          git diff --cached --quiet || git commit -m "Embrapa inoculantes (teste): coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git pull --rebase
+          git push
