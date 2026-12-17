@@ -23,7 +23,7 @@ for n in range(2921, 2903, -1):
         if not any(c == "01" and TERMOS.search(esp) for c, esp in cls): continue
         desp = [(d.get("codigo"), d.get("nome")) for d in pr.iter("despacho")]
         tit = [t.get("nome-razao-social") + " (" + (t.get("uf") or t.get("pais") or "") + ")" for t in pr.iter("titular")]
-        esp = next(e for c, e in cls if c == "01")
+        esp = next(e for c, e in cls if c == "01" and TERMOS.search(e))
         saida["inpi"]["itens"].append({"rpi": n, "data": data, "processo": pr.get("numero"), "deposito": pr.get("data-deposito"),
             "marca": pr.findtext("marca/nome") or "", "titulares": tit, "despachos": desp,
             "trecho": TERMOS.search(esp).group(0), "especificacao": esp[:300]})
