@@ -10,16 +10,14 @@ JS = r"""async () => {
   const P = 'FERTILIZANTE_PROD_SIPE_';
   const dims = [P + 'NUM_SOLICITACAO_PRODUTO', 'AN_SOLICITACAO', 'DS_CLASSIFICACAO', 'DS_INFORMACAO_ADICIONAL', 'DS_DENOMINACAO',
                 P + 'NUM_PRODUTO', P + 'DT_CONCESSAO_REGISTRO', P + 'SITUACAO_REGISTRO', P + 'CD_REGISTRO_ESTABELECIMENTO'];
-  await app.field('DS_CLASSIFICACAO').selectValues([{qText: 'INOCULANTE'}]);
-  const cb = await app.createCube({qDimensions: dims.map((f, i) => ({qDef: {qFieldDefs: [f]}, qNullSuppression: i < 3})), qMeasures: []});
-  const L = await cb.getLayout(); const nr = L.qHyperCube.qSize.qcy, nc = dims.length, passo = Math.floor(9000 / nc), rows = [];
-  for (let top = 0; top < nr; top += passo) {
-    const pg = await cb.getHyperCubeData('/qHyperCubeDef', [{qTop: top, qLeft: 0, qWidth: nc, qHeight: Math.min(passo, nr - top)}]);
-    for (const r of pg[0].qMatrix) rows.push(r.map(c => c.qText));
-  }
-  const cls = await app.createCube({qDimensions: [{qDef: {qFieldDefs: ['DS_CLASSIFICACAO']}}, {qDef: {qFieldDefs: ['AN_SOLICITACAO']}}],
-     qMeasures: [{qDef: {qDef: 'Count(DISTINCT ' + P + 'NUM_SOLICITACAO_PRODUTO)'}}], qInitialDataFetch: [{qTop: 0, qLeft: 0, qWidth: 3, qHeight: 400}]});
-  return {dims, nr, rows, porAno: (await cls.getLayout()).qHyperCube.qDataPages[0].qMatrix.map(r => r.map(c => c.qText))};
+  const cb = await app.createCube({qDimensions: [{qDef: {qFieldDefs: ['DS_CLASSIFICACAO']}}, {qDef: {qFieldDefs: ['AN_SOLICITACAO']}}],
+     qMeasures: [{qDef: {qDef: 'Count(DISTINCT ' + P + 'NUM_SOLICITACAO_PRODUTO)'}}, {qDef: {qDef: 'Count(DISTINCT ' + P + 'NUM_PRODUTO)'}},
+                 {qDef: {qDef: 'Count(DISTINCT {<' + P + 'NUM_PRODUTO={"*"}>} ' + P + 'NUM_SOLICITACAO_PRODUTO)'}}],
+     qInitialDataFetch: [{qTop: 0, qLeft: 0, qWidth: 5, qHeight: 1500}]});
+  const rows = (await cb.getLayout()).qHyperCube.qDataPages[0].qMatrix.map(r => r.map(c => c.qText));
+  const vals = await app.createCube({qDimensions: [{qDef: {qFieldDefs: ['DS_CLASSIFICACAO']}}], qMeasures: [{qDef: {qDef: 'Count(1)'}}], qInitialDataFetch: [{qTop: 0, qLeft: 0, qWidth: 2, qHeight: 100}]});
+  const porAno = (await vals.getLayout()).qHyperCube.qDataPages[0].qMatrix.map(r => r.map(c => c.qText)); const nr = rows.length;
+  return {dims: [], nr, rows, porAno};
 }"""
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page()
@@ -28,10 +26,5 @@ with sync_playwright() as p:
         except Exception:
             if t == 2: raise
     pg.wait_for_timeout(25000); r = pg.evaluate(JS); b.close()
-rows = r["rows"]
-sem = [x for x in rows if not x[6] or x[6] == "-"]
-out = {"dims": r["dims"], "linhas": r["nr"], "semConcessao": len(sem), "semConcessaoAmostra": sem[:200],
-       "semConcessaoPorAno": collections.Counter(x[1] for x in sem).most_common(),
-       "comConcessaoPorAno": collections.Counter(x[1] for x in rows if x not in sem).most_common(12),
-       "amostra": rows[:5], "porAnoTodasClasses": [x for x in r["porAno"] if x[1] in ("2025", "2026")]}
+out = {"classes": r["porAno"], "classeAno": [x for x in r["rows"] if x[1] in ("2023","2024","2025","2026")]}
 print("RESULTADO_JSON_INICIO"); print(json.dumps(out, ensure_ascii=False, indent=1)); print("RESULTADO_JSON_FIM")
