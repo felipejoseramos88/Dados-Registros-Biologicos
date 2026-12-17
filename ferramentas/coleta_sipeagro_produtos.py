@@ -31,8 +31,11 @@ JS = """async ([cats, cubos]) => {
       const pg = await cm.getHyperCubeData('/qHyperCubeDef', [{qTop: top, qLeft: 0, qWidth: nc, qHeight: Math.min(passo, nr - top)}]);
       for (const r of pg[0].qMatrix) rows.push(r.map(c => c.qText));
     }
-    out[nome] = rows; await app.destroySessionObject(cm.id);
+    out[nome] = rows; out['_info_' + nome] = L.qHyperCube.qDimensionInfo.map(d => [d.qFallbackTitle, d.qError || null, d.qCardinal]);
+    await app.destroySessionObject(cm.id);
   }
+  const fl = await new Promise(ok => app.getList('FieldList', r => ok(r)));
+  out._campos = (fl.qFieldList.qItems || []).map(x => x.qName).filter(n => /MARCA|PRODUTO_SIPE|SITUACAO|SOLICITA/i.test(n));
   return out;
 }"""
 
@@ -50,6 +53,7 @@ with sync_playwright() as p:
 
 limpa = lambda v: "" if v in ("-", None) else v.strip()
 prod = {}
+print("info cab:", raw.get("_info_cab")); print("campos:", raw.get("_campos"))
 for r in raw["cab"]:
     d = {k: limpa(v) for k, v in zip(CAB, r)}
     if not d["registro"]: continue
