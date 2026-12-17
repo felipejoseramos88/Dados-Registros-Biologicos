@@ -1,0 +1,32 @@
+name: Teste SIPEAGRO produtos (painel MAPA)
+
+on:
+  push:
+    branches: [teste-sipeagro-produtos]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar navegador
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Ler o painel SIPEAGRO - Fertilizantes
+        run: python ferramentas/teste_sipeagro_produtos.py
+      - name: Guardar resultado do teste
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: teste-sipeagro-produtos
+          path: saida_teste/
+          retention-days: 7
