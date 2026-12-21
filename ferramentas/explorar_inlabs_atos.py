@@ -64,8 +64,8 @@ while d <= FIM:
                     out["atos"].append({
                         "data": at.get("pubDate"), "identifica": ident, "categoria": cat, "arquivo": n,
                         "atributos": sorted(at.keys()), "linhasTabela": len(linhas),
-                        "cabecalhos": linhas[:2], "linhasBio": [l for l in linhas if BIO.search(" ".join(l))][:15],
-                        "inicioTexto": plano[:1500]})
+                        "linhas": linhas, "linhasBio": [l for l in linhas if BIO.search(" ".join(l))][:15],
+                        "texto": plano if not linhas else plano[:3000]})
         elif r.status_code == 200:
             info["inicio"] = r.text[:200]
         out["dias"][d.isoformat()] = info
