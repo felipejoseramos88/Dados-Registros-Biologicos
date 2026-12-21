@@ -1,7 +1,7 @@
 name: Coleta Diário Oficial (atos de registro da CGAA/MAPA via INLABS)
 on:
   schedule:
-    - cron: "17 11 * * 1-5"   # 08h17 em Brasília, dias úteis
+    - cron: "47 9 * * 1-5"   # 06h47 em Brasília, dias úteis, antes da leitura da plataforma (07h44)
   workflow_dispatch:
   push:
     branches: [main]

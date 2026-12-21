@@ -1,0 +1,38 @@
+name: Coleta SIPEAGRO produtos (inoculantes e biofertilizantes)
+on:
+  schedule:
+    - cron: "57 9 * * 1"   # segunda às 06h57 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [coleta_sipeagro_produtos.py, .github/workflows/sipeagro_produtos.yml]
+permissions:
+  contents: write
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Instalar navegador
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Ler produtos no painel público SIPEAGRO - Fertilizantes
+        run: python -u coleta_sipeagro_produtos.py
+      - name: Gravar o resultado no repositório
+        run: |
+          git config user.name "coleta-sipeagro-produtos"
+          git config user.email "coleta-sipeagro-produtos@users.noreply.github.com"
+          git add dados/sipeagro_produtos_bio.json
+          git diff --cached --quiet && exit 0
+          git commit -m "SIPEAGRO produtos: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          exit 1

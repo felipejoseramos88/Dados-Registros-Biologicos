@@ -1,0 +1,40 @@
+name: Cruzamento das bases e conferência
+on:
+  schedule:
+    - cron: "29 10 * * 1-5"   # 07h29 em Brasília, dias úteis, antes da leitura da plataforma (07h44)
+  workflow_run:
+    workflows: ["Coleta Diário Oficial (atos de registro da CGAA/MAPA via INLABS)", "Coleta MAPA (registros concedidos, filas CGAA e distribuição)", "Coleta Agrofit"]
+    types: [completed]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [cruzar_bases.py, .github/workflows/cruzamento.yml]
+concurrency:
+  group: cruzamento
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  cruzar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Cruzar as bases e gerar a conferência
+        run: python -u cruzar_bases.py
+      - name: Gravar o resultado no repositório
+        run: |
+          git config user.name "cruzamento"
+          git config user.email "cruzamento@users.noreply.github.com"
+          git add dados/chaves_produtos.json dados/conferencia.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Cruzamento: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          exit 1

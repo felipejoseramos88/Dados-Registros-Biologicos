@@ -64,7 +64,8 @@ for a in json.load(open(ENT))["atos"]:
             proc = re.search(r"Processo n[ºo°]\s*:?\s*([\d.]+/\d{4}-\d{2})", it)
             pedidos.append({**base, "item": int(partes[i]), "motivo": re.sub(r"\s*\(.*", "", motivo),
                 "protocolo": dd(motivo), "requerente": campo(it, r"Requerente", ate),
-                "marca": campo(it, r"Marca comercial", ate), "ingrediente": ia[:300], "classe": classe,
+                "marca": re.split(r"\s+Nome (?:comum|qu[íi]mico)\s*:", campo(it, r"Marca comercial", ate))[0],
+                "ingrediente": ia[:300], "classe": classe,
                 "processo": proc.group(1) if proc else "",
                 "biologico": bool(CLASSE_BIO.search(classe) or AGENTE.search(ia))})
     elif "pós registro" in t[:600].lower() or "pós-registro" in t[:600].lower():

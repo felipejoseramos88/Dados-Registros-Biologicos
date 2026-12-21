@@ -1,0 +1,38 @@
+name: Coleta Embrapa (catálogo de inoculantes, conferência com SIPEAGRO)
+on:
+  schedule:
+    - cron: "17 10 7 * *"   # dia 7 às 07h17 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [coleta_embrapa.py, .github/workflows/embrapa.yml]
+permissions:
+  contents: write
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Instalar navegador
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Ler catálogo de inoculantes da Embrapa e conferir com o SIPEAGRO
+        run: python -u coleta_embrapa.py
+      - name: Gravar o resultado no repositório
+        run: |
+          git config user.name "coleta-embrapa"
+          git config user.email "coleta-embrapa@users.noreply.github.com"
+          git add dados/embrapa_inoculantes.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Embrapa: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          exit 1
