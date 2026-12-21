@@ -7,11 +7,16 @@ Coletas automáticas de dados públicos para a aba Registros da plataforma de In
 | Coleta | Fonte pública | Frequência | Gera |
 |---|---|---|---|
 | Agrofit | Dados abertos do MAPA (produtos formulados) | Diária, 06h17 | `dados/agrofit_bio.json`, `dados/agrofit_bio_produtos.json`, `dados/agrofit_movimentos.csv` |
-| Diário Oficial | DOU seção 1, pelo INLABS (Imprensa Nacional) | Dias úteis, 08h17 | `dados/dou_atos_cgaa_bruto.json`, `dados/dou_registros_cgaa.json` |
-| SIPEAGRO | Dados abertos do MAPA (estabelecimentos) | Segunda, 06h37 | `dados/sipeagro_bio.json` |
+| Diário Oficial | DOU seção 1, pelo INLABS (Imprensa Nacional) | Dias úteis, 06h47 | `dados/dou_atos_cgaa_bruto.json`, `dados/dou_registros_cgaa.json` |
+| MAPA · documentos da CGAA | Páginas "Informações técnicas" e "Filas de registro" do MAPA | Dias úteis, 07h03 (só processa arquivo novo ou alterado) | `dados/mapa_documentos.json`, `dados/mapa_registros_concedidos_bio.json`, `dados/mapa_filas_cgaa.json`, `dados/mapa_distribuicao.json` |
+| Cruzamento e conferência | Arquivos acima | Dias úteis, 07h29, e logo após Agrofit, Diário Oficial e MAPA | `dados/chaves_produtos.json`, `dados/conferencia.json` |
+| SIPEAGRO estabelecimentos | Dados abertos do MAPA | Segunda, 06h37 | `dados/sipeagro_bio.json` |
+| SIPEAGRO produtos | Painel público SIPEAGRO - Fertilizantes (inoculantes e biofertilizantes) | Segunda, 06h57 | `dados/sipeagro_produtos_bio.json` |
+| Anvisa | Dados abertos de avaliação toxicológica | Mensal, dia 6, 07h13 | `dados/anvisa_toxicologia_bio.json` |
+| Embrapa | Catálogo público de inoculantes (ATER+ Digital), conferido com o SIPEAGRO | Mensal, dia 7, 07h17 | `dados/embrapa_inoculantes.json` |
 | Território e importação | Comex Stat, IBGE (PAM), Banco Central (SICOR), SIPEAGRO | Dias 8 e 22, 07h53 | `dados/comex_fertilizantes.json`, `dados/territorio.json`, `dados/territorio_municipios.csv` |
 
-Todos os horários são de Brasília. A rotina da plataforma lê os arquivos às 07h44. Cada tarefa também pode ser disparada à mão em Actions › nome da tarefa › Run workflow.
+Todos os horários são de Brasília. A rotina da plataforma lê os arquivos às 07h44. O GitHub pode atrasar tarefas agendadas em horários de pico; por isso o cruzamento também roda logo depois de cada coleta principal. Cada tarefa pode ser disparada à mão em Actions › nome da tarefa › Run workflow. As coletas tentam de novo quando a fonte não responde.
 
 ## Regras do repositório
 - Só fontes públicas e legais. Nenhum dado de terceiros obtido por acesso privado.
@@ -65,12 +70,34 @@ Segredos necessários: `INLABS_EMAIL` e `INLABS_SENHA`.
 - A API do Banco Central só aceita até 5.000 linhas por consulta e não pagina; a coleta divide as consultas por estado, mês e produto. Meses fechados ficam em `dados/cache_sicor/` para não serem consultados de novo. Uma coleta completa leva cerca de uma hora.
 - Para coletar só a importação, rode a tarefa manualmente marcando "Coletar só a importação de fertilizantes".
 
-## Em teste (ramo `teste-sipeagro-produtos`)
-| Coleta | Fonte | Situação |
-|---|---|---|
-| Produtos do SIPEAGRO (inoculantes e biofertilizantes) | Consulta pública de produtos do SIPEAGRO | `dados/sipeagro_produtos_bio.json`; rodou como teste |
-| Conferência Embrapa | Lista pública de inoculantes da Embrapa | `dados/embrapa_inoculantes.json`; rodou como teste |
-| Anvisa | Avaliação toxicológica de biológicos | `dados/anvisa_toxicologia_bio.json`; rodou como teste |
+## MAPA · documentos da CGAA (dias úteis)
+`coleta_mapa.py` lê as páginas públicas "Informações técnicas" e "Filas de registro de agrotóxicos" do MAPA, acha os arquivos pelo nome e pelo texto do link e guarda o hash de cada um em `dados/mapa_documentos.json`. Só baixa e processa de novo quando um arquivo aparece ou muda.
+
+- `dados/mapa_registros_concedidos_bio.json`: produtos biológicos (Tipo Bio e Bio/Org) da planilha oficial de registros concedidos, com registro, processo, protocolo, aprovação, dias de tramitação e contagem por ano.
+- `dados/mapa_filas_cgaa.json`: filas conjuntas CGAA de Bioinsumos, Orgânicos e pós-registro (bioinsumos, orgânicos e inclusão de alvo), com posição, empresa, processo, marca, ingrediente e status, e o resumo por status.
+- `dados/mapa_distribuicao.json`: processos liberados para análise nas listas de distribuição (Ato 62/2025), por lista e seção.
+
+## SIPEAGRO produtos, Anvisa e Embrapa
+- `coleta_sipeagro_produtos.py` (segunda): produtos registrados das categorias inoculante e biofertilizante no painel público SIPEAGRO - Fertilizantes, aberto num navegador comum, sem login.
+- `coleta_anvisa.py` (mensal): filas de avaliação toxicológica de produtos biológicos e orgânicos nos dados abertos da Anvisa.
+- `coleta_embrapa.py` (mensal): catálogo público de inoculantes da Embrapa, conferido com os produtos do SIPEAGRO.
+
+## Cruzamento das bases e conferência
+`cruzar_bases.py` liga o mesmo produto entre Diário Oficial, planilha de registros, filas CGAA, listas de distribuição e Agrofit.
+
+- `dados/chaves_produtos.json`: um item por produto, com todos os números de processo, o registro, empresas, CNPJ, marcas, agente, as etapas em cada fonte, a situação atual e o nível da ligação.
+- `dados/conferencia.json`:
+  - registrado e ainda na fila do MAPA (fila publicada desatualizada);
+  - registrado e fora do Agrofit;
+  - empresas diferentes para o mesmo processo (a planilha de registros fica fora desta checagem, porque às vezes traz a consultoria de registro);
+  - pedido publicado no Diário Oficial que ainda não aparece em nenhuma fila;
+  - ligações feitas por nome (nível B) e marcas iguais com empresas diferentes (nível C, não ligadas);
+  - atualidade de cada fonte, com alerta quando passa do limite (Diário Oficial 5 dias, Agrofit 3, filas 45, planilha de registros 90, distribuição 180);
+  - produtos da BioCAZ.
+
+**Níveis de ligação.** A: processo MAPA ou registro iguais. B: mesma empresa e mesma marca, sem processo em comum, marcada como provável. C: mesma marca com empresas diferentes, não liga e vai para a conferência. Situação atual: registro > Agrofit > fila > distribuição > pedido.
+
+**Fora do cruzamento por enquanto.** A fila do Ibama (painel Power BI) e a consulta de processos do Ibama continuam com a rotina diária da plataforma, porque o GitHub não lê esse tipo de painel. Os inoculantes têm chave própria (registro SIPEAGRO) e são conferidos com a Embrapa.
 
 ## Como os dados se cruzam
 Chaves usadas para ligar um mesmo produto entre as bases, da mais forte para a mais fraca:
