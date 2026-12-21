@@ -44,4 +44,4 @@ for k, url in ARQS.items():
         out[k] = r
     except Exception as e:
         out[k] = {"erro": str(e)[:300]}
-print("RESULTADO_JSON_INICIO"); print(json.dumps(out, ensure_ascii=False)); print("RESULTADO_JSON_FIM")
+print("RESULTADO_JSON_INICIO"); print(json.dumps(out, ensure_ascii=False, indent=1)); print("RESULTADO_JSON_FIM")
