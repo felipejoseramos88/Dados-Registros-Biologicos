@@ -75,4 +75,6 @@ while d <= FIM:
 out["catMapa"] = dict(sorted(out["catMapa"].items(), key=lambda kv: -kv[1])[:40])
 out["resumo"] = {"diasComArquivo": sum(1 for v in out["dias"].values() if v.get("xml")),
                  "atos": len(out["atos"]), "linhasBio": sum(len(a["linhasBio"]) for a in out["atos"])}
-print("RESULTADO_JSON_INICIO"); print(json.dumps(out, ensure_ascii=False, indent=1)); print("RESULTADO_JSON_FIM")
+os.makedirs("dados", exist_ok=True)
+json.dump({"periodo": out["periodo"], "atos": out["atos"]}, open("dados/dou_atos_cgaa_bruto.json", "w"), ensure_ascii=False, indent=1)
+print("RESULTADO_JSON_INICIO"); print(json.dumps({"resumo": out["resumo"], "catMapa": out["catMapa"]}, ensure_ascii=False)); print("RESULTADO_JSON_FIM")
