@@ -1,0 +1,40 @@
+name: Coleta Diário Oficial (atos de registro da CGAA/MAPA via INLABS)
+on:
+  schedule:
+    - cron: "17 11 * * 1-5"   # 08h17 em Brasília, dias úteis
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [coleta_dou.py, extrair_atos_cgaa.py, .github/workflows/coleta_dou.yml]
+permissions:
+  contents: write
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Baixar os dias novos do Diário Oficial
+        run: python coleta_dou.py
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
+      - name: Extrair registros e pedidos
+        run: python extrair_atos_cgaa.py
+      - name: Gravar o resultado no repositório
+        run: |
+          git config user.name "coleta-dou"
+          git config user.email "coleta-dou@users.noreply.github.com"
+          git add dados/dou_atos_cgaa_bruto.json dados/dou_registros_cgaa.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Diário Oficial: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          exit 1
