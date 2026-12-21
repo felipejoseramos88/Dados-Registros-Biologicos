@@ -1,0 +1,17 @@
+name: Explorar atos de registro no Diário Oficial (só leitura)
+on:
+  push:
+    branches: [teste-sipeagro-produtos]
+    paths: [ferramentas/explorar_dou_registros.py, .github/workflows/explorar_dou_registros.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  explorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python ferramentas/explorar_dou_registros.py
