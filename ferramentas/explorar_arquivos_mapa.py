@@ -14,7 +14,7 @@ ARQS = {"registros": B + "RegistrosConcedidos2000202613_08_2026.xlsx",
 def get(url):
     for i in range(3):
         try:
-            r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120)
+            r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60)
             return r.read(), dict(r.headers)
         except Exception as e:
             err = e; time.sleep(10 * (i + 1))
@@ -23,7 +23,9 @@ def get(url):
 out = {}
 for k, url in ARQS.items():
     try:
+        t0 = time.time(); print("baixando", k, flush=True)
         b, h = get(url)
+        print("  ok", k, len(b), "bytes em", round(time.time() - t0), "s", flush=True)
         r = {"bytes": len(b), "lastModified": h.get("Last-Modified"), "etag": h.get("ETag")}
         if url.endswith(".xlsx"):
             wb = openpyxl.load_workbook(io.BytesIO(b), read_only=True, data_only=True)
