@@ -40,17 +40,17 @@
    "tipo": "pos_registro"
   },
   {
-   "ato": "57",
-   "publicacao": "17/09/2026",
-   "fonte": "DOU seção 1 · INLABS",
-   "identifica": "ATO Nº 57, DE 15 DE SETEMBRO DE 2026",
-   "tipo": "outro"
-  },
-  {
    "ato": "56",
    "publicacao": "17/09/2026",
    "fonte": "DOU seção 1 · INLABS",
    "identifica": "ATO Nº 56, DE 15 DE SETEMBRO DE 2026",
+   "tipo": "outro"
+  },
+  {
+   "ato": "57",
+   "publicacao": "17/09/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "identifica": "ATO Nº 57, DE 15 DE SETEMBRO DE 2026",
    "tipo": "outro"
   },
   {
@@ -82,18 +82,18 @@
    "tipo": "pedido"
   },
   {
-   "ato": "63",
-   "publicacao": "13/10/2026",
-   "fonte": "DOU seção 1 · INLABS",
-   "identifica": "ATO Nº 63, DE 17 DE SETEMBRO DE 2026",
-   "tipo": "outro"
-  },
-  {
    "ato": "62",
    "publicacao": "13/10/2026",
    "fonte": "DOU seção 1 · INLABS",
    "identifica": "ATO Nº 62, DE 5 DE OUTUBRO DE 2026",
    "tipo": "pos_registro"
+  },
+  {
+   "ato": "63",
+   "publicacao": "13/10/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "identifica": "ATO Nº 63, DE 17 DE SETEMBRO DE 2026",
+   "tipo": "outro"
   },
   {
    "ato": "64",
@@ -117,18 +117,18 @@
    "tipo": "pedido"
   },
   {
-   "ato": "67",
-   "publicacao": "28/10/2026",
-   "fonte": "DOU seção 1 · INLABS",
-   "identifica": "ATO Nº 67, DE 23 DE OUTUBRO DE 2026.",
-   "tipo": "pos_registro"
-  },
-  {
    "ato": "68",
    "publicacao": "28/10/2026",
    "fonte": "DOU seção 1 · INLABS",
    "identifica": "ATO  Nº 68, DE 23 DE OUTUBRO DE 2026",
    "tipo": "concessao"
+  },
+  {
+   "ato": "67",
+   "publicacao": "28/10/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "identifica": "ATO Nº 67, DE 23 DE OUTUBRO DE 2026.",
+   "tipo": "pos_registro"
   },
   {
    "ato": "69",
