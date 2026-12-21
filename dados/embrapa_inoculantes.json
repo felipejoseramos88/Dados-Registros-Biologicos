@@ -1,7 +1,7 @@
 {
  "fonte": "Embrapa · ATER+ Digital · catálogo de inoculantes (dados do MAPA)",
  "url": "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes",
- "lidoEm": "17/12/2026 17h10",
+ "lidoEm": "21/12/2026 16h57",
  "totalListagem": 1272,
  "linhasLidas": 1272,
  "registrosUnicos": 1110,
@@ -424,16 +424,16 @@
    "empresa": "AGROCETE INDUSTRIA DE FERTILIZANTES LTDA",
    "culturas": [
     "Crotolária",
+    "Xique-xique; chocalho",
     "Feijão Porco",
     "Feijão-guandu",
-    "Xique-xique; chocalho",
     "Anileira"
    ],
    "urls": [
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/agrocete-industria-de-fertilizantes-ltda-pr0006815-99-8",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/agrocete-industria-de-fertilizantes-ltda-pr0006815-99-7",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/agrocete-industria-de-fertilizantes-ltda-pr0006815-99-6",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/agrocete-industria-de-fertilizantes-ltda-pr0006815-99-5",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/agrocete-industria-de-fertilizantes-ltda-pr0006815-99-7",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/agrocete-industria-de-fertilizantes-ltda-pr0006815-99-9"
    ]
   },
@@ -899,12 +899,12 @@
    "registro": "RS0037796-18",
    "empresa": "BEIFIUR LTDA.",
    "culturas": [
-    "Alface",
-    "Soja"
+    "Soja",
+    "Alface"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/beifiur-ltda.-rs0037796-18-1",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/beifiur-ltda.-rs0037796-18-"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/beifiur-ltda.-rs0037796-18-",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/beifiur-ltda.-rs0037796-18-1"
    ]
   },
   {
@@ -4281,27 +4281,27 @@
     "Abacate",
     "Capim-braquiária",
     "Soja",
-    "Milho",
-    "Feijão",
-    "Trigo",
+    "Grama do congo",
     "Capim-marandu",
-    "Abacaxi",
     "Algodão",
+    "Abacaxi",
+    "Feijão",
     "Arroz",
-    "Grama do congo"
+    "Trigo",
+    "Milho"
    ],
    "urls": [
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-33",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-36",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-38",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-43",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-41",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-42",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-37",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-35",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-34",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-39",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-34",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-41",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-40",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-37"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-42",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/f.-barro-industria-comercio-e-representacao-ma0009776-1-43"
    ]
   },
   {
@@ -5520,12 +5520,12 @@
    "registro": "RS0039381-2",
    "empresa": "ICB BIOAGRITEC LTDA",
    "culturas": [
-    "Soja",
-    "Alface"
+    "Alface",
+    "Soja"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/icb-bioagritec-ltda-rs0039381-2-6",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/icb-bioagritec-ltda-rs0039381-2-7"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/icb-bioagritec-ltda-rs0039381-2-7",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/icb-bioagritec-ltda-rs0039381-2-6"
    ]
   },
   {
@@ -6261,14 +6261,14 @@
    "empresa": "LE FONTINE COMERCIAL LTDA",
    "culturas": [
     "Tomate",
-    "Soja",
     "Batata",
+    "Soja",
     "Milho"
    ],
    "urls": [
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/le-fontine-comercial-ltda-pr0005169-42-13",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/le-fontine-comercial-ltda-pr0005169-42-12",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/le-fontine-comercial-ltda-pr0005169-42-14",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/le-fontine-comercial-ltda-pr0005169-42-12",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/le-fontine-comercial-ltda-pr0005169-42-15"
    ]
   },
@@ -6357,14 +6357,14 @@
    "empresa": "NITRO 1000 INDUSTRIA E COMERCIO DE PRODUTOS AGROPECUARIOS E TEXTEIS LTDA",
    "culturas": [
     "Trigo",
-    "Soja",
     "Arroz",
+    "Soja",
     "Milho"
    ],
    "urls": [
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/nitro-1000-industria-e-comercio-de-produtos-agropecuarios-e-texteis-ltda-pr0025445-15-11",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/nitro-1000-industria-e-comercio-de-produtos-agropecuarios-e-texteis-ltda-pr0025445-15-9",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/nitro-1000-industria-e-comercio-de-produtos-agropecuarios-e-texteis-ltda-pr0025445-15-10",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/nitro-1000-industria-e-comercio-de-produtos-agropecuarios-e-texteis-ltda-pr0025445-15-9",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/nitro-1000-industria-e-comercio-de-produtos-agropecuarios-e-texteis-ltda-pr0025445-15-12"
    ]
   },
@@ -6392,14 +6392,14 @@
    "registro": "PR0025445-18",
    "empresa": "NITRO 1000 INDUSTRIA E COMERCIO DE PRODUTOS AGROPECUARIOS E TEXTEIS LTDA",
    "culturas": [
-    "Milho",
     "Soja",
+    "Milho",
     "Trigo",
     "Arroz"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/nitro-1000-industria-e-comercio-de-produtos-agropecuarios-e-texteis-ltda-pr0025445-18-12",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/nitro-1000-industria-e-comercio-de-produtos-agropecuarios-e-texteis-ltda-pr0025445-18-9",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/nitro-1000-industria-e-comercio-de-produtos-agropecuarios-e-texteis-ltda-pr0025445-18-12",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/nitro-1000-industria-e-comercio-de-produtos-agropecuarios-e-texteis-ltda-pr0025445-18-11",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/nitro-1000-industria-e-comercio-de-produtos-agropecuarios-e-texteis-ltda-pr0025445-18-10"
    ]
@@ -8436,12 +8436,12 @@
    "registro": "PR0016225-18",
    "empresa": "RIZOBACTER DO BRASIL LTDA.",
    "culturas": [
-    "Milho",
-    "Soja"
+    "Soja",
+    "Milho"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/rizobacter-do-brasil-ltda.-pr0016225-18-7",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/rizobacter-do-brasil-ltda.-pr0016225-18-6"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/rizobacter-do-brasil-ltda.-pr0016225-18-6",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/rizobacter-do-brasil-ltda.-pr0016225-18-7"
    ]
   },
   {
@@ -8591,23 +8591,23 @@
     "Mandioca",
     "Arroz",
     "Soja",
+    "Batata",
+    "Trigo",
+    "Milho",
     "Tomate",
     "Feijão",
-    "Batata",
-    "Amendoim",
-    "Trigo",
-    "Milho"
+    "Amendoim"
    ],
    "urls": [
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-3",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-4",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-1",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-6",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-7",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-8",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-2",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-5",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-6",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-7",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-8"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/saagar-agro-biotecnologia-ltda-sc0034770-2-"
    ]
   },
   {
@@ -8918,12 +8918,12 @@
    "registro": "RS0034010-40",
    "empresa": "SIMBIOSE BIOCIENCIAS S.A.",
    "culturas": [
-    "Soja",
-    "Milho"
+    "Milho",
+    "Soja"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/simbiose-biociencias-s.a.-rs0034010-40-3",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/simbiose-biociencias-s.a.-rs0034010-40-4"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/simbiose-biociencias-s.a.-rs0034010-40-4",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/simbiose-biociencias-s.a.-rs0034010-40-3"
    ]
   },
   {
@@ -9875,17 +9875,17 @@
    "empresa": "STOLLER DO BRASIL LTDA",
    "culturas": [
     "Capim-marandu",
-    "Soja",
     "Feijão",
     "Trigo",
+    "Soja",
     "Arroz",
     "Milho"
    ],
    "urls": [
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/stoller-do-brasil-ltda-sp0037184-82-18",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/stoller-do-brasil-ltda-sp0037184-82-19",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/stoller-do-brasil-ltda-sp0037184-82-21",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/stoller-do-brasil-ltda-sp0037184-82-22",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/stoller-do-brasil-ltda-sp0037184-82-19",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/stoller-do-brasil-ltda-sp0037184-82-20",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/stoller-do-brasil-ltda-sp0037184-82-23"
    ]
@@ -9932,12 +9932,12 @@
    "registro": "SP0034398-1",
    "empresa": "SUMITOMO CHEMICAL DO BRASIL REPRESENTAÇÕES LTDA. - SÃO PAULO- BAIXADA",
    "culturas": [
-    "Milho",
-    "Soja"
+    "Soja",
+    "Milho"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/sumitomo-chemical-do-brasil-representa%C3%A7%C3%B5es-ltda.-s%C3%A3o-paulo-baixada-sp0034398-1-13",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/sumitomo-chemical-do-brasil-representa%C3%A7%C3%B5es-ltda.-s%C3%A3o-paulo-baixada-sp0034398-1-12"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/sumitomo-chemical-do-brasil-representa%C3%A7%C3%B5es-ltda.-s%C3%A3o-paulo-baixada-sp0034398-1-12",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/sumitomo-chemical-do-brasil-representa%C3%A7%C3%B5es-ltda.-s%C3%A3o-paulo-baixada-sp0034398-1-13"
    ]
   },
   {
@@ -9982,14 +9982,14 @@
    "registro": "MS0016470-1",
    "empresa": "SYNGENTA PROTEÇÃO DE CULTIVOS",
    "culturas": [
-    "Milho",
     "Cana de açúcar",
-    "Soja"
+    "Soja",
+    "Milho"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/syngenta-prote%C3%A7%C3%A3o-de-cultivos-ms0016470-1-2",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/syngenta-prote%C3%A7%C3%A3o-de-cultivos-ms0016470-1-1",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/syngenta-prote%C3%A7%C3%A3o-de-cultivos-ms0016470-1-"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/syngenta-prote%C3%A7%C3%A3o-de-cultivos-ms0016470-1-",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/syngenta-prote%C3%A7%C3%A3o-de-cultivos-ms0016470-1-2"
    ]
   },
   {
@@ -10138,15 +10138,15 @@
    "registro": "PR0015938-1",
    "empresa": "TOTAL BIOTECNOLOGIA INDÚSTRIA E COMÉRCIO LTDA",
    "culturas": [
-    "Soja",
     "Cana de açúcar",
+    "Soja",
     "Arroz",
     "Trigo",
     "Milho"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-1-3",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-1-",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-1-3",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-1-4",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-1-1",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-1-5"
@@ -10156,13 +10156,13 @@
    "registro": "PR0015938-12",
    "empresa": "TOTAL BIOTECNOLOGIA INDÚSTRIA E COMÉRCIO LTDA",
    "culturas": [
-    "Alface",
     "Milho",
+    "Alface",
     "Soja"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-12-4",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-12-5",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-12-4",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-12-3"
    ]
   },
@@ -10191,17 +10191,17 @@
    "empresa": "TOTAL BIOTECNOLOGIA INDÚSTRIA E COMÉRCIO LTDA",
    "culturas": [
     "Capim-marandu",
-    "Trigo",
-    "Milho",
     "Feijão",
-    "Soja"
+    "Soja",
+    "Trigo",
+    "Milho"
    ],
    "urls": [
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-16-5",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-16-8",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-16-9",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-16-7",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-16-6"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-16-6",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-16-8",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-16-9"
    ]
   },
   {
@@ -10300,24 +10300,24 @@
    "registro": "PR0015938-25",
    "empresa": "TOTAL BIOTECNOLOGIA INDÚSTRIA E COMÉRCIO LTDA",
    "culturas": [
-    "Grama do congo",
     "Cana de açúcar",
     "Feijão",
     "Arroz",
     "Milho",
+    "Grama do congo",
+    "Trigo",
     "Capim-marandu",
-    "Soja",
-    "Trigo"
+    "Soja"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-25-9",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-25-13",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-25-12",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-25-11",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-25-15",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-25-9",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-25-14",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-25-8",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-25-10",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-25-14"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-25-10"
    ]
   },
   {
@@ -10608,12 +10608,12 @@
    "registro": "PR0015938-57",
    "empresa": "TOTAL BIOTECNOLOGIA INDÚSTRIA E COMÉRCIO LTDA",
    "culturas": [
-    "Soja",
-    "Alface"
+    "Alface",
+    "Soja"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-57-2",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-57-3"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-57-3",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-57-2"
    ]
   },
   {
@@ -10654,18 +10654,18 @@
    "culturas": [
     "Grama do congo",
     "Capim-marandu",
+    "Feijão",
     "Arroz",
     "Soja",
-    "Feijão",
     "Trigo",
     "Milho"
    ],
    "urls": [
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-66-8",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-66-7",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-66-11",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-66-10",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-66-9",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-66-11",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-66-12",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-66-13"
    ]
@@ -10726,16 +10726,16 @@
    "culturas": [
     "Capim-marandu",
     "Soja",
+    "Trigo",
     "Milho",
-    "Feijão",
-    "Trigo"
+    "Feijão"
    ],
    "urls": [
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-9-5",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-9-6",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-9-8",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-9-9",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-9-7",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-9-8"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/total-biotecnologia-industria-e-comercio-ltda-pr0015938-9-7"
    ]
   },
   {
@@ -11110,14 +11110,14 @@
    "empresa": "VITTIA S.A.",
    "culturas": [
     "Feijão",
-    "Soja",
     "Trigo",
+    "Soja",
     "Milho"
    ],
    "urls": [
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/vittia-s.a.-s%C3%A3o-joaquim-da-barra-01-sp0029734-20-13",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/vittia-s.a.-s%C3%A3o-joaquim-da-barra-01-sp0029734-20-12",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/vittia-s.a.-s%C3%A3o-joaquim-da-barra-01-sp0029734-20-14",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/vittia-s.a.-s%C3%A3o-joaquim-da-barra-01-sp0029734-20-12",
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/vittia-s.a.-s%C3%A3o-joaquim-da-barra-01-sp0029734-20-15"
    ]
   },
@@ -11366,13 +11366,13 @@
    "empresa": "VITTIA S.A.",
    "culturas": [
     "Trevo-Branco",
-    "Trevo Vermelho",
-    "Trevo-Subterrâneo"
+    "Trevo-Subterrâneo",
+    "Trevo Vermelho"
    ],
    "urls": [
     "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/vittia-s.a.-s%C3%A3o-joaquim-da-barra-01-sp0029734-43-10",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/vittia-s.a.-s%C3%A3o-joaquim-da-barra-01-sp0029734-43-9",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/vittia-s.a.-s%C3%A3o-joaquim-da-barra-01-sp0029734-43-11"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/vittia-s.a.-s%C3%A3o-joaquim-da-barra-01-sp0029734-43-11",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/vittia-s.a.-s%C3%A3o-joaquim-da-barra-01-sp0029734-43-9"
    ]
   },
   {
