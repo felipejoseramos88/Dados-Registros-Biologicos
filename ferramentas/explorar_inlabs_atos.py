@@ -21,7 +21,7 @@ def logar():
     return s.cookies.get("inlabs_session_cookie")
 
 cookie = logar()
-out = {"login": bool(cookie), "periodo": [INICIO.isoformat(), FIM.isoformat()], "dias": {}, "atos": []}
+out = {"login": bool(cookie), "periodo": [INICIO.isoformat(), FIM.isoformat()], "dias": {}, "atos": [], "catMapa": {}}
 if not cookie:
     print("RESULTADO_JSON_INICIO"); print(json.dumps(out)); print("RESULTADO_JSON_FIM"); sys.exit(1)
 
@@ -42,12 +42,16 @@ while d <= FIM:
                 if not n.lower().endswith(".xml"): continue
                 info["xml"] += 1
                 x = z.read(n).decode("utf-8", "replace")
+                x = re.sub(r"<!\[CDATA\[(.*?)\]\]>", lambda mm: mm.group(1), x, flags=re.S)
                 m = re.search(r"<article\b([^>]*)>", x)
                 if not m: continue
                 at = dict(re.findall(r'(\w+)="([^"]*)"', m.group(1)))
                 cat = html.unescape(at.get("artCategory", ""))
                 ident = re.search(r"<Identifica>(.*?)</Identifica>", x, re.S)
                 ident = html.unescape(re.sub(r"<[^>]+>", "", ident.group(1))).strip() if ident else ""
+                if "Agricultura" in cat:
+                    chave = cat.split("/")[-1][:80] + " :: " + at.get("artType", "")
+                    out["catMapa"][chave] = out["catMapa"].get(chave, 0) + 1
                 if re.search(r"Sanidade Vegetal|Agrot[oó]xicos", cat, re.I) and ident.upper().startswith("ATO"):
                     tx = re.search(r"<Texto>(.*?)</Texto>", x, re.S)
                     raw = html.unescape(tx.group(1)) if tx else ""
@@ -68,6 +72,7 @@ while d <= FIM:
         time.sleep(1)
     d += timedelta(days=1)
 
+out["catMapa"] = dict(sorted(out["catMapa"].items(), key=lambda kv: -kv[1])[:40])
 out["resumo"] = {"diasComArquivo": sum(1 for v in out["dias"].values() if v.get("xml")),
                  "atos": len(out["atos"]), "linhasBio": sum(len(a["linhasBio"]) for a in out["atos"])}
 print("RESULTADO_JSON_INICIO"); print(json.dumps(out, ensure_ascii=False, indent=1)); print("RESULTADO_JSON_FIM")
