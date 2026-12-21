@@ -1,0 +1,54 @@
+{
+ "documentos": {
+  "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/agrotoxicos/copy3_of_SEI_55330742_Anexo.pdf": {
+   "tipo": "distribuicao",
+   "titulo": "Terceira distribuição - agosto de 2026)",
+   "vistoEm": "21/12/2026",
+   "bytes": 103958,
+   "lidoEm": "21/12/2026",
+   "sha256": "a5cf4fc34709c53fffb8eca82f28c2caab3f30e3a6c267201c414e5500f84826",
+   "alteradoEm": "21/12/2026"
+  },
+  "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/agrotoxicos/SEI_51581965_Anexo.pdf": {
+   "tipo": "distribuicao",
+   "titulo": "Segunda distribuição - abril de 2026)",
+   "vistoEm": "21/12/2026",
+   "bytes": 73414,
+   "lidoEm": "21/12/2026",
+   "sha256": "5e22d37250b7e0376cd806e8517de59bee616d8a9442864cbd8bdc87c6482680",
+   "alteradoEm": "21/12/2026"
+  },
+  "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/agrotoxicos/Distribuiodeprocessosnov25.pdf": {
+   "tipo": "distribuicao",
+   "titulo": "Primeira distribuição - novembro de 2025",
+   "vistoEm": "21/12/2026",
+   "bytes": 111340,
+   "lidoEm": "21/12/2026",
+   "sha256": "e9062da9b6442e643ff4e8bde97e382c2d448ad373ec78c2094ac25481383a45",
+   "alteradoEm": "21/12/2026"
+  },
+  "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/agrotoxicos/RegistrosConcedidos2000202613_08_2026.xlsx": {
+   "tipo": "registros",
+   "titulo": "Registros concedidos",
+   "vistoEm": "21/12/2026",
+   "bytes": 1340747,
+   "lidoEm": "21/12/2026",
+   "sha256": "5e429160aabdd7c695ed6a2d91f3810b4a5388a3a512b7b1812552834b489a89",
+   "alteradoEm": "21/12/2026"
+  },
+  "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/agrotoxicos/filas-de-registro-de-agrotoxicos/copy_of_Filasconjuntascgaaparapublicao.xlsx": {
+   "tipo": "filas",
+   "titulo": "Filas conjuntas CGAA/MAPA",
+   "vistoEm": "21/12/2026",
+   "bytes": 6796838,
+   "lidoEm": "21/12/2026",
+   "sha256": "dd416a5d12f077e07a9e94ec1a3566debe3b1784681764a06ea2b3c1c1ef52d3",
+   "alteradoEm": "21/12/2026"
+  }
+ },
+ "paginas": {
+  "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/agrotoxicos/informacoes-tecnicas": "",
+  "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/agrotoxicos/filas-de-registro-de-agrotoxicos": ""
+ },
+ "conferidoEm": "21/12/2026 16h55"
+}
