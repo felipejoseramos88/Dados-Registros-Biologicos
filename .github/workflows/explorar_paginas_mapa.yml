@@ -2,7 +2,7 @@ name: Explorar páginas do MAPA (filas e registros, só leitura)
 on:
   push:
     branches: [teste-sipeagro-produtos]
-    paths: [ferramentas/explorar_paginas_mapa.py, .github/workflows/explorar_paginas_mapa.yml]
+    paths: [ferramentas/explorar_arquivos_mapa.py, .github/workflows/explorar_paginas_mapa.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -14,4 +14,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: python ferramentas/explorar_paginas_mapa.py
+      - run: pip install openpyxl pypdf
+      - run: python ferramentas/explorar_arquivos_mapa.py
