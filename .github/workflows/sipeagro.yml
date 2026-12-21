@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "37 9 * * 1"   # toda segunda às 06h37 (Brasília); a fonte é semanal
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [coleta_sipeagro.py]
 
 permissions:
   contents: write
@@ -11,7 +14,7 @@ permissions:
 jobs:
   coleta:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6

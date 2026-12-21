@@ -17,13 +17,23 @@ BRT = timezone(timedelta(hours=-3))
 UFS_BIOCAZ = ["MT", "GO", "MG", "BA", "TO", "MA", "PI", "MS"]
 
 
-def baixar(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300) as r:
-        esperado = r.headers.get("Content-Length")
-        b = r.read()
-    if esperado and len(b) != int(esperado):
-        raise SystemExit(f"download incompleto: {len(b)} de {esperado}")
-    return b
+def baixar(url, tentativas=4):
+    """Baixa com novas tentativas: a fonte às vezes não responde (falha de 21/12/2026 por tempo esgotado)."""
+    import time
+    erro = None
+    for i in range(tentativas):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
+                esperado = r.headers.get("Content-Length")
+                b = r.read()
+            if esperado and len(b) != int(esperado):
+                raise IOError(f"download incompleto: {len(b)} de {esperado}")
+            return b
+        except Exception as e:
+            erro = e
+            print(f"tentativa {i + 1} de {tentativas} falhou: {e}")
+            time.sleep(60 * (i + 1))
+    raise SystemExit(f"fonte indisponível após {tentativas} tentativas: {erro}")
 
 
 def limpo(t):
