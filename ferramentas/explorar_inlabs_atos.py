@@ -10,7 +10,10 @@ EMAIL, SENHA = os.environ.get("INLABS_EMAIL", ""), os.environ.get("INLABS_SENHA"
 if not EMAIL or not SENHA:
     print("Segredos INLABS_EMAIL e INLABS_SENHA não configurados no repositório."); sys.exit(1)
 
-INICIO = date.fromisoformat(os.environ.get("INICIO", "2026-08-14"))
+ARQ = "dados/dou_atos_cgaa_bruto.json"
+anterior = json.load(open(ARQ)) if os.path.exists(ARQ) else {"periodo": [], "atos": [], "diasLidos": []}
+lidos = set(anterior.get("diasLidos", []))
+INICIO = date.fromisoformat(os.environ.get("INICIO") or (max(lidos) if lidos else "2026-08-14"))
 FIM = date.fromisoformat(os.environ.get("FIM", date.today().isoformat()))
 s = requests.Session()
 s.headers["User-Agent"] = "BioCAZ-inteligencia-de-mercado/1.0 (dados abertos)"
@@ -69,6 +72,7 @@ while d <= FIM:
         elif r.status_code == 200:
             info["inicio"] = r.text[:200]
         out["dias"][d.isoformat()] = info
+        if info.get("xml"): lidos.add(d.isoformat())
         time.sleep(1)
     d += timedelta(days=1)
 
@@ -76,5 +80,9 @@ out["catMapa"] = dict(sorted(out["catMapa"].items(), key=lambda kv: -kv[1])[:40]
 out["resumo"] = {"diasComArquivo": sum(1 for v in out["dias"].values() if v.get("xml")),
                  "atos": len(out["atos"]), "linhasBio": sum(len(a["linhasBio"]) for a in out["atos"])}
 os.makedirs("dados", exist_ok=True)
-json.dump({"periodo": out["periodo"], "atos": out["atos"]}, open("dados/dou_atos_cgaa_bruto.json", "w"), ensure_ascii=False, indent=1)
+vistos = {a["arquivo"] for a in out["atos"]}
+atos = [a for a in anterior.get("atos", []) if a["arquivo"] not in vistos] + out["atos"]
+atos.sort(key=lambda a: (a["data"][6:] + a["data"][3:5] + a["data"][:2], a["identifica"]))
+json.dump({"periodo": [min(lidos), max(lidos)] if lidos else [], "diasLidos": sorted(lidos), "atos": atos},
+          open(ARQ, "w"), ensure_ascii=False, indent=1)
 print("RESULTADO_JSON_INICIO"); print(json.dumps({"resumo": out["resumo"], "catMapa": out["catMapa"]}, ensure_ascii=False)); print("RESULTADO_JSON_FIM")

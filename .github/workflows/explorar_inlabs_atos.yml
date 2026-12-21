@@ -19,11 +19,12 @@ jobs:
         env:
           INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
           INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
+      - run: python ferramentas/extrair_atos_cgaa.py
       - name: Gravar o resultado no ramo de teste
         run: |
           git config user.name "coleta-dou"
           git config user.email "coleta-dou@users.noreply.github.com"
-          git add dados/dou_atos_cgaa_bruto.json
+          git add dados/dou_atos_cgaa_bruto.json dados/dou_registros_cgaa.json
           git diff --cached --quiet && exit 0
           git commit -m "DOU (INLABS): atos da CGAA, teste de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
           git pull --rebase origin teste-sipeagro-produtos && git push origin HEAD:teste-sipeagro-produtos
