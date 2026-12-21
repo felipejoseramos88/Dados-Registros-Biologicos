@@ -1,0 +1,21 @@
+name: Explorar atos de registro via INLABS (só leitura)
+on:
+  push:
+    branches: [teste-sipeagro-produtos]
+    paths: [ferramentas/explorar_inlabs_atos.py, ferramentas/inlabs_gatilho.txt, .github/workflows/explorar_inlabs_atos.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  explorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - run: python ferramentas/explorar_inlabs_atos.py
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
