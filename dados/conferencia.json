@@ -1,0 +1,1037 @@
+{
+ "geradoEm": "21/12/2026 16h55",
+ "resumo": {
+  "produtos": 1047,
+  "registrosLidos": 1055,
+  "nivelA": 4,
+  "nivelB": 3,
+  "fonteUnica": 1040,
+  "registradoAindaNaFila": 0,
+  "registradoForaDoAgrofit": 41,
+  "divergenciaDeEmpresa": 0,
+  "pedidoAindaSemFila": 60,
+  "possiveisMesmaMarca": 1,
+  "fontesComAlerta": []
+ },
+ "frescor": [
+  {
+   "fonte": "Diário Oficial",
+   "data": "21/12/2026",
+   "dias": 0,
+   "limiteDias": 5,
+   "alerta": false
+  },
+  {
+   "fonte": "Agrofit",
+   "data": "20/12/2026",
+   "dias": 1,
+   "limiteDias": 3,
+   "alerta": false
+  }
+ ],
+ "registradoAindaNaFila": [],
+ "registradoForaDoAgrofit": [
+  {
+   "id": "21000.020931/2025-61",
+   "marcas": [
+    "BFN2022-06"
+   ],
+   "registro": "52126",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21000.042157/2025-49",
+   "marcas": [
+    "DOJO"
+   ],
+   "registro": "46526",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.000258/2026-54",
+   "marcas": [
+    "BV0524 WP"
+   ],
+   "registro": "49226",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.001437/2025-28",
+   "marcas": [
+    "BIOTRIO PLUS"
+   ],
+   "registro": "45326",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.003729/2025-03",
+   "marcas": [
+    "DEF-MIC-057-23A"
+   ],
+   "registro": "49926",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.003967/2025-19",
+   "marcas": [
+    "DEF-MIC-062-23A-1"
+   ],
+   "registro": "47526",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.004096/2025-42",
+   "marcas": [
+    "FUNG 14"
+   ],
+   "registro": "47026",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.004348/2025-33",
+   "marcas": [
+    "BIOTRINSIC D398 WD (BIOTRINSIC PRIESTIA; TOP PROTECTION; INDIGO 398)"
+   ],
+   "registro": "47626",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.004746/2025-50",
+   "marcas": [
+    "AVALON PLUS"
+   ],
+   "registro": "49326",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.006928/2025-65",
+   "marcas": [
+    "GRANDIS"
+   ],
+   "registro": "49826",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.006931/2025-89",
+   "marcas": [
+    "V-BLOCK"
+   ],
+   "registro": "51726",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.007050/2025-85",
+   "marcas": [
+    "BIOAMYLO"
+   ],
+   "registro": "52226",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.007353/2025-06",
+   "marcas": [
+    "TRICHODERMA BIOSIC"
+   ],
+   "registro": "51926",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.007676/2025-91",
+   "marcas": [
+    "TETRA HOW BIOCANA"
+   ],
+   "registro": "47226",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.007840/2024-80",
+   "marcas": [
+    "BIOGENIUN INSECT; INSECT CONTROL"
+   ],
+   "registro": "46426",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.007920/2023-54",
+   "marcas": [
+    "ADA FM 267/21 BR"
+   ],
+   "registro": "49426",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.008960/2025-85",
+   "marcas": [
+    "GNC004D"
+   ],
+   "registro": "49026",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.009430/2024-73",
+   "marcas": [
+    "DEF-MIC-058-23A"
+   ],
+   "registro": "45426",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.009433/2024-15",
+   "marcas": [
+    "DEF-MIC-058-23C"
+   ],
+   "registro": "45626",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.009437/2024-95",
+   "marcas": [
+    "DEF-MIC-058-23B"
+   ],
+   "registro": "45526",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.009496/2025-44",
+   "marcas": [
+    "BV1024 WP"
+   ],
+   "registro": "46626",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21000.063959/2024-10",
+   "marcas": [
+    "APN-BT"
+   ],
+   "registro": "41426",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.001257/2025-46",
+   "marcas": [
+    "FORBLEND PLUS"
+   ],
+   "registro": "39726",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.002064/2025-11",
+   "marcas": [
+    "POL-MIC-005-22A"
+   ],
+   "registro": "40026",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.002833/2025-72",
+   "marcas": [
+    "DEF-MIC-062-23A"
+   ],
+   "registro": "40126",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.004243/2025-84",
+   "marcas": [
+    "BAC"
+   ],
+   "registro": "45026",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.005050/2025-41",
+   "marcas": [
+    "SIMBI BS 10",
+    "SIMBI BS10"
+   ],
+   "registro": "44926",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.005675/2025-11",
+   "marcas": [
+    "AGMETA"
+   ],
+   "registro": "39826",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.005974/2025-47",
+   "marcas": [
+    "MByo DUO / RNBio DUO"
+   ],
+   "registro": "44726",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.009274/2024-41",
+   "marcas": [
+    "BTP 195K"
+   ],
+   "registro": "39926",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.000444/2025-11",
+   "marcas": [
+    "DEF-MIC-015-22B"
+   ],
+   "registro": "36126",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.000779/2025-21",
+   "marcas": [
+    "DEF-MIC-015-22B-1"
+   ],
+   "registro": "37426",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.001213/2025-16",
+   "marcas": [
+    "XENTARI OD; XTREEM OD"
+   ],
+   "registro": "34926",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.002509/2025-54",
+   "marcas": [
+    "LABIM 41"
+   ],
+   "registro": "32626",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.003008/2025-95",
+   "marcas": [
+    "AGP 6597"
+   ],
+   "registro": "34726",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.003522/2025-21",
+   "marcas": [
+    "DS1000"
+   ],
+   "registro": "34826",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.005391/2025-16",
+   "marcas": [
+    "TRICHODERMIL EVO"
+   ],
+   "registro": "34126",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.005484/2025-41",
+   "marcas": [
+    "BT 01"
+   ],
+   "registro": "33726",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.007830/2025-25",
+   "marcas": [
+    "BPR BEAUVERIA; FUNGI BOVERIA"
+   ],
+   "registro": "34526",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.007938/2025-18",
+   "marcas": [
+    "BPR METHA; FUNGI META"
+   ],
+   "registro": "34626",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.008178/2025-66",
+   "marcas": [
+    "BPR HARZI-ONE GRAF; BPR TRICHO G; HARZIPLUS"
+   ],
+   "registro": "34326",
+   "registradoEm": "17/09/2026"
+  }
+ ],
+ "divergenciaDeEmpresa": [],
+ "pedidoAindaSemFila": [
+  {
+   "id": "21016.007864/2026-09",
+   "marcas": [
+    "BUG SOLO"
+   ],
+   "empresas": [
+    "HESTECH AGRO CIENCIA E INOVACAO LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.007874/2026-36",
+   "marcas": [
+    "PLUSION"
+   ],
+   "empresas": [
+    "PROMIP MANEJO INTEGRADO DE PRAGAS LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.007877/2026-70",
+   "marcas": [
+    "HELION"
+   ],
+   "empresas": [
+    "PROMIP MANEJO INTEGRADO DE PRAGAS LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.007906/2026-01",
+   "marcas": [
+    "PEKOVÊ"
+   ],
+   "empresas": [
+    "SISTÊMICA KOVÊ LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.007920/2026-05",
+   "marcas": [
+    "BOVELATUS, BOVARION"
+   ],
+   "empresas": [
+    "BIOLATUS AGROSCIENCE LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.007926/2026-74",
+   "marcas": [
+    "DUOLATUS, DUO-MAX"
+   ],
+   "empresas": [
+    "BIOLATUS AGROSCIENCE LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.007928/2026-63",
+   "marcas": [
+    "METALATUS, METARION"
+   ],
+   "empresas": [
+    "BIOLATUS AGROSCIENCE LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.008004/2026-84",
+   "marcas": [
+    "OUTREACH"
+   ],
+   "empresas": [
+    "SUMITOMO CHEMICAL BRASIL INDUSTRIA QUÍMICA S.A"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.008026/2026-44",
+   "marcas": [
+    "GAIA CONTROL BT"
+   ],
+   "empresas": [
+    "GAIA AGRO SOLUTIONS COMÉRCIO, IMPORTAÇÃO E"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.008052/2026-72",
+   "marcas": [
+    "SOLU STRONG"
+   ],
+   "empresas": [
+    "SOLUBIO TECNOLOGIAS AGRÍCOLAS S.A"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.008157/2026-21",
+   "marcas": [
+    "SOLU LEAF"
+   ],
+   "empresas": [
+    "SOLUBIO TECNOLOGIAS AGRÍCOLAS S.A"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.008201/2026-01",
+   "marcas": [
+    "KAIROS ULTRA"
+   ],
+   "empresas": [
+    "ELO SIMBIÓTICA AGRO TECNOLOGIA LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.008202/2026-48",
+   "marcas": [
+    "TRICLOBAT"
+   ],
+   "empresas": [
+    "ELO SIMBIÓTICA AGRO TECNOLOGIA LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.008219/2026-03",
+   "marcas": [
+    "SPORAX"
+   ],
+   "empresas": [
+    "BIOCAZ LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.008302/2026-74",
+   "marcas": [
+    "NODUBIONEMA ULTRA"
+   ],
+   "empresas": [
+    "NODUAGRI BIOTECNOLOGIA LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.008406/2026-89",
+   "marcas": [
+    "NEMAFORT"
+   ],
+   "empresas": [
+    "FORBIO AGROCIÊNCIA LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.008434/2026-04",
+   "marcas": [
+    "PlantAZ"
+   ],
+   "empresas": [
+    "NAVE BIO SCIENCE LTDA"
+   ],
+   "pedidoEm": "01/12/2026"
+  },
+  {
+   "id": "21016.005283/2026-24",
+   "marcas": [
+    "4BAC SC Nome comum: Extrato de Melaleuca alternifólia; Hidróxido de cobre"
+   ],
+   "empresas": [
+    "Green Place Comercio E Distribuição Ltda"
+   ],
+   "pedidoEm": "10/11/2026"
+  },
+  {
+   "id": "21016.002479/2025-86",
+   "marcas": [
+    "TRC WG"
+   ],
+   "empresas": [
+    "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007004/2026-67",
+   "marcas": [
+    "METAR BIO"
+   ],
+   "empresas": [
+    "BIOSSÍNTESE AGRISCIENCE LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007016/2026-91",
+   "marcas": [
+    "KRAZ"
+   ],
+   "empresas": [
+    "EKOA AGRO LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007032/2026-84",
+   "marcas": [
+    "Pherogen® Granulo FAW Plus"
+   ],
+   "empresas": [
+    "PROVIVI DO BRASIL SERVIÇOS AGRÍCOLAS LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007048/2026-97",
+   "marcas": [
+    "HARZ SC"
+   ],
+   "empresas": [
+    "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007053/2026-08",
+   "marcas": [
+    "EXF33236A"
+   ],
+   "empresas": [
+    "SYNGENTA PROTEÇÃO DE CULTIVOS LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007127/2026-06",
+   "marcas": [
+    "SUL-ANISO"
+   ],
+   "empresas": [
+    "SUL-MIP AGENTES BIOLÓGICOS LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007281/2026-70",
+   "marcas": [
+    "EXF33236A II"
+   ],
+   "empresas": [
+    "SYNGENTA PROTEÇÃO DE CULTIVOS LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007301/2026-11",
+   "marcas": [
+    "MP20"
+   ],
+   "empresas": [
+    "INDUSTRIA DE FERTILIZANTES MACROBIO LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007488/2026-44",
+   "marcas": [
+    "DEF-MIC-014-22B"
+   ],
+   "empresas": [
+    "TOTAL BIOTECNOLOGIA INDUSTRIA E COMERCIO LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007517/2026-78",
+   "marcas": [
+    "EASY METANISO B"
+   ],
+   "empresas": [
+    "SANTO EXPEDITO 333 INDÚSTRIA E COMÉRCIO DE PRODUTOS AGROPECUÁRIOS LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007533/2026-61",
+   "marcas": [
+    "EASY BBASSI A"
+   ],
+   "empresas": [
+    "SANTO EXPEDITO 333 INDÚSTRIA E COMÉRCIO DE PRODUTOS AGROPECUÁRIOS LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007573/2026-11",
+   "marcas": [
+    "DuoMax"
+   ],
+   "empresas": [
+    "BIOAGRO LABORATÓRIO DE PRODUTOS BIOLÓGICOS LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21016.007723/2026-88",
+   "marcas": [
+    "MACRO TRICHO MACROBIO"
+   ],
+   "empresas": [
+    "INDUSTRIA DE FERTILIZANTES MACROBIO LTDA"
+   ],
+   "pedidoEm": "04/11/2026"
+  },
+  {
+   "id": "21000.034367/2024-82",
+   "marcas": [
+    "PHYTALIX® TÉCNICO Nome comum: ascarosídeo ascr # 18 Nome químico: 10R-(3'R,5'R-dihydroxy-6'S-methyl-(2H)-tetrahydropyran-2'-yloxy)-undecanoic acid"
+   ],
+   "empresas": [
+    "Lemma Agronegócios Importação e Exportação Ltda"
+   ],
+   "pedidoEm": "26/10/2026"
+  },
+  {
+   "id": "21016.005799/2026-79",
+   "marcas": [
+    "BT-VTT"
+   ],
+   "empresas": [
+    "VITTIA S.A"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006059/2026-50",
+   "marcas": [
+    "NEMATICIDA FG"
+   ],
+   "empresas": [
+    "GHENVET BIOTECNOLOGIA LTDA"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006126/2026-36",
+   "marcas": [
+    "MUMTECH CEBO N.A"
+   ],
+   "empresas": [
+    "GAIA AGRO SOLUTIONS COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006388/2026-09",
+   "marcas": [
+    "GRAP BeesHive; InsectOFF; BugGONE; DUCEM VEO Yama"
+   ],
+   "empresas": [
+    "AGROCETE INDÚSTRIA DE FERTILIZANTES LTDA"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006405/2026-08",
+   "marcas": [
+    "KBR-CJH57OD-02"
+   ],
+   "empresas": [
+    "KOPPERT DO BRASIL HOLDING S.A"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006421/2026-92",
+   "marcas": [
+    "NemaDefense"
+   ],
+   "empresas": [
+    "CAFÉ BRASIL INDÚSTRIA COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO S/A"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006424/2026-26",
+   "marcas": [
+    "IsaAttack"
+   ],
+   "empresas": [
+    "CAFÉ BRASIL INDÚSTRIA COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO S/A"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006574/2026-30",
+   "marcas": [
+    "SOMA"
+   ],
+   "empresas": [
+    "BIOCAZ LTDA"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006612/2026-54",
+   "marcas": [
+    "HARVIDIX"
+   ],
+   "empresas": [
+    "Cooperativa Mista de Desenvolvimento do Agronegócio - COMDEAGRO"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006686/2026-91",
+   "marcas": [
+    "ZORTE"
+   ],
+   "empresas": [
+    "INDUSTRIA DE FERTILIZANTES MACROBIO LTDA"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006713/2026-25",
+   "marcas": [
+    "BRAVE GOLD"
+   ],
+   "empresas": [
+    "BIOSSÍNTESE AGRISCIENCE LTDA"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006745/2026-21",
+   "marcas": [
+    "FEICAN TETRA"
+   ],
+   "empresas": [
+    "FEICAN Criação de animais para Controle Biológico LTDA"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006845/2026-57",
+   "marcas": [
+    "MIRACH"
+   ],
+   "empresas": [
+    "EKOA LIFE SCIENCES"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21016.006887/2026-98",
+   "marcas": [
+    "GRAP BeesYNC; DuoBUG; Metablast; DUCEM VEO Senso"
+   ],
+   "empresas": [
+    "AGROCETE INDÚSTRIA DE FERTILIZANTES LTDA"
+   ],
+   "pedidoEm": "02/10/2026"
+  },
+  {
+   "id": "21000.057033/2026-49",
+   "marcas": [
+    "FORNAX"
+   ],
+   "empresas": [
+    "IMP BIOINSUMOS LTDA (EKOA LIFE SCIENCES)"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005033/2026-94",
+   "marcas": [
+    "Dunna 2.0"
+   ],
+   "empresas": [
+    "COMPANHIA NITRO QUÍMICA BRASILEIRA"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005182/2026-53",
+   "marcas": [
+    "KBR-BAH57WP-03"
+   ],
+   "empresas": [
+    "KOPPERT DO BRASIL HOLDING S.A"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005194/2026-88",
+   "marcas": [
+    "BT03"
+   ],
+   "empresas": [
+    "BEM DA TERRA BIOLÓGICOS S.A"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005284/2026-79",
+   "marcas": [
+    "ASPIRE"
+   ],
+   "empresas": [
+    "PROMIP Manejo Integrado de Pragas Ltda"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005370/2026-81",
+   "marcas": [
+    "e.RAZI"
+   ],
+   "empresas": [
+    "Efense Edeia LTDA"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005392/2026-41",
+   "marcas": [
+    "GUARDIAN Bb"
+   ],
+   "empresas": [
+    "CL Empreendimentos Biológicos Ltda"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005429/2026-31",
+   "marcas": [
+    "GNC010"
+   ],
+   "empresas": [
+    "GÊNICA INOVAÇÃO BIOTECNOLÓGICA S.A"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005527/2026-79",
+   "marcas": [
+    "e.NIZO"
+   ],
+   "empresas": [
+    "EFENSE EDEIA LTDA"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005587/2026-91",
+   "marcas": [
+    "A25755A"
+   ],
+   "empresas": [
+    "SYNGENTA PROTEÇÃO DE CULTIVOS LTDA"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005640/2026-54",
+   "marcas": [
+    "KBR-BAH57WP-02"
+   ],
+   "empresas": [
+    "KOPPERT DO BRASIL HOLDING S.A"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005647/2026-76",
+   "marcas": [
+    "Beauve Protect Start"
+   ],
+   "empresas": [
+    "GCF BIO DO BRASIL LTDA"
+   ],
+   "pedidoEm": "28/08/2026"
+  },
+  {
+   "id": "21016.005678/2026-27",
+   "marcas": [
+    "NODUDERMA L"
+   ],
+   "empresas": [
+    "NODUAGRI BIOTECNOLOGIA LTDA"
+   ],
+   "pedidoEm": "28/08/2026"
+  }
+ ],
+ "ligacoesPorNome": [
+  {
+   "empresa": "SIMBIOSE",
+   "marca": "SIMBIBS10"
+  },
+  {
+   "empresa": "NITRO",
+   "marca": "GLADIOS"
+  },
+  {
+   "empresa": "ADAMA",
+   "marca": "PROTEGE"
+  }
+ ],
+ "possiveisMesmaMarca": [
+  {
+   "marca": "TRICHPROTECTION",
+   "empresas": [
+    "BIOMA",
+    "SIMBIOSE"
+   ]
+  }
+ ],
+ "biocaz": [
+  {
+   "id": "21016.008219/2026-03",
+   "marcas": [
+    "SPORAX"
+   ],
+   "situacaoAtual": "pedido publicado",
+   "data": "01/12/2026",
+   "fontes": [
+    "Diário Oficial"
+   ]
+  },
+  {
+   "id": "21016.006574/2026-30",
+   "marcas": [
+    "SOMA"
+   ],
+   "situacaoAtual": "pedido publicado",
+   "data": "02/10/2026",
+   "fontes": [
+    "Diário Oficial"
+   ]
+  },
+  {
+   "id": "REG 15125",
+   "marcas": [
+    "BioCAZ Power"
+   ],
+   "situacaoAtual": "em vigor no Agrofit",
+   "data": "",
+   "fontes": [
+    "Agrofit"
+   ]
+  },
+  {
+   "id": "REG 15225",
+   "marcas": [
+    "Biocaz Control"
+   ],
+   "situacaoAtual": "em vigor no Agrofit",
+   "data": "",
+   "fontes": [
+    "Agrofit"
+   ]
+  }
+ ],
+ "regras": "Ligação A: processo MAPA ou registro iguais. B: mesma empresa e mesma marca, sem processo em comum (marcada). C: mesma marca com empresas diferentes, não liga. Situação atual: registro > Agrofit > fila > distribuição > pedido."
+}
