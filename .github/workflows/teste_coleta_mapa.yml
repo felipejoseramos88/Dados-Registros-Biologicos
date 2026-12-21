@@ -1,0 +1,26 @@
+name: Teste coleta MAPA (registros, filas e distribuição)
+on:
+  push:
+    branches: [teste-sipeagro-produtos]
+    paths: [coleta_mapa.py, .github/workflows/teste_coleta_mapa.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install openpyxl pypdf
+      - run: python -u coleta_mapa.py
+      - name: Gravar no ramo de teste
+        run: |
+          git config user.name "coleta-mapa"
+          git config user.email "coleta-mapa@users.noreply.github.com"
+          git add dados/mapa_*.json
+          git diff --cached --quiet && exit 0
+          git commit -m "MAPA (teste): documentos de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git pull --rebase origin teste-sipeagro-produtos && git push origin HEAD:teste-sipeagro-produtos
