@@ -1,0 +1,14 @@
+{
+ "periodo": "25/07/2026 a 23/08/2026",
+ "motivo": "A planilha de registros concedidos do MAPA vai até a aprovação de 24/07/2026 e a leitura diária do Diário Oficial (INLABS) começa em 24/08/2026. Registros aprovados depois de 24/07 e publicados antes de 24/08 ficavam fora das duas fontes.",
+ "conferidoEm": "22/12/2026",
+ "metodo": "Pesquisa da Imprensa Nacional (pesquisa.in.gov.br), seção 1, de 25/07 a 23/08/2026: o único ato de registros concedidos de produtos formulados no período é o Ato CGAA nº 49, de 14/08/2026 (DOU de 18/08/2026, páginas 4 a 11, itens 1 a 66), lido item a item. O Ato CGAA nº 50 (mesma edição) trata de produtos técnicos e fica fora da contagem, como no restante da base.",
+ "resultado": "Dos 66 itens do Ato 49, 9 informam agente biológico. Sete já estavam na planilha do MAPA (aprovados até 24/07/2026): 25926 METABOLIC PROTECTION, 26626 ANISO, 28126 BIOFLEX B.M, 28226 BPR TRICHO 10 / HARZITOP, 30126 SLT-25, 30426 TEC-003-B e 30926 CELITE 610 SA. O 28026 THYMOX CONTRO (óleo de Thymus vulgaris) tem número de registro anterior a 24/07 e não consta da planilha de biológicos do MAPA; segue o critério do MAPA e fica fora. Entra 1 registro novo: 32426 KV465-02.",
+ "concedidos": [
+  {"ato": "49", "publicacao": "18/08/2026", "fonte": "DOU seção 1 · pesquisa da Imprensa Nacional (conferência manual de 22/12/2026)", "item": 66,
+   "titular": "Koppert do Brasil Holding S.A.", "cnpj8": "11074190", "marca": "KV465-02", "registro": "32426",
+   "processo": "21016.002224/2026-02", "tecnico": false, "agente": "Bacillus velezensis, isolado CECT8237",
+   "indicacao": "em todas as culturas com ocorrência dos alvos biológicos Corynespora cassiicola, Septoria glycines, Cercospora kikuchii, Phakopsora pachyrhizi, Cercospora zeae-maydis, Phaeosphaeria maydis, Puccinia sorghi, Physopella zeae, Puccinia polysora, Colletotrichum falcatum, Cercospora longipes, Puccinia kuehnii e Puccinia melanocephala",
+   "biologico": true}
+ ]
+}

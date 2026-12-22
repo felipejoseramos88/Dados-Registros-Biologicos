@@ -11,7 +11,12 @@ fi = L("mapa_filas_cgaa.json")
 from mapa_filas_painel import mapa_filas
 per = bruto.get("periodo") or []
 br = lambda s: "/".join(reversed(s.split("-"))) if s else ""
-conc = sorted([c for c in dou["concedidos"] if c["biologico"] and not c.get("tecnico")], key=lambda c: (o(c["publicacao"]), c["item"]), reverse=True)
+import os as _os
+lac = L("dou_registros_lacuna.json") if _os.path.exists(D + "dou_registros_lacuna.json") else None
+_lac_conc = [c for c in (lac or {}).get("concedidos", []) if c["biologico"] and not c.get("tecnico")]
+_regs_dou = {c["registro"].lstrip("0") for c in dou["concedidos"]}
+conc = sorted([c for c in dou["concedidos"] if c["biologico"] and not c.get("tecnico")] + [c for c in _lac_conc if c["registro"].lstrip("0") not in _regs_dou],
+              key=lambda c: (o(c["publicacao"]), c["item"]), reverse=True)
 ped = sorted([p for p in dou["pedidos"] if p["biologico"]], key=lambda p: (o(p["publicacao"]), p["item"]), reverse=True)
 pl26 = sorted([p for p in pl["produtos"] if p["aprovacao"].endswith("/2026")], key=lambda p: o(p["aprovacao"]), reverse=True)
 douAno = {}
@@ -80,6 +85,7 @@ snap = {
  "douAno": douAno,
  "filas": {"lidoEm": fi["lidoEm"], "resumo": fi["resumo"]},
  "mapaFilas": mapa_filas(fi),
+ "lacuna": ({k: lac[k] for k in ("periodo", "conferidoEm", "metodo", "resultado")} | {"novos": len(_lac_conc)}) if lac else None,
  "conferencia": {k: conf[k] for k in ("resumo", "frescor", "registradoAindaNaFila", "registradoForaDoAgrofit", "pedidoAindaSemFila", "biocaz", "regras")},
  "situacoes": sits, "indice": idx,
  "posRegistro": pos_reg(),
