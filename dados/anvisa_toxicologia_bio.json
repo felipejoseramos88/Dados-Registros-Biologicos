@@ -1,7 +1,7 @@
 {
  "fonte": "Anvisa · dados abertos de toxicologia (FILA_ANALISE_TOXICOLOGIA e CICLO_ANALISE_PETICOES_ANDAMENTO_TOXICOLOGIA)",
  "url": "https://dados.anvisa.gov.br/dados/",
- "lidoEm": "21/12/2026 16h56",
+ "lidoEm": "22/12/2026 08h12",
  "ultimoMes": "202611",
  "subfilas": [
   "5000 - Avaliação Toxicológica para Inclusão de Culturas",
@@ -44,6 +44,1835 @@
   "5138 - Avaliação Toxicológica para pós-Registro de agrotóxicos de origem biológica"
  ],
  "serie": {
+  "5081/5082/5083/5084/5086/5087/5089/5090/5141 - Biológicos via convencional": [
+   {
+    "ANO_MES": "201001",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201002",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201003",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201004",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201005",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201006",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201007",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201008",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201009",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201010",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201011",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201012",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201101",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201102",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201103",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201104",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201105",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201106",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201107",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201108",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201109",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201110",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201111",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201112",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201201",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201202",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201203",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201204",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201205",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201206",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201207",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201208",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201209",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201210",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201211",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201212",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201301",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201302",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201303",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201304",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201305",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201306",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201307",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201308",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201309",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201310",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201311",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201312",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201401",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201402",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "391,00"
+   },
+   {
+    "ANO_MES": "201403",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201404",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201405",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201406",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201407",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201408",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201409",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201410",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201411",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201412",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201501",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201502",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201503",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201504",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201505",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201506",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201507",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201508",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201509",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201510",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201511",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201512",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201601",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201602",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201603",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201604",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201605",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201606",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201607",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201608",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201609",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201610",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201611",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "227,00"
+   },
+   {
+    "ANO_MES": "201612",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "2",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201701",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "2",
+    "TAMANHO_FILA_FIM_MES": "2",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201702",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "2",
+    "TAMANHO_FILA_FIM_MES": "4",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "13,00"
+   },
+   {
+    "ANO_MES": "201703",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "4",
+    "TAMANHO_FILA_FIM_MES": "3",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "52,00"
+   },
+   {
+    "ANO_MES": "201704",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "3",
+    "TAMANHO_FILA_FIM_MES": "0",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "31,00"
+   },
+   {
+    "ANO_MES": "201705",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "0",
+    "TAMANHO_FILA_FIM_MES": "1",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201706",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "1",
+    "TAMANHO_FILA_FIM_MES": "3",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201707",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "3",
+    "TAMANHO_FILA_FIM_MES": "3",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201708",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "3",
+    "TAMANHO_FILA_FIM_MES": "3",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "59,00"
+   },
+   {
+    "ANO_MES": "201709",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "3",
+    "TAMANHO_FILA_FIM_MES": "4",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201710",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "4",
+    "TAMANHO_FILA_FIM_MES": "11",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "13,00"
+   },
+   {
+    "ANO_MES": "201711",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "11",
+    "TAMANHO_FILA_FIM_MES": "11",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "42,00"
+   },
+   {
+    "ANO_MES": "201712",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "11",
+    "TAMANHO_FILA_FIM_MES": "5",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "76,00"
+   },
+   {
+    "ANO_MES": "201801",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "5",
+    "TAMANHO_FILA_FIM_MES": "8",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201802",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "8",
+    "TAMANHO_FILA_FIM_MES": "10",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201803",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "10",
+    "TAMANHO_FILA_FIM_MES": "9",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "2,00"
+   },
+   {
+    "ANO_MES": "201804",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "9",
+    "TAMANHO_FILA_FIM_MES": "12",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "175,00"
+   },
+   {
+    "ANO_MES": "201805",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "12",
+    "TAMANHO_FILA_FIM_MES": "7",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "96,00"
+   },
+   {
+    "ANO_MES": "201806",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "7",
+    "TAMANHO_FILA_FIM_MES": "6",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "54,00"
+   },
+   {
+    "ANO_MES": "201807",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "6",
+    "TAMANHO_FILA_FIM_MES": "9",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "74,00"
+   },
+   {
+    "ANO_MES": "201808",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "9",
+    "TAMANHO_FILA_FIM_MES": "5",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "125,00"
+   },
+   {
+    "ANO_MES": "201809",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "5",
+    "TAMANHO_FILA_FIM_MES": "4",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "75,00"
+   },
+   {
+    "ANO_MES": "201810",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "4",
+    "TAMANHO_FILA_FIM_MES": "3",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "85,00"
+   },
+   {
+    "ANO_MES": "201811",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "3",
+    "TAMANHO_FILA_FIM_MES": "2",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "16,00"
+   },
+   {
+    "ANO_MES": "201812",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "2",
+    "TAMANHO_FILA_FIM_MES": "5",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "3,00"
+   },
+   {
+    "ANO_MES": "201901",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "5",
+    "TAMANHO_FILA_FIM_MES": "6",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "58,00"
+   },
+   {
+    "ANO_MES": "201902",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "6",
+    "TAMANHO_FILA_FIM_MES": "10",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "64,00"
+   },
+   {
+    "ANO_MES": "201903",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "10",
+    "TAMANHO_FILA_FIM_MES": "10",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201904",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "10",
+    "TAMANHO_FILA_FIM_MES": "11",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "118,00"
+   },
+   {
+    "ANO_MES": "201905",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "11",
+    "TAMANHO_FILA_FIM_MES": "10",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "80,00"
+   },
+   {
+    "ANO_MES": "201906",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "10",
+    "TAMANHO_FILA_FIM_MES": "15",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201907",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "15",
+    "TAMANHO_FILA_FIM_MES": "7",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "126,00"
+   },
+   {
+    "ANO_MES": "201908",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "7",
+    "TAMANHO_FILA_FIM_MES": "7",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "130,00"
+   },
+   {
+    "ANO_MES": "201909",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "7",
+    "TAMANHO_FILA_FIM_MES": "8",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "123,00"
+   },
+   {
+    "ANO_MES": "201910",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "8",
+    "TAMANHO_FILA_FIM_MES": "9",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "201911",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "9",
+    "TAMANHO_FILA_FIM_MES": "17",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "1,00"
+   },
+   {
+    "ANO_MES": "201912",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "17",
+    "TAMANHO_FILA_FIM_MES": "21",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202001",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "21",
+    "TAMANHO_FILA_FIM_MES": "17",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "189,00"
+   },
+   {
+    "ANO_MES": "202002",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "17",
+    "TAMANHO_FILA_FIM_MES": "16",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "128,00"
+   },
+   {
+    "ANO_MES": "202003",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "16",
+    "TAMANHO_FILA_FIM_MES": "17",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202004",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "17",
+    "TAMANHO_FILA_FIM_MES": "12",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "133,00"
+   },
+   {
+    "ANO_MES": "202005",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "12",
+    "TAMANHO_FILA_FIM_MES": "12",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "61,00"
+   },
+   {
+    "ANO_MES": "202006",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "12",
+    "TAMANHO_FILA_FIM_MES": "11",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "77,00"
+   },
+   {
+    "ANO_MES": "202007",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "11",
+    "TAMANHO_FILA_FIM_MES": "5",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "101,00"
+   },
+   {
+    "ANO_MES": "202008",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "5",
+    "TAMANHO_FILA_FIM_MES": "6",
+    "QTD_ENTRADA_FILA": "3",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "26,00"
+   },
+   {
+    "ANO_MES": "202009",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "6",
+    "TAMANHO_FILA_FIM_MES": "4",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "3",
+    "TEMPO_MEDIO_FILA": "56,00"
+   },
+   {
+    "ANO_MES": "202010",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "4",
+    "TAMANHO_FILA_FIM_MES": "4",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "3",
+    "TEMPO_MEDIO_FILA": "70,00"
+   },
+   {
+    "ANO_MES": "202011",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "4",
+    "TAMANHO_FILA_FIM_MES": "7",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "51,00"
+   },
+   {
+    "ANO_MES": "202012",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "7",
+    "TAMANHO_FILA_FIM_MES": "7",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "63,00"
+   },
+   {
+    "ANO_MES": "202101",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "7",
+    "TAMANHO_FILA_FIM_MES": "4",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "45,00"
+   },
+   {
+    "ANO_MES": "202102",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "4",
+    "TAMANHO_FILA_FIM_MES": "4",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "50,00"
+   },
+   {
+    "ANO_MES": "202103",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "4",
+    "TAMANHO_FILA_FIM_MES": "4",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "46,00"
+   },
+   {
+    "ANO_MES": "202104",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "4",
+    "TAMANHO_FILA_FIM_MES": "8",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202105",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "8",
+    "TAMANHO_FILA_FIM_MES": "12",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202106",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "12",
+    "TAMANHO_FILA_FIM_MES": "14",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "108,00"
+   },
+   {
+    "ANO_MES": "202107",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "14",
+    "TAMANHO_FILA_FIM_MES": "11",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "119,00"
+   },
+   {
+    "ANO_MES": "202108",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "11",
+    "TAMANHO_FILA_FIM_MES": "10",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "87,00"
+   },
+   {
+    "ANO_MES": "202109",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "10",
+    "TAMANHO_FILA_FIM_MES": "12",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "94,00"
+   },
+   {
+    "ANO_MES": "202110",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "12",
+    "TAMANHO_FILA_FIM_MES": "18",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "112,00"
+   },
+   {
+    "ANO_MES": "202111",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "18",
+    "TAMANHO_FILA_FIM_MES": "26",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "105,00"
+   },
+   {
+    "ANO_MES": "202112",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "26",
+    "TAMANHO_FILA_FIM_MES": "43",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "93,00"
+   },
+   {
+    "ANO_MES": "202201",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "43",
+    "TAMANHO_FILA_FIM_MES": "48",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202202",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "48",
+    "TAMANHO_FILA_FIM_MES": "41",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "106,00"
+   },
+   {
+    "ANO_MES": "202203",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "41",
+    "TAMANHO_FILA_FIM_MES": "40",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "139,00"
+   },
+   {
+    "ANO_MES": "202204",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "40",
+    "TAMANHO_FILA_FIM_MES": "30",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "119,00"
+   },
+   {
+    "ANO_MES": "202205",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "30",
+    "TAMANHO_FILA_FIM_MES": "23",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "140,00"
+   },
+   {
+    "ANO_MES": "202206",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "23",
+    "TAMANHO_FILA_FIM_MES": "26",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "175,00"
+   },
+   {
+    "ANO_MES": "202207",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "26",
+    "TAMANHO_FILA_FIM_MES": "28",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "172,00"
+   },
+   {
+    "ANO_MES": "202208",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "28",
+    "TAMANHO_FILA_FIM_MES": "28",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "175,00"
+   },
+   {
+    "ANO_MES": "202209",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "28",
+    "TAMANHO_FILA_FIM_MES": "34",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202210",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "34",
+    "TAMANHO_FILA_FIM_MES": "31",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "256,00"
+   },
+   {
+    "ANO_MES": "202211",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "31",
+    "TAMANHO_FILA_FIM_MES": "23",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "167,00"
+   },
+   {
+    "ANO_MES": "202212",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "23",
+    "TAMANHO_FILA_FIM_MES": "30",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "0,00"
+   },
+   {
+    "ANO_MES": "202301",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "30",
+    "TAMANHO_FILA_FIM_MES": "34",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "202,00"
+   },
+   {
+    "ANO_MES": "202302",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "34",
+    "TAMANHO_FILA_FIM_MES": "35",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "168,00"
+   },
+   {
+    "ANO_MES": "202303",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "35",
+    "TAMANHO_FILA_FIM_MES": "42",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "177,00"
+   },
+   {
+    "ANO_MES": "202304",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "42",
+    "TAMANHO_FILA_FIM_MES": "46",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "205,00"
+   },
+   {
+    "ANO_MES": "202305",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "46",
+    "TAMANHO_FILA_FIM_MES": "47",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "216,00"
+   },
+   {
+    "ANO_MES": "202306",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "47",
+    "TAMANHO_FILA_FIM_MES": "47",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "194,00"
+   },
+   {
+    "ANO_MES": "202307",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "47",
+    "TAMANHO_FILA_FIM_MES": "54",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "273,00"
+   },
+   {
+    "ANO_MES": "202308",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "54",
+    "TAMANHO_FILA_FIM_MES": "55",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "230,00"
+   },
+   {
+    "ANO_MES": "202309",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "55",
+    "TAMANHO_FILA_FIM_MES": "48",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "192,00"
+   },
+   {
+    "ANO_MES": "202310",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "48",
+    "TAMANHO_FILA_FIM_MES": "51",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "212,00"
+   },
+   {
+    "ANO_MES": "202311",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "51",
+    "TAMANHO_FILA_FIM_MES": "46",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "261,00"
+   },
+   {
+    "ANO_MES": "202312",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "46",
+    "TAMANHO_FILA_FIM_MES": "50",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "265,00"
+   },
+   {
+    "ANO_MES": "202401",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "50",
+    "TAMANHO_FILA_FIM_MES": "50",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "272,00"
+   },
+   {
+    "ANO_MES": "202402",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "50",
+    "TAMANHO_FILA_FIM_MES": "52",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "223,00"
+   },
+   {
+    "ANO_MES": "202403",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "52",
+    "TAMANHO_FILA_FIM_MES": "60",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "498,00"
+   },
+   {
+    "ANO_MES": "202404",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "60",
+    "TAMANHO_FILA_FIM_MES": "62",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "3,00"
+   },
+   {
+    "ANO_MES": "202405",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "62",
+    "TAMANHO_FILA_FIM_MES": "66",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "329,00"
+   },
+   {
+    "ANO_MES": "202406",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "66",
+    "TAMANHO_FILA_FIM_MES": "69",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "315,00"
+   },
+   {
+    "ANO_MES": "202407",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "69",
+    "TAMANHO_FILA_FIM_MES": "78",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "319,00"
+   },
+   {
+    "ANO_MES": "202408",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "78",
+    "TAMANHO_FILA_FIM_MES": "75",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "321,00"
+   },
+   {
+    "ANO_MES": "202409",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "75",
+    "TAMANHO_FILA_FIM_MES": "72",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "330,00"
+   },
+   {
+    "ANO_MES": "202410",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "72",
+    "TAMANHO_FILA_FIM_MES": "73",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "370,00"
+   },
+   {
+    "ANO_MES": "202411",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "73",
+    "TAMANHO_FILA_FIM_MES": "69",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "337,00"
+   },
+   {
+    "ANO_MES": "202412",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "69",
+    "TAMANHO_FILA_FIM_MES": "74",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "354,00"
+   },
+   {
+    "ANO_MES": "202501",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "74",
+    "TAMANHO_FILA_FIM_MES": "64",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "265,00"
+   },
+   {
+    "ANO_MES": "202502",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "64",
+    "TAMANHO_FILA_FIM_MES": "63",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "267,00"
+   },
+   {
+    "ANO_MES": "202503",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "63",
+    "TAMANHO_FILA_FIM_MES": "45",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "155,00"
+   },
+   {
+    "ANO_MES": "202504",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "45",
+    "TAMANHO_FILA_FIM_MES": "43",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "160,00"
+   },
+   {
+    "ANO_MES": "202505",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "43",
+    "TAMANHO_FILA_FIM_MES": "50",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "1",
+    "TEMPO_MEDIO_FILA": "95,00"
+   },
+   {
+    "ANO_MES": "202506",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "50",
+    "TAMANHO_FILA_FIM_MES": "64",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202507",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "64",
+    "TAMANHO_FILA_FIM_MES": "87",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202508",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "87",
+    "TAMANHO_FILA_FIM_MES": "90",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202509",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "90",
+    "TAMANHO_FILA_FIM_MES": "93",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202510",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "93",
+    "TAMANHO_FILA_FIM_MES": "93",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202511",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "93",
+    "TAMANHO_FILA_FIM_MES": "86",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "316,00"
+   },
+   {
+    "ANO_MES": "202512",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "86",
+    "TAMANHO_FILA_FIM_MES": "87",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202601",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "87",
+    "TAMANHO_FILA_FIM_MES": "92",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "567,00"
+   },
+   {
+    "ANO_MES": "202602",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "92",
+    "TAMANHO_FILA_FIM_MES": "92",
+    "QTD_ENTRADA_FILA": "0",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202603",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "92",
+    "TAMANHO_FILA_FIM_MES": "92",
+    "QTD_ENTRADA_FILA": "2",
+    "QTD_SAIDA_FILA": "0",
+    "TEMPO_MEDIO_FILA": ""
+   },
+   {
+    "ANO_MES": "202604",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "92",
+    "TAMANHO_FILA_FIM_MES": "91",
+    "QTD_ENTRADA_FILA": "4",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "149,00"
+   },
+   {
+    "ANO_MES": "202605",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "91",
+    "TAMANHO_FILA_FIM_MES": "111",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "507,00"
+   },
+   {
+    "ANO_MES": "202606",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "111",
+    "TAMANHO_FILA_FIM_MES": "95",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "440,00"
+   },
+   {
+    "ANO_MES": "202607",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "95",
+    "TAMANHO_FILA_FIM_MES": "76",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "406,00"
+   },
+   {
+    "ANO_MES": "202608",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "76",
+    "TAMANHO_FILA_FIM_MES": "53",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "399,00"
+   },
+   {
+    "ANO_MES": "202609",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "53",
+    "TAMANHO_FILA_FIM_MES": "42",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "236,00"
+   },
+   {
+    "ANO_MES": "202610",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "42",
+    "TAMANHO_FILA_FIM_MES": "41",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "196,00"
+   },
+   {
+    "ANO_MES": "202611",
+    "FILA": "263",
+    "TAMANHO_FILA_INICIO_MES": "41",
+    "TAMANHO_FILA_FIM_MES": "40",
+    "QTD_ENTRADA_FILA": "1",
+    "QTD_SAIDA_FILA": "2",
+    "TEMPO_MEDIO_FILA": "67,00"
+   }
+  ],
   "5138 - Avaliação Toxicológica para pós-Registro de agrotóxicos de origem biológica": [
    {
     "ANO_MES": "201001",
@@ -5529,1835 +7358,6 @@
     "QTD_ENTRADA_FILA": "0",
     "QTD_SAIDA_FILA": "0",
     "TEMPO_MEDIO_FILA": ""
-   }
-  ],
-  "5081/5082/5083/5084/5086/5087/5089/5090/5141 - Biológicos via convencional": [
-   {
-    "ANO_MES": "201001",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201002",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201003",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201004",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201005",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201006",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201007",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201008",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201009",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201010",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201011",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201012",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201101",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201102",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201103",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201104",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201105",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201106",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201107",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201108",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201109",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201110",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201111",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201112",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201201",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201202",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201203",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201204",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201205",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201206",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201207",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201208",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201209",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201210",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201211",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201212",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201301",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201302",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201303",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201304",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201305",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201306",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201307",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201308",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201309",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201310",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201311",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201312",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201401",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201402",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "391,00"
-   },
-   {
-    "ANO_MES": "201403",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201404",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201405",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201406",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201407",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201408",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201409",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201410",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201411",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201412",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201501",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201502",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201503",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201504",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201505",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201506",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201507",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201508",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201509",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201510",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201511",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201512",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201601",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201602",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201603",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201604",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201605",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201606",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201607",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201608",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201609",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201610",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201611",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "227,00"
-   },
-   {
-    "ANO_MES": "201612",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "2",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201701",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "2",
-    "TAMANHO_FILA_FIM_MES": "2",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201702",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "2",
-    "TAMANHO_FILA_FIM_MES": "4",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "13,00"
-   },
-   {
-    "ANO_MES": "201703",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "4",
-    "TAMANHO_FILA_FIM_MES": "3",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "52,00"
-   },
-   {
-    "ANO_MES": "201704",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "3",
-    "TAMANHO_FILA_FIM_MES": "0",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "31,00"
-   },
-   {
-    "ANO_MES": "201705",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "0",
-    "TAMANHO_FILA_FIM_MES": "1",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201706",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "1",
-    "TAMANHO_FILA_FIM_MES": "3",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201707",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "3",
-    "TAMANHO_FILA_FIM_MES": "3",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201708",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "3",
-    "TAMANHO_FILA_FIM_MES": "3",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "59,00"
-   },
-   {
-    "ANO_MES": "201709",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "3",
-    "TAMANHO_FILA_FIM_MES": "4",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201710",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "4",
-    "TAMANHO_FILA_FIM_MES": "11",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "13,00"
-   },
-   {
-    "ANO_MES": "201711",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "11",
-    "TAMANHO_FILA_FIM_MES": "11",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "42,00"
-   },
-   {
-    "ANO_MES": "201712",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "11",
-    "TAMANHO_FILA_FIM_MES": "5",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "76,00"
-   },
-   {
-    "ANO_MES": "201801",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "5",
-    "TAMANHO_FILA_FIM_MES": "8",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201802",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "8",
-    "TAMANHO_FILA_FIM_MES": "10",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201803",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "10",
-    "TAMANHO_FILA_FIM_MES": "9",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "2,00"
-   },
-   {
-    "ANO_MES": "201804",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "9",
-    "TAMANHO_FILA_FIM_MES": "12",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "175,00"
-   },
-   {
-    "ANO_MES": "201805",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "12",
-    "TAMANHO_FILA_FIM_MES": "7",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "96,00"
-   },
-   {
-    "ANO_MES": "201806",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "7",
-    "TAMANHO_FILA_FIM_MES": "6",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "54,00"
-   },
-   {
-    "ANO_MES": "201807",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "6",
-    "TAMANHO_FILA_FIM_MES": "9",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "74,00"
-   },
-   {
-    "ANO_MES": "201808",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "9",
-    "TAMANHO_FILA_FIM_MES": "5",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "125,00"
-   },
-   {
-    "ANO_MES": "201809",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "5",
-    "TAMANHO_FILA_FIM_MES": "4",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "75,00"
-   },
-   {
-    "ANO_MES": "201810",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "4",
-    "TAMANHO_FILA_FIM_MES": "3",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "85,00"
-   },
-   {
-    "ANO_MES": "201811",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "3",
-    "TAMANHO_FILA_FIM_MES": "2",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "16,00"
-   },
-   {
-    "ANO_MES": "201812",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "2",
-    "TAMANHO_FILA_FIM_MES": "5",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "3,00"
-   },
-   {
-    "ANO_MES": "201901",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "5",
-    "TAMANHO_FILA_FIM_MES": "6",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "58,00"
-   },
-   {
-    "ANO_MES": "201902",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "6",
-    "TAMANHO_FILA_FIM_MES": "10",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "64,00"
-   },
-   {
-    "ANO_MES": "201903",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "10",
-    "TAMANHO_FILA_FIM_MES": "10",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201904",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "10",
-    "TAMANHO_FILA_FIM_MES": "11",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "118,00"
-   },
-   {
-    "ANO_MES": "201905",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "11",
-    "TAMANHO_FILA_FIM_MES": "10",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "80,00"
-   },
-   {
-    "ANO_MES": "201906",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "10",
-    "TAMANHO_FILA_FIM_MES": "15",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201907",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "15",
-    "TAMANHO_FILA_FIM_MES": "7",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "126,00"
-   },
-   {
-    "ANO_MES": "201908",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "7",
-    "TAMANHO_FILA_FIM_MES": "7",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "130,00"
-   },
-   {
-    "ANO_MES": "201909",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "7",
-    "TAMANHO_FILA_FIM_MES": "8",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "123,00"
-   },
-   {
-    "ANO_MES": "201910",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "8",
-    "TAMANHO_FILA_FIM_MES": "9",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "201911",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "9",
-    "TAMANHO_FILA_FIM_MES": "17",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "1,00"
-   },
-   {
-    "ANO_MES": "201912",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "17",
-    "TAMANHO_FILA_FIM_MES": "21",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202001",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "21",
-    "TAMANHO_FILA_FIM_MES": "17",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "189,00"
-   },
-   {
-    "ANO_MES": "202002",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "17",
-    "TAMANHO_FILA_FIM_MES": "16",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "128,00"
-   },
-   {
-    "ANO_MES": "202003",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "16",
-    "TAMANHO_FILA_FIM_MES": "17",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202004",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "17",
-    "TAMANHO_FILA_FIM_MES": "12",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "133,00"
-   },
-   {
-    "ANO_MES": "202005",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "12",
-    "TAMANHO_FILA_FIM_MES": "12",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "61,00"
-   },
-   {
-    "ANO_MES": "202006",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "12",
-    "TAMANHO_FILA_FIM_MES": "11",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "77,00"
-   },
-   {
-    "ANO_MES": "202007",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "11",
-    "TAMANHO_FILA_FIM_MES": "5",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "101,00"
-   },
-   {
-    "ANO_MES": "202008",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "5",
-    "TAMANHO_FILA_FIM_MES": "6",
-    "QTD_ENTRADA_FILA": "3",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "26,00"
-   },
-   {
-    "ANO_MES": "202009",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "6",
-    "TAMANHO_FILA_FIM_MES": "4",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "3",
-    "TEMPO_MEDIO_FILA": "56,00"
-   },
-   {
-    "ANO_MES": "202010",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "4",
-    "TAMANHO_FILA_FIM_MES": "4",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "3",
-    "TEMPO_MEDIO_FILA": "70,00"
-   },
-   {
-    "ANO_MES": "202011",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "4",
-    "TAMANHO_FILA_FIM_MES": "7",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "51,00"
-   },
-   {
-    "ANO_MES": "202012",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "7",
-    "TAMANHO_FILA_FIM_MES": "7",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "63,00"
-   },
-   {
-    "ANO_MES": "202101",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "7",
-    "TAMANHO_FILA_FIM_MES": "4",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "45,00"
-   },
-   {
-    "ANO_MES": "202102",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "4",
-    "TAMANHO_FILA_FIM_MES": "4",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "50,00"
-   },
-   {
-    "ANO_MES": "202103",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "4",
-    "TAMANHO_FILA_FIM_MES": "4",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "46,00"
-   },
-   {
-    "ANO_MES": "202104",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "4",
-    "TAMANHO_FILA_FIM_MES": "8",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202105",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "8",
-    "TAMANHO_FILA_FIM_MES": "12",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202106",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "12",
-    "TAMANHO_FILA_FIM_MES": "14",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "108,00"
-   },
-   {
-    "ANO_MES": "202107",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "14",
-    "TAMANHO_FILA_FIM_MES": "11",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "119,00"
-   },
-   {
-    "ANO_MES": "202108",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "11",
-    "TAMANHO_FILA_FIM_MES": "10",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "87,00"
-   },
-   {
-    "ANO_MES": "202109",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "10",
-    "TAMANHO_FILA_FIM_MES": "12",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "94,00"
-   },
-   {
-    "ANO_MES": "202110",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "12",
-    "TAMANHO_FILA_FIM_MES": "18",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "112,00"
-   },
-   {
-    "ANO_MES": "202111",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "18",
-    "TAMANHO_FILA_FIM_MES": "26",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "105,00"
-   },
-   {
-    "ANO_MES": "202112",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "26",
-    "TAMANHO_FILA_FIM_MES": "43",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "93,00"
-   },
-   {
-    "ANO_MES": "202201",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "43",
-    "TAMANHO_FILA_FIM_MES": "48",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202202",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "48",
-    "TAMANHO_FILA_FIM_MES": "41",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "106,00"
-   },
-   {
-    "ANO_MES": "202203",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "41",
-    "TAMANHO_FILA_FIM_MES": "40",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "139,00"
-   },
-   {
-    "ANO_MES": "202204",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "40",
-    "TAMANHO_FILA_FIM_MES": "30",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "119,00"
-   },
-   {
-    "ANO_MES": "202205",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "30",
-    "TAMANHO_FILA_FIM_MES": "23",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "140,00"
-   },
-   {
-    "ANO_MES": "202206",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "23",
-    "TAMANHO_FILA_FIM_MES": "26",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "175,00"
-   },
-   {
-    "ANO_MES": "202207",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "26",
-    "TAMANHO_FILA_FIM_MES": "28",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "172,00"
-   },
-   {
-    "ANO_MES": "202208",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "28",
-    "TAMANHO_FILA_FIM_MES": "28",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "175,00"
-   },
-   {
-    "ANO_MES": "202209",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "28",
-    "TAMANHO_FILA_FIM_MES": "34",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202210",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "34",
-    "TAMANHO_FILA_FIM_MES": "31",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "256,00"
-   },
-   {
-    "ANO_MES": "202211",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "31",
-    "TAMANHO_FILA_FIM_MES": "23",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "167,00"
-   },
-   {
-    "ANO_MES": "202212",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "23",
-    "TAMANHO_FILA_FIM_MES": "30",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "0,00"
-   },
-   {
-    "ANO_MES": "202301",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "30",
-    "TAMANHO_FILA_FIM_MES": "34",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "202,00"
-   },
-   {
-    "ANO_MES": "202302",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "34",
-    "TAMANHO_FILA_FIM_MES": "35",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "168,00"
-   },
-   {
-    "ANO_MES": "202303",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "35",
-    "TAMANHO_FILA_FIM_MES": "42",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "177,00"
-   },
-   {
-    "ANO_MES": "202304",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "42",
-    "TAMANHO_FILA_FIM_MES": "46",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "205,00"
-   },
-   {
-    "ANO_MES": "202305",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "46",
-    "TAMANHO_FILA_FIM_MES": "47",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "216,00"
-   },
-   {
-    "ANO_MES": "202306",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "47",
-    "TAMANHO_FILA_FIM_MES": "47",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "194,00"
-   },
-   {
-    "ANO_MES": "202307",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "47",
-    "TAMANHO_FILA_FIM_MES": "54",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "273,00"
-   },
-   {
-    "ANO_MES": "202308",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "54",
-    "TAMANHO_FILA_FIM_MES": "55",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "230,00"
-   },
-   {
-    "ANO_MES": "202309",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "55",
-    "TAMANHO_FILA_FIM_MES": "48",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "192,00"
-   },
-   {
-    "ANO_MES": "202310",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "48",
-    "TAMANHO_FILA_FIM_MES": "51",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "212,00"
-   },
-   {
-    "ANO_MES": "202311",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "51",
-    "TAMANHO_FILA_FIM_MES": "46",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "261,00"
-   },
-   {
-    "ANO_MES": "202312",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "46",
-    "TAMANHO_FILA_FIM_MES": "50",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "265,00"
-   },
-   {
-    "ANO_MES": "202401",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "50",
-    "TAMANHO_FILA_FIM_MES": "50",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "272,00"
-   },
-   {
-    "ANO_MES": "202402",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "50",
-    "TAMANHO_FILA_FIM_MES": "52",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "223,00"
-   },
-   {
-    "ANO_MES": "202403",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "52",
-    "TAMANHO_FILA_FIM_MES": "60",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "498,00"
-   },
-   {
-    "ANO_MES": "202404",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "60",
-    "TAMANHO_FILA_FIM_MES": "62",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "3,00"
-   },
-   {
-    "ANO_MES": "202405",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "62",
-    "TAMANHO_FILA_FIM_MES": "66",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "329,00"
-   },
-   {
-    "ANO_MES": "202406",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "66",
-    "TAMANHO_FILA_FIM_MES": "69",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "315,00"
-   },
-   {
-    "ANO_MES": "202407",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "69",
-    "TAMANHO_FILA_FIM_MES": "78",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "319,00"
-   },
-   {
-    "ANO_MES": "202408",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "78",
-    "TAMANHO_FILA_FIM_MES": "75",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "321,00"
-   },
-   {
-    "ANO_MES": "202409",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "75",
-    "TAMANHO_FILA_FIM_MES": "72",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "330,00"
-   },
-   {
-    "ANO_MES": "202410",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "72",
-    "TAMANHO_FILA_FIM_MES": "73",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "370,00"
-   },
-   {
-    "ANO_MES": "202411",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "73",
-    "TAMANHO_FILA_FIM_MES": "69",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "337,00"
-   },
-   {
-    "ANO_MES": "202412",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "69",
-    "TAMANHO_FILA_FIM_MES": "74",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "354,00"
-   },
-   {
-    "ANO_MES": "202501",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "74",
-    "TAMANHO_FILA_FIM_MES": "64",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "265,00"
-   },
-   {
-    "ANO_MES": "202502",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "64",
-    "TAMANHO_FILA_FIM_MES": "63",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "267,00"
-   },
-   {
-    "ANO_MES": "202503",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "63",
-    "TAMANHO_FILA_FIM_MES": "45",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "155,00"
-   },
-   {
-    "ANO_MES": "202504",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "45",
-    "TAMANHO_FILA_FIM_MES": "43",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "160,00"
-   },
-   {
-    "ANO_MES": "202505",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "43",
-    "TAMANHO_FILA_FIM_MES": "50",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "1",
-    "TEMPO_MEDIO_FILA": "95,00"
-   },
-   {
-    "ANO_MES": "202506",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "50",
-    "TAMANHO_FILA_FIM_MES": "64",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202507",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "64",
-    "TAMANHO_FILA_FIM_MES": "87",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202508",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "87",
-    "TAMANHO_FILA_FIM_MES": "90",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202509",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "90",
-    "TAMANHO_FILA_FIM_MES": "93",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202510",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "93",
-    "TAMANHO_FILA_FIM_MES": "93",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202511",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "93",
-    "TAMANHO_FILA_FIM_MES": "86",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "316,00"
-   },
-   {
-    "ANO_MES": "202512",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "86",
-    "TAMANHO_FILA_FIM_MES": "87",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202601",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "87",
-    "TAMANHO_FILA_FIM_MES": "92",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "567,00"
-   },
-   {
-    "ANO_MES": "202602",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "92",
-    "TAMANHO_FILA_FIM_MES": "92",
-    "QTD_ENTRADA_FILA": "0",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202603",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "92",
-    "TAMANHO_FILA_FIM_MES": "92",
-    "QTD_ENTRADA_FILA": "2",
-    "QTD_SAIDA_FILA": "0",
-    "TEMPO_MEDIO_FILA": ""
-   },
-   {
-    "ANO_MES": "202604",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "92",
-    "TAMANHO_FILA_FIM_MES": "91",
-    "QTD_ENTRADA_FILA": "4",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "149,00"
-   },
-   {
-    "ANO_MES": "202605",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "91",
-    "TAMANHO_FILA_FIM_MES": "111",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "507,00"
-   },
-   {
-    "ANO_MES": "202606",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "111",
-    "TAMANHO_FILA_FIM_MES": "95",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "440,00"
-   },
-   {
-    "ANO_MES": "202607",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "95",
-    "TAMANHO_FILA_FIM_MES": "76",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "406,00"
-   },
-   {
-    "ANO_MES": "202608",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "76",
-    "TAMANHO_FILA_FIM_MES": "53",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "399,00"
-   },
-   {
-    "ANO_MES": "202609",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "53",
-    "TAMANHO_FILA_FIM_MES": "42",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "236,00"
-   },
-   {
-    "ANO_MES": "202610",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "42",
-    "TAMANHO_FILA_FIM_MES": "41",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "196,00"
-   },
-   {
-    "ANO_MES": "202611",
-    "FILA": "263",
-    "TAMANHO_FILA_INICIO_MES": "41",
-    "TAMANHO_FILA_FIM_MES": "40",
-    "QTD_ENTRADA_FILA": "1",
-    "QTD_SAIDA_FILA": "2",
-    "TEMPO_MEDIO_FILA": "67,00"
    }
   ]
  },
