@@ -9,6 +9,13 @@ dou, bruto = L("dou_registros_cgaa.json"), L("dou_atos_cgaa_bruto.json")
 pl, conf, ch = L("mapa_registros_concedidos_bio.json"), L("conferencia.json"), L("chaves_produtos.json")
 fi = L("mapa_filas_cgaa.json")
 from mapa_filas_painel import mapa_filas
+from alvos_registros import resumo as _alvos_resumo
+dp = json.load(open(D + "depara_registros.json")) if __import__("os").path.exists(D + "depara_registros.json") else None
+def _alvos_compacto(cc):
+    r = _alvos_resumo(cc)
+    r["semAlvo"] = [c["registro"] for c in cc if not __import__("alvos_registros").alvos_do_texto(c.get("indicacao"))]
+    r["alvos"] = [[a, comum, classe, nreg, [x[0] for x in regs]] for a, comum, classe, nreg, regs in r["alvos"]]
+    return r
 per = bruto.get("periodo") or []
 br = lambda s: "/".join(reversed(s.split("-"))) if s else ""
 import os as _os
@@ -85,6 +92,8 @@ snap = {
  "douAno": douAno,
  "filas": {"lidoEm": fi["lidoEm"], "resumo": fi["resumo"]},
  "mapaFilas": mapa_filas(fi),
+ "alvos": _alvos_compacto(conc),
+ "depara": ({k: dp[k] for k in ("lidoIbama", "regras", "resumo", "divergencias", "ambiguos", "colunas")} if dp else None),
  "lacuna": ({k: lac[k] for k in ("periodo", "conferidoEm", "metodo", "resultado")} | {"novos": len(_lac_conc)}) if lac else None,
  "conferencia": {k: conf[k] for k in ("resumo", "frescor", "registradoAindaNaFila", "registradoForaDoAgrofit", "pedidoAindaSemFila", "biocaz", "regras")},
  "situacoes": sits, "indice": idx,
@@ -114,7 +123,9 @@ pos = snap["posRegistro"]
 pos_bio = [x[:4] + [x[4][:300]] + x[5:] for x in pos["bio"]]
 base = {k: v for k, v in snap.items() if k not in ("indice", "posRegistro")}
 base["posRegistro"] = {k: v for k, v in pos.items() if k != "bio"}
-base["partes"] = {"indice": partes(snap["indice"], "indice"), "pos": partes(pos_bio, "pos")}
+base["dou"] = {k: v for k, v in snap["dou"].items() if k != "pedidos"}
+base["partes"] = {"indice": partes(snap["indice"], "indice"), "pos": partes(pos_bio, "pos"),
+                  "depara": partes(dp["itens"] if dp else [], "depara"), "pedidos": partes(snap["dou"]["pedidos"], "pedidos")}
 b = json.dumps(base, ensure_ascii=False, separators=(",", ":"))
 if len(b.encode()) > LIM:
     raise SystemExit(f"parte base grande demais: {len(b.encode())} bytes")

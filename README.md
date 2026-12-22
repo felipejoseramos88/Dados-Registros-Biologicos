@@ -99,7 +99,24 @@ Segredos necessários: `INLABS_EMAIL` e `INLABS_SENHA`.
 
 **Níveis de ligação.** A: processo MAPA ou registro iguais. B: mesma empresa e mesma marca, sem processo em comum, marcada como provável. C: mesma marca com empresas diferentes, não liga e vai para a conferência. Situação atual: registro > Agrofit > fila > distribuição > pedido.
 
-**Fora do cruzamento por enquanto.** A fila do Ibama (painel Power BI) e a consulta de processos do Ibama continuam com a rotina diária da plataforma, porque o GitHub não lê esse tipo de painel. Os inoculantes têm chave própria (registro SIPEAGRO) e são conferidos com a Embrapa.
+**Fila do Ibama no cruzamento.** O GitHub não lê o painel Power BI do Ibama. A última leitura da fila (feita à mão) fica em `dados/ibama_fila_processos.json` e entra no de-para abaixo; ao trocar esse arquivo por uma leitura nova, o workflow de cruzamento roda sozinho. Os inoculantes têm chave própria (registro SIPEAGRO) e são conferidos com a Embrapa.
+
+## De-para dos pedidos de registro (aba Registros)
+`depara_registros.py` roda no workflow de cruzamento, antes de `montar_painel_registros.py`, e liga cada pedido da fila consolidada Ibama × MAPA às bases que mudam todo dia. Saída: `dados/depara_registros.json`, levado à plataforma nas partes `dados/painel/registros_depara_N.json`.
+
+| Regra | Quando liga | Uso |
+|---|---|---|
+| processo | número do processo no MAPA idêntico | agente, situação na fila, registro |
+| nome | nome do produto normalizado idêntico (sem o sufixo com o nome da empresa) e empresa compatível, com um único candidato | agente; registro só se publicado depois da leitura do Ibama |
+| manual | vínculo conferido à mão em `dados/depara_manual.json`, com motivo e data | igual a processo |
+
+Não liga: nomes com dois ou mais candidatos, alvos já ligados por processo a outro pedido (lista `ambiguos`) e registros por nome com data anterior à leitura do Ibama (lista `divergencias`, para conferência). Nada é estimado: cada agente e cada registro mostrados na plataforma trazem a fonte e a regra.
+
+**Ajuste automático na plataforma.** Quando o Diário Oficial ou a planilha do MAPA trazem o registro de um pedido que ainda está "em andamento" na última leitura do Ibama, o pedido sai do funil, entra como registrado (com data, número e fonte) e os totais das etapas são recalculados. Isso acontece a cada execução: coleta do Diário Oficial (dias úteis) → cruzamento às 07h29 → cópia das partes para a base da plataforma às 07h44.
+
+**Alvos dos registros.** `alvos_registros.py` lê a indicação de uso de cada registro de biológico publicado no Diário Oficial e acha os nomes científicos por uma tabela de-para (com grafias variantes, nome comum de referência e classe do alvo). Nome científico fora da tabela entra como está, na classe "Outros", até ser incluído.
+
+**Intervalo sem fonte.** `dados/dou_registros_lacuna.json` guarda a conferência manual de 25/07 a 23/08/2026 (Ato CGAA nº 49), quando a planilha do MAPA já tinha terminado e a leitura do Diário Oficial ainda não tinha começado.
 
 ## Como os dados se cruzam
 Chaves usadas para ligar um mesmo produto entre as bases, da mais forte para a mais fraca:

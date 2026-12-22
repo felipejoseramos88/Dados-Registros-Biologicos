@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [cruzar_bases.py, montar_painel_registros.py, mapa_filas_painel.py, registrar_execucoes.py, .github/workflows/cruzamento.yml]
+    paths: [cruzar_bases.py, montar_painel_registros.py, mapa_filas_painel.py, depara_registros.py, alvos_registros.py, dados/ibama_fila_processos.json, dados/depara_manual.json, dados/dou_registros_lacuna.json, registrar_execucoes.py, .github/workflows/cruzamento.yml]
 concurrency:
   group: cruzamento
   cancel-in-progress: false
@@ -32,6 +32,8 @@ jobs:
         run: |
           gh api "repos/${{ github.repository }}/actions/runs?branch=main&per_page=100" > /tmp/runs.json
           python -u registrar_execucoes.py /tmp/runs.json
+      - name: De-para dos pedidos de registro entre as bases (Ibama, filas CGAA, Diário Oficial, planilha MAPA)
+        run: python -u depara_registros.py
       - name: Montar o recorte da aba Registros da plataforma
         run: python -u montar_painel_registros.py
       - name: Gravar o resultado no repositório

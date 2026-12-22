@@ -16,6 +16,13 @@ NUM_ATO = re.compile(r"ATO\s+N[ºo°]\s*(\d+)", re.I)
 def limpa(s):
     return re.sub(r"\s+", " ", (s or "")).strip(" .;")
 
+def indicacao(it, ate):
+    """Indicação de uso completa (até 1.500 caracteres), sem o texto de classificação que às vezes vem colado."""
+    t = campo(it, r"Indica[çc][ãa]o de uso(?: aprovada)?", ate)
+    t = re.sub(r"^Indica[çc][ãa]o de uso:\s*", "", t, flags=re.I)
+    t = re.split(r"\s*(?:[a-m]\)\s*)?Classifica[çc][ãa]o toxicol[oó]gica", t, flags=re.I)[0]
+    return limpa(t)[:1500]
+
 def campo(txt, rotulos, ate):
     m = re.search(r"(?:%s)\s*:?\s*(.*?)(?=\s(?:%s)|$)" % (rotulos, ate), txt, re.S | re.I)
     return limpa(m.group(1)) if m else ""
@@ -68,7 +75,7 @@ for a in json.load(open(ENT))["atos"]:
                 "registro": reg.group(1) if reg else "", "processo": proc.group(1) if proc else "",
                 "tecnico": "técnico" in t[:500].lower(),
                 "agente": "" if re.match(r"n[ãa]o se aplica", cient, re.I) else cient,
-                "indicacao": campo(it, r"Indica[çc][ãa]o de uso(?: aprovada)?", ate)[:300], "biologico": bio})
+                "indicacao": indicacao(it, ate), "biologico": bio})
     elif "Motivo da solicita" in t[:1500]:
         tipo = "pedido"
         partes = re.split(r"\s0?(\d{1,3})\.\s*Motivo da solicita[çc][ãa]o:\s*", " " + t)
