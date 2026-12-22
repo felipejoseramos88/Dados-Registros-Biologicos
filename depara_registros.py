@@ -85,7 +85,7 @@ for p in dou.get("pedidos", []):
     if not p.get("biologico"): continue
     for m in re.split(r"[,;/]", p.get("marca") or ""):
         fontes.append(("pedido", {p["processo"]}, nome_produto(m, p["requerente"]), p["requerente"],
-                       {"ingrediente": p.get("ingrediente") or "", "protocolo": p.get("protocolo"), "publicacao": p["publicacao"], "ato": p["ato"]}))
+                       {"ingrediente": p.get("ingrediente") or "", "protocolo": p.get("protocolo"), "publicacao": p["publicacao"], "ato": p["ato"], "processo": p["processo"]}))
 for c in dou.get("concedidos", []) + lac.get("concedidos", []):
     if not c.get("biologico") or c.get("tecnico"): continue
     for m in re.split(r"[,;/]", c.get("marca") or ""):
@@ -115,6 +115,7 @@ def chave(r):
     return r[6] or r[8] or (n(r[1]) + "|" + n(r[2]))
 
 saida, diverg, ambig = [], [], []
+pedidos_ligados = set()
 cont = {"total": 0, "agenteJaInformado": 0, "agentePreenchido": 0, "semAgente": 0,
         "registradoAposLeitura": 0, "registradoAntesDaLeitura": 0, "regras": {"processo": 0, "nome": 0, "manual": 0}}
 man = {}
@@ -142,6 +143,7 @@ for r, (vm, cc) in zip(fila["pendentes"], cands):
     reg = {}
     ag = {"grupo": agente, "detalhe": "", "fonte": "Listas de distribuição do MAPA" if agente else "", "regra": "processo" if agente else ""}
     ligacoes = []
+    ped = {}
     for base in ("pedido", "filas", "concedido", "planilha"):
         dados, regra, alvo = cc[base]
         if regra == "nome" and (alvo in por_proc or uso_nome.get(alvo, 0) > 1):
@@ -154,6 +156,9 @@ for r, (vm, cc) in zip(fila["pendentes"], cands):
         if regra == "nome" and base in ("concedido", "planilha") and ordem(dados["data"]) <= ordem(lido_ibama):
             diverg.append([prod, emp, etapa, dados["registro"], dados["data"], dados["fonte"], "nome"]); continue
         ligacoes.append([base, regra])
+        if base == "pedido" and not ped:
+            ped = {"publicacao": dados["publicacao"], "protocolo": dados.get("protocolo") or "", "processo": dados["processo"]}
+            pedidos_ligados.add(dados["processo"])
         cont["regras"][regra] += 1
         if dados.get("ingrediente") and not ag["detalhe"]:
             g = grupo(dados["ingrediente"])
@@ -178,12 +183,20 @@ for r, (vm, cc) in zip(fila["pendentes"], cands):
         else:
             st = "antes"; cont["registradoAntesDaLeitura"] += 1
     saida.append([k, ag["grupo"], ag["detalhe"], ag["fonte"], ag["regra"], st, reg.get("data", ""), reg.get("registro", ""),
-                  reg.get("fonte", ""), reg.get("regra", ""), "+".join(f"{b}:{g}" for b, g in ligacoes)])
+                  reg.get("fonte", ""), reg.get("regra", ""), "+".join(f"{b}:{g}" for b, g in ligacoes),
+                  ped.get("publicacao", ""), ped.get("protocolo", ""), ped.get("processo", "")])
 
+# pedidos publicados no Diário Oficial que não se ligam a nenhum pedido da fila consolidada e ainda não têm registro
+registrados = {c["processo"] for c in dou.get("concedidos", []) + lac.get("concedidos", [])} | {p["processo"] for p in pl}
+pedidos_sem_fila = [[p["publicacao"], p.get("protocolo") or "", p["requerente"], p["marca"], p.get("ingrediente") or "", p.get("classe") or "",
+                     p["processo"], p["ato"], grupo(p.get("ingrediente"))]
+                    for p in dou.get("pedidos", []) if p.get("biologico") and p["processo"] not in pedidos_ligados and p["processo"] not in registrados]
+cont["pedidosSemFila"] = len(pedidos_sem_fila)
 doc = {"lidoIbama": lido_ibama, "regras": __doc__.split("Regras, nesta ordem:")[1].split("Quando um pedido")[0].strip(),
        "resumo": cont, "divergencias": diverg, "ambiguos": ambig,
        "colunas": ["chave", "agente", "agenteDetalhe", "agenteFonte", "agenteRegra", "registro", "registroData",
-                   "registroNumero", "registroFonte", "registroRegra", "ligacoes"],
+                   "registroNumero", "registroFonte", "registroRegra", "ligacoes", "pedidoPublicado", "pedidoProtocolo", "pedidoProcesso"],
+       "pedidosSemFila": pedidos_sem_fila,
        "itens": saida}
 json.dump(doc, open(D + "depara_registros.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(json.dumps(cont, ensure_ascii=False), "· divergências", len(diverg), "· ambíguos", len(ambig))

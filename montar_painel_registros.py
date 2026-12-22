@@ -93,7 +93,7 @@ snap = {
  "filas": {"lidoEm": fi["lidoEm"], "resumo": fi["resumo"]},
  "mapaFilas": mapa_filas(fi),
  "alvos": _alvos_compacto(conc),
- "depara": ({k: dp[k] for k in ("lidoIbama", "regras", "resumo", "divergencias", "ambiguos", "colunas")} if dp else None),
+ "depara": ({k: dp.get(k) for k in ("lidoIbama", "regras", "resumo", "divergencias", "ambiguos", "colunas", "pedidosSemFila")} if dp else None),
  "lacuna": ({k: lac[k] for k in ("periodo", "conferidoEm", "metodo", "resultado")} | {"novos": len(_lac_conc)}) if lac else None,
  "conferencia": {k: conf[k] for k in ("resumo", "frescor", "registradoAindaNaFila", "registradoForaDoAgrofit", "pedidoAindaSemFila", "biocaz", "regras")},
  "situacoes": sits, "indice": idx,

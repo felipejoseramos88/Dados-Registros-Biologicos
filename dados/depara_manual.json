@@ -1,1 +1,11 @@
-{"nota":"Vínculos conferidos à mão entre um pedido da fila consolidada e um processo do MAPA. Use só quando houver prova documental (ato do Diário Oficial, planilha do MAPA ou consulta pública). Campos: chave (processo do Ibama ou do MAPA), processoMapa, motivo, conferidoEm (dd/mm/aaaa).","vinculos":[]}
+{
+ "nota": "Vínculos conferidos à mão entre um pedido da fila consolidada e um processo do MAPA. Use só quando houver prova documental (ato do Diário Oficial, planilha do MAPA ou consulta pública). Campos: chave (processo do Ibama ou do MAPA), processoMapa, motivo, conferidoEm (dd/mm/aaaa).",
+ "vinculos": [
+  {
+   "chave": "02001.025860/2026-19",
+   "processoMapa": "21016.005283/2026-24",
+   "motivo": "Ibama lista o produto como '4BAC SC GREEN', empresa 'PLACE' (nome da empresa partido entre os dois campos). O Diário Oficial de 10/11/2026 (ato nº 71) publica o pedido de registro do 4BAC SC da Green Place Comércio e Distribuição Ltda, processo 21016.005283/2026-24, protocolado em 21/07/2026, mesmo ano do processo no Ibama (02001.025860/2026-19). Mesma marca e mesma empresa; nenhum outro pedido com essa marca.",
+   "conferidoEm": "22/12/2026"
+  }
+ ]
+}
