@@ -1,6 +1,6 @@
 {
- "geradoEm": "22/12/2026 15h03",
- "status": "falha",
+ "geradoEm": "22/12/2026 15h04",
+ "status": "ok",
  "verificacoes": [
   {
    "verificacao": "Arquivos JSON válidos",
@@ -24,8 +24,8 @@
   },
   {
    "verificacao": "Volume · itens das filas conjuntas da CGAA",
-   "status": "falha",
-   "detalhe": "caiu de 429 para 100 (limite de queda 30%)"
+   "status": "ok",
+   "detalhe": "429 → 429"
   },
   {
    "verificacao": "Volume · biológicos no Agrofit",
@@ -45,7 +45,7 @@
   {
    "verificacao": "Volume · empresas com CNPJ vistas nas fontes oficiais",
    "status": "ok",
-   "detalhe": "273 (sem versão anterior para comparar)"
+   "detalhe": "273 → 273"
   },
   {
    "verificacao": "Datas no formato dd/mm/aaaa",
@@ -60,7 +60,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 22/12/2026 14h38"
+   "detalhe": "geradoEm 22/12/2026 15h04"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
