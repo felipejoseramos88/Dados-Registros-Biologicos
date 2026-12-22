@@ -1,5 +1,5 @@
 {
- "geradoEm": "22/12/2026 13h39",
+ "geradoEm": "22/12/2026 13h40",
  "coletas": [
   {
    "coleta": "Coleta Agrofit",
@@ -49,7 +49,7 @@
    "ultima": {
     "quando": "22/12/2026 13h39",
     "origem": "após alteração",
-    "resultado": "in_progress",
+    "resultado": "falhou",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51112276177"
    },
    "ultimaComSucesso": {
@@ -58,7 +58,7 @@
     "resultado": "concluída",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51042803219"
    },
-   "falhasSeguidas": 0
+   "falhasSeguidas": 1
   },
   {
    "coleta": "Coleta Embrapa (catálogo de inoculantes, conferência com SIPEAGRO)",
@@ -163,15 +163,15 @@
    ],
    "ultima": {
     "quando": "22/12/2026 13h39",
-    "origem": "após alteração",
+    "origem": "após outra coleta",
     "resultado": "in_progress",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51112276163"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51112333096"
    },
    "ultimaComSucesso": {
-    "quando": "22/12/2026 13h23",
+    "quando": "22/12/2026 13h39",
     "origem": "após alteração",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51108546588"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51112276163"
    },
    "falhasSeguidas": 0
   }
