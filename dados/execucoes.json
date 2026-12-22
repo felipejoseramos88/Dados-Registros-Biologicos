@@ -1,5 +1,5 @@
 {
- "geradoEm": "22/12/2026 08h18",
+ "geradoEm": "22/12/2026 12h57",
  "coletas": [
   {
    "coleta": "Coleta Agrofit",
@@ -143,16 +143,16 @@
     "dias 8 e 22 às 07h53 (Brasília): crédito e importação saem mensalmente"
    ],
    "ultima": {
-    "quando": "22/12/2026 08h12",
-    "origem": "manual",
+    "quando": "22/12/2026 08h26",
+    "origem": "agendada",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51042872477"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51045483976"
    },
    "ultimaComSucesso": {
-    "quando": "22/12/2026 08h12",
-    "origem": "manual",
+    "quando": "22/12/2026 08h26",
+    "origem": "agendada",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51042872477"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51045483976"
    },
    "falhasSeguidas": 0
   },
@@ -162,16 +162,16 @@
     "07h29 em Brasília, dias úteis, antes da leitura da plataforma (07h44)"
    ],
    "ultima": {
-    "quando": "22/12/2026 08h17",
-    "origem": "após outra coleta",
+    "quando": "22/12/2026 12h57",
+    "origem": "após alteração",
     "resultado": "in_progress",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51043881917"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51102655424"
    },
    "ultimaComSucesso": {
-    "quando": "22/12/2026 08h14",
-    "origem": "após alteração",
+    "quando": "22/12/2026 08h17",
+    "origem": "após outra coleta",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51043137492"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51043881917"
    },
    "falhasSeguidas": 0
   }
