@@ -145,7 +145,7 @@
    "ultima": {
     "quando": "22/12/2026 08h12",
     "origem": "manual",
-    "resultado": "queued",
+    "resultado": "in_progress",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51042872477"
    },
    "ultimaComSucesso": {
@@ -164,14 +164,14 @@
    "ultima": {
     "quando": "22/12/2026 08h13",
     "origem": "após outra coleta",
-    "resultado": "pending",
+    "resultado": "in_progress",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51042920413"
    },
    "ultimaComSucesso": {
-    "quando": "22/12/2026 08h06",
+    "quando": "22/12/2026 08h12",
     "origem": "após outra coleta",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51041646318"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51042891328"
    },
    "falhasSeguidas": 0
   }
