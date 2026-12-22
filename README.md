@@ -9,7 +9,7 @@ Coletas automáticas de dados públicos para a aba Registros da plataforma de In
 | Agrofit | Dados abertos do MAPA (produtos formulados) | Diária, 06h17 | `dados/agrofit_bio.json`, `dados/agrofit_bio_produtos.json`, `dados/agrofit_movimentos.csv` |
 | Diário Oficial | DOU seção 1, pelo INLABS (Imprensa Nacional) | Dias úteis, 06h47 | `dados/dou_atos_cgaa_bruto.json`, `dados/dou_registros_cgaa.json` |
 | MAPA · documentos da CGAA | Páginas "Informações técnicas" e "Filas de registro" do MAPA | Dias úteis, 07h03 (só processa arquivo novo ou alterado) | `dados/mapa_documentos.json`, `dados/mapa_registros_concedidos_bio.json`, `dados/mapa_filas_cgaa.json`, `dados/mapa_distribuicao.json` |
-| Cruzamento e conferência | Arquivos acima | Dias úteis, 07h29, e logo após Agrofit, Diário Oficial e MAPA | `dados/chaves_produtos.json`, `dados/conferencia.json` |
+| Cruzamento e conferência | Arquivos acima | Dias úteis, 07h29, e logo após Agrofit, Diário Oficial e MAPA | `dados/chaves_produtos.json`, `dados/conferencia.json`, `dados/painel_registros.json` |
 | SIPEAGRO estabelecimentos | Dados abertos do MAPA | Segunda, 06h37 | `dados/sipeagro_bio.json` |
 | SIPEAGRO produtos | Painel público SIPEAGRO - Fertilizantes (inoculantes e biofertilizantes) | Segunda, 06h57 | `dados/sipeagro_produtos_bio.json` |
 | Anvisa | Dados abertos de avaliação toxicológica | Mensal, dia 6, 07h13 | `dados/anvisa_toxicologia_bio.json` |
@@ -94,6 +94,7 @@ Segredos necessários: `INLABS_EMAIL` e `INLABS_SENHA`.
   - ligações feitas por nome (nível B) e marcas iguais com empresas diferentes (nível C, não ligadas);
   - atualidade de cada fonte, com alerta quando passa do limite (Diário Oficial 5 dias, Agrofit 3, filas 45, planilha de registros 90, distribuição 180);
   - produtos da BioCAZ.
+- `dados/painel_registros.json`: recorte que a aba Registros da plataforma usa (registros e pedidos do Diário Oficial, planilha de 2026, filas, conferência e índice de busca), montado por `montar_painel_registros.py`.
 
 **Níveis de ligação.** A: processo MAPA ou registro iguais. B: mesma empresa e mesma marca, sem processo em comum, marcada como provável. C: mesma marca com empresas diferentes, não liga e vai para a conferência. Situação atual: registro > Agrofit > fila > distribuição > pedido.
 

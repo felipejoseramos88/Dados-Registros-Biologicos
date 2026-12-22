@@ -1,0 +1,58 @@
+"""Monta dados/painel_registros.json: o recorte que a aba Registros da plataforma usa (Diário Oficial, planilha
+de registros do MAPA, filas CGAA, conferência e índice de busca da tabela de chaves). Roda depois do cruzamento."""
+import json, sys, re
+D = sys.argv[1] if len(sys.argv) > 1 else "dados/"
+def L(n): return json.load(open(D + n))
+def o(d):
+    m = re.match(r"(\d{2})/(\d{2})/(\d{4})", d or ""); return f"{m.group(3)}{m.group(2)}{m.group(1)}" if m else ""
+dou, bruto = L("dou_registros_cgaa.json"), L("dou_atos_cgaa_bruto.json")
+pl, conf, ch = L("mapa_registros_concedidos_bio.json"), L("conferencia.json"), L("chaves_produtos.json")
+fi = L("mapa_filas_cgaa.json")
+per = bruto.get("periodo") or []
+br = lambda s: "/".join(reversed(s.split("-"))) if s else ""
+conc = sorted([c for c in dou["concedidos"] if c["biologico"] and not c.get("tecnico")], key=lambda c: (o(c["publicacao"]), c["item"]), reverse=True)
+ped = sorted([p for p in dou["pedidos"] if p["biologico"]], key=lambda p: (o(p["publicacao"]), p["item"]), reverse=True)
+pl26 = sorted([p for p in pl["produtos"] if p["aprovacao"].endswith("/2026")], key=lambda p: o(p["aprovacao"]), reverse=True)
+douAno = {}
+for c in conc: douAno[c["publicacao"][-4:]] = douAno.get(c["publicacao"][-4:], 0) + 1
+def sub(p):
+    s = p["situacaoAtual"]
+    if s.startswith("na fila") or s.startswith("distribuído") or s.startswith("pedido"): return "entrando"
+    if s == "registrado" and (p.get("registradoEm") or "")[-4:] in ("2025", "2026"): return "registrado"
+    return "mercado"
+import unicodedata
+def curto(s, n):
+    s = re.sub(r"\s*(LTDA\.?|S/?A\.?|S\.A\.?|EIRELI|ME|EPP)\b.*$", "", s or "", flags=re.I).strip(" ,.-–")
+    s = re.sub(r"\s+-\s+[^-]+/[A-Z]{2}$", "", s)
+    return s[:n]
+sits = []
+def sit(s):
+    if s not in sits: sits.append(s)
+    return sits.index(s)
+BIO = re.compile(r"Bacillus|Trichoderma|Beauveria|Metarhizium|Cordyceps|Isaria|Purpureocillium|Pochonia|Paecilomyces|Pseudomonas|"
+                 r"Streptomyces|Clonostachys|Chromobacterium|Burkholderia|Bradyrhizobium|Azospirillum|v[íi]rus|baculo|Trichogramma|Cotesia|"
+                 r"Neoseiulus|Phytoseiulus|Orius|Steinernema|Heterorhabditis|extrato|óleo|ferom|feromônio|Saccharomyces|Hirsutella|Lecanicillium|"
+                 r"Akanthomyces|microb|biol[oó]g|Willaertia|RNA|Melaleuca|Azadirachta|Quillaja|Reynoutria|Ascophyllum|Ecklonia", re.I)
+def bio(p):
+    so_alvo = all("Inclusão de Alvo" in e["situacao"] for e in p["etapas"])
+    return not so_alvo or bool(BIO.search(p["agente"] + " " + " ".join(p["marcas"])))
+ch["produtos"] = [p for p in ch["produtos"] if bio(p)]
+idx = [[p["id"], " / ".join(dict.fromkeys(m.strip() for m in p["marcas"]))[:70], curto((p["empresas"] or [""])[0], 40), p["agente"][:60],
+        sit(p["situacaoAtual"]), p["dataSituacao"], p["registro"] if isinstance(p["registro"], str) else ", ".join(p["registro"]),
+        sub(p)[0]] + ([1] if p["nivel"] == "B" else []) for p in ch["produtos"]]
+snap = {
+ "versao": 1, "geradoEm": conf["geradoEm"],
+ "dou": {"lidoAte": br(per[-1]) if per else "", "desde": br(per[0]) if per else "",
+         "atos": [a for a in dou["atos"] if a["tipo"] in ("concessao", "pedido")],
+         "concedidos": [[c["publicacao"], c["ato"], c["registro"], c["marca"], c["titular"], c["agente"], c["processo"]] for c in conc],
+         "pedidos": [[p["publicacao"], p["protocolo"], p["requerente"], p["marca"], p["ingrediente"][:140], p["classe"], p["processo"], p["ato"]] for p in ped]},
+ "planilha": {"arquivoDe": pl["arquivoDe"], "ultimoRegistro": pl["ultimoRegistro"], "porAno": pl["porAno"],
+              "ano2026": [[p["aprovacao"], p["registro"], p["marca"], p["empresa"], p["ingrediente"][:120], p["processo"], p["dias"]] for p in pl26]},
+ "douAno": douAno,
+ "filas": {"lidoEm": fi["lidoEm"], "resumo": fi["resumo"]},
+ "conferencia": {k: conf[k] for k in ("resumo", "frescor", "registradoAindaNaFila", "registradoForaDoAgrofit", "pedidoAindaSemFila", "biocaz", "regras")},
+ "situacoes": sits, "indice": idx,
+}
+s = json.dumps(snap, ensure_ascii=False, separators=(",", ":"))
+open(sys.argv[2] if len(sys.argv) > 2 else D + "painel_registros.json", "w").write(s)
+print(len(s), "bytes ·", len(conc), "concedidos ·", len(ped), "pedidos ·", len(pl26), "planilha 2026 ·", len(idx), "produtos", "· DOU até", snap["dou"]["lidoAte"])
