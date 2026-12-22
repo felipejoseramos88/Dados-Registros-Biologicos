@@ -9,9 +9,10 @@ satisfeita, e cada vínculo guarda a regra e a fonte.
 Regras, nesta ordem:
   processo  · o número do processo no MAPA é idêntico nas duas bases;
   nome      · nome do produto idêntico depois de normalizado (sem acento, espaço e pontuação, e sem o
-              sufixo com o nome da empresa que o Ibama costuma acrescentar) E empresa compatível
-              (um nome normalizado começa pelo outro, com pelo menos 4 letras). Só vale se houver um
-              único candidato; com dois ou mais, o caso fica como "ambíguo" e não é ligado;
+              sufixo com o nome da empresa que o Ibama costuma acrescentar) E mesma empresa: quando os
+              dois nomes de empresa se resolvem no cadastro por raiz de CNPJ (coleta_cnpj.py), a raiz tem
+              de ser a mesma; sem isso, um nome normalizado precisa começar pelo outro (mínimo 4 letras).
+              Só vale se houver um único candidato; com dois ou mais, fica como "ambíguo" e não é ligado;
   manual    · vínculo conferido à mão e registrado em dados/depara_manual.json (com data e motivo).
 
 Quando um pedido aparece registrado (Diário Oficial ou planilha do MAPA) pela regra do processo, ou
@@ -52,18 +53,57 @@ def grupo(ing):
     if achados: return achados[0]
     return "Extratos e outros" if t.strip() else ""
 
+# Cadastro de empresas por raiz de CNPJ (coleta_cnpj.py): nomes publicados com CNPJ no Diário Oficial e no SIPEAGRO
+# e, quando disponível, razão social e nomes fantasia do cadastro aberto da Receita Federal.
+STOP = set("ltda ltd sa s a eireli me epp industria comercio de do da dos das e em produtos produto inc co corp limited holding".split())
+def tokset(t):
+    return {x for x in toks(t) if x not in STOP and len(x) >= 2}
+_ALIAS = []   # (raiz, tokens, nome normalizado)
+def _carrega_cadastro():
+    vis = L("cnpj_vistos.json", {}).get("empresas", {})
+    rec = L("cnpj_receita.json", {}).get("empresas", {})
+    for r_ in set(vis) | set(rec):
+        nomes = [x["nome"] for x in vis.get(r_, [])]
+        if r_ in rec: nomes += [rec[r_].get("razao", "")] + rec[r_].get("fantasias", [])
+        for nm in nomes:
+            if tokset(nm): _ALIAS.append((r_, tokset(nm), n(nm)))
+_cache_res = {}
+def resolver(nome):
+    """Raiz de CNPJ de um nome de empresa: nome idêntico a um nome do cadastro, ou todas as palavras do nome contidas
+    nos nomes de uma única empresa do cadastro. Sem resposta única, não resolve."""
+    if nome in _cache_res: return _cache_res[nome]
+    nn, ts, res = n(nome), tokset(nome), None
+    if ts:
+        ex = {a[0] for a in _ALIAS if a[2] == nn}
+        if len(ex) == 1: res = ex.pop()
+        else:
+            sub = {a[0] for a in _ALIAS if ts <= a[1]}
+            if len(sub) == 1: res = sub.pop()
+    _cache_res[nome] = res
+    return res
+def tokens_empresa(emp):
+    r_ = resolver(emp)
+    t = set(toks(emp))
+    if r_:
+        for a in _ALIAS:
+            if a[0] == r_: t |= a[1]
+    return t
+
 def nome_produto(prod, emp):
     """Nome do produto normalizado, sem o sufixo com palavras do nome da empresa (ex.: 'BT 03 BEM DA' / 'BEM DA TERRA' -> bt03)."""
-    tk, te = toks(prod), set(toks(emp))
+    tk, te = toks(prod), tokens_empresa(emp)
     while len(tk) > 1 and tk[-1] in te:
         tk.pop()
     return "".join(tk)
 
 def emp_ok(a, b):
+    ra, rb = resolver(a), resolver(b)
+    if ra and rb: return ra == rb
     a, b = n(a), n(b)
     if len(a) < 4 or len(b) < 4: return False
     return a.startswith(b) or b.startswith(a)
 
+_carrega_cadastro()
 fila = L("ibama_fila_processos.json")
 if not fila:
     raise SystemExit("dados/ibama_fila_processos.json ausente")
@@ -192,6 +232,9 @@ pedidos_sem_fila = [[p["publicacao"], p.get("protocolo") or "", p["requerente"],
                      p["processo"], p["ato"], grupo(p.get("ingrediente"))]
                     for p in dou.get("pedidos", []) if p.get("biologico") and p["processo"] not in pedidos_ligados and p["processo"] not in registrados]
 cont["pedidosSemFila"] = len(pedidos_sem_fila)
+emps_fila = {r[2] for r in fila["pendentes"]}
+cont["empresasDaFilaComCnpj"] = sum(1 for e in emps_fila if resolver(e))
+cont["empresasDaFila"] = len(emps_fila)
 doc = {"lidoIbama": lido_ibama, "regras": __doc__.split("Regras, nesta ordem:")[1].split("Quando um pedido")[0].strip(),
        "resumo": cont, "divergencias": diverg, "ambiguos": ambig,
        "colunas": ["chave", "agente", "agenteDetalhe", "agenteFonte", "agenteRegra", "registro", "registroData",

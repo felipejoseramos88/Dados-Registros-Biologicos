@@ -1,0 +1,41 @@
+name: Cadastro CNPJ (Receita Federal)
+on:
+  schedule:
+    - cron: "11 8 16 * *"   # dia 16 de cada mês, 05h11 em Brasília (a Receita publica a base do mês por volta do dia 10)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [coleta_cnpj.py, .github/workflows/cnpj.yml]
+concurrency:
+  group: cnpj
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  cnpj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Dependências
+        run: pip install requests
+      - name: Raízes de CNPJ vistas nas fontes oficiais
+        run: python -u coleta_cnpj.py --vistos
+      - name: Cadastro aberto do CNPJ da Receita Federal (só as raízes vistas)
+        run: python -u coleta_cnpj.py --receita
+      - name: Gravar o resultado no repositório
+        run: |
+          git config user.name "coleta-cnpj"
+          git config user.email "coleta-cnpj@users.noreply.github.com"
+          git add dados/cnpj_receita.json dados/cnpj_vistos.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Cadastro CNPJ: base da Receita de $(python -c "import json;print(json.load(open('dados/cnpj_receita.json'))['mes'])")"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          exit 1

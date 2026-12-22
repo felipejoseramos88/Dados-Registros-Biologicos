@@ -1,0 +1,71 @@
+{
+ "geradoEm": "22/12/2026 15h03",
+ "status": "falha",
+ "verificacoes": [
+  {
+   "verificacao": "Arquivos JSON válidos",
+   "status": "ok",
+   "detalhe": ""
+  },
+  {
+   "verificacao": "Volume · registros concedidos no Diário Oficial",
+   "status": "ok",
+   "detalhe": "346 → 346"
+  },
+  {
+   "verificacao": "Volume · pedidos de registro no Diário Oficial",
+   "status": "ok",
+   "detalhe": "429 → 429"
+  },
+  {
+   "verificacao": "Volume · produtos da planilha de registros do MAPA",
+   "status": "ok",
+   "detalhe": "1062 → 1062"
+  },
+  {
+   "verificacao": "Volume · itens das filas conjuntas da CGAA",
+   "status": "falha",
+   "detalhe": "caiu de 429 para 100 (limite de queda 30%)"
+  },
+  {
+   "verificacao": "Volume · biológicos no Agrofit",
+   "status": "ok",
+   "detalhe": "948 → 948"
+  },
+  {
+   "verificacao": "Volume · produtos no SIPEAGRO",
+   "status": "ok",
+   "detalhe": "1175 → 1175"
+  },
+  {
+   "verificacao": "Volume · vínculos do de-para pelo número do processo",
+   "status": "ok",
+   "detalhe": "393 → 393"
+  },
+  {
+   "verificacao": "Volume · empresas com CNPJ vistas nas fontes oficiais",
+   "status": "ok",
+   "detalhe": "273 (sem versão anterior para comparar)"
+  },
+  {
+   "verificacao": "Datas no formato dd/mm/aaaa",
+   "status": "ok",
+   "detalhe": ""
+  },
+  {
+   "verificacao": "Integridade do de-para",
+   "status": "ok",
+   "detalhe": "398 pedidos, nenhum registro em dois pedidos"
+  },
+  {
+   "verificacao": "Partes da aba Registros",
+   "status": "ok",
+   "detalhe": "geradoEm 22/12/2026 14h38"
+  },
+  {
+   "verificacao": "Registros repetidos no Diário Oficial",
+   "status": "ok",
+   "detalhe": ""
+  }
+ ]
+}
