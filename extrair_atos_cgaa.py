@@ -28,7 +28,24 @@ def cnpj8(s):
     m = re.search(r"(\d{2})\.?(\d{3})\.?(\d{3})/\d{4}-?\d{2}", s or "")
     return "".join(m.groups()) if m else ""
 
-concedidos, pedidos, atos = [], [], []
+concedidos, pedidos, atos, posreg = [], [], [], []
+
+
+def tipo_pos(s):
+    s = s.lower()
+    if re.search(r"inclus\w+ d\w+ marcas? comerciai?s?", s): return "Nova marca comercial"
+    if re.search(r"exclus\w+ d\w+ marcas? comerciai?s?", s) or "alteração da marca" in s: return "Marca retirada ou trocada"
+    if re.search(r"(inclus|amplia)\w* d\w+ (cultura|alvo|praga|indica|modalidade)", s): return "Nova cultura ou alvo"
+    if re.search(r"exclus\w+ d\w+ (cultura|alvo|praga|indica)", s): return "Cultura ou alvo excluído"
+    if re.search(r"(formulador|fabricante|manipulador)", s): return "Fábrica incluída ou excluída"
+    if "titular" in s: return "Transferência de titularidade"
+    if "cancel" in s: return "Cancelamento"
+    if "importa" in s: return "Importação (empresa autorizada ou excluída)"
+    if re.search(r"(inclus|exclus)\w+ d\w+ produtos? técnicos?", s): return "Fonte do ingrediente ativo incluída ou excluída"
+    if re.search(r"recomenda[çc]\w+ de uso|dose|intervalo|modo de aplica", s): return "Recomendação de uso alterada"
+    if re.search(r"composi[çc][ãa]o|concentra|formula[çc][ãa]o", s): return "Alteração de composição ou formulação"
+    if re.search(r"classifica", s): return "Reclassificação"
+    return "Outras alterações"
 for a in json.load(open(ENT))["atos"]:
     if "Agrot" not in a["categoria"]:
         continue
@@ -70,12 +87,26 @@ for a in json.load(open(ENT))["atos"]:
                 "biologico": bool(CLASSE_BIO.search(classe) or AGENTE.search(ia))})
     elif "pós registro" in t[:600].lower() or "pós-registro" in t[:600].lower():
         tipo = "pos_registro"
+        for it in re.split(r"\s(?=\d{1,3}\s*\.\s*De acordo)", " " + t):
+            m = re.match(r"\s*(\d{1,3})\s*\.\s*(.*)", it, re.S)
+            reg = re.search(r"produtos? formulados?\s+[^;]+?,\s*registros? n[ºo°]\s*(\d+)", it) or re.search(r"registros? n[ºo°]\s*(\d+)", it)
+            if not m or not reg:
+                continue
+            corpo = limpa(re.sub(r"^De acordo com.{0,200}?janeiro de 2002\s*,?\s*(?:e Ato n[ºo°] ?\d+, de .{0,40}? de \d{4}\s*,\s*)?", "", m.group(2), flags=re.S))
+            corpo = corpo[:1].upper() + corpo[1:]
+            prod = re.search(r"(?:no|do|ao|o) produto(?: formulado| técnico)?\s+(.+?),\s*registros? n[ºo°]", corpo)
+            proc = re.search(r"processo n[ºo°]\s*([\d.]+/\d{4}-\d{2})", corpo)
+            posreg.append({**base, "item": int(m.group(1)), "tipo": tipo_pos(corpo), "registro": reg.group(1),
+                           "produto": limpa(prod.group(1))[:200] if prod else "", "processo": proc.group(1) if proc else "",
+                           "resumo": corpo[:420]})
     atos.append({**base, "identifica": a["identifica"], "tipo": tipo})
 
 bio_c = [c for c in concedidos if c["biologico"]]
 bio_p = [p for p in pedidos if p["biologico"]]
 saida = {"periodo": json.load(open(ENT))["periodo"], "atos": atos,
-         "resumo": {"concedidos": len(concedidos), "concedidosBio": len(bio_c), "pedidos": len(pedidos), "pedidosBio": len(bio_p)},
+         "resumo": {"concedidos": len(concedidos), "concedidosBio": len(bio_c), "pedidos": len(pedidos), "pedidosBio": len(bio_p),
+                    "posRegistro": len(posreg)},
+         "posRegistro": posreg,
          "concedidos": concedidos, "pedidos": pedidos}
 json.dump(saida, open(SAI, "w"), ensure_ascii=False, indent=1)
 print(json.dumps(saida["resumo"], ensure_ascii=False))

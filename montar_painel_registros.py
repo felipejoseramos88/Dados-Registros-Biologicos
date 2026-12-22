@@ -40,6 +40,26 @@ ch["produtos"] = [p for p in ch["produtos"] if bio(p)]
 idx = [[p["id"], " / ".join(dict.fromkeys(m.strip() for m in p["marcas"]))[:70], curto((p["empresas"] or [""])[0], 40), p["agente"][:60],
         sit(p["situacaoAtual"]), p["dataSituacao"], p["registro"] if isinstance(p["registro"], str) else ", ".join(p["registro"]),
         sub(p)[0]] + ([1] if p["nivel"] == "B" else []) for p in ch["produtos"]]
+def pos_reg():
+    bios = set()
+    try:
+        ag = L("agrofit_bio_produtos.json"); bios |= {str(p[0]).lstrip("0") for p in ag["produtos"]}
+    except Exception:
+        pass
+    bios |= {re.sub(r"\D", "", p["registro"]).lstrip("0") for p in pl["produtos"]}
+    bios |= {c["registro"].lstrip("0") for c in dou["concedidos"] if c["biologico"]}
+    P = dou.get("posRegistro", [])
+    GEN = re.compile(r"Bacillus|Trichoderma|Beauveria|Metarhizium|Cordyceps|Isaria|Purpureocillium|Pochonia|Paecilomyces|Pseudomonas|"
+                     r"Streptomyces|Clonostachys|Chromobacterium|Burkholderia|baculov|Trichogramma|Cotesia|Neoseiulus|Phytoseiulus|Steinernema|"
+                     r"Heterorhabditis|Hirsutella|Lecanicillium|Akanthomyces|agente microbiológico|agente biológico de controle", re.I)
+    B = [p for p in P if p["registro"].lstrip("0") in bios or GEN.search(p["produto"] + " " + p["resumo"])]
+    B.sort(key=lambda p: (o(p["publicacao"]), -p["item"]), reverse=True)
+    tipos = {}
+    for p in B: tipos[p["tipo"]] = tipos.get(p["tipo"], 0) + 1
+    return {"total": len(P), "atos": len({p["ato"] for p in P}), "porTipo": dict(sorted(tipos.items(), key=lambda kv: -kv[1])),
+            "bio": [[p["publicacao"], p["tipo"], p["produto"], p["registro"], p["resumo"], p["processo"], p["ato"]] for p in B]}
+
+
 snap = {
  "versao": 1, "geradoEm": conf["geradoEm"],
  "dou": {"lidoAte": br(per[-1]) if per else "", "desde": br(per[0]) if per else "",
@@ -52,6 +72,7 @@ snap = {
  "filas": {"lidoEm": fi["lidoEm"], "resumo": fi["resumo"]},
  "conferencia": {k: conf[k] for k in ("resumo", "frescor", "registradoAindaNaFila", "registradoForaDoAgrofit", "pedidoAindaSemFila", "biocaz", "regras")},
  "situacoes": sits, "indice": idx,
+ "posRegistro": pos_reg(),
 }
 s = json.dumps(snap, ensure_ascii=False, separators=(",", ":"))
 open(sys.argv[2] if len(sys.argv) > 2 else D + "painel_registros.json", "w").write(s)

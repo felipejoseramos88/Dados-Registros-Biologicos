@@ -50,6 +50,7 @@ Teste local:
 - `dados/dou_registros_cgaa.json`:
   - `concedidos`: registros concedidos (titular, CNPJ, marca, nº de registro, processo MAPA, agente biológico, indicação, ato e data de publicação);
   - `pedidos`: resumo dos pedidos de registro publicados pelo art. 14 do Decreto 4.074/2002 (requerente, marca, ingrediente ativo, classe de uso, data de protocolo, processo MAPA, ato e data de publicação);
+  - `posRegistro`: alterações em produtos já registrados (nova marca, nova cultura ou alvo, fábrica, titularidade, cancelamento e outras), com tipo, produto, registro, processo, ato e data;
   - `atos`: lista dos atos por tipo (concessão, pedido, pós-registro, outro);
   - cada item traz `biologico: true/false`.
 
