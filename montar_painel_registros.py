@@ -41,11 +41,18 @@ idx = [[p["id"], " / ".join(dict.fromkeys(m.strip() for m in p["marcas"]))[:70],
         sit(p["situacaoAtual"]), p["dataSituacao"], p["registro"] if isinstance(p["registro"], str) else ", ".join(p["registro"]),
         sub(p)[0]] + ([1] if p["nivel"] == "B" else []) for p in ch["produtos"]]
 def pos_reg():
-    bios = set()
+    bios, tit = set(), {}
     try:
-        ag = L("agrofit_bio_produtos.json"); bios |= {str(p[0]).lstrip("0") for p in ag["produtos"]}
+        ag = L("agrofit_bio_produtos.json"); ci = ag["colunas"].index("titular")
+        for p in ag["produtos"]:
+            k = str(p[0]).lstrip("0"); bios.add(k)
+            tit[k] = re.sub(r"\s*[-–]\s*[^-–]*/[A-Z]{2}.*$|\s+(Ltda|S/?A|S\.A\.).*$", "", p[ci], flags=re.I).strip(" .,")
     except Exception:
         pass
+    for p in pl["produtos"]:
+        tit.setdefault(re.sub(r"\D", "", p["registro"]).lstrip("0"), p["empresa"])
+    for c in dou["concedidos"]:
+        tit[c["registro"].lstrip("0")] = re.sub(r"\s+(Ltda|S/?A|S\.A\.|Ind[úu]stria).*$", "", c["titular"], flags=re.I).strip(" .,")
     bios |= {re.sub(r"\D", "", p["registro"]).lstrip("0") for p in pl["produtos"]}
     bios |= {c["registro"].lstrip("0") for c in dou["concedidos"] if c["biologico"]}
     P = dou.get("posRegistro", [])
@@ -57,7 +64,8 @@ def pos_reg():
     tipos = {}
     for p in B: tipos[p["tipo"]] = tipos.get(p["tipo"], 0) + 1
     return {"total": len(P), "atos": len({p["ato"] for p in P}), "porTipo": dict(sorted(tipos.items(), key=lambda kv: -kv[1])),
-            "bio": [[p["publicacao"], p["tipo"], p["produto"], p["registro"], p["resumo"], p["processo"], p["ato"]] for p in B]}
+            "bio": [[p["publicacao"], p["tipo"], p["produto"], p["registro"], p["resumo"], p["processo"], p["ato"],
+                     tit.get(p["registro"].lstrip("0"), "")] for p in B]}
 
 
 snap = {
