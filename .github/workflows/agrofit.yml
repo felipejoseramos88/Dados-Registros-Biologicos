@@ -3,6 +3,7 @@ name: Coleta Agrofit
 on:
   schedule:
     - cron: "17 9 * * *"   # todo dia às 06h17 (Brasília)
+    - cron: "17 15 * * *"   # nova tentativa às 12h17, se a da manhã falhar ou atrasar
   workflow_dispatch: {}
 
 permissions:

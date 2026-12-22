@@ -16,7 +16,7 @@ Coletas automáticas de dados públicos para a aba Registros da plataforma de In
 | Embrapa | Catálogo público de inoculantes (ATER+ Digital), conferido com o SIPEAGRO | Mensal, dia 7, 07h17 | `dados/embrapa_inoculantes.json` |
 | Território e importação | Comex Stat, IBGE (PAM), Banco Central (SICOR), SIPEAGRO | Dias 8 e 22, 07h53 | `dados/comex_fertilizantes.json`, `dados/territorio.json`, `dados/territorio_municipios.csv` |
 
-Todos os horários são de Brasília. A rotina da plataforma lê os arquivos às 07h44. O GitHub pode atrasar tarefas agendadas em horários de pico; por isso o cruzamento também roda logo depois de cada coleta principal. Cada tarefa pode ser disparada à mão em Actions › nome da tarefa › Run workflow. As coletas tentam de novo quando a fonte não responde.
+Todos os horários são de Brasília. A rotina da plataforma lê os arquivos às 07h44. O GitHub pode atrasar tarefas agendadas em horários de pico, às vezes por horas; por isso Agrofit, Diário Oficial e MAPA têm uma segunda tentativa no início da tarde, e o cruzamento roda logo depois de cada coleta principal. A data, a hora e o resultado da última execução de cada coleta ficam em `dados/execucoes.json` (`registrar_execucoes.py`). Cada tarefa pode ser disparada à mão em Actions › nome da tarefa › Run workflow. As coletas tentam de novo quando a fonte não responde.
 
 ## Regras do repositório
 - Só fontes públicas e legais. Nenhum dado de terceiros obtido por acesso privado.

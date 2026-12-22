@@ -81,6 +81,7 @@ snap = {
  "conferencia": {k: conf[k] for k in ("resumo", "frescor", "registradoAindaNaFila", "registradoForaDoAgrofit", "pedidoAindaSemFila", "biocaz", "regras")},
  "situacoes": sits, "indice": idx,
  "posRegistro": pos_reg(),
+ "execucoes": (L("execucoes.json") if __import__("os").path.exists(D + "execucoes.json") else None),
 }
 s = json.dumps(snap, ensure_ascii=False, separators=(",", ":"))
 open(sys.argv[2] if len(sys.argv) > 2 else D + "painel_registros.json", "w").write(s)

@@ -1,0 +1,176 @@
+{
+ "geradoEm": "22/12/2026 08h05",
+ "coletas": [
+  {
+   "coleta": "Coleta Agrofit",
+   "agenda": [
+    "todo dia às 06h17 (Brasília)"
+   ],
+   "ultima": {
+    "quando": "21/12/2026 15h59",
+    "origem": "agendada",
+    "resultado": "falhou",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50875357375"
+   },
+   "ultimaComSucesso": {
+    "quando": "20/12/2026 06h47",
+    "origem": "agendada",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50609456375"
+   },
+   "falhasSeguidas": 1
+  },
+  {
+   "coleta": "Coleta Anvisa (fila de avaliação toxicológica de biológicos)",
+   "agenda": [
+    "dia 6 às 07h13 em Brasília; a Anvisa publica mensalmente"
+   ],
+   "ultima": {
+    "quando": "21/12/2026 16h55",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50885789203"
+   },
+   "ultimaComSucesso": {
+    "quando": "21/12/2026 16h55",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50885789203"
+   },
+   "falhasSeguidas": 0
+  },
+  {
+   "coleta": "Coleta Diário Oficial (atos de registro da CGAA/MAPA via INLABS)",
+   "agenda": [
+    "06h47 em Brasília, dias úteis, antes da leitura da plataforma (07h44)"
+   ],
+   "ultima": {
+    "quando": "22/12/2026 07h59",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51040251504"
+   },
+   "ultimaComSucesso": {
+    "quando": "22/12/2026 07h59",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51040251504"
+   },
+   "falhasSeguidas": 0
+  },
+  {
+   "coleta": "Coleta Embrapa (catálogo de inoculantes, conferência com SIPEAGRO)",
+   "agenda": [
+    "dia 7 às 07h17 em Brasília"
+   ],
+   "ultima": {
+    "quando": "21/12/2026 16h55",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50885789196"
+   },
+   "ultimaComSucesso": {
+    "quando": "21/12/2026 16h55",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50885789196"
+   },
+   "falhasSeguidas": 0
+  },
+  {
+   "coleta": "Coleta MAPA (registros concedidos, filas CGAA e distribuição)",
+   "agenda": [
+    "07h03 em Brasília, dias úteis; só processa arquivos novos ou alterados"
+   ],
+   "ultima": {
+    "quando": "21/12/2026 16h55",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50885789205"
+   },
+   "ultimaComSucesso": {
+    "quando": "21/12/2026 16h55",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50885789205"
+   },
+   "falhasSeguidas": 0
+  },
+  {
+   "coleta": "Coleta SIPEAGRO",
+   "agenda": [
+    "toda segunda às 06h37 (Brasília); a fonte é semanal"
+   ],
+   "ultima": {
+    "quando": "21/12/2026 16h32",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50881462542"
+   },
+   "ultimaComSucesso": {
+    "quando": "21/12/2026 16h32",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50881462542"
+   },
+   "falhasSeguidas": 0
+  },
+  {
+   "coleta": "Coleta SIPEAGRO produtos (inoculantes e biofertilizantes)",
+   "agenda": [
+    "segunda às 06h57 em Brasília"
+   ],
+   "ultima": {
+    "quando": "21/12/2026 16h55",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50885789183"
+   },
+   "ultimaComSucesso": {
+    "quando": "21/12/2026 16h55",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50885789183"
+   },
+   "falhasSeguidas": 0
+  },
+  {
+   "coleta": "Coleta Território e Comex",
+   "agenda": [
+    "dias 8 e 22 às 07h53 (Brasília): crédito e importação saem mensalmente"
+   ],
+   "ultima": {
+    "quando": "08/12/2026 08h45",
+    "origem": "agendada",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/48052817344"
+   },
+   "ultimaComSucesso": {
+    "quando": "08/12/2026 08h45",
+    "origem": "agendada",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/48052817344"
+   },
+   "falhasSeguidas": 0
+  },
+  {
+   "coleta": "Cruzamento das bases e conferência",
+   "agenda": [
+    "07h29 em Brasília, dias úteis, antes da leitura da plataforma (07h44)"
+   ],
+   "ultima": {
+    "quando": "22/12/2026 08h01",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51040583806"
+   },
+   "ultimaComSucesso": {
+    "quando": "22/12/2026 08h01",
+    "origem": "após alteração",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51040583806"
+   },
+   "falhasSeguidas": 0
+  }
+ ]
+}

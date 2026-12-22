@@ -2,6 +2,7 @@ name: Coleta MAPA (registros concedidos, filas CGAA e distribuição)
 on:
   schedule:
     - cron: "3 10 * * 1-5"   # 07h03 em Brasília, dias úteis; só processa arquivos novos ou alterados
+    - cron: "3 16 * * 1-5"   # nova tentativa às 13h03 (só processa arquivo novo)
   workflow_dispatch:
   push:
     branches: [main]
