@@ -8,6 +8,7 @@ def o(d):
 dou, bruto = L("dou_registros_cgaa.json"), L("dou_atos_cgaa_bruto.json")
 pl, conf, ch = L("mapa_registros_concedidos_bio.json"), L("conferencia.json"), L("chaves_produtos.json")
 fi = L("mapa_filas_cgaa.json")
+from mapa_filas_painel import mapa_filas
 per = bruto.get("periodo") or []
 br = lambda s: "/".join(reversed(s.split("-"))) if s else ""
 conc = sorted([c for c in dou["concedidos"] if c["biologico"] and not c.get("tecnico")], key=lambda c: (o(c["publicacao"]), c["item"]), reverse=True)
@@ -78,6 +79,7 @@ snap = {
               "ano2026": [[p["aprovacao"], p["registro"], p["marca"], p["empresa"], p["ingrediente"][:120], p["processo"], p["dias"]] for p in pl26]},
  "douAno": douAno,
  "filas": {"lidoEm": fi["lidoEm"], "resumo": fi["resumo"]},
+ "mapaFilas": mapa_filas(fi),
  "conferencia": {k: conf[k] for k in ("resumo", "frescor", "registradoAindaNaFila", "registradoForaDoAgrofit", "pedidoAindaSemFila", "biocaz", "regras")},
  "situacoes": sits, "indice": idx,
  "posRegistro": pos_reg(),

@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [cruzar_bases.py, montar_painel_registros.py, registrar_execucoes.py, .github/workflows/cruzamento.yml]
+    paths: [cruzar_bases.py, montar_painel_registros.py, mapa_filas_painel.py, registrar_execucoes.py, .github/workflows/cruzamento.yml]
 concurrency:
   group: cruzamento
   cancel-in-progress: false
