@@ -1,12 +1,12 @@
 {
  "fonte": "Embrapa · ATER+ Digital · catálogo de inoculantes (dados do MAPA)",
  "url": "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes",
- "lidoEm": "21/12/2026 16h57",
+ "lidoEm": "22/12/2026 08h14",
  "totalListagem": 1272,
  "linhasLidas": 1272,
  "registrosUnicos": 1110,
  "cruzamento": {
-  "baseSipeagro": "17/12/2026 15h09",
+  "baseSipeagro": "21/12/2026 16h56",
   "emAmbas": 1102,
   "sipeagroInoculanteRegistrado": 1102,
   "emAmbasPorCategoria": {
@@ -899,12 +899,12 @@
    "registro": "RS0037796-18",
    "empresa": "BEIFIUR LTDA.",
    "culturas": [
-    "Soja",
-    "Alface"
+    "Alface",
+    "Soja"
    ],
    "urls": [
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/beifiur-ltda.-rs0037796-18-",
-    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/beifiur-ltda.-rs0037796-18-1"
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/beifiur-ltda.-rs0037796-18-1",
+    "https://www.atermaisdigital.cnptia.embrapa.br/web/inoculantes/-/beifiur-ltda.-rs0037796-18-"
    ]
   },
   {
