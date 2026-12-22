@@ -84,5 +84,32 @@ snap = {
  "execucoes": (L("execucoes.json") if __import__("os").path.exists(D + "execucoes.json") else None),
 }
 s = json.dumps(snap, ensure_ascii=False, separators=(",", ":"))
+
+# partes de até ~55 KB para a base de dados da página (cada documento da base tem limite de tamanho)
+import os
+os.makedirs(D + "painel", exist_ok=True)
+for velho in [n for n in os.listdir(D + "painel") if n.startswith("registros_")]:
+    os.remove(D + "painel/" + velho)
+LIM = 55000
+def partes(lista, nome):
+    blocos, atual = [], []
+    for item in lista:
+        atual.append(item)
+        if len(json.dumps(atual, ensure_ascii=False, separators=(",", ":")).encode()) > LIM:
+            atual.pop(); blocos.append(atual); atual = [item]
+    if atual: blocos.append(atual)
+    for i, b in enumerate(blocos, 1):
+        json.dump({"geradoEm": snap["geradoEm"], "parte": i, "itens": b}, open(D + f"painel/registros_{nome}_{i}.json", "w"),
+                  ensure_ascii=False, separators=(",", ":"))
+    return len(blocos)
+pos = snap["posRegistro"]
+pos_bio = [x[:4] + [x[4][:300]] + x[5:] for x in pos["bio"]]
+base = {k: v for k, v in snap.items() if k not in ("indice", "posRegistro")}
+base["posRegistro"] = {k: v for k, v in pos.items() if k != "bio"}
+base["partes"] = {"indice": partes(snap["indice"], "indice"), "pos": partes(pos_bio, "pos")}
+b = json.dumps(base, ensure_ascii=False, separators=(",", ":"))
+if len(b.encode()) > LIM:
+    raise SystemExit(f"parte base grande demais: {len(b.encode())} bytes")
+open(D + "painel/registros_base.json", "w").write(b)
 open(sys.argv[2] if len(sys.argv) > 2 else D + "painel_registros.json", "w").write(s)
 print(len(s), "bytes ·", len(conc), "concedidos ·", len(ped), "pedidos ·", len(pl26), "planilha 2026 ·", len(idx), "produtos", "· DOU até", snap["dou"]["lidoAte"])
