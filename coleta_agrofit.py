@@ -316,7 +316,18 @@ def main():
         with open(arq_mov, encoding="utf-8") as f:
             movs = list(csv.reader(f, delimiter=";"))[1:]
     saida["movimentosRecentes"] = movs[-25:][::-1]
-    saida["movimentosDesde"] = movs[0][0] if movs else saida["lidoEm"].split(" ")[0]
+    # Início do acompanhamento: a data mais antiga entre a primeira leitura gravada
+    # (23/11/2026), o primeiro movimento registrado e o valor da leitura anterior.
+    # Antes, sem movimentos, o campo voltava para a data de hoje a cada execução.
+    def _dmy(x):
+        try:
+            d, m, y = x.split(" ")[0].split("/")
+            return (int(y), int(m), int(d))
+        except (AttributeError, ValueError):
+            return None
+    cands = ["23/11/2026", movs[0][0] if movs else None, (anterior or {}).get("movimentosDesde")]
+    cands = [c for c in cands if c and _dmy(c)]
+    saida["movimentosDesde"] = min(cands, key=_dmy) if cands else saida["lidoEm"].split(" ")[0]
     saida["arquivoProdutos"] = a.saida.replace(".json", "_produtos.json")
     with open(a.saida, "w", encoding="utf-8") as f:
         json.dump(saida, f, ensure_ascii=False, indent=1)
