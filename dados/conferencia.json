@@ -1,5 +1,5 @@
 {
- "geradoEm": "22/12/2026 08h14",
+ "geradoEm": "22/12/2026 08h18",
  "resumo": {
   "produtos": 1476,
   "registrosLidos": 2738,
@@ -8,7 +8,7 @@
   "fonteUnica": 402,
   "registradoAindaNaFila": 13,
   "registradoForaDoAgrofit": 44,
-  "divergenciaDeEmpresa": 2,
+  "divergenciaDeEmpresa": 3,
   "pedidoAindaSemFila": 2,
   "possiveisMesmaMarca": 10,
   "fontesComAlerta": [
@@ -46,8 +46,8 @@
   },
   {
    "fonte": "Agrofit",
-   "data": "20/12/2026",
-   "dias": 2,
+   "data": "22/12/2026",
+   "dias": 0,
    "limiteDias": 3,
    "alerta": false
   }
@@ -594,6 +594,20 @@
   }
  ],
  "divergenciaDeEmpresa": [
+  {
+   "id": "21016.006877/2026-52",
+   "empresas": [
+    "M2i Brasil Ltda - São Paulo/SP",
+    "PROPHYTO COMÉRCIO E SERVIÇOS LTDA",
+    "Prophyto"
+   ],
+   "fontes": [
+    "Agrofit",
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ]
+  },
   {
    "id": "21016.004448/2024-89",
    "empresas": [

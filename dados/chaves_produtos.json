@@ -1,11 +1,11 @@
 {
- "geradoEm": "22/12/2026 08h14",
+ "geradoEm": "22/12/2026 08h18",
  "fontes": {
   "Diário Oficial": "22/12/2026",
   "Planilha de registros do MAPA": "13/08/2026",
   "Filas conjuntas CGAA": "21/12/2026",
   "Distribuição de processos": "21/12/2026",
-  "Agrofit": "20/12/2026"
+  "Agrofit": "22/12/2026"
  },
  "produtos": [
   {
@@ -13299,9 +13299,9 @@
    ],
    "registro": "30826",
    "empresas": [
+    "M2i Brasil Ltda - São Paulo/SP",
     "PROPHYTO COMÉRCIO E SERVIÇOS LTDA",
-    "Prophyto",
-    "Prophyto Comercio e Serviços Ltda. – São Paulo/SP"
+    "Prophyto"
    ],
    "cnpj8": [],
    "marcas": [
@@ -37743,7 +37743,7 @@
    "cnpj8": [],
    "marcas": [
     "Destroyer",
-    "Destroyer; Revers; Virusguard; Voliturcho; Gratto Frugi; CaterWin SF; QuestStriker S.f; Furtivo; Valevirus S.F; Buick Evo; Rhyno; Sigrid Ultra; Spinix Ultra; Escalade Vir Sf; Brucovin Sf; Devorador SF WP;"
+    "Destroyer; Revers; Virusguard; Voliturcho; Gratto Frugi; CaterWin SF; QuestStriker S.f; Furtivo; Valevirus S.F; Buick Evo; Rhyno; Sigrid Ultra; Spinix Ultra; Escalade Vir Sf; Brucovin Sf; Devorador SF WP; Baculomax SF"
    ],
    "agente": "Spodoptera frugiperda multiple nucleopolyhedrovirus",
    "situacaoAtual": "registrado",
