@@ -4,7 +4,8 @@
   {
    "coleta": "Coleta Agrofit",
    "agenda": [
-    "todo dia às 06h17 (Brasília)"
+    "todo dia às 06h17 (Brasília)",
+    "nova tentativa às 12h17, se a da manhã falhar ou atrasar"
    ],
    "ultima": {
     "quando": "21/12/2026 15h59",
@@ -42,13 +43,14 @@
   {
    "coleta": "Coleta Diário Oficial (atos de registro da CGAA/MAPA via INLABS)",
    "agenda": [
-    "06h47 em Brasília, dias úteis, antes da leitura da plataforma (07h44)"
+    "06h47 em Brasília, dias úteis, antes da leitura da plataforma (07h44)",
+    "nova tentativa às 12h47 (lê só os dias que faltam)"
    ],
    "ultima": {
-    "quando": "22/12/2026 07h59",
+    "quando": "22/12/2026 08h05",
     "origem": "após alteração",
-    "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51040251504"
+    "resultado": "in_progress",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51041473279"
    },
    "ultimaComSucesso": {
     "quando": "22/12/2026 07h59",
@@ -80,13 +82,14 @@
   {
    "coleta": "Coleta MAPA (registros concedidos, filas CGAA e distribuição)",
    "agenda": [
-    "07h03 em Brasília, dias úteis; só processa arquivos novos ou alterados"
+    "07h03 em Brasília, dias úteis; só processa arquivos novos ou alterados",
+    "nova tentativa às 13h03 (só processa arquivo novo)"
    ],
    "ultima": {
-    "quando": "21/12/2026 16h55",
+    "quando": "22/12/2026 08h05",
     "origem": "após alteração",
-    "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/50885789205"
+    "resultado": "in_progress",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51041473277"
    },
    "ultimaComSucesso": {
     "quando": "21/12/2026 16h55",
@@ -159,10 +162,10 @@
     "07h29 em Brasília, dias úteis, antes da leitura da plataforma (07h44)"
    ],
    "ultima": {
-    "quando": "22/12/2026 08h01",
+    "quando": "22/12/2026 08h05",
     "origem": "após alteração",
-    "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51040583806"
+    "resultado": "in_progress",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51041473325"
    },
    "ultimaComSucesso": {
     "quando": "22/12/2026 08h01",
