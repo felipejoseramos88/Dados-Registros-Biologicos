@@ -1,5 +1,5 @@
 {
- "geradoEm": "23/12/2026 13h53",
+ "geradoEm": "23/12/2026 14h00",
  "status": "ok",
  "verificacoes": [
   {
@@ -45,7 +45,7 @@
   {
    "verificacao": "Volume · empresas com CNPJ vistas nas fontes oficiais",
    "status": "ok",
-   "detalhe": "273 → 275"
+   "detalhe": "275 → 275"
   },
   {
    "verificacao": "Datas no formato dd/mm/aaaa",
@@ -60,7 +60,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 23/12/2026 13h53"
+   "detalhe": "geradoEm 23/12/2026 14h00"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
