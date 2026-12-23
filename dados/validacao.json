@@ -1,5 +1,5 @@
 {
- "geradoEm": "22/12/2026 18h16",
+ "geradoEm": "23/12/2026 13h43",
  "status": "ok",
  "verificacoes": [
   {
@@ -30,7 +30,7 @@
   {
    "verificacao": "Volume · biológicos no Agrofit",
    "status": "ok",
-   "detalhe": "948 → 948"
+   "detalhe": "950 → 950"
   },
   {
    "verificacao": "Volume · produtos no SIPEAGRO",
@@ -60,7 +60,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 22/12/2026 18h16"
+   "detalhe": "geradoEm 23/12/2026 13h43"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",

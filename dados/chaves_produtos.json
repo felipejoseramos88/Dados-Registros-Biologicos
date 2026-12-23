@@ -1,11 +1,11 @@
 {
- "geradoEm": "22/12/2026 18h16",
+ "geradoEm": "23/12/2026 13h43",
  "fontes": {
   "Diário Oficial": "22/12/2026",
   "Planilha de registros do MAPA": "13/08/2026",
   "Filas conjuntas CGAA": "21/12/2026",
   "Distribuição de processos": "21/12/2026",
-  "Agrofit": "22/12/2026"
+  "Agrofit": "23/12/2026"
  },
  "produtos": [
   {
@@ -12402,8 +12402,9 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "28/10/2026",
    "registradoEm": "28/10/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
+    "Agrofit",
     "Diário Oficial"
    ],
    "etapas": [
@@ -12414,6 +12415,12 @@
      "processos": [
       "21016.005675/2025-11"
      ],
+     "registro": "39826"
+    },
+    {
+     "fonte": "Agrofit",
+     "situacao": "em vigor no Agrofit",
+     "data": "",
      "registro": "39826"
     }
    ]
@@ -12460,6 +12467,7 @@
    ],
    "registro": "39926",
    "empresas": [
+    "Total Biotecnologia Industria e Comercio S/A - Curitiba/PR",
     "Total Biotecnologia Indústria e Comércio S.A."
    ],
    "cnpj8": [
@@ -12474,6 +12482,7 @@
    "registradoEm": "28/10/2026",
    "nivel": "A",
    "fontes": [
+    "Agrofit",
     "Distribuição de processos",
     "Diário Oficial"
    ],
@@ -12494,6 +12503,12 @@
      "processos": [
       "21016.009274/2024-41"
      ]
+    },
+    {
+     "fonte": "Agrofit",
+     "situacao": "em vigor no Agrofit",
+     "data": "",
+     "registro": "39926"
     }
    ]
   },

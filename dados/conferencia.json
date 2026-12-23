@@ -1,13 +1,13 @@
 {
- "geradoEm": "22/12/2026 18h16",
+ "geradoEm": "23/12/2026 13h43",
  "resumo": {
   "produtos": 1476,
-  "registrosLidos": 2738,
-  "nivelA": 1036,
+  "registrosLidos": 2740,
+  "nivelA": 1037,
   "nivelB": 38,
-  "fonteUnica": 402,
+  "fonteUnica": 401,
   "registradoAindaNaFila": 13,
-  "registradoForaDoAgrofit": 44,
+  "registradoForaDoAgrofit": 42,
   "divergenciaDeEmpresa": 3,
   "pedidoAindaSemFila": 2,
   "possiveisMesmaMarca": 10,
@@ -19,34 +19,34 @@
   {
    "fonte": "Diário Oficial",
    "data": "22/12/2026",
-   "dias": 0,
+   "dias": 1,
    "limiteDias": 5,
    "alerta": false
   },
   {
    "fonte": "Planilha de registros do MAPA",
    "data": "13/08/2026",
-   "dias": 131,
+   "dias": 132,
    "limiteDias": 90,
    "alerta": true
   },
   {
    "fonte": "Filas conjuntas CGAA",
    "data": "21/12/2026",
-   "dias": 1,
+   "dias": 2,
    "limiteDias": 45,
    "alerta": false
   },
   {
    "fonte": "Distribuição de processos",
    "data": "21/12/2026",
-   "dias": 1,
+   "dias": 2,
    "limiteDias": 180,
    "alerta": false
   },
   {
    "fonte": "Agrofit",
-   "data": "22/12/2026",
+   "data": "23/12/2026",
    "dias": 0,
    "limiteDias": 3,
    "alerta": false
@@ -439,27 +439,11 @@
    "registradoEm": "28/10/2026"
   },
   {
-   "id": "21016.005675/2025-11",
-   "marcas": [
-    "AGMETA"
-   ],
-   "registro": "39826",
-   "registradoEm": "28/10/2026"
-  },
-  {
    "id": "21016.005974/2025-47",
    "marcas": [
     "MByo DUO / RNBio DUO"
    ],
    "registro": "44726",
-   "registradoEm": "28/10/2026"
-  },
-  {
-   "id": "21016.009274/2024-41",
-   "marcas": [
-    "BTP 195K"
-   ],
-   "registro": "39926",
    "registradoEm": "28/10/2026"
   },
   {
