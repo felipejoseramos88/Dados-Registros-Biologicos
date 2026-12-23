@@ -2,8 +2,8 @@
  "fonte": "MAPA · Agrofit, dados abertos (produtos formulados)",
  "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/d30b30d7-e256-484e-9ab8-cd40974e1238/download/agrofitprodutosformulados.csv",
  "arquivoAtualizadoEm": "23/12/2026",
- "lidoEm": "23/12/2026 13h43",
- "lidoIso": "2026-12-23T13:43:34-03:00",
+ "lidoEm": "23/12/2026 17h50",
+ "lidoIso": "2026-12-23T17:50:46-03:00",
  "tamanhoMB": 401.2,
  "codificacao": "utf-8-sig",
  "colunas": {
@@ -357,8 +357,8 @@
   ]
  ],
  "alerta": null,
- "variacaoFormulados": -0.5,
- "entraramHoje": 2,
+ "variacaoFormulados": 0.0,
+ "entraramHoje": 0,
  "saíramHoje": 0,
  "movimentosRecentes": [
   [
