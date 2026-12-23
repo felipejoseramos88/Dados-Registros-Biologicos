@@ -1,6 +1,6 @@
 {
-"geradoEm": "23/12/2026 16h43",
-"raizes": 273,
+"geradoEm": "23/12/2026 16h53",
+"raizes": 275,
 "empresas": {
 "00266935": [
 {
@@ -153,6 +153,12 @@
 ]
 },
 {
+"nome": "ADAMA Brasil S/A",
+"fontes": [
+"Diário Oficial 23/12/2026"
+]
+},
+{
 "nome": "Adama Brasil S.A.",
 "fontes": [
 "Diário Oficial 10/11/2026",
@@ -170,7 +176,8 @@
 "nome": "Adama Brasil S/A",
 "fontes": [
 "Diário Oficial 11/12/2026",
-"Diário Oficial 17/09/2026"
+"Diário Oficial 17/09/2026",
+"Diário Oficial 23/12/2026"
 ]
 }
 ],
@@ -309,7 +316,8 @@
 {
 "nome": "Sinon do Brasil Ltda.",
 "fontes": [
-"Diário Oficial 17/09/2026"
+"Diário Oficial 17/09/2026",
+"Diário Oficial 23/12/2026"
 ]
 }
 ],
@@ -400,6 +408,7 @@
 "nome": "Tagma Brasil Indústria e Comércio de Produtos Químicos Ltda.",
 "fontes": [
 "Diário Oficial 11/12/2026",
+"Diário Oficial 23/12/2026",
 "Diário Oficial 28/10/2026"
 ]
 },
@@ -793,6 +802,12 @@
 ]
 },
 {
+"nome": "Total Biotecnologia",
+"fontes": [
+"Diário Oficial 23/12/2026"
+]
+},
+{
 "nome": "Total Biotecnologia Industria e Comercio S/A",
 "fontes": [
 "Diário Oficial 17/09/2026"
@@ -815,6 +830,7 @@
 "nome": "Total Biotecnologia Indústria e Comércio S.A.",
 "fontes": [
 "Diário Oficial 11/12/2026",
+"Diário Oficial 23/12/2026",
 "Diário Oficial 28/10/2026"
 ]
 },
@@ -1265,7 +1281,8 @@
 {
 "nome": "Bem da Terra Biológicos Ltda.",
 "fontes": [
-"Diário Oficial 17/09/2026"
+"Diário Oficial 17/09/2026",
+"Diário Oficial 23/12/2026"
 ]
 },
 {
@@ -1468,7 +1485,8 @@
 {
 "nome": "Innova Ltda.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 23/12/2026"
 ]
 }
 ],
@@ -1529,6 +1547,7 @@
 "nome": "CHDS do Brasil Comércio de Insumos Agrícolas Ltda.",
 "fontes": [
 "Diário Oficial 11/12/2026",
+"Diário Oficial 23/12/2026",
 "Diário Oficial 28/10/2026"
 ]
 },
@@ -1621,7 +1640,8 @@
 {
 "nome": "Solus do Brasil Ltda.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 23/12/2026"
 ]
 },
 {
@@ -1643,7 +1663,8 @@
 {
 "nome": "UBY Agroquímica S.A.",
 "fontes": [
-"Diário Oficial 17/09/2026"
+"Diário Oficial 17/09/2026",
+"Diário Oficial 23/12/2026"
 ]
 }
 ],
@@ -1947,6 +1968,7 @@
 "nome": "Zhongshan Química do Brasil Ltda.",
 "fontes": [
 "Diário Oficial 11/12/2026",
+"Diário Oficial 23/12/2026",
 "Diário Oficial 28/10/2026"
 ]
 }
@@ -2151,6 +2173,14 @@
 "nome": "Greenup Assessoria, Importação e Agricultura Sustentável Ltda",
 "fontes": [
 "Diário Oficial 20/10/2026"
+]
+}
+],
+"34866068": [
+{
+"nome": "SM AGROCARE Brasil Importação, Comércio e Serviços Agrícolas Ltda.",
+"fontes": [
+"Diário Oficial 23/12/2026"
 ]
 }
 ],
@@ -2566,6 +2596,7 @@
 "nome": "Fersol Indústria e Comércio S.A.",
 "fontes": [
 "Diário Oficial 11/12/2026",
+"Diário Oficial 23/12/2026",
 "Diário Oficial 28/10/2026"
 ]
 },
@@ -2691,6 +2722,14 @@
 ]
 }
 ],
+"48519570": [
+{
+"nome": "GSP Agroquímica do Brasil Ltda.",
+"fontes": [
+"Diário Oficial 23/12/2026"
+]
+}
+],
 "48537733": [
 {
 "nome": "Certis Biológicos do Brasil Ltda",
@@ -2748,6 +2787,7 @@
 "nome": "Ultrafine Technologies Indústria e Comércio de Produtos Químicos Ltda.",
 "fontes": [
 "Diário Oficial 11/12/2026",
+"Diário Oficial 23/12/2026",
 "Diário Oficial 28/10/2026"
 ]
 }
@@ -3121,14 +3161,16 @@
 {
 "nome": "Iharabras S.A. - Indústrias Químicas",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 23/12/2026"
 ]
 },
 {
 "nome": "Iharabras S.A. Indústrias Químicas",
 "fontes": [
 "Diário Oficial 11/12/2026",
-"Diário Oficial 13/10/2026"
+"Diário Oficial 13/10/2026",
+"Diário Oficial 23/12/2026"
 ]
 },
 {

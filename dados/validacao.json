@@ -1,5 +1,5 @@
 {
- "geradoEm": "23/12/2026 13h43",
+ "geradoEm": "23/12/2026 13h53",
  "status": "ok",
  "verificacoes": [
   {
@@ -10,12 +10,12 @@
   {
    "verificacao": "Volume · registros concedidos no Diário Oficial",
    "status": "ok",
-   "detalhe": "346 → 346"
+   "detalhe": "370 → 370"
   },
   {
    "verificacao": "Volume · pedidos de registro no Diário Oficial",
    "status": "ok",
-   "detalhe": "429 → 429"
+   "detalhe": "459 → 459"
   },
   {
    "verificacao": "Volume · produtos da planilha de registros do MAPA",
@@ -45,7 +45,7 @@
   {
    "verificacao": "Volume · empresas com CNPJ vistas nas fontes oficiais",
    "status": "ok",
-   "detalhe": "273 → 273"
+   "detalhe": "273 → 275"
   },
   {
    "verificacao": "Datas no formato dd/mm/aaaa",
@@ -60,7 +60,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 23/12/2026 13h43"
+   "detalhe": "geradoEm 23/12/2026 13h53"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
