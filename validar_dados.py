@@ -84,6 +84,20 @@ if dp and fila:
 else:
     falha("Integridade do de-para", "depara_registros.json ou ibama_fila_processos.json ausente")
 
+# 4b. leitura do painel do Ibama aplicada e conferida
+pi = atual("ibama_painel.json")
+if pi and fila:
+    probs = []
+    for nome, f in pi.get("filas", {}).items():
+        c = {}
+        for r in f.get("linhas", []): c[r[3]] = c.get(r[3], 0) + 1
+        if f.get("contagensGrafico") and c != f["contagensGrafico"]:
+            probs.append(f"{nome}: linhas {c} diferentes do gráfico do painel {f['contagensGrafico']}")
+        if len(f.get("linhas", [])) != f.get("total"): probs.append(f"{nome}: total {f.get('total')} e {len(f.get('linhas', []))} linhas")
+    if fila.get("lidoEm") != pi.get("lidoEm"):
+        probs.append(f"fila consolidada de {fila.get('lidoEm')} e leitura do painel de {pi.get('lidoEm')} (montar_fila_ibama.py não aplicado)")
+    falha("Leitura do painel do Ibama", " · ".join(probs)) if probs else ok("Leitura do painel do Ibama", f"lida em {pi.get('lidoEm')}")
+
 # 5. partes da plataforma
 base = atual("painel/registros_base.json")
 if base:

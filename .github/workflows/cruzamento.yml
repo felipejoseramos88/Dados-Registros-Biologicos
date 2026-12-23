@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [cruzar_bases.py, montar_painel_registros.py, mapa_filas_painel.py, depara_registros.py, alvos_registros.py, coleta_cnpj.py, validar_dados.py, dados/ibama_fila_processos.json, dados/depara_manual.json, dados/dou_registros_lacuna.json, registrar_execucoes.py, .github/workflows/cruzamento.yml]
+    paths: [cruzar_bases.py, montar_painel_registros.py, mapa_filas_painel.py, depara_registros.py, alvos_registros.py, coleta_cnpj.py, validar_dados.py, dados/ibama_fila_processos.json, dados/ibama_painel.json, montar_fila_ibama.py, dados/depara_manual.json, dados/dou_registros_lacuna.json, registrar_execucoes.py, .github/workflows/cruzamento.yml]
 concurrency:
   group: cruzamento
   cancel-in-progress: false
@@ -34,6 +34,8 @@ jobs:
           python -u registrar_execucoes.py /tmp/runs.json
       - name: Empresas por raiz de CNPJ vistas nas fontes oficiais (Diário Oficial e SIPEAGRO)
         run: python -u coleta_cnpj.py --vistos
+      - name: Aplicar a leitura mais recente do painel do Ibama à fila consolidada
+        run: python -u montar_fila_ibama.py
       - name: De-para dos pedidos de registro entre as bases (Ibama, filas CGAA, Diário Oficial, planilha MAPA, CNPJ)
         run: python -u depara_registros.py
       - name: Montar o recorte da aba Registros da plataforma
@@ -49,7 +51,7 @@ jobs:
         run: |
           git config user.name "cruzamento"
           git config user.email "cruzamento@users.noreply.github.com"
-          git add -A dados/chaves_produtos.json dados/conferencia.json dados/painel_registros.json dados/execucoes.json dados/painel dados/depara_registros.json dados/cnpj_vistos.json dados/validacao.json
+          git add -A dados/ibama_fila_processos.json dados/chaves_produtos.json dados/conferencia.json dados/painel_registros.json dados/execucoes.json dados/painel dados/depara_registros.json dados/cnpj_vistos.json dados/validacao.json
           git diff --cached --quiet && exit 0
           git commit -m "Cruzamento: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
           for i in 1 2 3 4; do

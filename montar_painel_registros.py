@@ -80,6 +80,14 @@ def pos_reg():
             "bio": [[p["publicacao"], p["tipo"], p["produto"], p["registro"], p["resumo"], p["processo"], p["ato"],
                      tit.get(p["registro"].lstrip("0"), "")] for p in B]}
 
+def _fila():
+    """Fila consolidada Ibama x MAPA, para a plataforma usar quando for mais nova que a que a página traz."""
+    if not __import__("os").path.exists(D + "ibama_fila_processos.json"): return None
+    f = L("ibama_fila_processos.json"); p = f.get("painel") or {}
+    return {"lidoEm": f["lidoEm"], "fontes": f["fontes"], "colunas": f["colunas"], "etapas": f["etapas"],
+            "pendentes": f["pendentes"], **{k: v for k, v in p.items() if k not in ("lidoEm", "filas")},
+            "painelIbama": p.get("filas"), "mudancas": f.get("mudancas"), "leituras": (f.get("leituras") or [])[-12:]}
+
 
 snap = {
  "versao": 1, "geradoEm": conf["geradoEm"],
@@ -98,6 +106,7 @@ snap = {
  "conferencia": {k: conf[k] for k in ("resumo", "frescor", "registradoAindaNaFila", "registradoForaDoAgrofit", "pedidoAindaSemFila", "biocaz", "regras")},
  "situacoes": sits, "indice": idx,
  "posRegistro": pos_reg(),
+ "fila": _fila(),
  "execucoes": (L("execucoes.json") if __import__("os").path.exists(D + "execucoes.json") else None),
 }
 s = json.dumps(snap, ensure_ascii=False, separators=(",", ":"))
@@ -121,11 +130,13 @@ def partes(lista, nome):
     return len(blocos)
 pos = snap["posRegistro"]
 pos_bio = [x[:4] + [x[4][:300]] + x[5:] for x in pos["bio"]]
-base = {k: v for k, v in snap.items() if k not in ("indice", "posRegistro")}
+base = {k: v for k, v in snap.items() if k not in ("indice", "posRegistro", "fila")}
+if snap["fila"]: base["fila"] = {k: v for k, v in snap["fila"].items() if k != "pendentes"}
 base["posRegistro"] = {k: v for k, v in pos.items() if k != "bio"}
 base["dou"] = {k: v for k, v in snap["dou"].items() if k != "pedidos"}
 base["partes"] = {"indice": partes(snap["indice"], "indice"), "pos": partes(pos_bio, "pos"),
-                  "depara": partes(dp["itens"] if dp else [], "depara"), "pedidos": partes(snap["dou"]["pedidos"], "pedidos")}
+                  "depara": partes(dp["itens"] if dp else [], "depara"), "pedidos": partes(snap["dou"]["pedidos"], "pedidos"),
+                  "fila": partes(snap["fila"]["pendentes"] if snap["fila"] else [], "fila")}
 b = json.dumps(base, ensure_ascii=False, separators=(",", ":"))
 if len(b.encode()) > LIM:
     raise SystemExit(f"parte base grande demais: {len(b.encode())} bytes")

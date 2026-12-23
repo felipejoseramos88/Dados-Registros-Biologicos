@@ -1,0 +1,3421 @@
+{
+ "lidoEm": "23/12/2026",
+ "lidoIso": "2026-12-23",
+ "fonte": "Ibama · Painel Bioinsumos (Power BI público), páginas Fila Biológicos e Fila Fitorg, lido em 23/12/2026",
+ "metodo": "Tabela de cada página lida linha a linha no navegador (modo foco, rolagem completa); contagens por situação conferidas com o gráfico de rosca da mesma página.",
+ "filas": {
+  "Biológicos": {
+   "pagina": "https://app.powerbi.com/view?r=eyJrIjoiOGZjNjgwMWQtMzFlNC00NjU1LTllMDktZjQ2NTU3NGIxY2Q1IiwidCI6IjZhZTNmNWU3LTU0MTktNDJhNy04MDc1LThjMTQ5MGM3MmIyNSJ9&pageName=e748f6b222133b4a8d58",
+   "total": 260,
+   "contagens": {
+    "Aguardando análise técnica": 27,
+    "Cancelado": 2,
+    "Concluído": 198,
+    "Em análise": 3,
+    "Em exigência": 11,
+    "Indeferido": 3,
+    "Para análise da Coordenação": 16
+   },
+   "contagensGrafico": {
+    "Aguardando análise técnica": 27,
+    "Cancelado": 2,
+    "Concluído": 198,
+    "Em análise": 3,
+    "Em exigência": 11,
+    "Indeferido": 3,
+    "Para análise da Coordenação": 16
+   },
+   "colunas": [
+    "posicao",
+    "produto",
+    "empresa",
+    "situacao",
+    "processo"
+   ],
+   "linhas": [
+    [
+     1,
+     "DEGOMAX",
+     "DAJAC",
+     "Aguardando análise técnica",
+     "02001.040260/2025-08"
+    ],
+    [
+     2,
+     "BV1024 WP",
+     "VITTIA S.A.",
+     "Aguardando análise técnica",
+     "02001.044406/2025-86"
+    ],
+    [
+     3,
+     "BF2023-01",
+     "BALLAGRO",
+     "Aguardando análise técnica",
+     "02001.000242/2026-66"
+    ],
+    [
+     4,
+     "BF 2021-04",
+     "BALLAGRO",
+     "Aguardando análise técnica",
+     "02001.000661/2026-06"
+    ],
+    [
+     5,
+     "BV0524 WP",
+     "VITTIA S.A.",
+     "Aguardando análise técnica",
+     "02001.001655/2026-68"
+    ],
+    [
+     6,
+     "EMC/NT 5-24",
+     "NITRO QUÍMICA",
+     "Aguardando análise técnica",
+     "02001.006940/2026-75"
+    ],
+    [
+     7,
+     "BF 2022-03",
+     "BALLAGRO",
+     "Aguardando análise técnica",
+     "02001.007460/2026-21"
+    ],
+    [
+     8,
+     "PF-ES43-F-022; OIFIRAX; MILDIFIRA; MILDINIRA; ERYFIRAX; CLUSTANOVA",
+     "GREENLIGHT BIOSCIENCES",
+     "Aguardando análise técnica",
+     "02001.013588/2026-24"
+    ],
+    [
+     9,
+     "GOLTREVO",
+     "CTVA",
+     "Aguardando análise técnica",
+     "02001.013766/2026-17"
+    ],
+    [
+     10,
+     "A25780A II",
+     "Syngenta",
+     "Aguardando análise técnica",
+     "02001.014713/2026-13"
+    ],
+    [
+     11,
+     "10.A.03.25.01",
+     "AGRIVALLE",
+     "Aguardando análise técnica",
+     "02001.016700/2026-89"
+    ],
+    [
+     12,
+     "BFN2023-03",
+     "BALLAGRO",
+     "Aguardando análise técnica",
+     "02001.017867/2026-67"
+    ],
+    [
+     13,
+     "TrichoLife",
+     "Produlife",
+     "Aguardando análise técnica",
+     "02001.019009/2026-57"
+    ],
+    [
+     14,
+     "10.B.02.24.04",
+     "Agrivalle Brasil",
+     "Aguardando análise técnica",
+     "02001.019657/2026-11"
+    ],
+    [
+     15,
+     "10.B.02.24.03",
+     "Agrivalle Brasil",
+     "Aguardando análise técnica",
+     "02001.019639/2026-21"
+    ],
+    [
+     16,
+     "DUNNA",
+     "NITRO QUÍMICA",
+     "Aguardando análise técnica",
+     "02001.019876/2026-92"
+    ],
+    [
+     17,
+     "EASY SHIELD NEMA",
+     "SANTO EXPEDITO",
+     "Aguardando análise técnica",
+     "02001.020616/2026-60"
+    ],
+    [
+     18,
+     "IRONCORE",
+     "Acay Agro SA",
+     "Aguardando análise técnica",
+     "02001.020469/2026-28"
+    ],
+    [
+     19,
+     "SB DUARYS FRESH",
+     "Scheffer Indústria",
+     "Aguardando análise técnica",
+     "02001.022301/2026-57"
+    ],
+    [
+     20,
+     "FORNAX",
+     "IMP BIOINSUMOS",
+     "Aguardando análise técnica",
+     "02001.024476/2026-07"
+    ],
+    [
+     21,
+     "DUNNA 2.0",
+     "NITRO QUÍMICA",
+     "Aguardando análise técnica",
+     "02001.024945/2026-80"
+    ],
+    [
+     22,
+     "NOVELLUS",
+     "OXON",
+     "Aguardando análise técnica",
+     "02001.025128/2026-49"
+    ],
+    [
+     23,
+     "BF 2022-02",
+     "BALLAGRO",
+     "Aguardando análise técnica",
+     "02001.025201/2026-82"
+    ],
+    [
+     24,
+     "ULLER",
+     "IMP BIOINSUMOS",
+     "Aguardando análise técnica",
+     "02001.025236/2026-11"
+    ],
+    [
+     25,
+     "PERSEUS",
+     "IMP BIOINSUMOS",
+     "Aguardando análise técnica",
+     "02001.025346/2026-83"
+    ],
+    [
+     26,
+     "4BAC SC",
+     "GREEN PLACE",
+     "Aguardando análise técnica",
+     "02001.025860/2026-19"
+    ],
+    [
+     27,
+     "BACTORK",
+     "T.R. POZZOBON",
+     "Aguardando análise técnica",
+     "02001.026363/2026-38"
+    ],
+    [
+     null,
+     "RUST",
+     "AGRIVALLE",
+     "Cancelado",
+     "02001.026083/2022-04"
+    ],
+    [
+     null,
+     "TEC-003-B",
+     "TECNOMYL",
+     "Cancelado",
+     "02001.005358/2025-19"
+    ],
+    [
+     null,
+     "10.A.02.24.02",
+     "AGRIVALLE",
+     "Concluído",
+     "02001.017729/2025-05"
+    ],
+    [
+     null,
+     "ADA FM 267/21",
+     "ADAMA",
+     "Concluído",
+     "02001.040497/2023-19"
+    ],
+    [
+     null,
+     "ADA FM 267/21 BR",
+     "ADAMA",
+     "Concluído",
+     "02001.040499/2023-16"
+    ],
+    [
+     null,
+     "AGATHOS",
+     "GENICA",
+     "Concluído",
+     "02001.011436/2024-25"
+    ],
+    [
+     null,
+     "AGTAMA",
+     "AGCONTROL",
+     "Concluído",
+     "02001.015719/2025-27"
+    ],
+    [
+     null,
+     "ANT-03 EC/BioTitan EC",
+     "PROPHYTO",
+     "Concluído",
+     "02001.006277/2025-28"
+    ],
+    [
+     null,
+     "ANT-03 WP/BioTitan WP",
+     "PROPHYTO",
+     "Concluído",
+     "02001.006291/2025-21"
+    ],
+    [
+     null,
+     "ASKARA",
+     "LEMMA",
+     "Concluído",
+     "02001.022559/2024-91"
+    ],
+    [
+     null,
+     "ATINGE",
+     "OXIQUÍMICA",
+     "Concluído",
+     "02001.028837/2023-33"
+    ],
+    [
+     null,
+     "AVAST PLUS",
+     "J.A. MOURA",
+     "Concluído",
+     "02001.000584/2025-03"
+    ],
+    [
+     null,
+     "AVEO SC",
+     "SUMITOMO",
+     "Concluído",
+     "02001.036868/2023-68"
+    ],
+    [
+     null,
+     "AVEO ST",
+     "SUMITOMO",
+     "Concluído",
+     "02001.021819/2024-10"
+    ],
+    [
+     null,
+     "BAC B4",
+     "SOLUBIO",
+     "Concluído",
+     "02001.020273/2025-52"
+    ],
+    [
+     null,
+     "BAC B9",
+     "SOLUBIO",
+     "Concluído",
+     "02001.020944/2025-85"
+    ],
+    [
+     null,
+     "BAC J",
+     "SOLUBIO",
+     "Concluído",
+     "02001.020573/2025-31"
+    ],
+    [
+     null,
+     "BAVTT 0324",
+     "VITTIA",
+     "Concluído",
+     "02001.016458/2024-81"
+    ],
+    [
+     null,
+     "BEAUVERIA BIOMIX WP",
+     "BIOMIX",
+     "Concluído",
+     "02001.038960/2024-43"
+    ],
+    [
+     null,
+     "BFN2022-06",
+     "BALLAGRO",
+     "Concluído",
+     "02001.009524/2025-48"
+    ],
+    [
+     null,
+     "BI2024-02",
+     "BALLAGRO",
+     "Concluído",
+     "02001.020803/2024-81"
+    ],
+    [
+     null,
+     "BIF2023-01",
+     "BALLAGRO",
+     "Concluído",
+     "02001.032743/2023-69"
+    ],
+    [
+     null,
+     "BIF2023-02",
+     "BALLAGRO",
+     "Concluído",
+     "02001.032745/2023-58"
+    ],
+    [
+     null,
+     "BIO ELIPSO",
+     "SOLUBIO",
+     "Concluído",
+     "02001.034175/2023-31"
+    ],
+    [
+     null,
+     "BIO FOLHA NORTOX",
+     "NORTOX",
+     "Concluído",
+     "02001.033049/2023-69"
+    ],
+    [
+     null,
+     "BIO FURÃO",
+     "BIOCONTROLE",
+     "Concluído",
+     "02001.011559/2024-66"
+    ],
+    [
+     null,
+     "BIO RAIZ NORTOX",
+     "NORTOX",
+     "Concluído",
+     "02001.036608/2022-10"
+    ],
+    [
+     null,
+     "BIOASPER",
+     "OLIGOS",
+     "Concluído",
+     "02001.036695/2024-69"
+    ],
+    [
+     null,
+     "BIOCAMEL",
+     "TOTAL",
+     "Concluído",
+     "02001.042588/2024-70"
+    ],
+    [
+     null,
+     "BIOCILIUM",
+     "OLIGOS",
+     "Concluído",
+     "02001.022293/2025-68"
+    ],
+    [
+     null,
+     "BIOCOLT",
+     "TOYOBO",
+     "Concluído",
+     "02001.012265/2025-32"
+    ],
+    [
+     null,
+     "BIOCORYM",
+     "OLIGOS",
+     "Concluído",
+     "02001.037814/2024-09"
+    ],
+    [
+     null,
+     "BIOFOLL",
+     "SERQUIBIO",
+     "Concluído",
+     "02001.041913/2024-87"
+    ],
+    [
+     null,
+     "BIOPROCTEGEH",
+     "SERQUIBIO",
+     "Concluído",
+     "02001.020341/2024-01"
+    ],
+    [
+     null,
+     "BIOSOLLUS",
+     "SERQUIBIO",
+     "Concluído",
+     "02001.031147/2024-42"
+    ],
+    [
+     null,
+     "BIOTHREE",
+     "VITAL",
+     "Concluído",
+     "02001.034766/2023-16"
+    ],
+    [
+     null,
+     "BIOTRINSIC D398 WD",
+     "INDIGO",
+     "Concluído",
+     "02001.021375/2025-95"
+    ],
+    [
+     null,
+     "BIOTRINSIC MEGAPRIESTIA",
+     "INDIGO",
+     "Concluído",
+     "02001.021694/2025-09"
+    ],
+    [
+     null,
+     "BIOTRINSIC N 465 WP",
+     "INDIGO",
+     "Concluído",
+     "02001.009932/2024-19"
+    ],
+    [
+     null,
+     "BIOTRINSIC NEMATRIX 2.0",
+     "INDIGO",
+     "Concluído",
+     "02001.017813/2025-11"
+    ],
+    [
+     null,
+     "BIOTRIO PLUS",
+     "TOTAL",
+     "Concluído",
+     "02001.007078/2025-37"
+    ],
+    [
+     null,
+     "BNC 01",
+     "NITRO QUÍMICA",
+     "Concluído",
+     "02001.040712/2024-62"
+    ],
+    [
+     null,
+     "BNC 02",
+     "NITRO QUÍMICA",
+     "Concluído",
+     "02001.040847/2024-28"
+    ],
+    [
+     null,
+     "BNC 03",
+     "NITRO QUÍMICA",
+     "Concluído",
+     "02001.040916/2024-01"
+    ],
+    [
+     null,
+     "BTP 002-18AB",
+     "TOTAL",
+     "Concluído",
+     "02001.038588/2023-94"
+    ],
+    [
+     null,
+     "BTP 005-19A",
+     "TOTAL",
+     "Concluído",
+     "02001.039484/2023-05"
+    ],
+    [
+     null,
+     "BTP 0159-21AB",
+     "TOTAL BIOTECNOLOGIA",
+     "Concluído",
+     "02001.005670/2023-32"
+    ],
+    [
+     null,
+     "BTP 066-20 SC-AB",
+     "TOTAL",
+     "Concluído",
+     "02001.039751/2023-36"
+    ],
+    [
+     null,
+     "BTP 066-20AC SC",
+     "TOTAL",
+     "Concluído",
+     "02001.038791/2023-61"
+    ],
+    [
+     null,
+     "BTP 068-20 SC-AB",
+     "TOTAL",
+     "Concluído",
+     "02001.038775/2023-78"
+    ],
+    [
+     null,
+     "BTP 169-21A",
+     "TOTAL",
+     "Concluído",
+     "02001.039524/2023-19"
+    ],
+    [
+     null,
+     "BTP 170-21",
+     "TOTAL",
+     "Concluído",
+     "02001.035532/2023-88"
+    ],
+    [
+     null,
+     "BTP 170-21A",
+     "TOTAL",
+     "Concluído",
+     "02001.042341/2024-53"
+    ],
+    [
+     null,
+     "BTP 171-21 EW",
+     "TOTAL BIOTECNOLOGIA",
+     "Concluído",
+     "02001.036461/2023-31"
+    ],
+    [
+     null,
+     "BTP 171-21A EW",
+     "TOTAL",
+     "Concluído",
+     "02001.000248/2025-52"
+    ],
+    [
+     null,
+     "BTP 195K",
+     "TOTAL",
+     "Concluído",
+     "02001.042127/2024-05"
+    ],
+    [
+     null,
+     "BV0223",
+     "VITTIA",
+     "Concluído",
+     "02001.026181/2023-14"
+    ],
+    [
+     null,
+     "BV1424 WP",
+     "VITTIA",
+     "Concluído",
+     "02001.016400/2025-19"
+    ],
+    [
+     null,
+     "BVF1523",
+     "VITTIA",
+     "Concluído",
+     "02001.039627/2023-71"
+    ],
+    [
+     null,
+     "BVF2423",
+     "VITTIA",
+     "Concluído",
+     "02001.039476/2023-51"
+    ],
+    [
+     null,
+     "BVM0722",
+     "VITTIA",
+     "Concluído",
+     "02001.032960/2024-30"
+    ],
+    [
+     null,
+     "CARTE",
+     "DVA",
+     "Concluído",
+     "02001.031915/2024-68"
+    ],
+    [
+     null,
+     "CARTUGEN MAX",
+     "AGBITECH",
+     "Concluído",
+     "02001.005546/2024-58"
+    ],
+    [
+     null,
+     "CEREVISANE TÉCNICO",
+     "BIO SPRINGER",
+     "Concluído",
+     "02001.031467/2023-11"
+    ],
+    [
+     null,
+     "CHROMOBAC; CHROMOTRIX",
+     "AGRO BIOLÓGICA",
+     "Concluído",
+     "02001.002970/2024-41"
+    ],
+    [
+     null,
+     "COGREGGA PRO",
+     "GÊNICA",
+     "Concluído",
+     "02001.009711/2024-41"
+    ],
+    [
+     null,
+     "COMPANION MAXX",
+     "LEMMA",
+     "Concluído",
+     "02001.035964/2024-70"
+    ],
+    [
+     null,
+     "CORSWEETER",
+     "BIORISK",
+     "Concluído",
+     "02001.009735/2024-08"
+    ],
+    [
+     null,
+     "CRISOSTAR",
+     "DAYMSA",
+     "Concluído",
+     "02001.040581/2023-32"
+    ],
+    [
+     null,
+     "DEF-EXB-034-25A",
+     "TOTAL",
+     "Concluído",
+     "02001.012054/2026-81"
+    ],
+    [
+     null,
+     "DEF-MIC-015-22B",
+     "TOTAL",
+     "Concluído",
+     "02001.001654/2025-32"
+    ],
+    [
+     null,
+     "DEF-MIC-015-22B-1",
+     "TOTAL",
+     "Concluído",
+     "02001.005731/2025-23"
+    ],
+    [
+     null,
+     "DEF-MIC-021-22A",
+     "TOTAL",
+     "Concluído",
+     "02001.009466/2024-71"
+    ],
+    [
+     null,
+     "DEF-MIC-052-23A",
+     "TOTAL",
+     "Concluído",
+     "02001.021363/2025-61"
+    ],
+    [
+     null,
+     "DEF-MIC-052-23A-1",
+     "TOTAL",
+     "Concluído",
+     "02001.024664/2025-46"
+    ],
+    [
+     null,
+     "DEF-MIC-057-23A",
+     "TOTAL",
+     "Concluído",
+     "02001.018744/2025-62"
+    ],
+    [
+     null,
+     "DEF-MIC-057-23A-1",
+     "TOTAL",
+     "Concluído",
+     "02001.019637/2025-51"
+    ],
+    [
+     null,
+     "DEF-MIC-058-23A",
+     "TOTAL",
+     "Concluído",
+     "02001.042756/2024-27"
+    ],
+    [
+     null,
+     "DEF-MIC-058-23B",
+     "TOTAL",
+     "Concluído",
+     "02001.042784/2024-44"
+    ],
+    [
+     null,
+     "DEF-MIC-058-23C",
+     "TOTAL",
+     "Concluído",
+     "02001.042789/2024-77"
+    ],
+    [
+     null,
+     "DEF-MIC-059-23B",
+     "TOTAL",
+     "Concluído",
+     "02001.042688/2024-04"
+    ],
+    [
+     null,
+     "DEF-MIC-059-23C",
+     "TOTAL",
+     "Concluído",
+     "02001.042795/2024-24"
+    ],
+    [
+     null,
+     "DEF-MIC-062-23A",
+     "TOTAL",
+     "Concluído",
+     "02001.013797/2025-97"
+    ],
+    [
+     null,
+     "DEF-MIC-062-23A-1",
+     "TOTAL",
+     "Concluído",
+     "02001.019300/2025-44"
+    ],
+    [
+     null,
+     "DEF-MIC-066-23A",
+     "TOTAL",
+     "Concluído",
+     "02001.014644/2025-67"
+    ],
+    [
+     null,
+     "DEF-MIC-066-23A-1",
+     "TOTAL",
+     "Concluído",
+     "02001.019638/2025-04"
+    ],
+    [
+     null,
+     "DEF-MIC-067-23A",
+     "TOTAL",
+     "Concluído",
+     "02001.010351/2025-19"
+    ],
+    [
+     null,
+     "DEF-MIC-067-23A-1",
+     "TOTAL",
+     "Concluído",
+     "02001.012248/2025-03"
+    ],
+    [
+     null,
+     "DEF-MIC-072-24A",
+     "UBY",
+     "Concluído",
+     "02001.023732/2025-50"
+    ],
+    [
+     null,
+     "DEF-MIC-089-24",
+     "TOTAL",
+     "Concluído",
+     "02001.020492/2024-51"
+    ],
+    [
+     null,
+     "DEF-MIC-089-24-A",
+     "TOTAL",
+     "Concluído",
+     "02001.042865/2024-44"
+    ],
+    [
+     null,
+     "DEF-MIC-089-24-B",
+     "TOTAL",
+     "Concluído",
+     "02001.042862/2024-19"
+    ],
+    [
+     null,
+     "DESTROYER C.I.",
+     "CL",
+     "Concluído",
+     "02001.017092/2025-49"
+    ],
+    [
+     null,
+     "DESTROYER H.A",
+     "LIFE",
+     "Concluído",
+     "02001.021501/2025-10"
+    ],
+    [
+     null,
+     "DOJO BAC",
+     "IHARABRAS",
+     "Concluído",
+     "02001.020601/2025-11"
+    ],
+    [
+     null,
+     "DS1000",
+     "AGROBIOLÓGICA",
+     "Concluído",
+     "02001.016732/2025-01"
+    ],
+    [
+     null,
+     "DUOFORCE",
+     "TOTAL",
+     "Concluído",
+     "02001.012497/2025-91"
+    ],
+    [
+     null,
+     "DUOSHOCK",
+     "AGROBIOLÓGICA",
+     "Concluído",
+     "02001.022973/2023-10"
+    ],
+    [
+     null,
+     "EE-G296",
+     "SYNTECH",
+     "Concluído",
+     "02001.033509/2023-59"
+    ],
+    [
+     null,
+     "EFICAZ",
+     "SIMBIOSE",
+     "Concluído",
+     "02001.032605/2024-61"
+    ],
+    [
+     null,
+     "FAL 1791",
+     "DE SANGOSSE",
+     "Concluído",
+     "02001.042143/2024-90"
+    ],
+    [
+     null,
+     "FLUORYD FR 25",
+     "TZ",
+     "Concluído",
+     "02001.023064/2024-80"
+    ],
+    [
+     null,
+     "FM 04/22",
+     "BIOTA",
+     "Concluído",
+     "02001.012737/2025-57"
+    ],
+    [
+     null,
+     "FORBLEND FS PREMIUM",
+     "APOENA",
+     "Concluído",
+     "02001.041763/2024-10"
+    ],
+    [
+     null,
+     "FORBLEND PLUS",
+     "APOENA",
+     "Concluído",
+     "02001.005809/2025-18"
+    ],
+    [
+     null,
+     "FRUGIPERDA PRO SPRAY",
+     "PROPHYTO",
+     "Concluído",
+     "02001.030192/2024-80"
+    ],
+    [
+     null,
+     "FUNG 04",
+     "SOLUBIO",
+     "Concluído",
+     "02001.019618/2025-25"
+    ],
+    [
+     null,
+     "FUNG 14",
+     "SOLUBIO",
+     "Concluído",
+     "02001.019814/2025-08"
+    ],
+    [
+     null,
+     "GIBERRY",
+     "QILU",
+     "Concluído",
+     "02001.015774/2025-17"
+    ],
+    [
+     null,
+     "GLABRANEEN",
+     "DVA",
+     "Concluído",
+     "02001.031112/2024-11"
+    ],
+    [
+     null,
+     "GNC004B",
+     "GENICA",
+     "Concluído",
+     "02001.017525/2024-85"
+    ],
+    [
+     null,
+     "GNC004C",
+     "GÊNICA",
+     "Concluído",
+     "02001.021183/2024-06"
+    ],
+    [
+     null,
+     "GNC006C",
+     "GÊNICA",
+     "Concluído",
+     "02001.015309/2024-03"
+    ],
+    [
+     null,
+     "GNC008",
+     "GÊNICA",
+     "Concluído",
+     "02001.021878/2024-80"
+    ],
+    [
+     null,
+     "GNC013",
+     "GENICA",
+     "Concluído",
+     "02001.032917/2024-74"
+    ],
+    [
+     null,
+     "GNC014",
+     "GÊNICA",
+     "Concluído",
+     "02001.041212/2024-48"
+    ],
+    [
+     null,
+     "GNC017",
+     "GÊNICA",
+     "Concluído",
+     "02001.038201/2024-81"
+    ],
+    [
+     null,
+     "HARVESTHOLD FRESH",
+     "PROPHYTO",
+     "Concluído",
+     "02001.041771/2023-77"
+    ],
+    [
+     null,
+     "HEAR NPV ABT 01",
+     "AGBITECH",
+     "Concluído",
+     "02001.040454/2023-33"
+    ],
+    [
+     null,
+     "HEARNPV ABT 02",
+     "AGBITECH",
+     "Concluído",
+     "02001.042625/2023-69"
+    ],
+    [
+     null,
+     "HOLZEM",
+     "SYN TECH",
+     "Concluído",
+     "02001.036261/2022-05"
+    ],
+    [
+     null,
+     "IN-21-02",
+     "INFLORA",
+     "Concluído",
+     "02001.016757/2024-16"
+    ],
+    [
+     null,
+     "IN-23-13",
+     "INFLORA",
+     "Concluído",
+     "02001.009851/2025-08"
+    ],
+    [
+     null,
+     "ISARYD FR 25",
+     "TZ",
+     "Concluído",
+     "02001.021233/2024-47"
+    ],
+    [
+     null,
+     "ISFU; BPT-06",
+     "BPLANT",
+     "Concluído",
+     "02001.014937/2024-63"
+    ],
+    [
+     null,
+     "ISONET- T",
+     "BIOCONTROLE",
+     "Concluído",
+     "02001.036108/2023-51"
+    ],
+    [
+     null,
+     "KBR-BAH57WP-01",
+     "KOPPERT",
+     "Concluído",
+     "02001.007911/2025-40"
+    ],
+    [
+     null,
+     "KBR-BBH57WP-01",
+     "KOPPERT",
+     "Concluído",
+     "02001.021227/2025-71"
+    ],
+    [
+     null,
+     "KBR-CJH57OD-01",
+     "KOPPERT",
+     "Concluído",
+     "02001.007810/2025-79"
+    ],
+    [
+     null,
+     "KBR-MAH57WP-01",
+     "KOPPERT",
+     "Concluído",
+     "02001.021208/2025-44"
+    ],
+    [
+     null,
+     "KBR-T1H57OD1",
+     "KOPPERT",
+     "Concluído",
+     "02001.004324/2025-07"
+    ],
+    [
+     null,
+     "KBR-T1H57WP2",
+     "KOPPERT",
+     "Concluído",
+     "02001.004353/2025-61"
+    ],
+    [
+     null,
+     "KILLGGA",
+     "OMEX",
+     "Concluído",
+     "02001.033171/2024-16"
+    ],
+    [
+     null,
+     "LABIM 41",
+     "UBY",
+     "Concluído",
+     "02001.012655/2025-11"
+    ],
+    [
+     null,
+     "LALSTOP K61 WS",
+     "LALLEMAND",
+     "Concluído",
+     "02001.013994/2024-25"
+    ],
+    [
+     null,
+     "LOGFRESH",
+     "BIORISK",
+     "Concluído",
+     "02001.036109/2023-03"
+    ],
+    [
+     null,
+     "MA TRI TABLETS",
+     "PROPHYTO",
+     "Concluído",
+     "02001.039203/2024-97"
+    ],
+    [
+     null,
+     "MACAN",
+     "KOPPERT",
+     "Concluído",
+     "02001.035952/2024-45"
+    ],
+    [
+     null,
+     "MADEX TWIN",
+     "ANDERMATT",
+     "Concluído",
+     "02001.028467/2023-34"
+    ],
+    [
+     null,
+     "MaTri Powder 3.3%",
+     "PROPHYTO",
+     "Concluído",
+     "02001.022983/2025-17"
+    ],
+    [
+     null,
+     "MEGATERYD FR 25",
+     "TZ",
+     "Concluído",
+     "02001.017294/2024-18"
+    ],
+    [
+     null,
+     "METABOLIC PROTECTION",
+     "SIMBIOSE",
+     "Concluído",
+     "02001.031455/2024-78"
+    ],
+    [
+     null,
+     "MIRA",
+     "OXIQUÍMICA",
+     "Concluído",
+     "02001.028691/2023-26"
+    ],
+    [
+     null,
+     "NEMAEND JCO",
+     "JCO",
+     "Concluído",
+     "02001.037678/2024-49"
+    ],
+    [
+     null,
+     "NEWSUN BOOSTER",
+     "BIORISK",
+     "Concluído",
+     "02001.042853/2023-39"
+    ],
+    [
+     null,
+     "NIMAXXA (REX)",
+     "CHR HANSEN",
+     "Concluído",
+     "02001.037382/2023-47"
+    ],
+    [
+     null,
+     "NT 5-24",
+     "NITRO QUÍMICA",
+     "Concluído",
+     "02001.020034/2024-11"
+    ],
+    [
+     null,
+     "OXYMAX",
+     "AVGUST",
+     "Concluído",
+     "02001.024520/2023-28"
+    ],
+    [
+     null,
+     "P&D009",
+     "MASSEN",
+     "Concluído",
+     "02001.011820/2024-28"
+    ],
+    [
+     null,
+     "PALI; BPT-05",
+     "BPLANT",
+     "Concluído",
+     "02001.014933/2024-85"
+    ],
+    [
+     null,
+     "PALISAD",
+     "ORO AGRI",
+     "Concluído",
+     "02001.031085/2022-15"
+    ],
+    [
+     null,
+     "PHYTALIX",
+     "LEMMA",
+     "Concluído",
+     "02001.019626/2024-91"
+    ],
+    [
+     null,
+     "PHYTALIX TÉCNICO",
+     "LEMMA",
+     "Concluído",
+     "02001.018462/2024-84"
+    ],
+    [
+     null,
+     "PLC 01",
+     "NITRO QUÍMICA",
+     "Concluído",
+     "02001.039893/2024-84"
+    ],
+    [
+     null,
+     "PLC 02",
+     "NITRO QUÍMICA",
+     "Concluído",
+     "02001.041322/2024-18"
+    ],
+    [
+     null,
+     "PLC 03",
+     "NITRO QUÍMICA",
+     "Concluído",
+     "02001.041428/2024-11"
+    ],
+    [
+     null,
+     "PLUTEX",
+     "ANDERMATT",
+     "Concluído",
+     "02001.027049/2024-19"
+    ],
+    [
+     null,
+     "POL-MIC-005-22A",
+     "TOTAL",
+     "Concluído",
+     "02001.010522/2025-00"
+    ],
+    [
+     null,
+     "PROLIANT PLUS",
+     "SUMITOMO",
+     "Concluído",
+     "02001.033891/2023-09"
+    ],
+    [
+     null,
+     "PROVILAR PLUS",
+     "FMC",
+     "Concluído",
+     "02001.003290/2025-25"
+    ],
+    [
+     null,
+     "QiluGA Técnico",
+     "QUILU",
+     "Concluído",
+     "02001.035166/2024-48"
+    ],
+    [
+     null,
+     "REDXODUS (TU-F1)",
+     "PROPHYTO",
+     "Concluído",
+     "02001.009406/2024-59"
+    ],
+    [
+     null,
+     "RIBRA FM 01/23",
+     "RIZOBACTER DO BRASIL",
+     "Concluído",
+     "02001.019566/2023-25"
+    ],
+    [
+     null,
+     "RRE-03",
+     "STOLLER",
+     "Concluído",
+     "02001.043119/2023-97"
+    ],
+    [
+     null,
+     "SANKARI",
+     "GLOBACHEM",
+     "Concluído",
+     "02001.000182/2023-39"
+    ],
+    [
+     null,
+     "SAPIENS",
+     "ORO AGRI",
+     "Concluído",
+     "02001.042116/2023-36"
+    ],
+    [
+     null,
+     "SBAC10",
+     "SUPERBAC",
+     "Concluído",
+     "02001.023957/2024-25"
+    ],
+    [
+     null,
+     "SBAC3",
+     "SUPERBAC",
+     "Concluído",
+     "02001.013556/2024-67"
+    ],
+    [
+     null,
+     "SBAC4",
+     "SUPERBAC",
+     "Concluído",
+     "02001.020476/2024-68"
+    ],
+    [
+     null,
+     "SBAC5",
+     "SUPERBAC",
+     "Concluído",
+     "02001.009370/2024-11"
+    ],
+    [
+     null,
+     "SBAC6",
+     "SUPERBAC",
+     "Concluído",
+     "02001.022292/2024-32"
+    ],
+    [
+     null,
+     "SBAC7",
+     "SUPERBAC",
+     "Concluído",
+     "02001.009459/2024-70"
+    ],
+    [
+     null,
+     "SBAC8",
+     "SUPERBAC",
+     "Concluído",
+     "02001.026144/2024-97"
+    ],
+    [
+     null,
+     "SBAC9",
+     "SUPERBAC",
+     "Concluído",
+     "02001.013405/2024-17"
+    ],
+    [
+     null,
+     "SELECTO XL",
+     "INNOVAK",
+     "Concluído",
+     "02001.024604/2023-61"
+    ],
+    [
+     null,
+     "SfMNPV ABT 02",
+     "AGBITECH",
+     "Concluído",
+     "02001.008567/2024-25"
+    ],
+    [
+     null,
+     "SfMNPV003 LC",
+     "MITSUI & CO",
+     "Concluído",
+     "02001.029401/2024-42"
+    ],
+    [
+     null,
+     "SHIELDSHOCK",
+     "AGROBIOLÓGICA",
+     "Concluído",
+     "02001.022705/2023-06"
+    ],
+    [
+     null,
+     "SIGOLI",
+     "GLOBACHEM",
+     "Concluído",
+     "02001.043283/2023-02"
+    ],
+    [
+     null,
+     "SIMBI-28",
+     "SIMBIOSE",
+     "Concluído",
+     "02001.013733/2024-13"
+    ],
+    [
+     null,
+     "SLT 01",
+     "SOLATUS",
+     "Concluído",
+     "02001.043130/2023-57"
+    ],
+    [
+     null,
+     "SLT 02",
+     "SOLATUS",
+     "Concluído",
+     "02001.011016/2024-49"
+    ],
+    [
+     null,
+     "SOFERO FALL FEROMÔNIO",
+     "FMC",
+     "Concluído",
+     "02001.009893/2024-50"
+    ],
+    [
+     null,
+     "SOLU SHIELD",
+     "SOLUBIO",
+     "Concluído",
+     "02001.034248/2023-94"
+    ],
+    [
+     null,
+     "SOLU VELEZENSIS",
+     "SOLUBIO",
+     "Concluído",
+     "02001.035388/2023-80"
+    ],
+    [
+     null,
+     "SOLUBI-MAX",
+     "TOTAL",
+     "Concluído",
+     "02001.013605/2025-42"
+    ],
+    [
+     null,
+     "SPARTANO",
+     "BIONAT",
+     "Concluído",
+     "02001.013722/2025-14"
+    ],
+    [
+     null,
+     "STAY UP",
+     "NELLTY",
+     "Concluído",
+     "02001.029754/2022-81"
+    ],
+    [
+     null,
+     "SUBTILLYD FR 25",
+     "TZ",
+     "Concluído",
+     "02001.012338/2024-13"
+    ],
+    [
+     null,
+     "TEC 003-B",
+     "TECNOMYL",
+     "Concluído",
+     "02001.005370/2025-15"
+    ],
+    [
+     null,
+     "TEC ISARIA",
+     "SOLUBIO",
+     "Concluído",
+     "02001.029734/2023-91"
+    ],
+    [
+     null,
+     "THYMOX CONTROL",
+     "PROPHYTO",
+     "Concluído",
+     "02001.041461/2023-52"
+    ],
+    [
+     null,
+     "TIMOREX ACT",
+     "STOCKTON",
+     "Concluído",
+     "02001.004278/2022-95"
+    ],
+    [
+     null,
+     "TOPGRAIN",
+     "SUMITOMO",
+     "Concluído",
+     "02001.040737/2024-66"
+    ],
+    [
+     null,
+     "TRC WG",
+     "BIOTA",
+     "Concluído",
+     "02001.012500/2025-76"
+    ],
+    [
+     null,
+     "TRICHODERMIL FS",
+     "KOPPERT",
+     "Concluído",
+     "02001.039819/2024-68"
+    ],
+    [
+     null,
+     "TURIN",
+     "AGRIVALLE",
+     "Concluído",
+     "02001.006808/2024-00"
+    ],
+    [
+     null,
+     "VIDRE+",
+     "PROPHYTO",
+     "Concluído",
+     "02001.029293/2023-27"
+    ],
+    [
+     null,
+     "VITALLO",
+     "LEMMA",
+     "Concluído",
+     "02001.023191/2024-89"
+    ],
+    [
+     null,
+     "XTREEM OD",
+     "SUMITOMO",
+     "Concluído",
+     "02001.005478/2025-16"
+    ],
+    [
+     null,
+     "IM 01/23",
+     "BIOTA",
+     "Em análise",
+     "02001.037466/2025-42"
+    ],
+    [
+     null,
+     "MOREKING",
+     "ZHONGSHAN",
+     "Em análise",
+     "02001.025217/2022-61"
+    ],
+    [
+     null,
+     "ROOTKING",
+     "ZHONGSHAN",
+     "Em análise",
+     "02001.026878/2022-12"
+    ],
+    [
+     null,
+     "10.B.02.24.07",
+     "AGRIVALLE",
+     "Em exigência",
+     "02001.029013/2025-42"
+    ],
+    [
+     null,
+     "AXPERA NOA",
+     "PROPHYTO",
+     "Em exigência",
+     "02001.001252/2025-38"
+    ],
+    [
+     null,
+     "BFN2022-06F",
+     "BALLAGRO",
+     "Em exigência",
+     "02001.034782/2025-62"
+    ],
+    [
+     null,
+     "CARVACROL",
+     "OXON",
+     "Em exigência",
+     "02001.039235/2025-73"
+    ],
+    [
+     null,
+     "DEF-MIC-061-23A",
+     "TOTAL",
+     "Em exigência",
+     "02001.037188/2025-23"
+    ],
+    [
+     null,
+     "GRAP BEESBLAST",
+     "AGROCETE",
+     "Em exigência",
+     "02001.029217/2025-83"
+    ],
+    [
+     null,
+     "IHE01323",
+     "IHARABRAS",
+     "Em exigência",
+     "02001.028029/2025-38"
+    ],
+    [
+     null,
+     "NM 02/03",
+     "BIOTA",
+     "Em exigência",
+     "02001.038605/2025-55"
+    ],
+    [
+     null,
+     "PROBIO 01",
+     "PROSPECTA",
+     "Em exigência",
+     "02001.019248/2025-26"
+    ],
+    [
+     null,
+     "PROBIO 02",
+     "PROSPECTA",
+     "Em exigência",
+     "02001.019249/2025-71"
+    ],
+    [
+     null,
+     "SUGARMAX",
+     "SUMITOMO",
+     "Em exigência",
+     "02001.031070/2025-91"
+    ],
+    [
+     null,
+     "BT2024",
+     "VITTIA",
+     "Indeferido",
+     "02001.011738/2024-01"
+    ],
+    [
+     null,
+     "BTHD-1",
+     "VITTIA",
+     "Indeferido",
+     "02001.011845/2024-21"
+    ],
+    [
+     null,
+     "NANOGRAN",
+     "AMAZON",
+     "Indeferido",
+     "02001.013525/2024-14"
+    ],
+    [
+     null,
+     "10.B.02.24.01",
+     "AGRIVALLE",
+     "Para análise da Coordenação",
+     "02001.025335/2025-12"
+    ],
+    [
+     null,
+     "10.B.02.24.08",
+     "AGRIVALLE",
+     "Para análise da Coordenação",
+     "02001.028783/2025-78"
+    ],
+    [
+     null,
+     "AVALON PLUS",
+     "J.A.MOURA",
+     "Para análise da Coordenação",
+     "02001.023074/2025-04"
+    ],
+    [
+     null,
+     "BANACORE",
+     "DAYMSA",
+     "Para análise da Coordenação",
+     "02001.008506/2024-68"
+    ],
+    [
+     null,
+     "BTP 163-21A",
+     "TOTAL",
+     "Para análise da Coordenação",
+     "02001.012086/2026-86"
+    ],
+    [
+     null,
+     "CX-10297",
+     "MITSUI",
+     "Para análise da Coordenação",
+     "02001.026983/2025-96"
+    ],
+    [
+     null,
+     "DEF-MIC-021-22A-1",
+     "TOTAL",
+     "Para análise da Coordenação",
+     "02001.024702/2025-61"
+    ],
+    [
+     null,
+     "DEF-MIC-076-24A",
+     "TOTAL",
+     "Para análise da Coordenação",
+     "02001.028074/2025-92"
+    ],
+    [
+     null,
+     "GRANDIS",
+     "TOTAL",
+     "Para análise da Coordenação",
+     "02001.012109/2026-52"
+    ],
+    [
+     null,
+     "ISOMATE-FURÃO",
+     "BIOCONTROLE",
+     "Para análise da Coordenação",
+     "02001.021625/2025-97"
+    ],
+    [
+     null,
+     "KOUKEN",
+     "IHARABRAS",
+     "Para análise da Coordenação",
+     "02001.024375/2025-47"
+    ],
+    [
+     null,
+     "NEMATON",
+     "DAYMSA",
+     "Para análise da Coordenação",
+     "02001.009584/2024-80"
+    ],
+    [
+     null,
+     "PHEROGEN® SPRAY FAW PLUS",
+     "PROVIVI",
+     "Para análise da Coordenação",
+     "02001.030839/2025-54"
+    ],
+    [
+     null,
+     "POL-MIC-005-22B",
+     "TOTAL",
+     "Para análise da Coordenação",
+     "02001.025768/2025-78"
+    ],
+    [
+     null,
+     "REGEV PRO",
+     "STOCKTON",
+     "Para análise da Coordenação",
+     "02001.008336/2022-50"
+    ],
+    [
+     null,
+     "SIMBI BS 10",
+     "SIMBIOSE",
+     "Para análise da Coordenação",
+     "02001.024526/2025-67"
+    ]
+   ]
+  },
+  "Fitorg": {
+   "pagina": "https://app.powerbi.com/view?r=eyJrIjoiOGZjNjgwMWQtMzFlNC00NjU1LTllMDktZjQ2NTU3NGIxY2Q1IiwidCI6IjZhZTNmNWU3LTU0MTktNDJhNy04MDc1LThjMTQ5MGM3MmIyNSJ9&pageName=4c168a57107860339c40",
+   "total": 219,
+   "contagens": {
+    "Aguardando análise técnica": 3,
+    "Cancelado": 2,
+    "Concluído": 192,
+    "Em exigência": 6,
+    "Indeferido": 6,
+    "Para análise da Coordenação": 10
+   },
+   "contagensGrafico": {
+    "Aguardando análise técnica": 3,
+    "Cancelado": 2,
+    "Concluído": 192,
+    "Em exigência": 6,
+    "Indeferido": 6,
+    "Para análise da Coordenação": 10
+   },
+   "colunas": [
+    "posicao",
+    "produto",
+    "empresa",
+    "situacao",
+    "processo"
+   ],
+   "linhas": [
+    [
+     1,
+     "Tetra how biocana",
+     "BRAZ E COSTA",
+     "Aguardando análise técnica",
+     "02001.016408/2026-66"
+    ],
+    [
+     3,
+     "SARGA",
+     "IMP BIOINSUMOS",
+     "Aguardando análise técnica",
+     "02001.024765/2026-06"
+    ],
+    [
+     4,
+     "BT 03",
+     "BEM DA TERRA",
+     "Aguardando análise técnica",
+     "02001.025486/2026-51"
+    ],
+    [
+     null,
+     "IN-24-30",
+     "INFLORA",
+     "Cancelado",
+     "02001.021208/2024-63"
+    ],
+    [
+     null,
+     "IN-24-31",
+     "INFLORA",
+     "Cancelado",
+     "02001.021211/2024-87"
+    ],
+    [
+     null,
+     "AgMACRO",
+     "AGCONTROL",
+     "Concluído",
+     "02001.033259/2024-38"
+    ],
+    [
+     null,
+     "ACCURATE PLUS",
+     "AGRIBIOL",
+     "Concluído",
+     "02001.003777/2025-16"
+    ],
+    [
+     null,
+     "ACCURATE PLUS",
+     "AGRIBIOL",
+     "Concluído",
+     "02001.043767/2023-43"
+    ],
+    [
+     null,
+     "BOVEBIOL",
+     "AGRIBIOL",
+     "Concluído",
+     "02001.003809/2025-75"
+    ],
+    [
+     null,
+     "BOVEBIOL",
+     "AGRIBIOL",
+     "Concluído",
+     "02001.041851/2023-22"
+    ],
+    [
+     null,
+     "METATOP",
+     "AGRIBIOL",
+     "Concluído",
+     "02001.003868/2025-43"
+    ],
+    [
+     null,
+     "METATOP",
+     "AGRIBIOL",
+     "Concluído",
+     "02001.043658/2023-26"
+    ],
+    [
+     null,
+     "TRICHOTOP",
+     "AGRIBIOL",
+     "Concluído",
+     "02001.043671/2023-85"
+    ],
+    [
+     null,
+     "TURMATOP",
+     "AGRIBIOL",
+     "Concluído",
+     "02001.043646/2023-00"
+    ],
+    [
+     null,
+     "EVOLUT DUO",
+     "ALFA AGROTEC",
+     "Concluído",
+     "02001.031198/2023-93"
+    ],
+    [
+     null,
+     "GUARDIAN BIO",
+     "ALFA AGROTEC",
+     "Concluído",
+     "02001.015015/2024-73"
+    ],
+    [
+     null,
+     "MAVIC BIO",
+     "ALFA AGROTEC",
+     "Concluído",
+     "02001.030012/2023-89"
+    ],
+    [
+     null,
+     "METABOV; ATLASMIX; GRIFOS",
+     "ALISSON MACHADO",
+     "Concluído",
+     "02001.034485/2023-55"
+    ],
+    [
+     null,
+     "APN-BT",
+     "APOENA",
+     "Concluído",
+     "02001.035666/2024-80"
+    ],
+    [
+     null,
+     "BV-BIO SC",
+     "APOENA",
+     "Concluído",
+     "02001.041127/2023-07"
+    ],
+    [
+     null,
+     "BV-BIO WP",
+     "APOENA",
+     "Concluído",
+     "02001.041116/2023-19"
+    ],
+    [
+     null,
+     "FORCETY SC",
+     "APOENA",
+     "Concluído",
+     "02001.041440/2023-37"
+    ],
+    [
+     null,
+     "FORCETY WP",
+     "APOENA",
+     "Concluído",
+     "02001.039681/2023-16"
+    ],
+    [
+     null,
+     "T-SHIELD SC",
+     "APOENA",
+     "Concluído",
+     "02001.000858/2024-75"
+    ],
+    [
+     null,
+     "T-SHIELD WP",
+     "APOENA",
+     "Concluído",
+     "02001.000599/2024-82"
+    ],
+    [
+     null,
+     "BOVEC; BONAMAX; BOVENOX",
+     "ARCONI",
+     "Concluído",
+     "02001.001792/2024-31"
+    ],
+    [
+     null,
+     "TRIONIL; TRICROSS; TRIZAP",
+     "ARCONI",
+     "Concluído",
+     "02001.006029/2024-04"
+    ],
+    [
+     null,
+     "BF0724",
+     "BALLAGRO",
+     "Concluído",
+     "02001.016385/2024-28"
+    ],
+    [
+     null,
+     "BF0824",
+     "BALLAGRO",
+     "Concluído",
+     "02001.016453/2024-59"
+    ],
+    [
+     null,
+     "TrichoCare G, Trichofort G, Ecotricho G",
+     "BC",
+     "Concluído",
+     "02001.023661/2024-12"
+    ],
+    [
+     null,
+     "CRISOCARE, CRISOFORT, ECOCRISO",
+     "BC",
+     "Concluído",
+     "02001.023663/2024-01"
+    ],
+    [
+     null,
+     "TRICHOCARE P",
+     "BC",
+     "Concluído",
+     "02001.023658/2024-91"
+    ],
+    [
+     null,
+     "BOVEFORT",
+     "BEIFIUR",
+     "Concluído",
+     "02001.015367/2024-29"
+    ],
+    [
+     null,
+     "METAFORT",
+     "BEIFIUR",
+     "Concluído",
+     "02001.015440/2024-62"
+    ],
+    [
+     null,
+     "BELLACOTESIA CONTROLE BIOLÓGICO",
+     "BELLACOTESIA",
+     "Concluído",
+     "02001.014949/2025-79"
+    ],
+    [
+     null,
+     "BT 01",
+     "BEM DA TERRA",
+     "Concluído",
+     "02001.026838/2025-13"
+    ],
+    [
+     null,
+     "BT TURBO",
+     "BEM DA TERRA",
+     "Concluído",
+     "02001.008270/2024-60"
+    ],
+    [
+     null,
+     "AGBTI",
+     "BINOVA",
+     "Concluído",
+     "02001.011244/2024-19"
+    ],
+    [
+     null,
+     "agNEXMMON PRO",
+     "BINOVA",
+     "Concluído",
+     "02001.019861/2024-62"
+    ],
+    [
+     null,
+     "agTRIMMON PRO",
+     "BINOVA",
+     "Concluído",
+     "02001.024804/2024-03"
+    ],
+    [
+     null,
+     "BIOCAZ CONTROL",
+     "BIOCAZ",
+     "Concluído",
+     "02001.016029/2024-12"
+    ],
+    [
+     null,
+     "BIOCAZ POWER",
+     "BIOCAZ",
+     "Concluído",
+     "02001.016032/2024-28"
+    ],
+    [
+     null,
+     "CERA TRAP",
+     "BIOCONTROLE",
+     "Concluído",
+     "02001.012118/2025-62"
+    ],
+    [
+     null,
+     "BOVECOOP SC",
+     "BIOCOOP",
+     "Concluído",
+     "02001.016091/2024-04"
+    ],
+    [
+     null,
+     "BOVECOOP WP",
+     "BIOCOOP",
+     "Concluído",
+     "02001.016129/2024-31"
+    ],
+    [
+     null,
+     "HIZOCOOP SC",
+     "BIOCOOP",
+     "Concluído",
+     "02001.016122/2024-19"
+    ],
+    [
+     null,
+     "HIZOCOOP WP",
+     "BIOCOOP",
+     "Concluído",
+     "02001.016130/2024-65"
+    ],
+    [
+     null,
+     "METABIO SC",
+     "BIOCOOP",
+     "Concluído",
+     "02001.016127/2024-41"
+    ],
+    [
+     null,
+     "METABIO WP",
+     "BIOCOOP",
+     "Concluído",
+     "02001.016133/2024-07"
+    ],
+    [
+     null,
+     "TRICOBIO SC",
+     "BIOCOOP",
+     "Concluído",
+     "02001.016128/2024-96"
+    ],
+    [
+     null,
+     "TRICOBIO WP",
+     "BIOCOOP",
+     "Concluído",
+     "02001.016135/2024-98"
+    ],
+    [
+     null,
+     "LASSEN",
+     "BIOCROSS",
+     "Concluído",
+     "02001.023850/2023-04"
+    ],
+    [
+     null,
+     "VIR PROTECTION 2",
+     "BIOMA",
+     "Concluído",
+     "02001.039791/2023-88"
+    ],
+    [
+     null,
+     "BPR FRUGI-CONTROL",
+     "BIOPAR",
+     "Concluído",
+     "02001.042537/2025-29"
+    ],
+    [
+     null,
+     "BPR TRICHO",
+     "BIOPAR",
+     "Concluído",
+     "02001.016770/2025-56"
+    ],
+    [
+     null,
+     "BRP TRICHO 10 / HARZITOP",
+     "BIOPAR",
+     "Concluído",
+     "02001.039453/2025-16"
+    ],
+    [
+     null,
+     "MB CONTROL",
+     "BIOPAR",
+     "Concluído",
+     "02001.023236/2024-15"
+    ],
+    [
+     null,
+     "MB CONTROL",
+     "BIOPAR",
+     "Concluído",
+     "02001.024206/2024-26"
+    ],
+    [
+     null,
+     "TRIXMA",
+     "BIOPAR",
+     "Concluído",
+     "02001.006475/2025-91"
+    ],
+    [
+     null,
+     "BioMB",
+     "BIOSSÍNTESE",
+     "Concluído",
+     "02001.034842/2024-66"
+    ],
+    [
+     null,
+     "ANISO",
+     "BIOTA",
+     "Concluído",
+     "02001.036130/2025-62"
+    ],
+    [
+     null,
+     "BEAU",
+     "BIOTA",
+     "Concluído",
+     "02001.005782/2024-74"
+    ],
+    [
+     null,
+     "BETHA",
+     "BIOTA",
+     "Concluído",
+     "02001.037887/2024-92"
+    ],
+    [
+     null,
+     "BEVA",
+     "BIOTA",
+     "Concluído",
+     "02001.006142/2024-81"
+    ],
+    [
+     null,
+     "BEVA",
+     "BIOTA",
+     "Concluído",
+     "02001.008114/2024-07"
+    ],
+    [
+     null,
+     "BEVON",
+     "BIOTA",
+     "Concluído",
+     "02001.036701/2025-69"
+    ],
+    [
+     null,
+     "BIOAMYLO",
+     "BIOTA",
+     "Concluído",
+     "02001.033841/2025-85"
+    ],
+    [
+     null,
+     "BOVETA",
+     "BIOTA",
+     "Concluído",
+     "02001.043892/2023-53"
+    ],
+    [
+     null,
+     "HARZIT",
+     "BIOTA",
+     "Concluído",
+     "02001.002030/2024-51"
+    ],
+    [
+     null,
+     "INVER",
+     "BIOTA",
+     "Concluído",
+     "02001.005575/2024-10"
+    ],
+    [
+     null,
+     "MENTHAR",
+     "BIOTA",
+     "Concluído",
+     "02001.033081/2023-44"
+    ],
+    [
+     null,
+     "MERITA",
+     "BIOTA",
+     "Concluído",
+     "02001.001086/2024-99"
+    ],
+    [
+     null,
+     "MTH",
+     "BIOTA",
+     "Concluído",
+     "02001.005056/2024-51"
+    ],
+    [
+     null,
+     "TRC",
+     "BIOTA",
+     "Concluído",
+     "02001.003102/2024-88"
+    ],
+    [
+     null,
+     "ZIANO",
+     "BIOTA",
+     "Concluído",
+     "02001.002601/2024-58"
+    ],
+    [
+     null,
+     "VIRELLO WP",
+     "BOSQUIROLI",
+     "Concluído",
+     "02001.016101/2024-01"
+    ],
+    [
+     null,
+     "BPT-01",
+     "BPLANT",
+     "Concluído",
+     "02001.009253/2024-40"
+    ],
+    [
+     null,
+     "BPT-02",
+     "BPLANT",
+     "Concluído",
+     "02001.009244/2024-59"
+    ],
+    [
+     null,
+     "BPT-03",
+     "BPLANT",
+     "Concluído",
+     "02001.009428/2024-19"
+    ],
+    [
+     null,
+     "BPT-04",
+     "BPLANT",
+     "Concluído",
+     "02001.009257/2024-28"
+    ],
+    [
+     null,
+     "BRANDT #66",
+     "BRANDT",
+     "Concluído",
+     "02001.007524/2025-11"
+    ],
+    [
+     null,
+     "METTABASSI",
+     "CAFÉ BRASIL",
+     "Concluído",
+     "02001.032356/2023-22"
+    ],
+    [
+     null,
+     "CANABOVEBIO",
+     "CANAOESTE",
+     "Concluído",
+     "02001.040367/2023-86"
+    ],
+    [
+     null,
+     "CANAMETABIO",
+     "CANAOESTE",
+     "Concluído",
+     "02001.039207/2023-94"
+    ],
+    [
+     null,
+     "NEEM CITROMAX",
+     "CITROMAX",
+     "Concluído",
+     "02001.005547/2024-01"
+    ],
+    [
+     null,
+     "BEMIEX",
+     "COMDEAGRO",
+     "Concluído",
+     "02001.041105/2024-10"
+    ],
+    [
+     null,
+     "TETRA",
+     "COMPOSTEC",
+     "Concluído",
+     "02001.015796/2024-04"
+    ],
+    [
+     null,
+     "TURIMAX",
+     "COMPOSTEC",
+     "Concluído",
+     "02001.015546/2024-66"
+    ],
+    [
+     null,
+     "AGRITESIA",
+     "CONTROLE",
+     "Concluído",
+     "02001.013253/2025-25"
+    ],
+    [
+     null,
+     "TRICHODEL",
+     "DILLON",
+     "Concluído",
+     "02001.021073/2024-36"
+    ],
+    [
+     null,
+     "KATAKI",
+     "EKOA",
+     "Concluído",
+     "02001.005855/2025-17"
+    ],
+    [
+     null,
+     "AGP 6201",
+     "EXCELLENCE",
+     "Concluído",
+     "02001.018867/2025-01"
+    ],
+    [
+     null,
+     "AGP 6597",
+     "EXCELLENCE",
+     "Concluído",
+     "02001.014667/2025-71"
+    ],
+    [
+     null,
+     "AGP 7965",
+     "EXCELLENCE",
+     "Concluído",
+     "02001.021773/2025-10"
+    ],
+    [
+     null,
+     "QUESTBEAUVE DRY",
+     "F1RST",
+     "Concluído",
+     "02001.038622/2024-10"
+    ],
+    [
+     null,
+     "QUESTMETA DRY",
+     "F1RST",
+     "Concluído",
+     "02001.038621/2024-67"
+    ],
+    [
+     null,
+     "QUESTTRICHO DRY",
+     "F1RST",
+     "Concluído",
+     "02001.038623/2024-56"
+    ],
+    [
+     null,
+     "COTESIA DUCAMPO",
+     "FC",
+     "Concluído",
+     "02001.024520/2024-17"
+    ],
+    [
+     null,
+     "GAIA CONTROL BOV",
+     "GAIA",
+     "Concluído",
+     "02001.010325/2024-00"
+    ],
+    [
+     null,
+     "GAIA CONTROL NEEM",
+     "GAIA",
+     "Concluído",
+     "02001.036124/2024-24"
+    ],
+    [
+     null,
+     "GAIA CONTROL RIZHIUM",
+     "GAIA",
+     "Concluído",
+     "02001.010340/2024-40"
+    ],
+    [
+     null,
+     "GAIA CONTROL TRICH",
+     "GAIA",
+     "Concluído",
+     "02001.010337/2024-26"
+    ],
+    [
+     null,
+     "BIOGENIUN INSECT; INSECT CONTROL",
+     "GENETICA",
+     "Concluído",
+     "02001.034916/2024-64"
+    ],
+    [
+     null,
+     "BIOGENIUN TRICHO",
+     "GENETICA",
+     "Concluído",
+     "02001.029989/2024-34"
+    ],
+    [
+     null,
+     "RESYD",
+     "GÊNICA",
+     "Concluído",
+     "02001.005708/2024-58"
+    ],
+    [
+     null,
+     "BOVEGEN",
+     "GENOMA",
+     "Concluído",
+     "02001.042259/2024-29"
+    ],
+    [
+     null,
+     "HARZIGEN",
+     "GENOMA",
+     "Concluído",
+     "02001.008387/2025-24"
+    ],
+    [
+     null,
+     "METAGEN",
+     "GENOMA",
+     "Concluído",
+     "02001.042256/2024-95"
+    ],
+    [
+     null,
+     "CINERAGRO BEAUVERIA",
+     "GHENVET",
+     "Concluído",
+     "02001.023568/2025-81"
+    ],
+    [
+     null,
+     "CINERAGRO METARHIZUM",
+     "GHENVET",
+     "Concluído",
+     "02001.029565/2025-51"
+    ],
+    [
+     null,
+     "JATASPAN",
+     "GHENVET",
+     "Concluído",
+     "02001.012727/2025-11"
+    ],
+    [
+     null,
+     "G BIO STERMINARE",
+     "GUERRA",
+     "Concluído",
+     "02001.019241/2024-23"
+    ],
+    [
+     null,
+     "G BIO TRIX",
+     "GUERRA",
+     "Concluído",
+     "02001.019578/2024-31"
+    ],
+    [
+     null,
+     "BioFlex B.M",
+     "H.T.M",
+     "Concluído",
+     "02001.028353/2025-56"
+    ],
+    [
+     null,
+     "CELITE 610 SA",
+     "IMERYS",
+     "Concluído",
+     "02001.020331/2025-48"
+    ],
+    [
+     null,
+     "IN-24-29",
+     "INFLORA",
+     "Concluído",
+     "02001.004473/2025-68"
+    ],
+    [
+     null,
+     "IN-24-32",
+     "INFLORA",
+     "Concluído",
+     "02001.034470/2024-78"
+    ],
+    [
+     null,
+     "IN-24-34",
+     "INFLORA",
+     "Concluído",
+     "02001.003787/2025-43"
+    ],
+    [
+     null,
+     "IN-24-35",
+     "INFLORA",
+     "Concluído",
+     "02001.003801/2025-17"
+    ],
+    [
+     null,
+     "IN-24-40",
+     "INFLORA",
+     "Concluído",
+     "02001.003810/2025-08"
+    ],
+    [
+     null,
+     "IN-24-41",
+     "INFLORA",
+     "Concluído",
+     "02001.034474/2024-56"
+    ],
+    [
+     null,
+     "IN-24-42",
+     "INFLORA",
+     "Concluído",
+     "02001.034477/2024-90"
+    ],
+    [
+     null,
+     "IN-24-45",
+     "INFLORA",
+     "Concluído",
+     "02001.011581/2025-97"
+    ],
+    [
+     null,
+     "BIOMETATRIL",
+     "J.A. MOURA",
+     "Concluído",
+     "02001.038389/2023-86"
+    ],
+    [
+     null,
+     "TRICHO-HARMAX",
+     "J.A. MOURA",
+     "Concluído",
+     "02001.041512/2023-46"
+    ],
+    [
+     null,
+     "COTÉSIA - JLG",
+     "JLG",
+     "Concluído",
+     "02001.030163/2024-18"
+    ],
+    [
+     null,
+     "AZACHEM",
+     "KINGDOM",
+     "Concluído",
+     "02001.042063/2024-34"
+    ],
+    [
+     null,
+     "EASY BBASSI",
+     "LEMMA",
+     "Concluído",
+     "02001.008287/2024-17"
+    ],
+    [
+     null,
+     "EASY METANISO",
+     "LEMMA",
+     "Concluído",
+     "02001.033766/2024-71"
+    ],
+    [
+     null,
+     "EASY SPIR",
+     "LEMMA",
+     "Concluído",
+     "02001.008306/2024-13"
+    ],
+    [
+     null,
+     "EASY THARZ",
+     "LEMMA",
+     "Concluído",
+     "02001.033765/2024-27"
+    ],
+    [
+     null,
+     "BEAUVERIA LEVEN 02 WP",
+     "LEVEN",
+     "Concluído",
+     "02001.025941/2024-57"
+    ],
+    [
+     null,
+     "BEAUVERIA LEVEN 03 WP",
+     "LEVEN",
+     "Concluído",
+     "02001.025951/2024-92"
+    ],
+    [
+     null,
+     "BEAUVERIA LEVEN L01 WP",
+     "LEVEN",
+     "Concluído",
+     "02001.025935/2024-08"
+    ],
+    [
+     null,
+     "METARHIZIUM LEVEN 01 WP",
+     "LEVEN",
+     "Concluído",
+     "02001.025957/2024-60"
+    ],
+    [
+     null,
+     "METARHIZIUM LEVEN 02 WP",
+     "LEVEN",
+     "Concluído",
+     "02001.025959/2024-59"
+    ],
+    [
+     null,
+     "METARHIZIUM LEVEN 03 WP",
+     "LEVEN",
+     "Concluído",
+     "02001.025968/2024-40"
+    ],
+    [
+     null,
+     "MAC BEUAVERIA",
+     "MAC-CAFE",
+     "Concluído",
+     "02001.001684/2024-68"
+    ],
+    [
+     null,
+     "SUPPLAY",
+     "MACROBIO",
+     "Concluído",
+     "02001.014694/2025-44"
+    ],
+    [
+     null,
+     "SUPPLAY MIX",
+     "MACROBIO",
+     "Concluído",
+     "02001.016066/2025-01"
+    ],
+    [
+     null,
+     "P&D149B",
+     "MASSEN",
+     "Concluído",
+     "02001.033650/2023-51"
+    ],
+    [
+     null,
+     "TETRASTICHUS MCP",
+     "MCP",
+     "Concluído",
+     "02001.041620/2023-19"
+    ],
+    [
+     null,
+     "CICLO COMBAT",
+     "MS BIO",
+     "Concluído",
+     "02001.020656/2025-21"
+    ],
+    [
+     null,
+     "AGBOVE",
+     "NAVE",
+     "Concluído",
+     "02001.005940/2025-77"
+    ],
+    [
+     null,
+     "AGMETA",
+     "NAVE",
+     "Concluído",
+     "02001.027378/2025-32"
+    ],
+    [
+     null,
+     "AGTRICH",
+     "NAVE",
+     "Concluído",
+     "02001.016911/2025-31"
+    ],
+    [
+     null,
+     "QUALYBIO BOLT VERIA",
+     "NAVE",
+     "Concluído",
+     "02001.019663/2025-80"
+    ],
+    [
+     null,
+     "QUALYBIO META CONTROL",
+     "NAVE",
+     "Concluído",
+     "02001.019664/2025-24"
+    ],
+    [
+     null,
+     "QUALYBIO PREVENT T",
+     "NAVE",
+     "Concluído",
+     "02001.022621/2025-26"
+    ],
+    [
+     null,
+     "NODUBT",
+     "NODUAGRI",
+     "Concluído",
+     "02001.039534/2023-46"
+    ],
+    [
+     null,
+     "NODUDERMA",
+     "NODUAGRI",
+     "Concluído",
+     "02001.039362/2023-19"
+    ],
+    [
+     null,
+     "NODUMIX",
+     "NODUAGRI",
+     "Concluído",
+     "02001.039333/2023-49"
+    ],
+    [
+     null,
+     "NODUMIX L",
+     "NODUAGRI",
+     "Concluído",
+     "02001.040319/2023-98"
+    ],
+    [
+     null,
+     "NODURHIZIUM",
+     "NODUAGRI",
+     "Concluído",
+     "02001.039307/2023-11"
+    ],
+    [
+     null,
+     "NODURHIZIUM L",
+     "NODUAGRI",
+     "Concluído",
+     "02001.040300/2023-41"
+    ],
+    [
+     null,
+     "NODUVERIA",
+     "NODUAGRI",
+     "Concluído",
+     "02001.039229/2023-54"
+    ],
+    [
+     null,
+     "NODUVERIA L",
+     "NODUAGRI",
+     "Concluído",
+     "02001.040293/2023-88"
+    ],
+    [
+     null,
+     "DUETTUS",
+     "NOOA",
+     "Concluído",
+     "02001.007136/2025-22"
+    ],
+    [
+     null,
+     "TRITER 19/17",
+     "NOOA",
+     "Concluído",
+     "02001.008096/2024-55"
+    ],
+    [
+     null,
+     "BIO SANUS BOVE SC",
+     "NOVA",
+     "Concluído",
+     "02001.017828/2025-89"
+    ],
+    [
+     null,
+     "BIONOVA SANUS META SC",
+     "NOVA",
+     "Concluído",
+     "02001.017852/2025-18"
+    ],
+    [
+     null,
+     "DAUBKILL",
+     "ON FARM",
+     "Concluído",
+     "02001.029062/2025-85"
+    ],
+    [
+     null,
+     "BEAUVERIA PLUS",
+     "OPHICINA",
+     "Concluído",
+     "02001.016942/2025-91"
+    ],
+    [
+     null,
+     "METAGOLD",
+     "OPHICINA",
+     "Concluído",
+     "02001.014311/2025-38"
+    ],
+    [
+     null,
+     "NEOBAS",
+     "PRIME AGRO",
+     "Concluído",
+     "02001.004565/2025-48"
+    ],
+    [
+     null,
+     "BDTBIO_TRI",
+     "PROPHYTO",
+     "Concluído",
+     "02001.012039/2024-71"
+    ],
+    [
+     null,
+     "NATUK",
+     "RAWELL AGRO",
+     "Concluído",
+     "02001.034704/2023-04"
+    ],
+    [
+     null,
+     "SMART BIO Cotesia",
+     "SÃO MARTINHO S.A",
+     "Concluído",
+     "02001.007525/2025-58"
+    ],
+    [
+     null,
+     "SERQUIBIODERMA",
+     "SERQUIBIO",
+     "Concluído",
+     "02001.016959/2024-68"
+    ],
+    [
+     null,
+     "SERQUIBIOKOMBAT",
+     "SERQUIBIO",
+     "Concluído",
+     "02001.016951/2024-00"
+    ],
+    [
+     null,
+     "SERQUIBIOMETA",
+     "SERQUIBIO",
+     "Concluído",
+     "02001.016954/2024-35"
+    ],
+    [
+     null,
+     "TRICHODERMA SINGULAR",
+     "SINGULAR",
+     "Concluído",
+     "02001.033073/2024-89"
+    ],
+    [
+     null,
+     "SLT - 07",
+     "SOLATUS",
+     "Concluído",
+     "02001.001796/2024-19"
+    ],
+    [
+     null,
+     "SLT 05",
+     "SOLATUS",
+     "Concluído",
+     "02001.004461/2024-52"
+    ],
+    [
+     null,
+     "SLT-25",
+     "SOLATUS",
+     "Concluído",
+     "02001.042194/2024-11"
+    ],
+    [
+     null,
+     "BVR LEWIS",
+     "SOLEFERT",
+     "Concluído",
+     "02001.014407/2023-34"
+    ],
+    [
+     null,
+     "TEC FINISH OF",
+     "SOLUBIO",
+     "Concluído",
+     "02001.037461/2023-58"
+    ],
+    [
+     null,
+     "TEC WHITE OF",
+     "SOLUBIO",
+     "Concluído",
+     "02001.037470/2023-49"
+    ],
+    [
+     null,
+     "SIL-DRY",
+     "TECH CROP",
+     "Concluído",
+     "02001.029708/2023-62"
+    ],
+    [
+     null,
+     "TEC-007-B",
+     "TECNOMYL",
+     "Concluído",
+     "02001.006374/2025-11"
+    ],
+    [
+     null,
+     "NOBIC",
+     "TOPBIO",
+     "Concluído",
+     "02001.023559/2024-17"
+    ],
+    [
+     null,
+     "SUPRESS-H",
+     "TOPBIO",
+     "Concluído",
+     "02001.015095/2025-48"
+    ],
+    [
+     null,
+     "ECODUO",
+     "TOYOBO",
+     "Concluído",
+     "02001.032526/2024-50"
+    ],
+    [
+     null,
+     "KOJI",
+     "TOYOBO",
+     "Concluído",
+     "02001.003609/2024-31"
+    ],
+    [
+     null,
+     "NEO TACKLER",
+     "UPL",
+     "Concluído",
+     "02001.015114/2025-36"
+    ],
+    [
+     null,
+     "TETRA-MAX",
+     "VALENTTO",
+     "Concluído",
+     "02001.015540/2024-99"
+    ],
+    [
+     null,
+     "TRICHO-MAX",
+     "VALENTTO",
+     "Concluído",
+     "02001.040982/2023-92"
+    ],
+    [
+     null,
+     "DERMAOURO",
+     "VALEOURO",
+     "Concluído",
+     "02001.004363/2025-04"
+    ],
+    [
+     null,
+     "VITALEBIO RESTRIT",
+     "VITALE",
+     "Concluído",
+     "02001.020578/2025-64"
+    ],
+    [
+     null,
+     "CB6642524 WP",
+     "VITTIA",
+     "Concluído",
+     "02001.032682/2024-11"
+    ],
+    [
+     null,
+     "DOUBLECOMBAT",
+     "VIVA",
+     "Concluído",
+     "02001.008502/2025-61"
+    ],
+    [
+     null,
+     "TRICHOCOMBAT SC",
+     "VIVA",
+     "Concluído",
+     "02001.008412/2025-70"
+    ],
+    [
+     null,
+     "ARRIÉGUA",
+     "VSF AGRICULTURA",
+     "Concluído",
+     "02001.014927/2025-17"
+    ],
+    [
+     null,
+     "ATTACK FLY",
+     "VSF AGRICULTURA",
+     "Concluído",
+     "02001.002943/2025-59"
+    ],
+    [
+     null,
+     "BARKCONTROL",
+     "VSF AGRICULTURA",
+     "Concluído",
+     "02001.009408/2024-48"
+    ],
+    [
+     null,
+     "CANINDÉ",
+     "VSF AGRICULTURA",
+     "Concluído",
+     "02001.024974/2022-18"
+    ],
+    [
+     null,
+     "QUERO-QUERO",
+     "VSF AGRICULTURA",
+     "Concluído",
+     "02001.040037/2023-91"
+    ],
+    [
+     null,
+     "HARZENIX",
+     "IMP BIOINSUMOS",
+     "Em exigência",
+     "02001.024485/2026-90"
+    ],
+    [
+     null,
+     "Ciclo Trich",
+     "MS BIO",
+     "Em exigência",
+     "02001.013246/2026-12"
+    ],
+    [
+     null,
+     "BRV - 01",
+     "NITRO QUÍMICA",
+     "Em exigência",
+     "02001.020718/2025-02"
+    ],
+    [
+     null,
+     "MTR - 01",
+     "NITRO QUÍMICA",
+     "Em exigência",
+     "02001.020721/2025-18"
+    ],
+    [
+     null,
+     "THRC - 01",
+     "NITRO QUÍMICA",
+     "Em exigência",
+     "02001.020722/2025-62"
+    ],
+    [
+     null,
+     "VitaleBio Triox",
+     "VITALE",
+     "Em exigência",
+     "02001.012117/2026-07"
+    ],
+    [
+     null,
+     "BT MAXBIO",
+     "ERGON",
+     "Indeferido",
+     "02001.017613/2025-68"
+    ],
+    [
+     null,
+     "BEAUVERIA SINGULAR",
+     "SINGULAR",
+     "Indeferido",
+     "02001.006521/2025-52"
+    ],
+    [
+     null,
+     "BEAUVERIA SINGULAR",
+     "SINGULAR",
+     "Indeferido",
+     "02001.031336/2024-15"
+    ],
+    [
+     null,
+     "METARHIZIUM ANISOPLIAE",
+     "SINGULAR",
+     "Indeferido",
+     "02001.002751/2025-42"
+    ],
+    [
+     null,
+     "METARHIZIUM SINGULAR",
+     "SINGULAR",
+     "Indeferido",
+     "02001.006522/2025-05"
+    ],
+    [
+     null,
+     "TRICHODERMA SINGULAR",
+     "SINGULAR",
+     "Indeferido",
+     "02001.006523/2025-41"
+    ],
+    [
+     null,
+     "BT 02",
+     "BEM DA TERRA",
+     "Para análise da Coordenação",
+     "02001.009920/2026-56"
+    ],
+    [
+     null,
+     "BPR BEAUVERIA",
+     "BIOPAR",
+     "Para análise da Coordenação",
+     "02001.037971/2025-97"
+    ],
+    [
+     null,
+     "BRP HARZI-ONE GRAF",
+     "BIOPAR",
+     "Para análise da Coordenação",
+     "02001.039411/2025-77"
+    ],
+    [
+     null,
+     "BRP METHA",
+     "BIOPAR",
+     "Para análise da Coordenação",
+     "02001.038391/2025-17"
+    ],
+    [
+     null,
+     "BIOTRINSIC BEAUVERIA, BIOTRINSIC BEAU",
+     "INDIGO",
+     "Para análise da Coordenação",
+     "02001.004101/2026-12"
+    ],
+    [
+     null,
+     "BIOTRINSIC METARHIZIUM, BIOTRINSIC META",
+     "INDIGO",
+     "Para análise da Coordenação",
+     "02001.044628/2025-07"
+    ],
+    [
+     null,
+     "MByo DUO/RNBio DUO",
+     "MB ENZYMES",
+     "Para análise da Coordenação",
+     "02001.028165/2025-28"
+    ],
+    [
+     null,
+     "TRICHODERMA BIOSIC",
+     "MORSOLETTO",
+     "Para análise da Coordenação",
+     "02001.011831/2026-70"
+    ],
+    [
+     null,
+     "TOTALNEEM",
+     "NET-PLUS",
+     "Para análise da Coordenação",
+     "02001.001020/2026-61"
+    ],
+    [
+     null,
+     "VitaleBio Clavic",
+     "VITALE",
+     "Para análise da Coordenação",
+     "02001.011410/2026-49"
+    ]
+   ]
+  }
+ }
+}
