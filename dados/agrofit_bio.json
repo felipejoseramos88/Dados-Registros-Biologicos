@@ -1,10 +1,10 @@
 {
  "fonte": "MAPA · Agrofit, dados abertos (produtos formulados)",
  "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/d30b30d7-e256-484e-9ab8-cd40974e1238/download/agrofitprodutosformulados.csv",
- "arquivoAtualizadoEm": "22/12/2026",
- "lidoEm": "22/12/2026 17h58",
- "lidoIso": "2026-12-22T17:58:54-03:00",
- "tamanhoMB": 401.7,
+ "arquivoAtualizadoEm": "23/12/2026",
+ "lidoEm": "23/12/2026 13h43",
+ "lidoIso": "2026-12-23T13:43:34-03:00",
+ "tamanhoMB": 401.2,
  "codificacao": "utf-8-sig",
  "colunas": {
   "registro": "NR_REGISTRO",
@@ -19,19 +19,19 @@
   "formulacao": "FORMULACAO"
  },
  "delimitador": ";",
- "linhasLidas": 282849,
- "produtosFormulados": 4459,
- "biologicos": 948,
+ "linhasLidas": 282198,
+ "produtosFormulados": 4437,
+ "biologicos": 950,
  "criterio": "agente biológico no ingrediente ativo",
  "organicos": 466,
  "grupos": [
   [
    "Fungos entomopatogênicos e nematófagos",
-   334
+   335
   ],
   [
    "Bactérias (Bacillus e outras)",
-   218
+   219
   ],
   [
    "Trichoderma",
@@ -65,11 +65,11 @@
  "classes": [
   [
    "Inseticida Microbiológico",
-   421
+   422
   ],
   [
    "Fungicida microbiológico",
-   201
+   202
   ],
   [
    "Nematicida Microbiológico",
@@ -111,7 +111,7 @@
   ],
   [
    "Metarhizium anisopliae",
-   156
+   157
   ],
   [
    "Trichoderma harzianum",
@@ -154,12 +154,12 @@
    17
   ],
   [
-   "Trichogramma pretiosum",
+   "Bacillus pumilus",
    14
   ],
   [
-   "Bacillus pumilus",
-   13
+   "Trichogramma pretiosum",
+   14
   ],
   [
    "Trichogramma galloi",
@@ -169,7 +169,7 @@
  "titulares": [
   [
    "Total Biotecnologia Industria e Comercio S/A - Curitiba/PR",
-   56
+   57
   ],
   [
    "Koppert do Brasil Holding S.A. - Piracicaba/SP",
@@ -231,7 +231,7 @@
  "empresas": [
   [
    "Total Biotecnologia",
-   56
+   57
   ],
   [
    "Koppert Brasil",
@@ -293,7 +293,7 @@
  "culturas": [
   [
    "Todas as culturas",
-   876
+   878
   ],
   [
    "Soja",
@@ -357,10 +357,29 @@
   ]
  ],
  "alerta": null,
- "variacaoFormulados": 0.0,
- "entraramHoje": 0,
+ "variacaoFormulados": -0.5,
+ "entraramHoje": 2,
  "saíramHoje": 0,
- "movimentosRecentes": [],
+ "movimentosRecentes": [
+  [
+   "23/12/2026",
+   "entrou",
+   "39926",
+   "BTP 195K",
+   "Bacillus pumilus, isolado CNPSo 3203 (Produto Microbiológico) (300 g/L)",
+   "Total Biotecnologia Industria e Comercio S/A - Curitiba/PR",
+   "Bactérias (Bacillus e outras)"
+  ],
+  [
+   "23/12/2026",
+   "entrou",
+   "39826",
+   "AGMETA",
+   "Metarhizium anisopliae, isolado IBCB 425* (Biológico) (100 g/kg)",
+   "Nave Bio Science Ltda",
+   "Fungos entomopatogênicos e nematófagos"
+  ]
+ ],
  "movimentosDesde": "23/11/2026",
  "arquivoProdutos": "dados/agrofit_bio_produtos.json"
 }
