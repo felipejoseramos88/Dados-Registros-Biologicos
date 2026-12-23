@@ -1,5 +1,5 @@
 {
- "geradoEm": "23/12/2026 18h08",
+ "geradoEm": "23/12/2026 18h52",
  "status": "ok",
  "verificacoes": [
   {
@@ -58,9 +58,14 @@
    "detalhe": "398 pedidos, nenhum registro em dois pedidos"
   },
   {
+   "verificacao": "Leitura do painel do Ibama",
+   "status": "ok",
+   "detalhe": "lida em 23/12/2026"
+  },
+  {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 23/12/2026 18h08"
+   "detalhe": "geradoEm 23/12/2026 18h52"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
