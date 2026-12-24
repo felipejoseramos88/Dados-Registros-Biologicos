@@ -1,0 +1,2513 @@
+{
+"fonte": "Receita Federal · dados abertos do CNPJ (Empresas e Estabelecimentos)",
+"mes": "2026-12",
+"lidoEm": "24/12/2026",
+"procuradas": 275,
+"raizes": 275,
+"empresas": {
+"00266935": {
+"razao": "BUZETTI E BUZETTI LTDA",
+"fantasias": [
+"BUZETTI BUZETTI"
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 1
+},
+"00270502": {
+"razao": "MORSOLETTO CONTROLE BIOLOGICO LTDA",
+"fantasias": [
+"BIOSICAGRO"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"00315457": {
+"razao": "AGROPECUARIA MAGGI LTDA",
+"fantasias": [
+"AGROMAGGI",
+"AGROPECUARIA MAGGI LTDA"
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 29
+},
+"00408307": {
+"razao": "BRASILQUIMICA INDUSTRIA E COMERCIO LTDA",
+"fantasias": [
+"BRASILQUIMICA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"00642795": {
+"razao": "PILARQUIM BR COMERCIAL LTDA",
+"fantasias": [
+"PILARQUIM DO BRASIL"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 8
+},
+"00657661": {
+"razao": "SUPERBAC BIOTECHNOLOGY SOLUTIONS S.A.",
+"fantasias": [
+"SUPERBAC BIOTECHNOLOGY SOLUTIONS"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 7
+},
+"00729422": {
+"razao": "PRENTISS QUIMICA LTDA",
+"fantasias": [
+"PRENTISS"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 13
+},
+"00976856": {
+"razao": "VISAFERTIL INDUSTRIA E COMERCIO DE FERTILIZANTES ORGANICOS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"01626951": {
+"razao": "AGROQUIMA PRODUTOS AGROPECUARIOS LTDA",
+"fantasias": [
+"AGROQUIMA",
+"AGROQUIMA PRODUTOS AGROPECUARIOS",
+"AGROQUIMA PRODUTOS AGROPECUARIOS LTDA"
+],
+"situacao": "Ativa",
+"uf": "GO",
+"estabelecimentos": 42
+},
+"01789121": {
+"razao": "ALBAUGH AGRO BRASIL LTDA.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 15
+},
+"01841604": {
+"razao": "BIO CONTROLE - METODOS DE CONTROLE DE PRAGAS LTDA",
+"fantasias": [
+"BIO CONTROLE"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 4
+},
+"01889879": {
+"razao": "TUTTIAGRO DO BRASIL LTDA",
+"fantasias": [
+"TUTTIAGRO"
+],
+"situacao": "Ativa",
+"uf": "SC",
+"estabelecimentos": 2
+},
+"02290510": {
+"razao": "ADAMA BRASIL S/A",
+"fantasias": [
+"ADAMA BRASIL S/A"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 24
+},
+"02290864": {
+"razao": "SEBASTIAO PEREIRA O GOIANO",
+"fantasias": [
+"BAR E ARMAZEM PEREIRA"
+],
+"situacao": "Baixada",
+"uf": "GO",
+"estabelecimentos": 1
+},
+"02329713": {
+"razao": "TIMAC AGRO INDUSTRIA E COMERCIO DE FERTILIZANTES LTDA",
+"fantasias": [
+"ROULIIER BRASIL LTDA",
+"ROULLIER",
+"ROULLIER BRASIL",
+"ROULLIER BRASIL LTDA",
+"TIMAC AGRO",
+"TIMAC AGRO BRASIL",
+"TIMAC AGRO INDUSTRIA E COMERCIO DE FERTILIZANTES LTDA"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 39
+},
+"02517482": {
+"razao": "RIZOBACTER DO BRASIL LTDA",
+"fantasias": [
+"RIZOBACTER"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 14
+},
+"02644746": {
+"razao": "NUFARM DO BRASIL LTDA",
+"fantasias": [
+"NUFARM"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 7
+},
+"02734023": {
+"razao": "FIAGRIL LTDA",
+"fantasias": [
+"FIAGRIL",
+"FIAGRIL LTDA",
+"FIAGRIL LTDA."
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 56
+},
+"02751848": {
+"razao": "LE FONTINE COMERCIAL LTDA",
+"fantasias": [
+"LE FONTINE"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 2
+},
+"02850049": {
+"razao": "ALLIERBRASIL AGRO LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"02895028": {
+"razao": "R B DANTAS LTDA",
+"fantasias": [
+"COAGRO",
+"COAGRO DISTRIBUIDOR",
+"R B DANTAS & CIA LTDA"
+],
+"situacao": "Ativa",
+"uf": "AL",
+"estabelecimentos": 20
+},
+"02974733": {
+"razao": "UPL DO BRASIL INDUSTRIA E COMERCIO DE INSUMOS AGROPECUARIOS S.A.",
+"fantasias": [
+"UPL DO BRASIL S.A."
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 16
+},
+"03306578": {
+"razao": "ARAGUAIA S.A.",
+"fantasias": [
+"ADUBOS ARAGUAIA",
+"ADUBOS ARAGUAIA INDUSTRIA E COMERCIO LTDA",
+"ARAGUAIA"
+],
+"situacao": "Ativa",
+"uf": "GO",
+"estabelecimentos": 84
+},
+"03417347": {
+"razao": "SINON DO BRASIL LTDA.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 11
+},
+"03470605": {
+"razao": "TERRA NOSSA-INDUSTRIA, COMERCIO, IMPORTACAO E EXPORTACAO DE FERTILIZANTES LTDA.",
+"fantasias": [
+"TERRA NOSSA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 10
+},
+"03625679": {
+"razao": "CROPCHEM LTDA.",
+"fantasias": [
+"CROPCHEM"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 9
+},
+"03677039": {
+"razao": "CASA RURAL DE ORTIGUEIRA LTDA",
+"fantasias": [
+"ANTARA AGROPECUARIA",
+"CASA RURAL",
+"FAZENDA RIO DA PRATA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 11
+},
+"03855423": {
+"razao": "TAGMA BRASIL INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS LTDA",
+"fantasias": [
+"UNIVAR SOLUTIONS BRASIL"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"04136367": {
+"razao": "FMC QUIMICA DO BRASIL LTDA.",
+"fantasias": [
+"FMC",
+"FMC QUIMICA",
+"FMC QUIMICA DO BRASIL",
+"FMC QUIMICA DO BRASIL LTDA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 39
+},
+"04200541": {
+"razao": "BRAZ E COSTA PRODUTOS BIOLOGICOS LTDA",
+"fantasias": [
+"BIOCANA PRODUTOS BIOLOGICOS"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"04280144": {
+"razao": "BEIFIUR LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 1
+},
+"04719745": {
+"razao": "INDUSTRIA DE FERTILIZANTES MACROBIO LTDA",
+"fantasias": [
+"INDUSTRIA DE FERTILIZANTES MACROBIO LTDA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 2
+},
+"04854422": {
+"razao": "AGRICOLA ALVORADA S.A.",
+"fantasias": [
+"AGRICOLA ALVORADA",
+"ALVORADA BIOENERGIA",
+"FAZENDA AGRICOLA ALVORADA",
+"FAZENDA AGRICOLA ALVORADA II",
+"FAZENDA AGRICOLA ALVORADA III"
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 49
+},
+"04997059": {
+"razao": "TRADECORP DO BRASIL COMERCIO DE INSUMOS AGRICOLAS LTDA",
+"fantasias": [
+"MICROQUIMICA TRADECORP",
+"ROVENSA NEXT, ASCENZA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 12
+},
+"05280269": {
+"razao": "TECNOMYL BRASIL DISTRIBUIDORA DE PRODUTOS AGRICOLAS LTDA",
+"fantasias": [
+"TECNOMYL"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 26
+},
+"05308212": {
+"razao": "NELLTY DO BRASIL COMERCIO, IMPORTACAO, EXPORTACAO, REGULAMENTACAO E REGISTRO LTDA",
+"fantasias": [
+"BRACCI & AVILA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"05329556": {
+"razao": "GI INDUSTRIA, COMERCIO E TECNOLOGIA LTDA",
+"fantasias": [
+"DOSAGGIO",
+"GRUPO INNOVAR",
+"INNOVAR SOLUCOES INOVADORAS"
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 4
+},
+"05470581": {
+"razao": "AGRIVALLE BRASIL INDUSTRIA E COMERCIO DE PRODUTOS AGRICOLAS SA",
+"fantasias": [
+"AGRIVALLE BRASIL S/A"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 6
+},
+"05617846": {
+"razao": "PROREGISTROS REGISTROS DE PRODUTOS LTDA",
+"fantasias": [
+"PROREGISTROS"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 1
+},
+"05625220": {
+"razao": "AGRO IMPORT DO BRASIL LTDA",
+"fantasias": [
+"AGRO IMPORT",
+"AGRO IMPORT DO BRASIL",
+"AGRO IMPORT DO BRASIL FILIAL LUFT",
+"AGRO IMPORT DO BRASIL LTDA",
+"AGRO IMPORT DO BRASIL LTDA FILIAL RONDONOPOLIS",
+"AGRO IMPORT FILIAL BARUERI",
+"AGRO IMPORT FILIAL CARAZINHO"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 22
+},
+"05755199": {
+"razao": "INFLORA BIOCIENCIA LTDA",
+"fantasias": [
+"INFLORA BIOCIENCIA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 5
+},
+"05777338": {
+"razao": "LUXEMBOURG BRASIL COMERCIO DE PRODUTOS QUIMICOS LTDA.",
+"fantasias": [
+"LUXEMBOURG DO BRASIL"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"06102863": {
+"razao": "VIGOR COMERCIAL AGRICOLA LTDA",
+"fantasias": [
+"VIGOR COMERCIAL AGRICOLA"
+],
+"situacao": "Ativa",
+"uf": "GO",
+"estabelecimentos": 2
+},
+"06287157": {
+"razao": "LATINA AGRO INDUSTRIA E COMERCIO DE FERTILIZANTES LTDA",
+"fantasias": [
+"SPRAYTEC",
+"SPRAYTEC FERTILIZANTES"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 14
+},
+"06319306": {
+"razao": "ICB BIOAGRITEC LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 2
+},
+"06789993": {
+"razao": "BALLAGRO AGRO TECNOLOGIA LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 11
+},
+"06876953": {
+"razao": "SYNCROM ASSESSORIA E COMERCIO DE PRODUTOS AGROPECUARIOS LTDA",
+"fantasias": [
+"SYNCROM"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"07057944": {
+"razao": "BRA DEFENSIVOS AGRICOLAS LTDA.",
+"fantasias": [
+"BRA AGROQUIMICA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 13
+},
+"07118820": {
+"razao": "PROPHYTO COMERCIO E SERVICOS LTDA.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"07118931": {
+"razao": "ALAMOS DO BRASIL LTDA.",
+"fantasias": [
+"ALAMOS DO BRASIL LTDA"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 5
+},
+"07199167": {
+"razao": "RENOVAGRO - AGRICULTURA RENOVAVEL S.A.",
+"fantasias": [
+"RENOVAGRO"
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 12
+},
+"07450031": {
+"razao": "CJ DO BRASIL INDUSTRIA E COMERCIO DE PRODUTOS ALIMENTICIOS LTDA.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 5
+},
+"07467822": {
+"razao": "SUMITOMO CHEMICAL BRASIL INDUSTRIA QUIMICA S.A.",
+"fantasias": [
+"SUMITOMO CHEMICAL"
+],
+"situacao": "Ativa",
+"uf": "CE",
+"estabelecimentos": 19
+},
+"07483401": {
+"razao": "TOTAL BIOTECNOLOGIA INDUSTRIA E COMERCIO LTDA",
+"fantasias": [
+"BIOTROP"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 10
+},
+"07683465": {
+"razao": "BIOSYN TECNOLOGIA E NUTRICAO ANIMAL LTDA",
+"fantasias": [
+"BIOSYN BIOTECNOLOGIA",
+"BIOSYN SAUDE ANIMAL",
+"BIOSYN TECNOLOGIA E NUTRICAO ANIMAL LTDA"
+],
+"situacao": "Ativa",
+"uf": "SC",
+"estabelecimentos": 3
+},
+"07699054": {
+"razao": "GENETICA TECNOLOGIAS AMBIENTAIS LTDA",
+"fantasias": [
+"GENETICA BIOSCIENCE",
+"GENETICA TECNOLOGIAS AMBIENTAIS"
+],
+"situacao": "Ativa",
+"uf": "SC",
+"estabelecimentos": 2
+},
+"07880948": {
+"razao": "CARBOM BRASIL FERTILIZANTES LTDA",
+"fantasias": [
+"CARBOM BRASIL",
+"INDUSTRIA E COMERCIO SANTA EULALIA"
+],
+"situacao": "Ativa",
+"uf": "GO",
+"estabelecimentos": 7
+},
+"07908532": {
+"razao": "F BARRO INDUSTRIA E COMERCIO LTDA",
+"fantasias": [
+"HEBRAH AGROSCIENCE"
+],
+"situacao": "Ativa",
+"uf": "MA",
+"estabelecimentos": 1
+},
+"07956018": {
+"razao": "AMAZON AGROSCIENCES LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"07983734": {
+"razao": "LALLEMAND SOLUCOES AGROBIOLOGICAS LTDA.",
+"fantasias": [],
+"situacao": "Baixada",
+"uf": "MG",
+"estabelecimentos": 2
+},
+"08058357": {
+"razao": "BIOCAZ LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 1
+},
+"08072276": {
+"razao": "LITHO PLANT INDUSTRIA E COMERCIO DE FERTILIZANTES LTDA",
+"fantasias": [
+"LITHO PLANT"
+],
+"situacao": "Ativa",
+"uf": "ES",
+"estabelecimentos": 2
+},
+"08102530": {
+"razao": "DOMINISOLO INDUSTRIA QUIMICA LTDA",
+"fantasias": [
+"DOMINISOLO BIOFERTILIZANTES"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 2
+},
+"08474854": {
+"razao": "DAYMSA DO BRASIL COMERCIAL DE INSUMOS AGRICOLAS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"08879643": {
+"razao": "SIMBIOSE BIOCIENCIAS S/A",
+"fantasias": [
+"SIMBIOSE - AGRO",
+"SIMBIOSE -AGRO",
+"SIMBIOSE-AGRO"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 20
+},
+"08899707": {
+"razao": "AGROBIOLOGICA SOLUCOES NATURAIS LTDA.",
+"fantasias": [
+"AGROBIOLOGICA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 5
+},
+"08911564": {
+"razao": "BIORISK ASSESSORIA E COMERCIO DE PRODUTOS AGRICOLAS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"08938255": {
+"razao": "CCAB AGRO S.A.",
+"fantasias": [
+"CCAB AGRO",
+"CCAB AGRO SA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 14
+},
+"09100671": {
+"razao": "OURO FINO QUIMICA S.A.",
+"fantasias": [
+"OURO FINO QUIMICA",
+"OURO FINO QUIMICA S.A."
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 15
+},
+"09258268": {
+"razao": "VITAL BRASIL CHEMICAL INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS S.A.",
+"fantasias": [
+"VITAL FORCE"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 5
+},
+"09290864": {
+"razao": "AUCA CONTROLE BIOLOGICO LTDA",
+"fantasias": [
+"BIOCANA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"09721963": {
+"razao": "AVGUST CROP PROTECTION IMPORTACAO E EXPORTACAO LTDA",
+"fantasias": [
+"AVGUST CROP PROTECTION"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"10409614": {
+"razao": "ALTA - AMERICA LATINA TECNOLOGIA AGRICOLA LTDA.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 10
+},
+"10425282": {
+"razao": "BOM FUTURO AGRICOLA LTDA",
+"fantasias": [
+"ALGODOEIRA AGUA LIMPA",
+"ALGODOEIRA BOM FUTURO",
+"ALGODOEIRA COCAL",
+"ALGODOEIRA COLORADO",
+"ALGODOEIRA FILADELFIA",
+"ALGODOEIRA MALU",
+"ALGODOEIRA SANTA LUZIA",
+"ALGODOEIRA SAPEZAL",
+"ALGODOEIRA VALE",
+"ALGODOEIRA VOVO ERNESTO"
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 86
+},
+"10486463": {
+"razao": "RAINBOW DEFENSIVOS AGRICOLAS LTDA",
+"fantasias": [
+"RAINBOW"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 11
+},
+"11031824": {
+"razao": "GEO CLEAN INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS LTDA",
+"fantasias": [
+"GEO CLEAN"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"11074190": {
+"razao": "KOPPERT DO BRASIL HOLDING S.A.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 16
+},
+"11178918": {
+"razao": "NODUSOJA INDUSTRIA E COMERCIO LTDA",
+"fantasias": [
+"NODUSOJA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 6
+},
+"11210387": {
+"razao": "OMEX AGRIFLUIDS DO BRASIL PRODUTOS AGRICOLAS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"11351422": {
+"razao": "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA",
+"fantasias": [
+"LEMMA AGRO"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"11407499": {
+"razao": "COOPERATIVA MISTA DE DESENVOLVIMENTO DO AGRONEGOCIO",
+"fantasias": [
+"COMDEAGRO",
+"COMDEAGRO UNIDADE 01",
+"COMDEAGRO UNIDADE 02",
+"COMDEAGRO UNIDADE 03",
+"COMDEAGRO UNIDADE 04",
+"COMDEAGRO UNIDADE 05",
+"COMDEAGRO UNIDADE 06",
+"COMDEAGRO UNIDADE 07"
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 8
+},
+"11425100": {
+"razao": "TZ BIOTEC LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"11426444": {
+"razao": "SHARDA DO BRASIL COMERCIO DE PRODUTOS QUIMICOS E AGROQUIMICOS LTDA",
+"fantasias": [
+"SHARDA DO BRASILLTDA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"11516792": {
+"razao": "BRANDT SOLUCOES EM AGRICULTURA LTDA",
+"fantasias": [
+"BRANDT BRASIL",
+"BRANDT DO BRASIL"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 4
+},
+"11642108": {
+"razao": "TIDE DO BRASIL S/A",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 6
+},
+"11730396": {
+"razao": "XINGFA BRASIL LTDA",
+"fantasias": [
+"XINGFA BRASIL"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"11839969": {
+"razao": "VITALE QUIMICA LTDA",
+"fantasias": [
+"VITALE CORP QUIMICA"
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 6
+},
+"12306235": {
+"razao": "BEM DA TERRA BIOLOGICOS S.A",
+"fantasias": [
+"BEM DA TERRA"
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 7
+},
+"12641589": {
+"razao": "EKOA AGRO LTDA",
+"fantasias": [
+"EKOA LIFE SCIENCES"
+],
+"situacao": "Ativa",
+"uf": "DF",
+"estabelecimentos": 4
+},
+"12842216": {
+"razao": "ANDERMATT DO BRASIL SOLUCOES BIOLOGICAS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 10
+},
+"12913692": {
+"razao": "RAWELL AGRO LTDA",
+"fantasias": [
+"RAWELL AGRO LTDA"
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 1
+},
+"13563680": {
+"razao": "AGRO AMAZONIA PRODUTOS AGROPECUARIOS S.A.",
+"fantasias": [
+"AGRO AMAZONIA",
+"AGRO AMAZONIA PRODUTOS AGROPECUARIOS",
+"AGRO AMAZONIA PRODUTOS AGROPECUARIOS E ARMAZENS GERAIS",
+"AGRO AMAZONIA PRODUTOS AGROPECUARIOS LTDA",
+"AGRO AMAZONIA PRODUTOS AGROPECUARIOS S.A",
+"AGRO AMAZONIA PRODUTOS AGROPECUARIOS S.A."
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 85
+},
+"14484238": {
+"razao": "J. A. MOURA GONCALVES FERTILIZANTES LTDA",
+"fantasias": [
+"J. A. FERTILIZANTES"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 4
+},
+"14497712": {
+"razao": "PROVENTIS LIFESCIENCE DEFENSIVOS AGRICOLAS LTDA",
+"fantasias": [
+"PROVENTIS LIFESCIENCE"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"14575397": {
+"razao": "MS BIO BIOTECNOLOGIA E SOLUCOES AGRICOLAS LTDA",
+"fantasias": [
+"ORIGEM BIOTECNOLOGIA LTDA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 2
+},
+"14833690": {
+"razao": "BIOMA INDUSTRIA COMERCIO E DISTRIBUICAO LTDA",
+"fantasias": [
+"BIOMA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 20
+},
+"15191053": {
+"razao": "SINOCHEM AGRO DO BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"15295508": {
+"razao": "T. R. POZZOBON",
+"fantasias": [
+"FOCUS AGRI CONSULT"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"15434521": {
+"razao": "AGRO-LEAD BRASIL ASSESSORIA EM PRODUTOS AGRICOLAS LTDA",
+"fantasias": [
+"AGRO LEAD BRASIL"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"15461102": {
+"razao": "INDUSTRIA QUIMICA GUERRA LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 1
+},
+"16404287": {
+"razao": "SUZANO S.A.",
+"fantasias": [
+"BLOCO 02 CAR",
+"BLOCO 02 MUC",
+"BLOCO 6 NV",
+"ESTANCIA NOVA",
+"FAZENDA BAU",
+"FAZENDA BOA VISTA",
+"FAZENDA BOM JESUS",
+"FAZENDA BRASILIA",
+"FAZENDA BRG POCO VERDE",
+"FAZENDA BRG POCO VERDE - BALDIM"
+],
+"situacao": "Ativa",
+"uf": "BA",
+"estabelecimentos": 1194
+},
+"16952307": {
+"razao": "SOLUBIO TECNOLOGIAS AGRICOLAS S/A",
+"fantasias": [
+"SOLUBIO TECNOLOGIAS AGRICOLAS"
+],
+"situacao": "Ativa",
+"uf": "GO",
+"estabelecimentos": 9
+},
+"17687819": {
+"razao": "INNOVA LTDA",
+"fantasias": [
+"INNOVA LTDA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 7
+},
+"18272938": {
+"razao": "ACROM AGROINDUSTRIAL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 6
+},
+"18459628": {
+"razao": "BAYER S.A.",
+"fantasias": [
+"*******",
+"AVENTIS SEEDS BRASIL LTDA",
+"BAYER",
+"BAYER S.A",
+"BAYER S.A.",
+"BAYER S.A. (BARUERI CECI II)",
+"BAYER S.A. - DOURADOS MS",
+"BAYER S/A",
+"SEMENTES RIBEIRAL"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 122
+},
+"18858234": {
+"razao": "CHDS DO BRASIL COMERCIO DE INSUMOS AGRICOLAS LTDA",
+"fantasias": [
+"CHDS DO BRASIL",
+"MACROSEEDS INDUSTRIA E COMERCIO DE INSUMOS AGRIC LTDA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 16
+},
+"19107759": {
+"razao": "SOLEFERT INDUSTRIA E COMERCIO LTDA",
+"fantasias": [
+"SOLEFERT INDUSTRIA E COMERCIO"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"19685012": {
+"razao": "ITATIJUCA COMERCIO E FABRICACAO DE PRODUTOS AGRICOLAS  LTDA",
+"fantasias": [
+"ITATIJUCA BIOTECH"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"19947900": {
+"razao": "MAICON RODRIGO KAMPA 05357238901",
+"fantasias": [
+"CONSTRUCOES ACAZZUS"
+],
+"situacao": "Baixada",
+"uf": "PR",
+"estabelecimentos": 1
+},
+"20220461": {
+"razao": "AGROBIOLOGICA SUSTENTABILIDADE S A",
+"fantasias": [
+"AGROBIOLOGICA SUSTENTABILIDADE S.A"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 8
+},
+"20758939": {
+"razao": "SERQUIBIO BIOTECNOLOGIA AGRICOLA LTDA",
+"fantasias": [
+"SERQUIBIO"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"20969400": {
+"razao": "ELO SIMBIOTICA AGRO TECNOLOGIA LTDA",
+"fantasias": [
+"ELO SIMBIOTICA"
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 1
+},
+"21005119": {
+"razao": "AGROFRESH BRASIL LTDA.",
+"fantasias": [
+"ATHENA BRASIL PRODUTOS QUIMICOS LTDA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 4
+},
+"21150449": {
+"razao": "VIVA SOLUCOES BIOLOGICAS LTDA",
+"fantasias": [
+"VIVA BIO"
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 3
+},
+"21203489": {
+"razao": "SOLUS DO BRASIL LTDA",
+"fantasias": [
+"SOLUS DO BRASIL"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 17
+},
+"21285949": {
+"razao": "ETG BRASIL - IMPORTACAO E EXPORTACAO LTDA.",
+"fantasias": [
+"ETG BRASIL"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 7
+},
+"21320221": {
+"razao": "UBY AGROQUIMICA S.A",
+"fantasias": [
+"UBYFOL"
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 17
+},
+"21478715": {
+"razao": "MICROMIX PLANT HEALTH FERTILIZANTES DO BRASIL LTDA",
+"fantasias": [
+"MICROMIX"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"22219198": {
+"razao": "ACADIAN DO BRASIL LTDA.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"22329628": {
+"razao": "SOLO VITA LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"22730743": {
+"razao": "INSTAAGRO SOLUCOES EM AGRONEGOCIOS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 11
+},
+"23255514": {
+"razao": "GENICA INOVACAO BIOTECNOLOGICA S.A.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 14
+},
+"23361306": {
+"razao": "SIPCAM NICHINO BRASIL S.A.",
+"fantasias": [
+"QUIMINAS",
+"SIPCAM AGRO",
+"SIPCAM NICHINO BRASIL S.A."
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 14
+},
+"23513704": {
+"razao": "TUDO RURAL AGRONEGOCIOS DO BRASIL LTDA",
+"fantasias": [
+"TUDO RURAL AGRONEGOCIOS"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 10
+},
+"23672893": {
+"razao": "INQUIMAIS COMERCIO E DISTRIBUICAO DE FERTILIZANTES LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 1
+},
+"24350268": {
+"razao": "CAMPO E LAVOURA PRODUTOS AGROPECUARIOS LTDA",
+"fantasias": [
+"CAMPO E LAVOURA PRODUTOS AGROPECUARIOS"
+],
+"situacao": "Ativa",
+"uf": "RR",
+"estabelecimentos": 1
+},
+"24386081": {
+"razao": "INDOFIL INDUSTRIES DO BRASIL LTDA.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 9
+},
+"25025324": {
+"razao": "CHEMICAL SOLUTION PARA LTDA",
+"fantasias": [
+"CHEMICAL SOL"
+],
+"situacao": "Ativa",
+"uf": "PA",
+"estabelecimentos": 2
+},
+"25071206": {
+"razao": "EXCELLENCE INDUSTRIA E COMERCIO DE PRODUTOS BIOLOGICOS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "GO",
+"estabelecimentos": 8
+},
+"25131729": {
+"razao": "HS2M COMERCIO, IMPORTACAO E EXPORTACAO DE INSUMOS AGRICOLAS LTDA.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SC",
+"estabelecimentos": 1
+},
+"25534354": {
+"razao": "AGROSYNTH INDUSTRIA QUIMICA LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"26142665": {
+"razao": "NOOA CIENCIA E TECNOLOGIA AGRICOLA LTDA",
+"fantasias": [
+"NOOA CIENCIA E TECNOLOGIA AGRICOLA",
+"NOOA CIENCIA E TECNOLOGIA AGRICOLA."
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 6
+},
+"26352637": {
+"razao": "PARTNER AGROSERVICE CONSULTORIA EM AGRONEGOCIO LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"26401815": {
+"razao": "GREEN PLACE COMERCIO E DISTRIBUICAO LTDA",
+"fantasias": [
+"GREEN PLACE"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 9
+},
+"26518916": {
+"razao": "AGROFITO-INSUMOS AGRICOLAS LTDA.",
+"fantasias": [
+"AGROFITO",
+"AGROFITO FILIAL DUMONT",
+"AGROFITO FILIAL GARCA",
+"AGROFITO FILIAL GURUPI",
+"AGROFITO FILIAL IBITINGA",
+"AGROFITO FILIAL IRRIGACAO",
+"AGROFITO FILIAL POTIRENDABA",
+"AGROFITO FILIAL SANTA CRUZ DO RIO PARDO",
+"AGROFITO FILIAL TAIUVA",
+"AGROFITO FILIAL TUPA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 12
+},
+"26918077": {
+"razao": "MASSEN PRODUTOS BIOLOGICOS SA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"26936284": {
+"razao": "GCF BIO DO BRASIL LTDA",
+"fantasias": [
+"GCF BIO DO BRASIL"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 1
+},
+"26965741": {
+"razao": "QILU PHARMACEUTICAL LATIN AMERICA COMERCIO DE MEDICAMENTOS LTDA",
+"fantasias": [
+"QILU PHARMACEUTICAL LATIN AMERICA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 1
+},
+"27053861": {
+"razao": "FORBIO AGROCIENCIA LTDA",
+"fantasias": [
+"BIOFORT",
+"FORBIO",
+"FORBIO AGROSCIENCE"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 7
+},
+"27150699": {
+"razao": "AGROALLIANZ S.A.",
+"fantasias": [
+"AGROALLIANZ",
+"AGROALLIANZ S.A."
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 8
+},
+"27268763": {
+"razao": "LALLEMAND SOLUCOES BIOLOGICAS LTDA",
+"fantasias": [
+"LALLEMAND SOLUCOES BIOLOGICAS LTDA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 7
+},
+"27414524": {
+"razao": "EVA CRISTINA FONTOURA ACOSTA LTDA",
+"fantasias": [
+"DAVIDA GROUP"
+],
+"situacao": "Ativa",
+"uf": "PB",
+"estabelecimentos": 1
+},
+"27603477": {
+"razao": "LABS AGRO LTDA",
+"fantasias": [
+"AMERICA LATINA AGRICULTURA SUSTENTAVEL"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 1
+},
+"27899942": {
+"razao": "INOCULAR SOLUCOES BIOTECNOLOGICAS LTDA",
+"fantasias": [
+"INOCULAR BIOSOLUCOES"
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 1
+},
+"28514525": {
+"razao": "ZHONGSHAN QUIMICA DO BRASIL LTDA.",
+"fantasias": [
+"ZHONGSHAN QUIMICA DO BRASIL LTDA",
+"ZHONGSHAN QUIMICA DO BRASIL LTDA.",
+"ZSCHEM"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 12
+},
+"28689723": {
+"razao": "INDIGO BRAZIL AGRICULTURA LTDA.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 17
+},
+"28895800": {
+"razao": "BIODIVERSITA SERVICOS DE APOIO AGRICOLA LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"29194673": {
+"razao": "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA",
+"fantasias": [
+"BIOTA INNOVATIONS"
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 3
+},
+"29232706": {
+"razao": "GREEN BIOTECH BRASIL BIOTECNOLOGIA COMERCIO E SERVICOS LTDA",
+"fantasias": [
+"GREEN BIOTECH BRASIL"
+],
+"situacao": "Ativa",
+"uf": "RJ",
+"estabelecimentos": 2
+},
+"29513685": {
+"razao": "BIONAT SOLUCOES BIOLOGICAS LTDA EM RECUPERACAO JUDICIAL",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"29682798": {
+"razao": "INOVAGRI COMERCIO E IMPORTACAO DE PRODUTOS AGRICOLAS LTDA",
+"fantasias": [
+"INOVATEC PECAS E MAQUINAS AGRICOLAS"
+],
+"situacao": "Ativa",
+"uf": "SE",
+"estabelecimentos": 4
+},
+"30046328": {
+"razao": "BIO FORCE AGROSCIENCIES LTDA",
+"fantasias": [
+"BIO FORCE"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"30190475": {
+"razao": "SIMPLE AGRO SISTEMAS LTDA",
+"fantasias": [
+"SIMPLE AGRO"
+],
+"situacao": "Ativa",
+"uf": "GO",
+"estabelecimentos": 4
+},
+"30482164": {
+"razao": "BSS INDUSTRIA E COMERCIO DE INSUMOS BIOLOGICOS LTDA",
+"fantasias": [
+"BSS BACTERIA SCIENCE SOLUTIONS"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 1
+},
+"30592353": {
+"razao": "PROVIVI DO BRASIL SERVICOS AGRICOLAS LTDA",
+"fantasias": [
+"PROVIVI DO BRASIL"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"30705509": {
+"razao": "GAIA AGRO SOLUTIONS COMERCIO IMPORTACAO E EXPORTACAO LTDA",
+"fantasias": [
+"GAIA AGRO SOLUTIONS",
+"GAIA AGROSOLUTIONS"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"31322173": {
+"razao": "BIOVIRTUS SOLUCOES AMBIENTAIS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"31359178": {
+"razao": "TOYOBO DO BRASIL PRODUTOS BIOLOGICOS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 4
+},
+"31585324": {
+"razao": "FERTILITATIS INNOVATIO PESQUISAS LTDA",
+"fantasias": [
+"AMINNOVATIO"
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 1
+},
+"31638886": {
+"razao": "APOENA BIOSOLUCOES DO BRASIL LTDA",
+"fantasias": [
+"APOENA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"31993778": {
+"razao": "ADGA AGROCIENCIA LTDA",
+"fantasias": [
+"ADGA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"32173295": {
+"razao": "PILZER BIOTECNOLOGIA AGROPECUARIA LTDA",
+"fantasias": [
+"PILZER"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 1
+},
+"33671093": {
+"razao": "AMTEC BIOAGRICOLA LTDA",
+"fantasias": [
+"AMTEC BIO AGRICOLA",
+"AMTEC BIOAGRICOLA"
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 3
+},
+"33824613": {
+"razao": "PERTERRA INSUMOS AGROPECUARIOS S.A EM RECUPERACAO JUDICIAL",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 4
+},
+"34807954": {
+"razao": "GREENUP ASSESSORIA, IMPORTACAO E AGRICULTURA SUSTENTAVEL LTDA",
+"fantasias": [
+"GREENUP SOLUTIONS"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 6
+},
+"34866068": {
+"razao": "SM AGROCARE BRASIL IMPORTACAO COMERCIO E SERVICOS AGRICOLAS LTDA",
+"fantasias": [
+"SML DO BRASIL"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"35274807": {
+"razao": "BRILLIANCE PRODUTOS AGRICOLAS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"35345304": {
+"razao": "IDEELAB BIOTECNOLOGIA S/A",
+"fantasias": [
+"IDEELAB BIOTECNOLOGIA S/A"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"36213615": {
+"razao": "BIOSSINTESE AGRISCIENCE LTDA",
+"fantasias": [
+"BIOSSINTESE AGRI SCIENCE"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"36932917": {
+"razao": "NOEN BIOTECNOLOGIA LTDA",
+"fantasias": [
+"BIOSPHERA - AGRO SOLUTIONS"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 2
+},
+"37132448": {
+"razao": "INOVATIS AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA",
+"fantasias": [
+"INNOVATHYS"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"37373841": {
+"razao": "HUBIO BIOPAR AGRO INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS E BIOLOGICOS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 9
+},
+"37422096": {
+"razao": "GOPLAN S/A",
+"fantasias": [
+"GOPLAN"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 8
+},
+"39380516": {
+"razao": "SYMBORG PARTICIPACOES LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"39496730": {
+"razao": "AGRICONNECTION IMPORTADORA E EXPORTADORA DE INSUMOS AGRICOLAS LTDA",
+"fantasias": [
+"********",
+"AGRICONNECTION"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 25
+},
+"39726593": {
+"razao": "VALEOURO BIOTEC S/A",
+"fantasias": [
+"VALEOURO BIOTEC"
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 6
+},
+"39922766": {
+"razao": "MB ENZYMAS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"40172873": {
+"razao": "CARVALHO E COELHO FERTILIZANTES S/A",
+"fantasias": [
+"REVERSA FERTILIZANTES"
+],
+"situacao": "Ativa",
+"uf": "MG",
+"estabelecimentos": 1
+},
+"40189349": {
+"razao": "G. H. AGROINDUSTRIAL IMPORTACAO E EXPORTACAO LTDA",
+"fantasias": [
+"G. H. INSUMOS AGROINDUSTRIAL."
+],
+"situacao": "Ativa",
+"uf": "RO",
+"estabelecimentos": 1
+},
+"40381863": {
+"razao": "POLLENS ASSESSORIA, IMPORTACAO E EXPORTACAO LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"41092844": {
+"razao": "MAR AZUL BIOTECNOLOGIA LTDA",
+"fantasias": [
+"MAR AZUL FERTILIZANTES"
+],
+"situacao": "Ativa",
+"uf": "ES",
+"estabelecimentos": 1
+},
+"41515908": {
+"razao": "WYNCA DO BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"41739287": {
+"razao": "AGROBEATS DEFENSIVOS AGRICOLAS LTDA",
+"fantasias": [
+"AGROBEATS"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"42167980": {
+"razao": "BIOPAR PRODUTOS BIOLOGICOS DO PARANA S/A",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 3
+},
+"42350790": {
+"razao": "AGROCILLUS IMPORTACAO E EXPORTACAO LTDA.",
+"fantasias": [
+"AGROCILLUS"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"42446292": {
+"razao": "GRANBIO AGROCIENCIA PRODUTOS AGRICOLAS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"42462952": {
+"razao": "SUMITOMO CHEMICAL DO BRASIL REPRESENTACOES LIMITADA",
+"fantasias": [
+"FILIAL BUENOS AIRES",
+"SUMITOMO CHEMICAL DO BRASIL LTDA"
+],
+"situacao": "Baixada",
+"uf": "SP",
+"estabelecimentos": 6
+},
+"42491315": {
+"razao": "BIAGRO COMERCIO E DISTRIBUICAO DE INSUMOS AGROPECUARIOS LTDA",
+"fantasias": [
+"BIAGRO"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 15
+},
+"43127570": {
+"razao": "IMEVE - INDUSTRIA DE MEDICAMENTOS VETERINARIOS LTDA",
+"fantasias": [
+"IMEVE"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"44509814": {
+"razao": "NOVA DO BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 5
+},
+"44552174": {
+"razao": "ORIGEO COMERCIO DE PRODUTOS AGROPECUARIOS S.A",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 17
+},
+"45365558": {
+"razao": "VITTIA S.A.",
+"fantasias": [
+"BIO SOJA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 15
+},
+"45407704": {
+"razao": "HAILIR BRASIL DEFENSIVOS AGRICOLAS LTDA",
+"fantasias": [
+"HAILIR BRASIL"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"45698161": {
+"razao": "ENVIRONMENTAL SCIENCE DO BRASIL LTDA.",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 4
+},
+"45923627": {
+"razao": "SOMAX AGRO DO BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 10
+},
+"46057324": {
+"razao": "SAAGAR AGRO BIOTECNOLOGIA LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SC",
+"estabelecimentos": 1
+},
+"47067525": {
+"razao": "LOUIS DREYFUS COMPANY BRASIL S.A.",
+"fantasias": [
+"COINBRA",
+"COINBRA S.A.",
+"COMERCIO E INDUSTRIA BRASILEIRAS COIMBRA S A",
+"COMERCIO E INDUSTRIA BRASILEIRAS COMINBRA S/A",
+"COMERCIO E INDUSTRIAS BRASILEIRAS COINBRA S/A",
+"LOUIOS DREYFUS COMPANY BRASIL",
+"LOUIS DREYFUS COMMODITES BRASIL S.A.",
+"LOUIS DREYFUS COMMODITIES BRASIL",
+"LOUIS DREYFUS COMMODITIES BRASIL S.A.",
+"LOUIS DREYFUS COMPANY"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 233
+},
+"47154645": {
+"razao": "BALEINE AGRISCIENCE DO BRASIL LTDA",
+"fantasias": [
+"BALEINE AGRISCIENCE"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"47176755": {
+"razao": "HELM DO BRASIL MERCANTIL LTDA",
+"fantasias": [
+"HELM CARAZINHO",
+"HELM CUIABA",
+"HELM IBIPORA",
+"HELM UBERABA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 10
+},
+"47180625": {
+"razao": "CTVA PROTECAO DE CULTIVOS LTDA.",
+"fantasias": [
+"AGROMEN TECNOLOGIA LTDA",
+"F.T.",
+"SEMENTES DOW"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 78
+},
+"47226493": {
+"razao": "FERSOL INDUSTRIA E COMERCIO LTDA EM RECUPERACAO JUDICIAL",
+"fantasias": [
+"FERSOL",
+"FERSOL INDUSTRIA E COMERCIO LTDA-FILIAL TANGARA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 8
+},
+"47247705": {
+"razao": "NOVOZYMES LATIN AMERICA LTDA",
+"fantasias": [
+"NOVONESIS LA / NOVONESIS LATIN AMERICA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 4
+},
+"47257997": {
+"razao": "AGRICOLA ONLINE TRADING S.A. - EM LIQUIDACAO",
+"fantasias": [],
+"situacao": "Baixada",
+"uf": "SP",
+"estabelecimentos": 4
+},
+"47340406": {
+"razao": "BIOADUBO INDUSTRIA E COMERCIO DE FERTILIZANTES LTDA",
+"fantasias": [
+"BIOADUBO FERTILIZANTES"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 2
+},
+"47461523": {
+"razao": "MATRISOJA LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 2
+},
+"47656542": {
+"razao": "ON FARM BIO INSUMOS LTDA",
+"fantasias": [
+"ON FARM BIO INSUMOS"
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 3
+},
+"47754052": {
+"razao": "KUBIX AGROINDUSTRIAL LTDA",
+"fantasias": [
+"KUBIX AGROINDUSTRIAL"
+],
+"situacao": "Baixada",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"47887525": {
+"razao": "IASA DO BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 1
+},
+"47948960": {
+"razao": "BIOND LTDA",
+"fantasias": [
+"BIOND"
+],
+"situacao": "Ativa",
+"uf": "TO",
+"estabelecimentos": 1
+},
+"47983211": {
+"razao": "AGRILEAN INPUTS S.A.",
+"fantasias": [
+"AGRILEAN INPUTS",
+"AGRILEAN INPUTS SA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 6
+},
+"48054057": {
+"razao": "NOVACHEM IMPORTACAO E COMERCIO LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 2
+},
+"48212546": {
+"razao": "SOLAGRO SOLUCOES AGRICOLAS LTDA",
+"fantasias": [
+"SOLAGRO SOLUCOES AGRICOLAS"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"48519570": {
+"razao": "GSP AGROQUIMICA DO BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 1
+},
+"48537733": {
+"razao": "CERTIS BIOLOGICOS DO BRASIL LTDA",
+"fantasias": [
+"CERTIS BIOLOGICOS"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"48539407": {
+"razao": "BASF SA",
+"fantasias": [
+"BASF",
+"BASF S.A.",
+"BASF S/A"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 124
+},
+"48667721": {
+"razao": "NAVE BIO SCIENCE LTDA",
+"fantasias": [
+"NAVE BIO SCIENCE"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"49005206": {
+"razao": "SOUND AGRICULTURE DO BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"50025469": {
+"razao": "ULTRAFINE TECHNOLOGIES GESTAO EMPRESARIAL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 4
+},
+"50157389": {
+"razao": "NGC AGROSCIENCES BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"50641022": {
+"razao": "JOTEW SERVICE LTDA",
+"fantasias": [
+"JOTEW SERVICE"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 5
+},
+"50752995": {
+"razao": "KESAI EAGROW DO BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 4
+},
+"51006381": {
+"razao": "FOISON DO BRASIL DEFENSIVOS AGRICOLAS E COMERCIO LTDA",
+"fantasias": [
+"FOISON DO BRASIL DEFENSIVOS AGRICOLAS E COMERCIO"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 2
+},
+"51833994": {
+"razao": "AMERIBRAS INDUSTRIA E COMERCIO LTDA.",
+"fantasias": [
+"AMERIBRAS INDUSTRIA E COMERCIO"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 6
+},
+"51915873": {
+"razao": "GENOMA BIOTECNOLOGIA LTDA",
+"fantasias": [
+"GENOMA BIOTECNOLOGIA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 3
+},
+"52014638": {
+"razao": "AGROTERRUM LTDA",
+"fantasias": [
+"AGROTERRUM"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"52218683": {
+"razao": "AGROLABIOTEC PRODUTOS E SERVICOS PARA O CAMPO LTDA",
+"fantasias": [
+"AGROLABIOTEC"
+],
+"situacao": "Ativa",
+"uf": "GO",
+"estabelecimentos": 1
+},
+"52673615": {
+"razao": "BERNAL ADMINISTRACAO PARTICIPACAO SOCIETARIA LTDA",
+"fantasias": [
+"BERNAL ADMINISTRACAO PARTICIPACOA SOCIETARIA"
+],
+"situacao": "Ativa",
+"uf": "GO",
+"estabelecimentos": 1
+},
+"53092147": {
+"razao": "AGPLANT BIOPRODUTOS LTDA",
+"fantasias": [
+"AGPLANT"
+],
+"situacao": "Ativa",
+"uf": "TO",
+"estabelecimentos": 1
+},
+"53309291": {
+"razao": "MAXUNITECH DO BRASIL LTDA",
+"fantasias": [
+"MAXUNITECH"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"53353763": {
+"razao": "53.353.763 YURI LOPES GABRIEL",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"53404736": {
+"razao": "AGROLIMUDA DO BRASIL LTDA",
+"fantasias": [
+"AGROLIMUDA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"53476996": {
+"razao": "DEKALPAR BRASIL LTDA",
+"fantasias": [
+"DEKALPAR BRASIL"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 4
+},
+"53639871": {
+"razao": "MATIZA INDUSTRIALIZACAO AGROBIOLOGICA LTDA",
+"fantasias": [
+"MATIZA AGROBIOLOGICA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"53875432": {
+"razao": "ASCENZA BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 5
+},
+"54195645": {
+"razao": "JUBAILI BRASIL LTDA",
+"fantasias": [
+"JUBAILI"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 5
+},
+"54796176": {
+"razao": "ZHONGXUN DO BRASIL LTDA",
+"fantasias": [
+"ZHONGXUN",
+"ZHONGXUN DO BRASIL"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 7
+},
+"54995261": {
+"razao": "STOLLER DO BRASIL LTDA",
+"fantasias": [
+"STOLLER",
+"STOLLER DO BRASIL LTDA."
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 21
+},
+"55991921": {
+"razao": "DINAGRO AGROPECUARIA LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 8
+},
+"56239481": {
+"razao": "LONGWIND CROPSCIENCE BRAZIL LTDA",
+"fantasias": [
+"LONGWIND"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 2
+},
+"56900226": {
+"razao": "NEWTOP AGRO BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 1
+},
+"57162404": {
+"razao": "4TERRA COMERCIO E SERVICOS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"59844287": {
+"razao": "BASF AGRICULTURAL SOLUTIONS BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 28
+},
+"60066958": {
+"razao": "TACTO BIOTECNOLOGIA E AGROPECUARIA LTDA",
+"fantasias": [
+"TACTO BIOTECNOLOGIA E AGROPECUARIA LTDA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 2
+},
+"60398138": {
+"razao": "ICL AMERICA DO SUL S.A.",
+"fantasias": [
+"PRODUQUIMICA",
+"PRODUQUIMICA INDUSTRIA E COMERCIO LTDA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 37
+},
+"60492212": {
+"razao": "SUMITOMO CORPORATION DO BRASIL S/A",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 12
+},
+"60498706": {
+"razao": "CARGILL AGRICOLA S A",
+"fantasias": [
+"CARGIL",
+"CARGIL AGRICOLA",
+"CARGIL AGRICOLA S.A.",
+"CARGILL",
+"CARGILL - DEPOSITO",
+"CARGILL -DEPOSITO",
+"CARGILL AGRICOLA",
+"CARGILL AGRICOLA INTERNACIONAL",
+"CARGILL AGRICOLA S.A.",
+"CARGILL AGRICOLA S/A"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 489
+},
+"60744463": {
+"razao": "SYNGENTA PROTECAO DE CULTIVOS LTDA",
+"fantasias": [
+"SYNGENTA PROTECAO DE CULTIVOS",
+"SYNGENTA PROTECAO DE CULTIVOS LTDA",
+"ZENECA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 112
+},
+"60889633": {
+"razao": "LIMIN BIOTECHNOLOGY DO BRASIL  LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"61045975": {
+"razao": "GLYMAX BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 1
+},
+"61139697": {
+"razao": "MITSUI & CO. (BRASIL) S.A.",
+"fantasias": [
+"MITSUI BRASILEIRA IMPORTACAO E EXPORTACAO LTDA"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 11
+},
+"61142550": {
+"razao": "IHARABRAS SA INDUSTRIAS QUIMICAS",
+"fantasias": [
+"IHARABRAS",
+"IHARABRAS S/A INDUSTRIAS QUIMICAS",
+"IHARABRAS S/A. INDUSTRIAS QUIMICAS"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 33
+},
+"61156501": {
+"razao": "MOSAIC FERTILIZANTES DO BRASIL LTDA.",
+"fantasias": [
+"CARGILL",
+"MOSAIC",
+"MOSAIC FERTILIZANTES",
+"MOSAIC FERTILIZANTES DO BRASIL LTDA",
+"MOSAIC FERTILIZANTES DO BRASIL LTDA.",
+"MOSAIC FERTILIZANTES DO BRASIL S/A",
+"SOLORRICO",
+"SOLORRICO SA. INDUSTRIA E COMERCIO"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 208
+},
+"64858525": {
+"razao": "MONSANTO DO BRASIL LTDA",
+"fantasias": [
+"MONSANTO BRASIL LTDA",
+"MONSANTO DO BRASIL",
+"MONSANTO DO BRASIL LTDA",
+"MONSANTO DO BRASIL LTDA.",
+"SEARLE"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 167
+},
+"65011967": {
+"razao": "OXIQUIMICA AGROCIENCIA LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 3
+},
+"65338905": {
+"razao": "DEU ALPHA CHEMICAL LTDA",
+"fantasias": [
+"DEU ALPHA CHEMICAL"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 1
+},
+"65603714": {
+"razao": "ARUA COMERCIO E SERVICOS LTDA",
+"fantasias": [
+"ARUA COMERCIO E SERVICOS"
+],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 5
+},
+"67267457": {
+"razao": "ASCRIBE BIOSCIENCE BRASIL LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SP",
+"estabelecimentos": 1
+},
+"69578628": {
+"razao": "AGROBEATS AGRONEGOCIO LTDA",
+"fantasias": [
+"AGROBEATS"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 1
+},
+"72097017": {
+"razao": "DE SANGOSSE AGROQUIMICA LTDA",
+"fantasias": [
+"DE SANGOSSE AGROQUIMICA LTDA",
+"DE SANGOSSE AGROQUIMICA LTDA - FILIAL 3"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 4
+},
+"74178815": {
+"razao": "JCO - INDUSTRIA E COMERCIO DE FERTILIZANTES LTDA",
+"fantasias": [
+"JCO",
+"JCO FERTILIZANTES",
+"JCO FERTILIZNTES"
+],
+"situacao": "Ativa",
+"uf": "BA",
+"estabelecimentos": 8
+},
+"75007385": {
+"razao": "AGROCETE INDUSTRIA DE FERTILIZANTES LTDA",
+"fantasias": [
+"AGROCETE",
+"AGROCETE BRASIL"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 3
+},
+"75263400": {
+"razao": "NORTOX SA",
+"fantasias": [
+"NORTOX",
+"NORTOX CENTRO-OESTE",
+"NORTOX S/A"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 20
+},
+"75797456": {
+"razao": "NOVOZYMES BIOAG PRODUTOS PARA AGRICULTURA LTDA",
+"fantasias": [
+"NOVONESIS BIOAG"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 4
+},
+"76098219": {
+"razao": "COOPAVEL COOPERATIVA AGROINDUSTRIAL",
+"fantasias": [
+"CENTRO DE EXPERIMENTACAO E TREINAMENTO AGROPECUARIO",
+"COOPAVEL",
+"COOPAVEL CARNES E FRIOS",
+"COOPAVEL COOPERATIVA AGROINDUSTRIAL",
+"COOPAVEL COOPERATIVA AGROINDUSTRIAL - UBS",
+"COPAVEL"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 79
+},
+"76159359": {
+"razao": "NITRO 1000 INDUSTRIA E COMERCIO DE PRODUTOS AGROPECUARIOS E TEXTEIS LTDA",
+"fantasias": [
+"NITRO 1000"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 1
+},
+"77294254": {
+"razao": "AMAGGI EXPORTACAO E IMPORTACAO LTDA",
+"fantasias": [
+"AMAGGI",
+"AMAGGI EXPORTACAO E IMPORTACAO",
+"AMAGGI EXPORTACAO E IMPORTACAO LTDA",
+"AMAGGI EXPORTACAO E IMPORTACAO LTDA.",
+"SEMAGGIL",
+"SEMENTES MAGGI"
+],
+"situacao": "Ativa",
+"uf": "MT",
+"estabelecimentos": 129
+},
+"78817897": {
+"razao": "SEMENTES E CEREAIS BORTOLUZZI LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "SC",
+"estabelecimentos": 37
+},
+"79114450": {
+"razao": "COCAMAR COOPERATIVA AGROINDUSTRIAL",
+"fantasias": [
+"COCAMAR",
+"COCAMAR COOPERATIVA AGROINDUSTRIAL",
+"COCAMAR SEDE",
+"E-COMMERCE",
+"FABRICA DE OLEO",
+"INDUSTRIA DE FERTILIZANTES FOLIARES",
+"MOINHO DE TRIGO MARIALVA",
+"MOINHO DE TRIGO UNIAO DA VITORIA",
+"RESTAURANTE COCAMAR",
+"UNIDADE ALTONIA"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 311
+},
+"82007386": {
+"razao": "FERTIBIUS BRASIL INDUSTRIA DE FERTILIZANTES LTDA",
+"fantasias": [
+"FERTIBIUS",
+"FERTIBIUS BRASIL"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 2
+},
+"88446067": {
+"razao": "LANDRIN INDUSTRIA E COMERCIO DE INSETICIDAS LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 2
+},
+"90810706": {
+"razao": "FERTIPAR- FERTILIZANTES DO PARANA LTDA",
+"fantasias": [
+"FERTIPAR",
+"FERTIPAR FERTILIZANTES DO PARANA LIMITADA",
+"FERTIPAR FERTILIZANTES DO PARANA LTDA",
+"FERTPAR"
+],
+"situacao": "Ativa",
+"uf": "PR",
+"estabelecimentos": 46
+},
+"92213057": {
+"razao": "BIOAGRO INDUSTRIA E COMERCIO AGROPECUARIO LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 3
+},
+"93763555": {
+"razao": "ALPHA QUIMICA LTDA",
+"fantasias": [
+"ALPHA QUIMICA"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 7
+},
+"94813102": {
+"razao": "TRES TENTOS AGROINDUSTRIAL S/A",
+"fantasias": [
+"3 TENTOS",
+"TRANSPORTES 3 TENTOS",
+"TRES TENTOS",
+"TRES TENTOS AGROINDUSTRIAL",
+"TRES TENTOS AGROINDUSTRIAL LTDA",
+"TRES TENTOS AGROINDUSTRIAL S/A",
+"TRI FERTIL"
+],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 112
+},
+"97246748": {
+"razao": "C.VACCARO & CIA LTDA",
+"fantasias": [],
+"situacao": "Ativa",
+"uf": "RS",
+"estabelecimentos": 54
+}
+}
+}
