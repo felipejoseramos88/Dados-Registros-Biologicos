@@ -1,5 +1,5 @@
 {
- "geradoEm": "25/12/2026 12h40",
+ "geradoEm": "25/12/2026 13h42",
  "coletas": [
   {
    "coleta": "Cadastro CNPJ (Receita Federal)",
@@ -27,16 +27,16 @@
     "nova tentativa às 12h17, se a da manhã falhar ou atrasar"
    ],
    "ultima": {
-    "quando": "24/12/2026 17h42",
+    "quando": "25/12/2026 13h36",
     "origem": "agendada",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51663588356"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51815652214"
    },
    "ultimaComSucesso": {
-    "quando": "24/12/2026 17h42",
+    "quando": "25/12/2026 13h36",
     "origem": "agendada",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51663588356"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51815652214"
    },
    "falhasSeguidas": 0
   },
@@ -181,16 +181,16 @@
     "07h29 em Brasília, dias úteis, antes da leitura da plataforma (07h44)"
    ],
    "ultima": {
-    "quando": "25/12/2026 12h40",
+    "quando": "25/12/2026 13h41",
     "origem": "após outra coleta",
     "resultado": "in_progress",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51808669103"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51816246571"
    },
    "ultimaComSucesso": {
-    "quando": "24/12/2026 18h08",
+    "quando": "25/12/2026 12h40",
     "origem": "após outra coleta",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51667292152"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51808669103"
    },
    "falhasSeguidas": 0
   }
