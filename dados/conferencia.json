@@ -1,5 +1,5 @@
 {
- "geradoEm": "25/12/2026 18h11",
+ "geradoEm": "26/12/2026 11h52",
  "resumo": {
   "produtos": 1476,
   "registrosLidos": 2740,
@@ -19,35 +19,35 @@
   {
    "fonte": "Diário Oficial",
    "data": "24/12/2026",
-   "dias": 1,
+   "dias": 2,
    "limiteDias": 5,
    "alerta": false
   },
   {
    "fonte": "Planilha de registros do MAPA",
    "data": "13/08/2026",
-   "dias": 134,
+   "dias": 135,
    "limiteDias": 90,
    "alerta": true
   },
   {
    "fonte": "Filas conjuntas CGAA",
    "data": "21/12/2026",
-   "dias": 4,
+   "dias": 5,
    "limiteDias": 45,
    "alerta": false
   },
   {
    "fonte": "Distribuição de processos",
    "data": "21/12/2026",
-   "dias": 4,
+   "dias": 5,
    "limiteDias": 180,
    "alerta": false
   },
   {
    "fonte": "Agrofit",
    "data": "25/12/2026",
-   "dias": 0,
+   "dias": 1,
    "limiteDias": 3,
    "alerta": false
   }
