@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [coleta_dou.py, extrair_atos_cgaa.py, .github/workflows/coleta_dou.yml]
+    paths: [coleta_dou.py, extrair_atos_cgaa.py, identidade.py, .github/workflows/coleta_dou.yml]
 permissions:
   contents: write
 jobs:

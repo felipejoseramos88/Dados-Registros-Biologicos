@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [cruzar_bases.py, montar_painel_registros.py, mapa_filas_painel.py, depara_registros.py, alvos_registros.py, coleta_cnpj.py, validar_dados.py, dados/ibama_fila_processos.json, dados/ibama_painel.json, montar_fila_ibama.py, dados/depara_manual.json, dados/dou_registros_lacuna.json, registrar_execucoes.py, .github/workflows/cruzamento.yml]
+    paths: [identidade.py, cruzar_bases.py, montar_painel_registros.py, mapa_filas_painel.py, depara_registros.py, alvos_registros.py, coleta_cnpj.py, validar_dados.py, dados/ibama_fila_processos.json, dados/ibama_painel.json, montar_fila_ibama.py, dados/depara_manual.json, dados/dou_registros_lacuna.json, registrar_execucoes.py, .github/workflows/cruzamento.yml]
 concurrency:
   group: cruzamento
   cancel-in-progress: false
@@ -46,7 +46,7 @@ jobs:
         run: python -u validar_dados.py
       - name: Em falha, manter na plataforma a última versão boa
         if: steps.validar.outcome == 'failure'
-        run: git checkout HEAD -- dados/painel dados/painel_registros.json dados/depara_registros.json
+        run: git checkout HEAD -- dados/painel dados/painel_registros.json dados/depara_registros.json dados/ibama_fila_processos.json
       - name: Gravar o resultado no repositório
         run: |
           git config user.name "cruzamento"

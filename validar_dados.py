@@ -4,9 +4,9 @@ Roda no workflow de cruzamento, depois de montar o recorte da aba Registros. Com
 gravada no repositório (HEAD) e confere formato, integridade do de-para e tamanho das partes. Resultado em
 dados/validacao.json, com status "ok", "alerta" ou "falha".
 
-Em "falha", o workflow devolve dados/painel e dados/painel_registros.json à última versão boa (a plataforma continua
-com os dados anteriores), grava só o validacao.json e termina com erro (o GitHub avisa por e-mail quem mantém o
-repositório). Em "alerta", os dados seguem e o aviso fica registrado.
+Em "falha", o workflow devolve dados/painel, dados/painel_registros.json, o de-para e a fila consolidada à última versão
+boa (a plataforma continua com os dados anteriores, todos da mesma data), grava só o validacao.json e termina com erro
+(o GitHub avisa por e-mail quem mantém o repositório). Em "alerta", os dados seguem e o aviso fica registrado.
 """
 import json, os, re, subprocess, sys, datetime
 
@@ -56,9 +56,23 @@ for arq, nome, f, lim, nivel in METRICAS:
     else:
         ok(f"Volume · {nome}", f"{vb} → {va}")
 
+# 2b. leitura completa dos atos do Diário Oficial: itens do texto x itens lidos, ato por ato
+dou = atual("dou_registros_cgaa.json") or {}
+NOME_ATO = {"concessao": "registros concedidos", "pedido": "pedidos de registro", "pos_registro": "pós-registro"}
+zerados, faltam, lidos, no_texto = [], [], 0, 0
+for a in dou.get("atos", []):
+    if a.get("tipo") not in ("concessao", "pedido"): continue
+    t, l = a.get("itensTexto") or 0, a.get("itensLidos") or 0
+    lidos += min(l, t); no_texto += t
+    rot = f"ato {a['ato']} de {a['publicacao']} ({NOME_ATO[a['tipo']]}): {l} de {t} itens"
+    if not l: zerados.append(rot)
+    elif l < t: faltam.append(rot)
+if zerados: falha("Leitura dos atos do Diário Oficial", "ato lido com zero itens · " + "; ".join(zerados))
+elif faltam: alerta("Leitura dos atos do Diário Oficial", "; ".join(faltam))
+else: ok("Leitura dos atos do Diário Oficial", f"{lidos} de {no_texto} itens de registros e pedidos lidos")
+
 # 3. formato das datas
 erros = []
-dou = atual("dou_registros_cgaa.json") or {}
 for c in dou.get("concedidos", []):
     if not DATA.match(c.get("publicacao", "")): erros.append(f"concedido {c.get('registro')}: publicação '{c.get('publicacao')}'")
 for p in dou.get("pedidos", []):
@@ -75,12 +89,24 @@ if dp and fila:
         probs.append(f"{len(dp['itens'])} itens no de-para para {len(fila['pendentes'])} pedidos na fila")
     if dp.get("lidoIbama") != fila.get("lidoEm"):
         probs.append(f"de-para feito sobre a leitura do Ibama de {dp.get('lidoIbama')}, fila de {fila.get('lidoEm')}")
-    regs = {}
+    regs, etapas = {}, {}
     for x in dp.get("itens", []):
-        if x[7]: regs.setdefault(x[7], []).append(x[0])
+        if x[7]: regs.setdefault(x[7].lstrip("0"), []).append(x[0])
+    for x in dp.get("registrados", []):
+        if not x[6] or not x[7]: probs.append(f"{x[0]} contado como registrado sem número ou fonte do registro")
+        else: regs.setdefault(x[6].lstrip("0"), []).append(x[3] or x[4])
     dup = {r: k for r, k in regs.items() if len(k) > 1}
     if dup: probs.append("mesmo registro ligado a mais de um pedido: " + "; ".join(f"{r} ({', '.join(k)})" for r, k in list(dup.items())[:5]))
-    falha("Integridade do de-para", " · ".join(probs)) if probs else ok("Integridade do de-para", f"{len(dp['itens'])} pedidos, nenhum registro em dois pedidos")
+    # um pedido não pode estar em duas linhas: cada processo, do Ibama ou do MAPA, aparece uma vez
+    for r in fila.get("pendentes", []):
+        for p in {r[6], r[8]} - {""}: etapas.setdefault(p, []).append(f"{r[1]} ({r[0]})")
+    for r in fila.get("registrados", []):
+        for p in {r[3], r[5]} - {""}: etapas.setdefault(p, []).append(f"{r[0]} (registrado)")
+    for r in fila.get("encerrados", []): etapas.setdefault(r[3], []).append(f"{r[0]} (encerrado)")
+    rep = {p: v for p, v in etapas.items() if len(v) > 1}
+    if rep: probs.append("processo em mais de uma linha da fila: " + "; ".join(f"{p}: {', '.join(v)}" for p, v in list(rep.items())[:5]))
+    falha("Integridade do de-para", " · ".join(probs)) if probs else ok("Integridade do de-para",
+        f"{len(dp['itens'])} pedidos e {len(dp.get('registrados', []))} já registrados na consolidação, sem registro nem processo repetido")
 else:
     falha("Integridade do de-para", "depara_registros.json ou ibama_fila_processos.json ausente")
 
@@ -110,6 +136,10 @@ if base:
             if p.get("geradoEm") != base.get("geradoEm"): probs.append(f"{arq} com geradoEm diferente")
             if os.path.getsize(D + arq) > 250_000: probs.append(f"{arq} com mais de 250 KB")
     if os.path.getsize(D + "painel/registros_base.json") > 250_000: probs.append("registros_base.json com mais de 250 KB")
+    # a leitura do Ibama e o de-para vão no mesmo arquivo e têm de ser da mesma data
+    bf, bd = base.get("fila") or {}, base.get("depara") or {}
+    if not bf.get("pendentes"): probs.append("registros_base.json sem a fila consolidada")
+    elif bf.get("lidoEm") != bd.get("lidoIbama"): probs.append(f"fila lida em {bf.get('lidoEm')} e de-para feito sobre a leitura de {bd.get('lidoIbama')}")
     falha("Partes da aba Registros", " · ".join(probs)) if probs else ok("Partes da aba Registros", f"geradoEm {base.get('geradoEm')}")
 else:
     falha("Partes da aba Registros", "registros_base.json ausente")

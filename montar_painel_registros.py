@@ -8,6 +8,7 @@ def o(d):
 dou, bruto = L("dou_registros_cgaa.json"), L("dou_atos_cgaa_bruto.json")
 pl, conf, ch = L("mapa_registros_concedidos_bio.json"), L("conferencia.json"), L("chaves_produtos.json")
 fi = L("mapa_filas_cgaa.json")
+from identidade import AGENTES
 from mapa_filas_painel import mapa_filas
 from alvos_registros import resumo as _alvos_resumo
 dp = json.load(open(D + "depara_registros.json")) if __import__("os").path.exists(D + "depara_registros.json") else None
@@ -22,7 +23,10 @@ import os as _os
 lac = L("dou_registros_lacuna.json") if _os.path.exists(D + "dou_registros_lacuna.json") else None
 _lac_conc = [c for c in (lac or {}).get("concedidos", []) if c["biologico"] and not c.get("tecnico")]
 _regs_dou = {c["registro"].lstrip("0") for c in dou["concedidos"]}
-conc = sorted([c for c in dou["concedidos"] if c["biologico"] and not c.get("tecnico")] + [c for c in _lac_conc if c["registro"].lstrip("0") not in _regs_dou],
+# quando a planilha do MAPA alcançar um registro já lido no Diário Oficial, ele conta uma vez só, pela planilha
+_regs_pl = {re.sub(r"\D", "", p["registro"]).lstrip("0") for p in pl["produtos"]}
+conc = sorted([c for c in dou["concedidos"] if c["biologico"] and not c.get("tecnico") and c["registro"].lstrip("0") not in _regs_pl]
+              + [c for c in _lac_conc if c["registro"].lstrip("0") not in _regs_dou | _regs_pl],
               key=lambda c: (o(c["publicacao"]), c["item"]), reverse=True)
 ped = sorted([p for p in dou["pedidos"] if p["biologico"]], key=lambda p: (o(p["publicacao"]), p["item"]), reverse=True)
 pl26 = sorted([p for p in pl["produtos"] if p["aprovacao"].endswith("/2026")], key=lambda p: o(p["aprovacao"]), reverse=True)
@@ -35,17 +39,14 @@ def sub(p):
     return "mercado"
 import unicodedata
 def curto(s, n):
-    s = re.sub(r"\s*(LTDA\.?|S/?A\.?|S\.A\.?|EIRELI|ME|EPP)\b.*$", "", s or "", flags=re.I).strip(" ,.-–")
+    s = re.sub(r"(?:\s+|,\s*)(LTDA\.?|S/?A\.?|S\.A\.?|EIRELI|ME|EPP)\b.*$", "", s or "", flags=re.I).strip(" ,.-–")
     s = re.sub(r"\s+-\s+[^-]+/[A-Z]{2}$", "", s)
     return s[:n]
 sits = []
 def sit(s):
     if s not in sits: sits.append(s)
     return sits.index(s)
-BIO = re.compile(r"Bacillus|Trichoderma|Beauveria|Metarhizium|Cordyceps|Isaria|Purpureocillium|Pochonia|Paecilomyces|Pseudomonas|"
-                 r"Streptomyces|Clonostachys|Chromobacterium|Burkholderia|Bradyrhizobium|Azospirillum|v[íi]rus|baculo|Trichogramma|Cotesia|"
-                 r"Neoseiulus|Phytoseiulus|Orius|Steinernema|Heterorhabditis|extrato|óleo|ferom|feromônio|Saccharomyces|Hirsutella|Lecanicillium|"
-                 r"Akanthomyces|microb|biol[oó]g|Willaertia|RNA|Melaleuca|Azadirachta|Quillaja|Reynoutria|Ascophyllum|Ecklonia", re.I)
+BIO = re.compile(AGENTES + r"|Bradyrhizobium|Azospirillum|v[íi]rus|baculo|extrato|óleo|ferom|feromônio|microb|biol[oó]g|RNA|Ascophyllum|Ecklonia", re.I)
 def bio(p):
     so_alvo = all("Inclusão de Alvo" in e["situacao"] for e in p["etapas"])
     return not so_alvo or bool(BIO.search(p["agente"] + " " + " ".join(p["marcas"])))
@@ -69,9 +70,7 @@ def pos_reg():
     bios |= {re.sub(r"\D", "", p["registro"]).lstrip("0") for p in pl["produtos"]}
     bios |= {c["registro"].lstrip("0") for c in dou["concedidos"] if c["biologico"]}
     P = dou.get("posRegistro", [])
-    GEN = re.compile(r"Bacillus|Trichoderma|Beauveria|Metarhizium|Cordyceps|Isaria|Purpureocillium|Pochonia|Paecilomyces|Pseudomonas|"
-                     r"Streptomyces|Clonostachys|Chromobacterium|Burkholderia|baculov|Trichogramma|Cotesia|Neoseiulus|Phytoseiulus|Steinernema|"
-                     r"Heterorhabditis|Hirsutella|Lecanicillium|Akanthomyces|agente microbiológico|agente biológico de controle", re.I)
+    GEN = re.compile(AGENTES + r"|agente microbiológico|agente biológico de controle", re.I)
     B = [p for p in P if p["registro"].lstrip("0") in bios or GEN.search(p["produto"] + " " + p["resumo"])]
     B.sort(key=lambda p: (o(p["publicacao"]), -p["item"]), reverse=True)
     tipos = {}
@@ -81,11 +80,13 @@ def pos_reg():
                      tit.get(p["registro"].lstrip("0"), "")] for p in B]}
 
 def _fila():
-    """Fila consolidada Ibama x MAPA, para a plataforma usar quando for mais nova que a que a página traz."""
+    """Fila consolidada Ibama × MAPA. Vai dentro do arquivo base, junto com o de-para feito sobre ela: assim a leitura do
+    Ibama e o de-para chegam sempre juntos à plataforma. Os já registrados vão no de-para, com a prova de cada um."""
     if not __import__("os").path.exists(D + "ibama_fila_processos.json"): return None
     f = L("ibama_fila_processos.json"); p = f.get("painel") or {}
     return {"lidoEm": f["lidoEm"], "fontes": f["fontes"], "colunas": f["colunas"], "etapas": f["etapas"],
-            "pendentes": f["pendentes"], **{k: v for k, v in p.items() if k not in ("lidoEm", "filas")},
+            "pendentes": f["pendentes"], "encerrados": f.get("encerrados", []), "unioes": f.get("unioes", []),
+            **{k: v for k, v in p.items() if k not in ("lidoEm", "filas")},
             "painelIbama": p.get("filas"), "mudancas": f.get("mudancas"), "leituras": (f.get("leituras") or [])[-12:]}
 
 
@@ -101,7 +102,8 @@ snap = {
  "filas": {"lidoEm": fi["lidoEm"], "resumo": fi["resumo"]},
  "mapaFilas": mapa_filas(fi),
  "alvos": _alvos_compacto(conc),
- "depara": ({k: dp.get(k) for k in ("lidoIbama", "regras", "resumo", "divergencias", "ambiguos", "colunas", "pedidosSemFila")} if dp else None),
+ "depara": ({k: dp.get(k) for k in ("lidoIbama", "regras", "resumo", "divergencias", "ambiguos", "parecidos", "colunas",
+                                               "pedidosSemFila", "registrados", "colunasRegistrados", "manuais")} if dp else None),
  "lacuna": ({k: lac[k] for k in ("periodo", "conferidoEm", "metodo", "resultado")} | {"novos": len(_lac_conc)}) if lac else None,
  "conferencia": {k: conf[k] for k in ("resumo", "frescor", "registradoAindaNaFila", "registradoForaDoAgrofit", "pedidoAindaSemFila", "biocaz", "regras")},
  "situacoes": sits, "indice": idx,
@@ -116,7 +118,8 @@ import os
 os.makedirs(D + "painel", exist_ok=True)
 for velho in [n for n in os.listdir(D + "painel") if n.startswith("registros_")]:
     os.remove(D + "painel/" + velho)
-LIM = 55000
+LIM = 55000        # partes do índice, do pós-registro, do de-para e dos pedidos
+LIM_BASE = 240000  # arquivo base, com a fila consolidada e os já registrados (o documento da base aceita até 256 KB)
 def partes(lista, nome):
     blocos, atual = [], []
     for item in lista:
@@ -130,15 +133,13 @@ def partes(lista, nome):
     return len(blocos)
 pos = snap["posRegistro"]
 pos_bio = [x[:4] + [x[4][:300]] + x[5:] for x in pos["bio"]]
-base = {k: v for k, v in snap.items() if k not in ("indice", "posRegistro", "fila")}
-if snap["fila"]: base["fila"] = {k: v for k, v in snap["fila"].items() if k != "pendentes"}
+base = {k: v for k, v in snap.items() if k not in ("indice", "posRegistro")}
 base["posRegistro"] = {k: v for k, v in pos.items() if k != "bio"}
 base["dou"] = {k: v for k, v in snap["dou"].items() if k != "pedidos"}
 base["partes"] = {"indice": partes(snap["indice"], "indice"), "pos": partes(pos_bio, "pos"),
-                  "depara": partes(dp["itens"] if dp else [], "depara"), "pedidos": partes(snap["dou"]["pedidos"], "pedidos"),
-                  "fila": partes(snap["fila"]["pendentes"] if snap["fila"] else [], "fila")}
+                  "depara": partes(dp["itens"] if dp else [], "depara"), "pedidos": partes(snap["dou"]["pedidos"], "pedidos")}
 b = json.dumps(base, ensure_ascii=False, separators=(",", ":"))
-if len(b.encode()) > LIM:
+if len(b.encode()) > LIM_BASE:
     raise SystemExit(f"parte base grande demais: {len(b.encode())} bytes")
 open(D + "painel/registros_base.json", "w").write(b)
 open(sys.argv[2] if len(sys.argv) > 2 else D + "painel_registros.json", "w").write(s)

@@ -1,5 +1,5 @@
 {
- "geradoEm": "27/12/2026 16h57",
+ "geradoEm": "28/12/2026 15h33",
  "status": "ok",
  "verificacoes": [
   {
@@ -10,12 +10,12 @@
   {
    "verificacao": "Volume · registros concedidos no Diário Oficial",
    "status": "ok",
-   "detalhe": "370 → 370"
+   "detalhe": "370 → 366"
   },
   {
    "verificacao": "Volume · pedidos de registro no Diário Oficial",
    "status": "ok",
-   "detalhe": "459 → 459"
+   "detalhe": "459 → 460"
   },
   {
    "verificacao": "Volume · produtos da planilha de registros do MAPA",
@@ -40,12 +40,17 @@
   {
    "verificacao": "Volume · vínculos do de-para pelo número do processo",
    "status": "ok",
-   "detalhe": "393 → 393"
+   "detalhe": "393 → 402"
   },
   {
    "verificacao": "Volume · empresas com CNPJ vistas nas fontes oficiais",
    "status": "ok",
    "detalhe": "275 → 275"
+  },
+  {
+   "verificacao": "Leitura dos atos do Diário Oficial",
+   "status": "ok",
+   "detalhe": "850 de 850 itens de registros e pedidos lidos"
   },
   {
    "verificacao": "Datas no formato dd/mm/aaaa",
@@ -55,7 +60,7 @@
   {
    "verificacao": "Integridade do de-para",
    "status": "ok",
-   "detalhe": "398 pedidos, nenhum registro em dois pedidos"
+   "detalhe": "389 pedidos e 267 já registrados na consolidação, sem registro nem processo repetido"
   },
   {
    "verificacao": "Leitura do painel do Ibama",
@@ -65,7 +70,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 27/12/2026 16h57"
+   "detalhe": "geradoEm 28/12/2026 15h33"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",

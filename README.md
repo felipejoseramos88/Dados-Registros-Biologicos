@@ -51,16 +51,26 @@ Teste local:
   - `concedidos`: registros concedidos (titular, CNPJ, marca, nº de registro, processo MAPA, agente biológico, indicação, ato e data de publicação);
   - `pedidos`: resumo dos pedidos de registro publicados pelo art. 14 do Decreto 4.074/2002 (requerente, marca, ingrediente ativo, classe de uso, data de protocolo, processo MAPA, ato e data de publicação);
   - `posRegistro`: alterações em produtos já registrados (nova marca, nova cultura ou alvo, fábrica, titularidade, cancelamento e outras), com tipo, produto, registro, processo, ato e data;
-  - `atos`: lista dos atos por tipo (concessão, pedido, pós-registro, outro);
-  - cada item traz `biologico: true/false`.
+  - `pleitos`: o que muda em pedidos ainda sem registro, publicado nos atos de pós-registro: cancelamento, troca de marca e transferência de titularidade, pelo número do processo do pedido. Retificação substitui o item original; item tornado sem efeito por ato posterior fica marcado em `semEfeito` e não vale;
+  - `atos`: lista dos atos por tipo (concessão, pedido, pós-registro, outro), com `itensTexto` (itens contados no texto por uma marca que não depende da numeração) e `itensLidos`;
+  - cada item traz `biologico: true/false` e `criterio`, o motivo da marcação.
+
+A numeração dos itens varia de um ato para outro ("1-a)", "01 - a)", "45--a.", "68.-a.") e o leitor aceita todas as formas já vistas. Ato publicado de novo em outra edição conta uma vez.
 
 Segredos necessários: `INLABS_EMAIL` e `INLABS_SENHA`.
 
-**Primeira leitura (24/08 a 21/12/2026):** 45 biológicos registrados (atos publicados em 17/09, 28/10 e 11/12) e 62 pedidos de registro de biológicos.
+**Leitura de 24/08 a 24/12/2026:** 63 produtos formulados biológicos registrados (atos publicados em 17/09, 28/10, 11/12 e 23/12) e 66 pedidos de registro de biológicos.
 
-**Lacuna conhecida.** A coleta começou com os 4 meses disponíveis no INLABS (a partir de 24/08/2026). A planilha oficial de registros concedidos do MAPA vai até 13/08/2026, então os dias de 14 a 21/08/2026 ainda precisam ser conferidos por outra fonte.
+**Início da coleta.** A coleta começou com os 4 meses disponíveis no INLABS (a partir de 24/08/2026). O intervalo entre o fim da planilha do MAPA e esse dia foi conferido à mão (ver "Intervalo sem fonte").
 
-**Critério de biológico.** Registro concedido: nome científico do agente biológico preenchido, ou classe biológica com agente conhecido. Pedido: classe de uso microbiológica, macrobiológica, bioquímica, semioquímica ou extrato, ou ingrediente ativo com agente conhecido.
+**Critério de biológico** (campo `criterio`), na ordem:
+1. `agente`: o ato informa o agente biológico em "Nome científico", "Nome comum" ou "Ingrediente ativo" (lista de agentes em `identidade.py`, a mesma do de-para);
+2. `classe`: a classe de uso do pedido é microbiológica, macrobiológica, bioquímica, semioquímica ou extrato;
+3. `ingrediente`: todos os ingredientes já constam como "Bio" na planilha de registros concedidos do MAPA. É onde entram feromônios, reguladores de crescimento e outros produtos de baixo impacto, que a planilha conta como biológicos;
+4. `fila MAPA`: o processo está ou esteve na fila de bioinsumos ou de orgânicos da CGAA, ou nas listas de distribuição de biológicos e baixo impacto;
+5. `fila Ibama`: o produto está na fila de bioinsumos do Ibama, com a mesma empresa e o mesmo ano de processo.
+
+Assim, 2026 segue o mesmo critério dos anos anteriores, que vêm da planilha do MAPA. Produto técnico fica fora da contagem por ano.
 
 ## SIPEAGRO (semanal)
 `coleta_sipeagro.py` lê os estabelecimentos da área de fertilizantes, inoculantes e corretivos nos dados abertos do MAPA e grava `dados/sipeagro_bio.json`: fábricas e importadores de inoculante e biofertilizante por UF e empresa, e revendas (comerciantes) por UF e município.
@@ -99,26 +109,36 @@ Segredos necessários: `INLABS_EMAIL` e `INLABS_SENHA`.
 
 **Níveis de ligação.** A: processo MAPA ou registro iguais. B: mesma empresa e mesma marca, sem processo em comum, marcada como provável. C: mesma marca com empresas diferentes, não liga e vai para a conferência. Situação atual: registro > Agrofit > fila > distribuição > pedido.
 
-**Fila do Ibama no cruzamento.** A lista de pedidos do Ibama só existe no painel público Bioinsumos (Power BI), sem arquivo aberto nem API, e o GitHub não lê esse painel. A leitura é feita uma vez por semana no navegador (páginas Fila Biológicos e Fila Fitorg, tabela completa, contagens conferidas com o gráfico da página) e gravada com `ferramentas/painel_ibama_de_texto.py` em `dados/ibama_painel.json`, com cópia em `dados/ibama_painel/AAAA-MM-DD.json`. No cruzamento, `montar_fila_ibama.py` aplica essa leitura a `dados/ibama_fila_processos.json`, sempre pelo número do processo no Ibama: pedido aberto atualiza situação e posição; concluído vai para "Ibama concluído, aguardando registro no MAPA"; indeferido ou cancelado sai para "encerrado"; pedido novo entra conforme a situação; pedido que sumiu do painel fica como estava e é listado para conferência. Nomes parecidos com pedidos das listas do MAPA não são unidos (ficam em `mudancas.possiveisPares`). O resultado vai para a plataforma nas partes `dados/painel/registros_fila_N.json`, e a plataforma usa essa fila quando ela é mais nova que a sua. Os inoculantes têm chave própria (registro SIPEAGRO) e são conferidos com a Embrapa.
+**Fila do Ibama no cruzamento.** A lista de pedidos do Ibama só existe no painel público Bioinsumos (Power BI), sem arquivo aberto nem API, e o GitHub não lê esse painel. A leitura é feita uma vez por semana no navegador (páginas Fila Biológicos e Fila Fitorg, tabela completa, contagens conferidas com o gráfico da página) e gravada com `ferramentas/painel_ibama_de_texto.py` em `dados/ibama_painel.json`, com cópia em `dados/ibama_painel/AAAA-MM-DD.json`. No cruzamento, `montar_fila_ibama.py` faz duas coisas em `dados/ibama_fila_processos.json`:
+- aplica a leitura nova, sempre pelo número do processo no Ibama: pedido aberto atualiza situação e posição; concluído vai para "Ibama concluído, aguardando registro no MAPA"; indeferido ou cancelado sai para `encerrados`; pedido novo entra conforme a situação; pedido que sumiu do painel fica como estava e é listado para conferência;
+- mantém um pedido por linha, em toda execução: usa o nome de produto do painel, retira ligações que a conferência mostrou serem de outro produto e une a linha do Ibama à linha que só existia no MAPA quando produto, empresa e ano de protocolo são os mesmos, com um único candidato (`unioes`). Nomes só parecidos não são unidos (ficam em `mudancas.possiveisPares`).
+
+`painel.semMudancaDesde` guarda desde quando nenhuma leitura do painel do Ibama trouxe mudança. A fila vai para a plataforma dentro de `dados/painel/registros_base.json`, junto com o de-para feito sobre ela: a leitura do Ibama e o de-para chegam sempre juntos. Os inoculantes têm chave própria (registro SIPEAGRO) e são conferidos com a Embrapa.
 
 ## De-para dos pedidos de registro (aba Registros)
-`depara_registros.py` roda no workflow de cruzamento, antes de `montar_painel_registros.py`, e liga cada pedido da fila consolidada Ibama × MAPA às bases que mudam todo dia. Saída: `dados/depara_registros.json`, levado à plataforma nas partes `dados/painel/registros_depara_N.json`.
+`depara_registros.py` roda no workflow de cruzamento, depois de `montar_fila_ibama.py` e antes de `montar_painel_registros.py`, e liga cada pedido da fila consolidada Ibama × MAPA às bases que mudam todo dia. Saída: `dados/depara_registros.json`, levado à plataforma nas partes `dados/painel/registros_depara_N.json`.
 
 | Regra | Quando liga | Uso |
 |---|---|---|
 | processo | número do processo no MAPA idêntico | agente, situação na fila, registro |
-| nome | nome do produto normalizado idêntico (sem o sufixo com o nome da empresa) e empresa compatível, com um único candidato | agente; registro só se publicado depois da leitura do Ibama |
+| nome | mesmo produto (marca a marca, sem acento, espaço, pontuação e sem o sufixo com o nome da empresa), mesma empresa e mesmo ano de protocolo, com um único candidato | igual a processo |
 | manual | vínculo conferido à mão em `dados/depara_manual.json`, com motivo e data | igual a processo |
 
-Não liga: nomes com dois ou mais candidatos, alvos já ligados por processo a outro pedido (lista `ambiguos`) e registros por nome com data anterior à leitura do Ibama (lista `divergencias`, para conferência). Nada é estimado: cada agente e cada registro mostrados na plataforma trazem a fonte e a regra.
+Não liga: nomes com dois ou mais candidatos e alvos já ligados por processo a outro pedido (lista `ambiguos`); mesmo produto e mesma empresa com outro ano de protocolo ou outro processo no MAPA (lista `divergencias`, para conferência). A data da leitura do Ibama não entra em nenhuma regra. Nada é estimado: cada agente e cada registro mostrados na plataforma trazem a fonte e a regra.
 
-**Ajuste automático na plataforma.** Quando o Diário Oficial ou a planilha do MAPA trazem o registro de um pedido que ainda está "em andamento" na última leitura do Ibama, o pedido sai do funil, entra como registrado (com data, número e fonte) e os totais das etapas são recalculados. Isso acontece a cada execução: coleta do Diário Oficial (dias úteis) → cruzamento às 07h29 → cópia das partes para a base da plataforma às 07h44.
+**Registrados.** Um pedido conta como registrado só com número e fonte do registro: Diário Oficial (ato e data) ou planilha do MAPA. Isso vale também para os pedidos que a consolidação de 09/12/2026 já contava como registrados (`registrados`), conferidos um a um todo dia. Quando a marca que está no registro é outra, ela também vai no item (`registroMarca` e `marcaNaFonte`). Quando a prova é menos direta, a regra fica escrita no item: `nome e ano` (a fonte traz outro nome de empresa), `nome e empresa` (outro ano de protocolo) ou `Agrofit` (produto em vigor, sem processo na planilha).
+
+**Cancelados.** Pedido cancelado no Diário Oficial ("cancelamos o pleito de registro") sai de andamento e conta como encerrado, mesmo que ainda esteja aberto no Ibama.
+
+**Vínculos manuais.** `dados/depara_manual.json` tem os vínculos conferidos à mão (`vinculos`), as ligações retiradas (`desvinculos`), cada uma com motivo e data.
+
+**Ajuste automático na plataforma.** Quando o Diário Oficial ou a planilha do MAPA trazem o registro de um pedido que ainda está "em andamento" na última leitura do Ibama, o pedido sai do funil, entra como registrado (com data, número, fonte e regra) e os totais das etapas são recalculados. Isso acontece a cada execução: coleta do Diário Oficial (dias úteis) → cruzamento às 07h29 → cópia das partes para a base da plataforma às 07h44.
 
 **Alvos dos registros.** `alvos_registros.py` lê a indicação de uso de cada registro de biológico publicado no Diário Oficial e acha os nomes científicos por uma tabela de-para (com grafias variantes, nome comum de referência e classe do alvo). Nome científico fora da tabela entra como está, na classe "Outros", até ser incluído.
 
 **Empresas por raiz de CNPJ.** `coleta_cnpj.py --vistos` (todo dia, no cruzamento) junta os pares nome × CNPJ publicados nos atos da CGAA no Diário Oficial e no SIPEAGRO (`dados/cnpj_vistos.json`). O workflow "Cadastro CNPJ (Receita Federal)" confere todo dia, às 05h11, se a Receita publicou um mês completo que ainda não está no repositório; sem novidade, termina em segundos. Havendo, lê os 20 arquivos em partes (até 4 por vez, com retomada do download); se alguma parte falhar, nada é gravado e a rodada do dia seguinte aproveita as partes já lidas. Ele baixa os arquivos abertos do CNPJ (Empresas e Estabelecimentos, pasta do mês mais recente do compartilhamento público da Receita) e guarda só as raízes vistas, com razão social, nomes fantasia, UF e situação cadastral (`dados/cnpj_receita.json`). No de-para, quando os dois nomes de empresa se resolvem no cadastro, a regra do nome exige a mesma raiz de CNPJ; um nome curto como "PLACE" só se resolve se as suas palavras estiverem nos nomes de uma única empresa do cadastro.
 
-**Testes de qualidade.** `validar_dados.py` roda no cruzamento, depois de montar o recorte da plataforma, e grava `dados/validacao.json` (ok, alerta ou falha). Confere: arquivos JSON válidos; queda brusca em relação à versão anterior (registros e pedidos do Diário Oficial, planilha do MAPA, filas da CGAA, Agrofit, SIPEAGRO, vínculos do de-para por processo, empresas com CNPJ); datas em dd/mm/aaaa; integridade do de-para (um item por pedido da fila, mesma leitura do Ibama, nenhum registro ligado a dois pedidos); leitura do painel do Ibama (linhas somam as contagens do gráfico e já foram aplicadas à fila); partes da plataforma com o mesmo `geradoEm` e menos de 250 KB. Em falha, a plataforma continua com a última versão boa, o workflow termina com erro e o GitHub avisa por e-mail; a rotina da plataforma lê `validacao.json` antes de copiar e registra o motivo no log.
+**Testes de qualidade.** `validar_dados.py` roda no cruzamento, depois de montar o recorte da plataforma, e grava `dados/validacao.json` (ok, alerta ou falha). Confere: arquivos JSON válidos; queda brusca em relação à versão anterior (registros e pedidos do Diário Oficial, planilha do MAPA, filas da CGAA, Agrofit, SIPEAGRO, vínculos do de-para por processo, empresas com CNPJ); leitura completa dos atos do Diário Oficial (itens do texto contra itens lidos; ato lido com zero itens reprova, item faltando gera alerta); datas em dd/mm/aaaa; integridade do de-para (um item por pedido da fila, mesma leitura do Ibama, nenhum registro ligado a dois pedidos, nenhum processo em duas linhas, nenhum registrado sem número e fonte); leitura do painel do Ibama (linhas somam as contagens do gráfico e já foram aplicadas à fila); partes da plataforma com o mesmo `geradoEm`, menos de 250 KB e a fila da mesma leitura do de-para. Em falha, os arquivos da plataforma, o de-para e a fila voltam juntos à última versão boa, a plataforma continua com ela, o workflow termina com erro e o GitHub avisa por e-mail; a rotina da plataforma lê `validacao.json` antes de copiar e registra o motivo no log.
 
 **Intervalo sem fonte.** `dados/dou_registros_lacuna.json` guarda a conferência manual de 25/07 a 23/08/2026 (Ato CGAA nº 49), quando a planilha do MAPA já tinha terminado e a leitura do Diário Oficial ainda não tinha começado.
 
@@ -132,7 +152,7 @@ Chaves usadas para ligar um mesmo produto entre as bases, da mais forte para a m
 Exemplo: o BV0524 WP (Vittia, CNPJ 45365558) estava na fila do MAPA com o processo 21016.000258/2026-54; o ato da CGAA publicado em 11/12/2026 traz o mesmo processo e o registro nº 49226.
 
 ## Estrutura
-- Raiz: scripts das coletas em produção (`coleta_*.py`, `extrair_atos_cgaa.py`).
+- Raiz: scripts das coletas em produção (`coleta_*.py`, `extrair_atos_cgaa.py`), do cruzamento e `identidade.py`, com as regras usadas em mais de uma etapa (agentes biológicos, nome de produto, empresa e ano do processo).
 - `dados/`: arquivos gerados, lidos pela plataforma.
 - `ferramentas/`: scripts de exploração e teste.
 - `teste/`: amostras para teste local.

@@ -1,13 +1,13 @@
 {
- "geradoEm": "27/12/2026 16h57",
+ "geradoEm": "28/12/2026 15h33",
  "resumo": {
-  "produtos": 1476,
-  "registrosLidos": 2740,
-  "nivelA": 1037,
+  "produtos": 1482,
+  "registrosLidos": 2762,
+  "nivelA": 1046,
   "nivelB": 38,
-  "fonteUnica": 401,
-  "registradoAindaNaFila": 13,
-  "registradoForaDoAgrofit": 42,
+  "fonteUnica": 398,
+  "registradoAindaNaFila": 20,
+  "registradoForaDoAgrofit": 60,
   "divergenciaDeEmpresa": 3,
   "pedidoAindaSemFila": 2,
   "possiveisMesmaMarca": 10,
@@ -19,40 +19,92 @@
   {
    "fonte": "Diário Oficial",
    "data": "24/12/2026",
-   "dias": 3,
+   "dias": 4,
    "limiteDias": 5,
    "alerta": false
   },
   {
    "fonte": "Planilha de registros do MAPA",
    "data": "13/08/2026",
-   "dias": 136,
+   "dias": 137,
    "limiteDias": 90,
    "alerta": true
   },
   {
    "fonte": "Filas conjuntas CGAA",
    "data": "21/12/2026",
-   "dias": 6,
+   "dias": 7,
    "limiteDias": 45,
    "alerta": false
   },
   {
    "fonte": "Distribuição de processos",
    "data": "21/12/2026",
-   "dias": 6,
+   "dias": 7,
    "limiteDias": 180,
    "alerta": false
   },
   {
    "fonte": "Agrofit",
    "data": "27/12/2026",
-   "dias": 0,
+   "dias": 1,
    "limiteDias": 3,
    "alerta": false
   }
  ],
  "registradoAindaNaFila": [
+  {
+   "id": "21016.002774/2025-32",
+   "marcas": [
+    "SOLUBI-MAX"
+   ],
+   "empresas": [
+    "Total Biotecnologia Industria E Comercio S/A",
+    "Total Biotecnologia Indústria e Comércio S.A. - CNPJ: 07.483.401/0001-99"
+   ],
+   "registro": "53826",
+   "registradoEm": "23/12/2026",
+   "fila": "na fila Bioinsumos · EPA emitido"
+  },
+  {
+   "id": "21016.004928/2025-21",
+   "marcas": [
+    "DEF-MIC-072-24A"
+   ],
+   "empresas": [
+    "UBY Agroquímica S.A. - CNPJ: 21.320.221/0001-17",
+    "Uby Agroquímica S.A."
+   ],
+   "registro": "53626",
+   "registradoEm": "23/12/2026",
+   "fila": "na fila Bioinsumos · EPA emitido"
+  },
+  {
+   "id": "21016.005031/2025-14",
+   "marcas": [
+    "KOUKEN"
+   ],
+   "empresas": [
+    "Iharabras S.A. - Indústrias Químicas - CNPJ: 61.142.550/0001-30",
+    "Iharabras S.A. Indústrias Químicas"
+   ],
+   "registro": "53526",
+   "registradoEm": "23/12/2026",
+   "fila": "na fila Bioinsumos · Em análise"
+  },
+  {
+   "id": "21016.009488/2024-17",
+   "marcas": [
+    "BTP 171-21A EW"
+   ],
+   "empresas": [
+    "TOTAL BIOTECNOLOGIA INDUSTRIA E COMERCIO S/A",
+    "Total Biotecnologia Indústria e Comércio S.A. - CNPJ: 07.483.401/0001-99"
+   ],
+   "registro": "54026",
+   "registradoEm": "23/12/2026",
+   "fila": "na fila Bioinsumos · Fila"
+  },
   {
    "id": "21000.020931/2025-61",
    "marcas": [
@@ -90,6 +142,19 @@
     "Vittia S.A."
    ],
    "registro": "49226",
+   "registradoEm": "11/12/2026",
+   "fila": "na fila Bioinsumos · EPA emitido"
+  },
+  {
+   "id": "21016.003269/2025-13",
+   "marcas": [
+    "GIBERRY; GIBBELIN; AGRIBORN; GROFIT; GROWALL",
+    "Giberry; Gibbelin; Agriborn; Grofit; Growall"
+   ],
+   "empresas": [
+    "Qilu Pharmaceutical Latin América Comércio de Medicamentos Ltda."
+   ],
+   "registro": "52026",
    "registradoEm": "11/12/2026",
    "fila": "na fila Bioinsumos · EPA emitido"
   },
@@ -153,6 +218,18 @@
    "fila": "na fila Bioinsumos · EPA emitido"
   },
   {
+   "id": "21016.006455/2025-04",
+   "marcas": [
+    "SUGARMAX"
+   ],
+   "empresas": [
+    "Sumitomo Chemical Brasil Indústria Química S.A."
+   ],
+   "registro": "49126",
+   "registradoEm": "11/12/2026",
+   "fila": "na fila Bioinsumos · Em análise"
+  },
+  {
    "id": "21016.006928/2025-65",
    "marcas": [
     "GRANDIS"
@@ -205,6 +282,19 @@
    "fila": "na fila Bioinsumos · EPA emitido"
   },
   {
+   "id": "21016.009370/2024-99",
+   "marcas": [
+    "BIOCAMEL"
+   ],
+   "empresas": [
+    "TOTAL",
+    "Total Biotecnologia Indústria e Comércio S.A."
+   ],
+   "registro": "44826",
+   "registradoEm": "28/10/2026",
+   "fila": "na fila Bioinsumos · Em análise"
+  },
+  {
    "id": "21016.001700/2025-89",
    "marcas": [
     "HARZIGEN",
@@ -237,6 +327,38 @@
  ],
  "registradoForaDoAgrofit": [
   {
+   "id": "21016.002774/2025-32",
+   "marcas": [
+    "SOLUBI-MAX"
+   ],
+   "registro": "53826",
+   "registradoEm": "23/12/2026"
+  },
+  {
+   "id": "21016.004928/2025-21",
+   "marcas": [
+    "DEF-MIC-072-24A"
+   ],
+   "registro": "53626",
+   "registradoEm": "23/12/2026"
+  },
+  {
+   "id": "21016.005031/2025-14",
+   "marcas": [
+    "KOUKEN"
+   ],
+   "registro": "53526",
+   "registradoEm": "23/12/2026"
+  },
+  {
+   "id": "21016.009488/2024-17",
+   "marcas": [
+    "BTP 171-21A EW"
+   ],
+   "registro": "54026",
+   "registradoEm": "23/12/2026"
+  },
+  {
    "id": "21000.020931/2025-61",
    "marcas": [
     "BFN2022-06"
@@ -261,11 +383,36 @@
    "registradoEm": "11/12/2026"
   },
   {
+   "id": "21000.090597/2022-60",
+   "marcas": [
+    "MOREKING"
+   ],
+   "registro": "46326",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21000.091269/2022-81",
+   "marcas": [
+    "ROOTKING"
+   ],
+   "registro": "46226",
+   "registradoEm": "11/12/2026"
+  },
+  {
    "id": "21016.000258/2026-54",
    "marcas": [
     "BV0524 WP"
    ],
    "registro": "49226",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.003269/2025-13",
+   "marcas": [
+    "GIBERRY; GIBBELIN; AGRIBORN; GROFIT; GROWALL",
+    "Giberry; Gibbelin; Agriborn; Grofit; Growall"
+   ],
+   "registro": "52026",
    "registradoEm": "11/12/2026"
   },
   {
@@ -301,11 +448,28 @@
    "registradoEm": "11/12/2026"
   },
   {
+   "id": "21016.004666/2025-02",
+   "marcas": [
+    "MATRI POWDER 3.3%",
+    "MaTri Powder 3.3%"
+   ],
+   "registro": "46726",
+   "registradoEm": "11/12/2026"
+  },
+  {
    "id": "21016.004746/2025-50",
    "marcas": [
     "AVALON PLUS"
    ],
    "registro": "49326",
+   "registradoEm": "11/12/2026"
+  },
+  {
+   "id": "21016.006455/2025-04",
+   "marcas": [
+    "SUGARMAX"
+   ],
+   "registro": "49126",
    "registradoEm": "11/12/2026"
   },
   {
@@ -398,6 +562,14 @@
    "registradoEm": "28/10/2026"
   },
   {
+   "id": "21000.090045/2023-32",
+   "marcas": [
+    "NEWSUN BOOSTER"
+   ],
+   "registro": "44626",
+   "registradoEm": "28/10/2026"
+  },
+  {
    "id": "21016.001257/2025-46",
    "marcas": [
     "FORBLEND PLUS"
@@ -414,6 +586,14 @@
    "registradoEm": "28/10/2026"
   },
   {
+   "id": "21016.002175/2024-38",
+   "marcas": [
+    "NEMATON"
+   ],
+   "registro": "39226",
+   "registradoEm": "28/10/2026"
+  },
+  {
    "id": "21016.002833/2025-72",
    "marcas": [
     "DEF-MIC-062-23A"
@@ -422,11 +602,27 @@
    "registradoEm": "28/10/2026"
   },
   {
+   "id": "21016.003773/2022-62",
+   "marcas": [
+    "VACRES"
+   ],
+   "registro": "40926",
+   "registradoEm": "28/10/2026"
+  },
+  {
    "id": "21016.004243/2025-84",
    "marcas": [
     "BAC"
    ],
    "registro": "45026",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.004384/2025-05",
+   "marcas": [
+    "ISOMATE-FURÃO"
+   ],
+   "registro": "45126",
    "registradoEm": "28/10/2026"
   },
   {
@@ -444,6 +640,22 @@
     "MByo DUO / RNBio DUO"
    ],
    "registro": "44726",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.006399/2025-08",
+   "marcas": [
+    "PHEROGEN SPRAY FAW PLUS; NELVIUM SPOD CS"
+   ],
+   "registro": "45226",
+   "registradoEm": "28/10/2026"
+  },
+  {
+   "id": "21016.009370/2024-99",
+   "marcas": [
+    "BIOCAMEL"
+   ],
+   "registro": "44826",
    "registradoEm": "28/10/2026"
   },
   {
@@ -496,6 +708,22 @@
    "registradoEm": "17/09/2026"
   },
   {
+   "id": "21016.004703/2024-93",
+   "marcas": [
+    "PHYTALIX"
+   ],
+   "registro": "36626",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.005327/2024-54",
+   "marcas": [
+    "ASKARA"
+   ],
+   "registro": "36826",
+   "registradoEm": "17/09/2026"
+  },
+  {
    "id": "21016.005391/2025-16",
    "marcas": [
     "TRICHODERMIL EVO"
@@ -509,6 +737,14 @@
     "BT 01"
    ],
    "registro": "33726",
+   "registradoEm": "17/09/2026"
+  },
+  {
+   "id": "21016.005503/2024-58",
+   "marcas": [
+    "VITALO"
+   ],
+   "registro": "36726",
    "registradoEm": "17/09/2026"
   },
   {

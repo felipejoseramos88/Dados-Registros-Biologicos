@@ -1,11 +1,125 @@
 {
- "nota": "Vínculos conferidos à mão entre um pedido da fila consolidada e um processo do MAPA. Use só quando houver prova documental (ato do Diário Oficial, planilha do MAPA ou consulta pública). Campos: chave (processo do Ibama ou do MAPA), processoMapa, motivo, conferidoEm (dd/mm/aaaa).",
+ "nota": "Vínculos conferidos à mão entre um pedido da fila consolidada e um processo do MAPA. Use só quando houver prova documental (ato do Diário Oficial, planilha do MAPA ou consulta pública). Campos de vinculos: chave (processo do Ibama ou do MAPA), processoMapa, motivo, conferidoEm (dd/mm/aaaa). Em desvinculos ficam as ligações retiradas porque a prova mostra que o processo é de outro produto (mesmos campos).",
  "vinculos": [
   {
    "chave": "02001.025860/2026-19",
    "processoMapa": "21016.005283/2026-24",
    "motivo": "Ibama lista o produto como '4BAC SC GREEN', empresa 'PLACE' (nome da empresa partido entre os dois campos). O Diário Oficial de 10/11/2026 (ato nº 71) publica o pedido de registro do 4BAC SC da Green Place Comércio e Distribuição Ltda, processo 21016.005283/2026-24, protocolado em 21/07/2026, mesmo ano do processo no Ibama (02001.025860/2026-19). Mesma marca e mesma empresa; nenhum outro pedido com essa marca.",
    "conferidoEm": "22/12/2026"
+  },
+  {
+   "chave": "02001.002970/2024-41",
+   "processoMapa": "21016.000751/2024-11",
+   "motivo": "Ibama: 'CHROMOBAC; CHROMOTRIX'. Planilha de registros do MAPA: 'CROMOBAC; CHROMOTRIX', nº 25725, 08/07/2025. Mesma empresa (Agrobiológica) e mesmo ano de protocolo; muda só a grafia da primeira marca. Confirmado pela BioCAZ em 28/12/2026.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.039453/2025-16",
+   "processoMapa": "21016.008195/2025-01",
+   "motivo": "Ibama: 'BRP TRICHO 10 / HARZITOP'. Planilha de registros do MAPA: 'BPR TRICHO 10 / HARZITOP', nº 28226, 15/07/2026. Mesma empresa (Biopar), mesma segunda marca e mesmo ano de protocolo. Confirmado pela BioCAZ em 28/12/2026.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.005478/2025-16",
+   "processoMapa": "21016.001213/2025-16",
+   "motivo": "Ibama: 'XTREEM OD'. Diário Oficial de 17/09/2026 (ato nº 58): registro nº 34926 com as marcas 'XENTARI OD; XTREEM OD'. As listas de distribuição do MAPA trazem o mesmo processo só como 'XENTARI OD'. Mesma empresa (Sumitomo) e mesmo ano de protocolo. Confirmado pela BioCAZ em 28/12/2026.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.028165/2025-28",
+   "processoMapa": "21016.005974/2025-47",
+   "motivo": "Ibama: 'MByo DUO/RNBio DUO'. Diário Oficial de 28/10/2026 (ato nº 68): 'MByo DUO / RNBio DUO', registro nº 44726. Mesma empresa (MB Enzymes) e mesmo ano de protocolo. Confirmado pela BioCAZ em 28/12/2026.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.039411/2025-77",
+   "processoMapa": "21016.008178/2025-66",
+   "motivo": "Ibama: 'BRP HARZI-ONE GRAF'. Diário Oficial de 17/09/2026 (ato nº 58): 'BPR HARZI-ONE GRAF; BPR TRICHO G; HARZIPLUS', registro nº 34326. Mesma empresa (Biopar) e mesmo ano de protocolo; o painel do Ibama troca BPR por BRP também no TRICHO 10 e no METHA.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.038391/2025-17",
+   "processoMapa": "21016.007938/2025-18",
+   "motivo": "Ibama: 'BRP METHA'. Diário Oficial de 17/09/2026 (ato nº 58): 'BPR METHA; FUNGI META', registro nº 34626. Mesma empresa (Biopar) e mesmo ano de protocolo; o painel do Ibama troca BPR por BRP também no TRICHO 10 e no HARZI-ONE GRAF.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.023191/2024-89",
+   "processoMapa": "21016.005503/2024-58",
+   "motivo": "Ibama: 'VITALLO'. Lista de distribuição do MAPA e Diário Oficial de 17/09/2026 (ato nº 58): 'VITALO', registro nº 36726. Mesma empresa (Lemma) e mesmo ano de protocolo; nenhum outro produto parecido da empresa.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.020718/2025-02",
+   "processoMapa": "21016.004264/2025-08",
+   "motivo": "Ibama: 'BRV - 01'. Filas da CGAA e Diário Oficial de 28/09/2026 (ato nº 60): 'BVR - 01', com Beauveria bassiana. Mesma empresa (Nitro Química), mesmo ano e protocolos em sequência com MTR - 01 e THRC - 01 nos dois órgãos (Ibama 020718, 020721 e 020722; MAPA 004264, 004266 e 004268).",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.039524/2023-19",
+   "processoMapa": "21016.007718/2023-22",
+   "motivo": "Ibama: 'BTP 169-21A'. Planilha de registros do MAPA: 'BTP 169-21A EW' (a sigla EW é o tipo de formulação), nº 38025, 25/09/2025. Mesma empresa (Total) e mesmo ano de protocolo.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.035964/2024-70",
+   "processoMapa": "21016.008097/2024-85",
+   "motivo": "Ibama: 'COMPANION MAXX'. Planilha de registros do MAPA: 'COMPANION MAXX WP' (WP é o tipo de formulação), nº 35625, 05/09/2025. Mesma empresa (Lemma), mesmo ano de protocolo, único produto com essa marca.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.016129/2024-31",
+   "processoMapa": "21016.003988/2024-45",
+   "motivo": "Ibama: 'BOVECOOP WP', da linha Biocoop. Planilha de registros do MAPA: 'BOVECOOP', da Coopavel, nº 46224, 30/12/2024. Mesmo ano de protocolo; é o par em pó da linha, e o BOVECOOP SC tem registro próprio (nº 3425).",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.010340/2024-40",
+   "processoMapa": "21016.002456/2024-91",
+   "motivo": "Ibama: 'GAIA CONTROL RIZHIUM'. Planilha de registros do MAPA: 'GAIA CONTROL RHIZIUM', nº 4125, 11/02/2025. Mesma empresa (Gaia Agro) e mesmo ano de protocolo; troca de letras no painel do Ibama.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.029565/2025-51",
+   "processoMapa": "21016.006234/2025-28",
+   "motivo": "Ibama: 'CINERAGRO METARHIZUM'. Planilha de registros do MAPA: 'CINERAGRO METARHIZIUM', nº 21326, 29/05/2026. Mesma empresa (Ghenvet) e mesmo ano de protocolo; falta uma letra no painel do Ibama.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.001684/2024-68",
+   "processoMapa": "21016.000387/2024-81",
+   "motivo": "Ibama: 'MAC BEUAVERIA'. Planilha de registros do MAPA: 'MAC-BEAUVERIA', nº 30425, 01/08/2025. Mesma empresa (Mac-Café) e mesmo ano de protocolo; troca de letras no painel do Ibama.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.008096/2024-55",
+   "processoMapa": "21016.001934/2024-45",
+   "motivo": "Ibama: 'TRITER 19/17'. Planilha de registros do MAPA: 'TRITTER 19/17', nº 1125, 27/01/2025. Mesma empresa (Nooa) e mesmo ano de protocolo; falta uma letra no painel do Ibama.",
+   "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.017828/2025-89",
+   "processoMapa": "21016.003708/2025-80",
+   "motivo": "Ibama: 'BIO SANUS BOVE SC'. Planilha de registros do MAPA: 'BIONOVA SANUS BOVE SC', nº 19126, 18/05/2026, com Beauveria bassiana. Mesma empresa (Nova do Brasil) e mesmo ano de protocolo; o outro produto da linha é o META SC, com Metarhizium.",
+   "conferidoEm": "28/12/2026"
+  }
+ ],
+ "desvinculos": [
+  {
+   "chave": "02001.024526/2025-67",
+   "processoMapa": "21000.023588/2025-14",
+   "motivo": "O SIMBI BS 10 estava ligado ao processo 21000.023588/2025-14 (lista de agosto/2026), que não é pedido de registro: o Diário Oficial de 03/09/2026 (ato nº 53, item 158) mostra que ele trata da mudança de nome da espécie da estirpe SIMBI BS 10 (CCT 7600), de Bacillus amyloliquefaciens para Bacillus velezensis. O registro do produto SIMBI BS 10 saiu no processo 21016.005050/2025-41 (Diário Oficial de 28/10/2026, ato nº 68, nº 44926).",
+   "conferidoEm": "28/12/2026"
+  }
+ ],
+ "registradosMapa": [
+  {
+   "produto": "KBR-MAWP",
+   "empresa": "KOPPERT",
+   "processoMapa": "21016.004818/2025-69",
+   "listas": "Ago/2026",
+   "motivo": "Pedido que aparece na lista de distribuição de agosto/2026 do MAPA, sem par no painel do Ibama, e já estava registrado quando a fila consolidada foi montada (09/12/2026).",
+   "conferidoEm": "28/12/2026"
   }
  ]
 }

@@ -45,7 +45,7 @@
   ],
   [
    "ibama",
-   "BV1024 WP VITTIA",
+   "BV1024 WP",
    "VITTIA",
    "Biológicos",
    2,
@@ -96,7 +96,7 @@
   ],
   [
    "ibama",
-   "BV0524 WP VITTIA",
+   "BV0524 WP",
    "VITTIA",
    "Biológicos",
    5,
@@ -113,7 +113,7 @@
   ],
   [
    "ibama",
-   "EMC/NT 5-24 NITRO",
+   "EMC/NT 5-24",
    "NITRO QUÍMICA",
    "Biológicos",
    6,
@@ -147,7 +147,7 @@
   ],
   [
    "ibama",
-   "PF-ES43-F-022; OIFIRAX; MILDIFIRA; MILDINIRA; ERYFIRAX; CLUS",
+   "PF-ES43-F-022; OIFIRAX; MILDIFIRA; MILDINIRA; ERYFIRAX; CLUSTANOVA",
    "GREENLIGHT BIOSCIENCES",
    "Biológicos",
    8,
@@ -249,7 +249,7 @@
   ],
   [
    "ibama",
-   "10.B.02.24.04 Agrivalle",
+   "10.B.02.24.04",
    "AGRIVALLE",
    "Biológicos",
    14,
@@ -266,7 +266,7 @@
   ],
   [
    "ibama",
-   "10.B.02.24.03 Agrivalle",
+   "10.B.02.24.03",
    "AGRIVALLE",
    "Biológicos",
    15,
@@ -283,7 +283,7 @@
   ],
   [
    "ibama",
-   "DUNNA NITRO",
+   "DUNNA",
    "NITRO QUÍMICA",
    "Biológicos",
    16,
@@ -300,8 +300,8 @@
   ],
   [
    "ibama",
-   "EASY SHIELD NEMA SANTO",
-   "EXPEDITO",
+   "EASY SHIELD NEMA",
+   "SANTO EXPEDITO",
    "Biológicos",
    17,
    "Aguardando análise técnica",
@@ -317,7 +317,7 @@
   ],
   [
    "ibama",
-   "IRONCORE Acay Agro",
+   "IRONCORE",
    "ACAY AGRO SA",
    "Biológicos",
    18,
@@ -334,7 +334,7 @@
   ],
   [
    "ibama",
-   "SB DUARYS FRESH Scheffer",
+   "SB DUARYS FRESH",
    "SCHEFFER INDÚSTRIA",
    "Biológicos",
    19,
@@ -351,7 +351,7 @@
   ],
   [
    "ibama",
-   "FORNAX IMP",
+   "FORNAX",
    "IMP BIOINSUMOS",
    "Biológicos",
    20,
@@ -368,7 +368,7 @@
   ],
   [
    "ibama",
-   "DUNNA 2.0 NITRO",
+   "DUNNA 2.0",
    "NITRO QUÍMICA",
    "Biológicos",
    21,
@@ -419,7 +419,7 @@
   ],
   [
    "ibama",
-   "ULLER IMP",
+   "ULLER",
    "IMP BIOINSUMOS",
    "Biológicos",
    24,
@@ -436,7 +436,7 @@
   ],
   [
    "ibama",
-   "PERSEUS IMP",
+   "PERSEUS",
    "IMP BIOINSUMOS",
    "Biológicos",
    25,
@@ -453,8 +453,8 @@
   ],
   [
    "ibama",
-   "4BAC SC GREEN",
-   "PLACE",
+   "4BAC SC",
+   "GREEN PLACE",
    "Biológicos",
    26,
    "Aguardando análise técnica",
@@ -470,8 +470,8 @@
   ],
   [
    "ibama",
-   "BACTORK T.R.",
-   "POZZOBON",
+   "BACTORK",
+   "T.R. POZZOBON",
    "Biológicos",
    27,
    "Aguardando análise técnica",
@@ -970,9 +970,9 @@
    "Para análise da Coordenação",
    "02001.024526/2025-67",
    2025,
-   "21000.023588/2025-14",
-   "Ago/2026 nº 27",
-   "Bacillus",
+   "",
+   "",
+   "",
    "",
    null,
    "",
@@ -997,7 +997,7 @@
   ],
   [
    "ibama",
-   "Tetra how biocana BRAZ E",
+   "Tetra how biocana",
    "BRAZ E COSTA",
    "Fitorg",
    1,
@@ -1014,7 +1014,7 @@
   ],
   [
    "ibama",
-   "SARGA IMP",
+   "SARGA",
    "IMP BIOINSUMOS",
    "Fitorg",
    3,
@@ -1031,7 +1031,7 @@
   ],
   [
    "ibama",
-   "BT 03 BEM DA",
+   "BT 03",
    "BEM DA TERRA",
    "Fitorg",
    4,
@@ -1133,24 +1133,24 @@
   ],
   [
    "ibama",
-   "BRV - 01 NITRO",
+   "BRV - 01",
    "NITRO QUÍMICA",
    "Fitorg",
    null,
    "Em exigência",
    "02001.020718/2025-02",
    2025,
-   "",
-   "",
-   "",
-   "",
+   "21016.004264/2025-08",
+   "Ago/2026 nº 13",
+   "Beauveria",
+   "Orgânicos",
    null,
-   "",
+   "Cancelado pela empresa",
    ""
   ],
   [
    "ibama",
-   "BT 02 BEM DA",
+   "BT 02",
    "BEM DA TERRA",
    "Fitorg",
    null,
@@ -1167,7 +1167,7 @@
   ],
   [
    "ibama",
-   "Ciclo Trich MS",
+   "Ciclo Trich",
    "MS BIO",
    "Fitorg",
    null,
@@ -1184,7 +1184,7 @@
   ],
   [
    "ibama",
-   "HARZENIX IMP",
+   "HARZENIX",
    "IMP BIOINSUMOS",
    "Fitorg",
    null,
@@ -1201,7 +1201,7 @@
   ],
   [
    "ibama",
-   "MByo DUO/RNBio DUO MB",
+   "MByo DUO/RNBio DUO",
    "MB ENZYMES",
    "Fitorg",
    null,
@@ -1218,7 +1218,7 @@
   ],
   [
    "ibama",
-   "MTR - 01 NITRO",
+   "MTR - 01",
    "NITRO QUÍMICA",
    "Fitorg",
    null,
@@ -1235,7 +1235,7 @@
   ],
   [
    "ibama",
-   "THRC - 01 NITRO",
+   "THRC - 01",
    "NITRO QUÍMICA",
    "Fitorg",
    null,
@@ -1446,9 +1446,9 @@
    "Concluído",
    "02001.020573/2025-31",
    2025,
-   "",
-   "",
-   "",
+   "21016.004243/2025-84",
+   "Ago/2026 nº 55",
+   "Bacillus",
    "",
    null,
    "",
@@ -1626,24 +1626,24 @@
   ],
   [
    "mapa",
-   "BNC 01 NITRO",
+   "BNC 01",
    "NITRO QUÍMICA",
    "Biológicos",
    null,
    "Concluído",
    "02001.040712/2024-62",
    2024,
-   "",
-   "",
-   "",
-   "",
+   "21016.009011/2024-31",
+   "Abr/2026 nº 13",
+   "Bacillus",
+   "Bioinsumos",
    null,
-   "",
+   "Em análise",
    ""
   ],
   [
    "mapa",
-   "BNC 02 NITRO",
+   "BNC 02",
    "NITRO QUÍMICA",
    "Biológicos",
    null,
@@ -1694,7 +1694,7 @@
   ],
   [
    "mapa",
-   "BTP 171-21 EW TOTAL",
+   "BTP 171-21 EW",
    "TOTAL",
    "Biológicos",
    null,
@@ -1762,8 +1762,8 @@
   ],
   [
    "mapa",
-   "CEREVISANE TÉCNICO BIO",
-   "SPRINGER",
+   "CEREVISANE TÉCNICO",
+   "BIO SPRINGER",
    "Biológicos",
    null,
    "Concluído",
@@ -1779,7 +1779,7 @@
   ],
   [
    "mapa",
-   "CHROMOBAC; CHROMOTRIX AGRO",
+   "CHROMOBAC; CHROMOTRIX",
    "AGROBIOLÓGICA",
    "Biológicos",
    null,
@@ -2272,7 +2272,7 @@
   ],
   [
    "mapa",
-   "FAL 1791 DE",
+   "FAL 1791",
    "DE SANGOSSE",
    "Biológicos",
    null,
@@ -2544,7 +2544,7 @@
   ],
   [
    "mapa",
-   "NIMAXXA (REX) CHR",
+   "NIMAXXA (REX)",
    "CHR. HANSEN",
    "Biológicos",
    null,
@@ -2840,8 +2840,8 @@
    "Concluído",
    "02001.023191/2024-89",
    2024,
-   "",
-   "",
+   "21016.005503/2024-58",
+   "Nov/2025 nº 5",
    "",
    "",
    null,
@@ -2857,9 +2857,9 @@
    "Concluído",
    "02001.005478/2025-16",
    2025,
-   "",
-   "",
-   "",
+   "21016.001213/2025-16",
+   "Abr/2026 nº 39; Ago/2026 nº 13; Ago/2026 nº 14",
+   "Bacillus",
    "",
    null,
    "",
@@ -2952,7 +2952,7 @@
   ],
   [
    "mapa",
-   "ATTACK FLY VSF",
+   "ATTACK FLY",
    "VSF AGRICULTURA",
    "Fitorg",
    null,
@@ -3010,12 +3010,12 @@
    "Concluído",
    "02001.016942/2025-91",
    2025,
-   "",
-   "",
-   "",
-   "",
+   "21016.003559/2025-59",
+   "Ago/2026 nº 4",
+   "Beauveria",
+   "Orgânicos",
    null,
-   "",
+   "Em análise",
    ""
   ],
   [
@@ -3105,7 +3105,7 @@
   ],
   [
    "mapa",
-   "BT 01 BEM DA",
+   "BT 01",
    "BEM DA TERRA",
    "Fitorg",
    null,
@@ -3224,7 +3224,7 @@
   ],
   [
    "mapa",
-   "NEOBAS PRIME",
+   "NEOBAS",
    "PRIME AGRO",
    "Fitorg",
    null,
@@ -3343,262 +3343,7 @@
   ],
   [
    "lista",
-   "CAPITAL AGRO INVESTORS PRODUTOS QUIMICOS LTDA DISOLKYN ácido",
-   "CAPITAL AGRO",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.006018/2025-82",
-   "Abr/2026 nº 42",
-   "Extratos e outros",
-   "Bioinsumos",
-   null,
-   "Em análise",
-   ""
-  ],
-  [
-   "lista",
-   "CAPITAL AGRO INVESTORS PRODUTOS QUIMICOS LTDA ômega 2-(Hidro",
-   "CAPITAL AGRO",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.006017/2025-38",
-   "Abr/2026 nº 43",
-   "Extratos e outros",
-   "Bioinsumos",
-   null,
-   "Em análise",
-   ""
-  ],
-  [
-   "lista",
-   "CCAB Agro S.A. ETEPHON CCAB 480 SL Etefom",
-   "CCAB",
-   "",
-   null,
-   "",
-   "",
-   2024,
-   "21016.004885/2024-01",
-   "Nov/2025 nº 2; Abr/2026 nº 7",
-   "Extratos e outros",
-   "Bioinsumos",
-   null,
-   "EPA emitido",
-   ""
-  ],
-  [
-   "lista",
-   "COMPANHIA ÉGIDE Bacillus velezensis e Bacillus amyloliquefac",
-   "NITRO QUÍMICA",
-   "",
-   null,
-   "",
-   "",
-   2024,
-   "21016.009011/2024-31",
-   "Abr/2026 nº 13",
-   "Bacillus",
-   "Bioinsumos",
-   null,
-   "Em análise",
-   ""
-  ],
-  [
-   "lista",
-   "COMPANHIA NITRO QUÍMICA BRASILEIRA BVR - 01 Beauveria bassia",
-   "NITRO QUÍMICA",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.004264/2025-08",
-   "Ago/2026 nº 13",
-   "Beauveria",
-   "Orgânicos",
-   null,
-   "Cancelado pela empresa",
-   ""
-  ],
-  [
-   "lista",
-   "COMPANHIA NITRO QUÍMICA BRASILEIRA MNC - 01 Metarhizium anis",
-   "NITRO QUÍMICA",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.003018/2025-21",
-   "Abr/2026 nº 5",
-   "Metarhizium",
-   "",
-   null,
-   "",
-   ""
-  ],
-  [
-   "lista",
-   "COMPANHIA NITRO QUÍMICA BRASILEIRA MNC 02 Metarhizium anisop",
-   "NITRO QUÍMICA",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.003020/2025-08",
-   "Abr/2026 nº 6",
-   "Metarhizium",
-   "",
-   null,
-   "",
-   ""
-  ],
-  [
-   "lista",
-   "COMPANHIA NITRO QUÍMICA BRASILEIRA MNC 03 Metarhizium anisop",
-   "NITRO QUÍMICA",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.003021/2025-44",
-   "Abr/2026 nº 7",
-   "Metarhizium",
-   "",
-   null,
-   "",
-   ""
-  ],
-  [
-   "lista",
-   "COMPANHIA NITRO QUÍMICA BRASILEIRA TNC - 03 Trichoderma harz",
-   "NITRO QUÍMICA",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.002993/2025-11",
-   "Abr/2026 nº 4",
-   "Trichoderma",
-   "",
-   null,
-   "",
-   ""
-  ],
-  [
-   "lista",
-   "Exportação Ltda INSECTKILL Bacillus thuringiensis var. kurst",
-   "—",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.008846/2025-55",
-   "Abr/2026 nº 14",
-   "Bacillus",
-   "Orgânicos",
-   null,
-   "EPA emitido",
-   ""
-  ],
-  [
-   "lista",
-   "Gênica GNC011B Streptomyces sioyaensis",
-   "GÊNICA",
-   "",
-   null,
-   "",
-   "",
-   2026,
-   "21016.000575/2026-71",
-   "Ago/2026 nº 1",
-   "Extratos e outros",
-   "Bioinsumos",
-   53,
-   "Na fila",
-   ""
-  ],
-  [
-   "lista",
-   "Gênica GNC020 Pseudomonas aeruginosa",
-   "GÊNICA",
-   "",
-   null,
-   "",
-   "",
-   2026,
-   "21016.003030/2026-16",
-   "Ago/2026 nº 3",
-   "Pseudomonas",
-   "Bioinsumos",
-   76,
-   "Na fila",
-   ""
-  ],
-  [
-   "lista",
-   "Gênica GNC022 Bacillus amyloliquefaciens + Bacillus subtilis",
-   "GÊNICA",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.009178/2025-83",
-   "Ago/2026 nº 4",
-   "Bacillus",
-   "Bioinsumos",
-   38,
-   "Na fila",
-   ""
-  ],
-  [
-   "lista",
-   "GreenLight PF-ES79.015- I-001, RNAi",
-   "GREENLIGHT",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.009367/2025-56",
-   "Ago/2026 nº 2",
-   "",
-   "Bioinsumos",
-   43,
-   "Na fila",
-   ""
-  ],
-  [
-   "lista",
-   "INVESTORS PRODUTOS QUIMICOS LTDA MUCIGEL ácido Gálico",
-   "CAPITAL AGRO",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.006015/2025-49",
-   "Abr/2026 nº 41",
-   "Extratos e outros",
-   "Bioinsumos",
-   null,
-   "Em análise",
-   ""
-  ],
-  [
-   "lista",
-   "ISCA D-005N-013-EH Ethyl (2E,4Z)-2,4-decadienoato",
+   "D-005N-013-EH",
    "ISCA",
    "",
    null,
@@ -3615,33 +3360,118 @@
   ],
   [
    "lista",
-   "Koppert do Brasil Holding S.A. TRICHODERMI EVO Trichoderma a",
-   "KOPPERT",
+   "DISOLKYN",
+   "CAPITAL AGRO",
    "",
    null,
    "",
    "",
    2025,
-   "21016.005391/2025-16",
-   "Ago/2026 nº 74",
-   "Trichoderma",
-   "",
+   "21016.006018/2025-82",
+   "Abr/2026 nº 42",
+   "Extratos e outros",
+   "Bioinsumos",
    null,
-   "",
+   "Em análise",
    ""
   ],
   [
    "lista",
-   "Lemma Agronegócios Importação e Exportação Ltda. VITALO Asca",
-   "LEMMA",
+   "ETEPHON CCAB 480 SL",
+   "CCAB",
    "",
    null,
    "",
    "",
    2024,
-   "21016.005503/2024-58",
-   "Nov/2025 nº 5",
+   "21016.004885/2024-01",
+   "Nov/2025 nº 2; Abr/2026 nº 7",
+   "Extratos e outros",
+   "Bioinsumos",
+   null,
+   "EPA emitido",
+   ""
+  ],
+  [
+   "lista",
+   "GNC011B",
+   "GÊNICA",
    "",
+   null,
+   "",
+   "",
+   2026,
+   "21016.000575/2026-71",
+   "Ago/2026 nº 1",
+   "Extratos e outros",
+   "Bioinsumos",
+   53,
+   "Na fila",
+   ""
+  ],
+  [
+   "lista",
+   "GNC020",
+   "GÊNICA",
+   "",
+   null,
+   "",
+   "",
+   2026,
+   "21016.003030/2026-16",
+   "Ago/2026 nº 3",
+   "Pseudomonas",
+   "Bioinsumos",
+   76,
+   "Na fila",
+   ""
+  ],
+  [
+   "lista",
+   "GNC022",
+   "GÊNICA",
+   "",
+   null,
+   "",
+   "",
+   2025,
+   "21016.009178/2025-83",
+   "Ago/2026 nº 4",
+   "Bacillus",
+   "Bioinsumos",
+   38,
+   "Na fila",
+   ""
+  ],
+  [
+   "lista",
+   "INSECTKILL",
+   "ON FARM BIOINSUMOS",
+   "",
+   null,
+   "",
+   "",
+   2025,
+   "21016.008846/2025-55",
+   "Abr/2026 nº 14",
+   "Bacillus",
+   "Orgânicos",
+   null,
+   "EPA emitido",
+   ""
+  ],
+  [
+   "lista",
+   "MNC - 01",
+   "NITRO QUÍMICA",
+   "",
+   null,
+   "",
+   "",
+   2025,
+   "21016.003018/2025-21",
+   "Abr/2026 nº 5",
+   "Metarhizium",
    "",
    null,
    "",
@@ -3649,7 +3479,58 @@
   ],
   [
    "lista",
-   "ON FARM BIOINSUMOS LTDA. NEMABIO Trichoderma harzianum, isol",
+   "MNC 02",
+   "NITRO QUÍMICA",
+   "",
+   null,
+   "",
+   "",
+   2025,
+   "21016.003020/2025-08",
+   "Abr/2026 nº 6",
+   "Metarhizium",
+   "",
+   null,
+   "",
+   ""
+  ],
+  [
+   "lista",
+   "MNC 03",
+   "NITRO QUÍMICA",
+   "",
+   null,
+   "",
+   "",
+   2025,
+   "21016.003021/2025-44",
+   "Abr/2026 nº 7",
+   "Metarhizium",
+   "",
+   null,
+   "",
+   ""
+  ],
+  [
+   "lista",
+   "MUCIGEL",
+   "CAPITAL AGRO",
+   "",
+   null,
+   "",
+   "",
+   2025,
+   "21016.006015/2025-49",
+   "Abr/2026 nº 41",
+   "Extratos e outros",
+   "Bioinsumos",
+   null,
+   "Em análise",
+   ""
+  ],
+  [
+   "lista",
+   "NEMABIO",
    "ON FARM",
    "",
    null,
@@ -3666,33 +3547,50 @@
   ],
   [
    "lista",
-   "Ophicina Orgânica fertilizantes LTDA BEAUVERIA PLUS Beauveri",
-   "OPHICINA",
+   "ômega",
+   "CAPITAL AGRO",
    "",
    null,
    "",
    "",
    2025,
-   "21016.003559/2025-59",
-   "Ago/2026 nº 4",
-   "Beauveria",
-   "Orgânicos",
+   "21016.006017/2025-38",
+   "Abr/2026 nº 43",
+   "Extratos e outros",
+   "Bioinsumos",
    null,
    "Em análise",
    ""
   ],
   [
    "lista",
-   "Solubio Tecnologias Agrícolas S/A BAC J Bacillus amyloliquef",
-   "SOLUBIO",
+   "PF-ES79.015-I-001, DarkMite, DreadMite, TornaMite, Delvra, Acarionyx",
+   "GREENLIGHT",
    "",
    null,
    "",
    "",
    2025,
-   "21016.004243/2025-84",
-   "Ago/2026 nº 55",
-   "Bacillus",
+   "21016.009367/2025-56",
+   "Ago/2026 nº 2",
+   "",
+   "Bioinsumos",
+   43,
+   "Na fila",
+   ""
+  ],
+  [
+   "lista",
+   "TNC - 03",
+   "NITRO QUÍMICA",
+   "",
+   null,
+   "",
+   "",
+   2025,
+   "21016.002993/2025-11",
+   "Abr/2026 nº 4",
+   "Trichoderma",
    "",
    null,
    "",
@@ -3700,16 +3598,16 @@
   ],
   [
    "lista",
-   "Sumitomo XENTARI OD Bacillus thuringiensis",
-   "SUMITOMO",
+   "TRICHODERMIL EVO",
+   "KOPPERT",
    "",
    null,
    "",
    "",
    2025,
-   "21016.001213/2025-16",
-   "Abr/2026 nº 39; Ago/2026 nº 13; Ago/2026 nº 14",
-   "Bacillus",
+   "21016.005391/2025-16",
+   "Ago/2026 nº 74",
+   "Trichoderma",
    "",
    null,
    "",
@@ -3764,23 +3662,6 @@
    "Bioinsumos",
    75,
    "Na fila",
-   ""
-  ],
-  [
-   "fmapa",
-   "ADA FM 267/21 BR",
-   "ADAMA BRASIL S/A",
-   "",
-   null,
-   "",
-   "",
-   2023,
-   "21016.007920/2023-54",
-   "",
-   "Bacillus",
-   "Bioinsumos",
-   null,
-   "EPA emitido",
    ""
   ],
   [
@@ -5192,24 +5073,7 @@
    "Bioinsumos",
    29,
    "Na fila",
-   ""
-  ],
-  [
-   "fmapa",
-   "GRAP BeesTAB; BioStrike; Trich",
-   "AGROCETE",
-   "",
-   null,
-   "",
-   "",
-   2025,
-   "21016.009269/2025-19",
-   "",
-   "Trichoderma",
-   "Orgânicos",
-   null,
-   "EPA emitido",
-   ""
+   "também na fila Orgânicos: EPA emitido"
   ],
   [
    "fmapa",
@@ -6454,23 +6318,6 @@
   ],
   [
    "fmapa",
-   "THYMOX CONTROL",
-   "PROPHYTO",
-   "",
-   null,
-   "",
-   "",
-   2023,
-   "21016.008086/2023-14",
-   "",
-   "Extratos e outros",
-   "Bioinsumos",
-   null,
-   "Em análise",
-   "marca já consta no Agrofit (registro 28026, Prophyto Comercio e Serviços Ltda.)"
-  ],
-  [
-   "fmapa",
    "TRIBACKER",
    "INNOVA",
    "",
@@ -6807,17 +6654,17 @@
   [
    "lista",
    "Na lista de distribuição do MAPA, sem par no painel do Ibama",
-   22
+   16
   ],
   [
    "fmapa",
    "Somente nas filas do MAPA (bioinsumos e orgânicos), sem par no Ibama nem nas listas",
-   181
+   178
   ],
   [
    "registrado",
    "Registrado",
-   274
+   272
   ],
   [
    "encerrado",
@@ -6825,7 +6672,7 @@
    13
   ]
  ],
- "nota": "Fila de bioinsumos do Ibama lida no painel público (Power BI, filas Biológicos e Fitorg) e ligada às listas de distribuição e filas do MAPA. Cada nova leitura do painel é gravada em dados/ibama_painel/ e aplicada aqui por montar_fila_ibama.py, sempre pelo número do processo no Ibama.",
+ "nota": "Fila de bioinsumos do Ibama lida no painel público (Power BI, filas Biológicos e Fitorg) e ligada às listas de distribuição e filas do MAPA, um pedido por linha. Cada nova leitura do painel é gravada em dados/ibama_painel/ e aplicada aqui por montar_fila_ibama.py, sempre pelo número do processo no Ibama.",
  "painel": {
   "lidoEm": "23/12/2026",
   "filas": {
@@ -6936,8 +6783,9 @@
    ]
   ],
   "filaFitorgTotal": 219,
-  "aguardandoMapaEmLista": 68,
-  "total": 685
+  "aguardandoMapaEmLista": 73,
+  "total": 674,
+  "semMudancaDesde": "18/11/2026"
  },
  "mudancas": {
   "comparadoCom": "09/12/2026",
@@ -6946,10 +6794,39 @@
   "concluidos": [],
   "encerrados": [],
   "sumiram": [],
-  "possiveisPares": [],
+  "possiveisPares": [
+   [
+    "EMC/NT 5-24",
+    "NITRO QUÍMICA",
+    "02001.006940/2026-75",
+    "fmapa",
+    "EMC",
+    "NITRO QUÍMICA",
+    "21016.001436/2026-64"
+   ],
+   [
+    "NM 02/03",
+    "BIOTA",
+    "02001.038605/2025-55",
+    "fmapa",
+    "NM 02/23",
+    "BIOTA",
+    "21016.007990/2025-74"
+   ]
+  ],
   "semMudanca": true
  },
  "leituras": [
+  {
+   "lidoEm": "09/12/2026",
+   "comparadoCom": "18/11/2026",
+   "metodo": "contagem por situação da fila Biológicos e totais do painel, iguais às da leitura de 18/11/2026; a comparação processo a processo começa em 09/12/2026",
+   "entraram": 0,
+   "mudaramSituacao": 0,
+   "concluidos": 0,
+   "encerrados": 0,
+   "sumiram": 0
+  },
   {
    "lidoEm": "23/12/2026",
    "comparadoCom": "09/12/2026",
@@ -6959,5 +6836,2643 @@
    "encerrados": 0,
    "sumiram": 0
   }
+ ],
+ "registrados": [
+  [
+   "ADA FM 267/21",
+   "ADAMA",
+   "Biológicos",
+   "02001.040497/2023-19",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "ADA FM 267/21 BR",
+   "ADAMA",
+   "Biológicos",
+   "02001.040499/2023-16",
+   2023,
+   "21016.007920/2023-54",
+   ""
+  ],
+  [
+   "AGATHOS",
+   "GENICA",
+   "Biológicos",
+   "02001.011436/2024-25",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "ATINGE",
+   "OXIQUÍMICA",
+   "Biológicos",
+   "02001.028837/2023-33",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "AVAST PLUS",
+   "J.A. MOURA",
+   "Biológicos",
+   "02001.000584/2025-03",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "AVEO SC",
+   "SUMITOMO",
+   "Biológicos",
+   "02001.036868/2023-68",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "AVEO ST",
+   "SUMITOMO",
+   "Biológicos",
+   "02001.021819/2024-10",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BAVTT 0324",
+   "VITTIA",
+   "Biológicos",
+   "02001.016458/2024-81",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BI2024-02",
+   "BALLAGRO",
+   "Biológicos",
+   "02001.020803/2024-81",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BIF2023-02",
+   "BALLAGRO",
+   "Biológicos",
+   "02001.032745/2023-58",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BIO ELIPSO",
+   "SOLUBIO",
+   "Biológicos",
+   "02001.034175/2023-31",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BIO FOLHA NORTOX",
+   "NORTOX",
+   "Biológicos",
+   "02001.033049/2023-69",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BIO FURÃO",
+   "BIOCONTROLE",
+   "Biológicos",
+   "02001.011559/2024-66",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BIO RAIZ NORTOX",
+   "NORTOX",
+   "Biológicos",
+   "02001.036608/2022-10",
+   2022,
+   "",
+   ""
+  ],
+  [
+   "BIOASPER",
+   "OLIGOS",
+   "Biológicos",
+   "02001.036695/2024-69",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BIOCORYM",
+   "OLIGOS",
+   "Biológicos",
+   "02001.037814/2024-09",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BIOFOLL",
+   "SERQUIBIO",
+   "Biológicos",
+   "02001.041913/2024-87",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BIOPROCTEGEH",
+   "SERQUIBIO",
+   "Biológicos",
+   "02001.020341/2024-01",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BIOSOLLUS",
+   "SERQUIBIO",
+   "Biológicos",
+   "02001.031147/2024-42",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BIOTHREE",
+   "VITAL",
+   "Biológicos",
+   "02001.034766/2023-16",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BIOTRINSIC N 465 WP",
+   "INDIGO",
+   "Biológicos",
+   "02001.009932/2024-19",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BNC 03",
+   "NITRO QUÍMICA",
+   "Biológicos",
+   "02001.040916/2024-01",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BTP 002-18AB",
+   "TOTAL",
+   "Biológicos",
+   "02001.038588/2023-94",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BTP 005-19A",
+   "TOTAL",
+   "Biológicos",
+   "02001.039484/2023-05",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BTP 0159-21AB",
+   "TOTAL BIOTECNOLOGIA",
+   "Biológicos",
+   "02001.005670/2023-32",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BTP 066-20 SC-AB",
+   "TOTAL",
+   "Biológicos",
+   "02001.039751/2023-36",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BTP 066-20AC SC",
+   "TOTAL",
+   "Biológicos",
+   "02001.038791/2023-61",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BTP 068-20 SC-AB",
+   "TOTAL",
+   "Biológicos",
+   "02001.038775/2023-78",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BTP 169-21A",
+   "TOTAL",
+   "Biológicos",
+   "02001.039524/2023-19",
+   2023,
+   "21016.007718/2023-22",
+   ""
+  ],
+  [
+   "BTP 170-21A",
+   "TOTAL",
+   "Biológicos",
+   "02001.042341/2024-53",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BVF1523",
+   "VITTIA",
+   "Biológicos",
+   "02001.039627/2023-71",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BVF2423",
+   "VITTIA",
+   "Biológicos",
+   "02001.039476/2023-51",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BVM0722",
+   "VITTIA",
+   "Biológicos",
+   "02001.032960/2024-30",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "CARTE",
+   "DVA",
+   "Biológicos",
+   "02001.031915/2024-68",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "CARTUGEN MAX",
+   "AGBITECH",
+   "Biológicos",
+   "02001.005546/2024-58",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "COMPANION MAXX",
+   "LEMMA",
+   "Biológicos",
+   "02001.035964/2024-70",
+   2024,
+   "21016.008097/2024-85",
+   ""
+  ],
+  [
+   "DEF-MIC-089-24",
+   "TOTAL",
+   "Biológicos",
+   "02001.020492/2024-51",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "DEF-MIC-089-24-A",
+   "TOTAL",
+   "Biológicos",
+   "02001.042865/2024-44",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "DEF-MIC-089-24-B",
+   "TOTAL",
+   "Biológicos",
+   "02001.042862/2024-19",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "DUOSHOCK",
+   "AGROBIOLÓGICA",
+   "Biológicos",
+   "02001.022973/2023-10",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "EE-G296",
+   "SYNTECH",
+   "Biológicos",
+   "02001.033509/2023-59",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "EFICAZ",
+   "SIMBIOSE",
+   "Biológicos",
+   "02001.032605/2024-61",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "FLUORYD FR 25",
+   "TZ",
+   "Biológicos",
+   "02001.023064/2024-80",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "FORBLEND FS PREMIUM",
+   "APOENA",
+   "Biológicos",
+   "02001.041763/2024-10",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "FRUGIPERDA PRO SPRAY",
+   "PROPHYTO",
+   "Biológicos",
+   "02001.030192/2024-80",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "GLABRANEEN",
+   "DVA",
+   "Biológicos",
+   "02001.031112/2024-11",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "GNC004C",
+   "GÊNICA",
+   "Biológicos",
+   "02001.021183/2024-06",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "GNC006C",
+   "GÊNICA",
+   "Biológicos",
+   "02001.015309/2024-03",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "GNC008",
+   "GÊNICA",
+   "Biológicos",
+   "02001.021878/2024-80",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "GNC013",
+   "GENICA",
+   "Biológicos",
+   "02001.032917/2024-74",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "GNC014",
+   "GÊNICA",
+   "Biológicos",
+   "02001.041212/2024-48",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "GNC017",
+   "GÊNICA",
+   "Biológicos",
+   "02001.038201/2024-81",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "HEAR NPV ABT 01",
+   "AGBITECH",
+   "Biológicos",
+   "02001.040454/2023-33",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "HEARNPV ABT 02",
+   "AGBITECH",
+   "Biológicos",
+   "02001.042625/2023-69",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "HOLZEM",
+   "SYN TECH",
+   "Biológicos",
+   "02001.036261/2022-05",
+   2022,
+   "",
+   ""
+  ],
+  [
+   "IN-21-02",
+   "INFLORA",
+   "Biológicos",
+   "02001.016757/2024-16",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "ISARYD FR 25",
+   "TZ",
+   "Biológicos",
+   "02001.021233/2024-47",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "ISFU; BPT-06",
+   "BPLANT",
+   "Biológicos",
+   "02001.014937/2024-63",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "ISONET- T",
+   "BIOCONTROLE",
+   "Biológicos",
+   "02001.036108/2023-51",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "KBR-BAH57WP-01",
+   "KOPPERT",
+   "Biológicos",
+   "02001.007911/2025-40",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "KBR-T1H57OD1",
+   "KOPPERT",
+   "Biológicos",
+   "02001.004324/2025-07",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "KBR-T1H57WP2",
+   "KOPPERT",
+   "Biológicos",
+   "02001.004353/2025-61",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "KILLGGA",
+   "OMEX",
+   "Biológicos",
+   "02001.033171/2024-16",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "LALSTOP K61 WS",
+   "LALLEMAND",
+   "Biológicos",
+   "02001.013994/2024-25",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "LOGFRESH",
+   "BIORISK",
+   "Biológicos",
+   "02001.036109/2023-03",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "MACAN",
+   "KOPPERT",
+   "Biológicos",
+   "02001.035952/2024-45",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "MADEX TWIN",
+   "ANDERMATT",
+   "Biológicos",
+   "02001.028467/2023-34",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "MEGATERYD FR 25",
+   "TZ",
+   "Biológicos",
+   "02001.017294/2024-18",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "METABOLIC PROTECTION",
+   "SIMBIOSE",
+   "Biológicos",
+   "02001.031455/2024-78",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "MIRA",
+   "OXIQUÍMICA",
+   "Biológicos",
+   "02001.028691/2023-26",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "NEMAEND JCO",
+   "JCO",
+   "Biológicos",
+   "02001.037678/2024-49",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "NT 5-24",
+   "NITRO QUÍMICA",
+   "Biológicos",
+   "02001.020034/2024-11",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "P&D009",
+   "MASSEN",
+   "Biológicos",
+   "02001.011820/2024-28",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "PALI; BPT-05",
+   "BPLANT",
+   "Biológicos",
+   "02001.014933/2024-85",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "PALISAD",
+   "ORO AGRI",
+   "Biológicos",
+   "02001.031085/2022-15",
+   2022,
+   "",
+   ""
+  ],
+  [
+   "PLC 01",
+   "NITRO QUÍMICA",
+   "Biológicos",
+   "02001.039893/2024-84",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "PLC 02",
+   "NITRO QUÍMICA",
+   "Biológicos",
+   "02001.041322/2024-18",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "PLC 03",
+   "NITRO QUÍMICA",
+   "Biológicos",
+   "02001.041428/2024-11",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "PLUTEX",
+   "ANDERMATT",
+   "Biológicos",
+   "02001.027049/2024-19",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "PROLIANT PLUS",
+   "SUMITOMO",
+   "Biológicos",
+   "02001.033891/2023-09",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "PROVILAR PLUS",
+   "FMC",
+   "Biológicos",
+   "02001.003290/2025-25",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "REDXODUS (TU-F1)",
+   "PROPHYTO",
+   "Biológicos",
+   "02001.009406/2024-59",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "RIBRA FM 01/23",
+   "RIZOBACTER DO BRASIL",
+   "Biológicos",
+   "02001.019566/2023-25",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "RRE-03",
+   "STOLLER",
+   "Biológicos",
+   "02001.043119/2023-97",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "SAPIENS",
+   "ORO AGRI",
+   "Biológicos",
+   "02001.042116/2023-36",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "SBAC10",
+   "SUPERBAC",
+   "Biológicos",
+   "02001.023957/2024-25",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SBAC3",
+   "SUPERBAC",
+   "Biológicos",
+   "02001.013556/2024-67",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SBAC4",
+   "SUPERBAC",
+   "Biológicos",
+   "02001.020476/2024-68",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SBAC8",
+   "SUPERBAC",
+   "Biológicos",
+   "02001.026144/2024-97",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SELECTO XL",
+   "INNOVAK",
+   "Biológicos",
+   "02001.024604/2023-61",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "SfMNPV ABT 02",
+   "AGBITECH",
+   "Biológicos",
+   "02001.008567/2024-25",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SfMNPV003 LC",
+   "MITSUI & CO",
+   "Biológicos",
+   "02001.029401/2024-42",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SHIELDSHOCK",
+   "AGROBIOLÓGICA",
+   "Biológicos",
+   "02001.022705/2023-06",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "SIMBI-28",
+   "SIMBIOSE",
+   "Biológicos",
+   "02001.013733/2024-13",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SLT 01",
+   "SOLATUS",
+   "Biológicos",
+   "02001.043130/2023-57",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "SLT 02",
+   "SOLATUS",
+   "Biológicos",
+   "02001.011016/2024-49",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SOFERO FALL FEROMÔNIO",
+   "FMC",
+   "Biológicos",
+   "02001.009893/2024-50",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SOLU SHIELD",
+   "SOLUBIO",
+   "Biológicos",
+   "02001.034248/2023-94",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "SOLU VELEZENSIS",
+   "SOLUBIO",
+   "Biológicos",
+   "02001.035388/2023-80",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "SPARTANO",
+   "BIONAT",
+   "Biológicos",
+   "02001.013722/2025-14",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "SUBTILLYD FR 25",
+   "TZ",
+   "Biológicos",
+   "02001.012338/2024-13",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TEC 003-B",
+   "TECNOMYL",
+   "Biológicos",
+   "02001.005370/2025-15",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "TEC ISARIA",
+   "SOLUBIO",
+   "Biológicos",
+   "02001.029734/2023-91",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "THYMOX CONTROL",
+   "PROPHYTO",
+   "Biológicos",
+   "02001.041461/2023-52",
+   2023,
+   "21016.008086/2023-14",
+   ""
+  ],
+  [
+   "TOPGRAIN",
+   "SUMITOMO",
+   "Biológicos",
+   "02001.040737/2024-66",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TRICHODERMIL FS",
+   "KOPPERT",
+   "Biológicos",
+   "02001.039819/2024-68",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TURIN",
+   "AGRIVALLE",
+   "Biológicos",
+   "02001.006808/2024-00",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "AgMACRO",
+   "AGCONTROL",
+   "Fitorg",
+   "02001.033259/2024-38",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "ACCURATE PLUS",
+   "AGRIBIOL",
+   "Fitorg",
+   "02001.003777/2025-16",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "ACCURATE PLUS",
+   "AGRIBIOL",
+   "Fitorg",
+   "02001.043767/2023-43",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BOVEBIOL",
+   "AGRIBIOL",
+   "Fitorg",
+   "02001.003809/2025-75",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "BOVEBIOL",
+   "AGRIBIOL",
+   "Fitorg",
+   "02001.041851/2023-22",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "METATOP",
+   "AGRIBIOL",
+   "Fitorg",
+   "02001.003868/2025-43",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "METATOP",
+   "AGRIBIOL",
+   "Fitorg",
+   "02001.043658/2023-26",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "EVOLUT DUO",
+   "ALFA AGROTEC",
+   "Fitorg",
+   "02001.031198/2023-93",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "GUARDIAN BIO",
+   "ALFA AGROTEC",
+   "Fitorg",
+   "02001.015015/2024-73",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "MAVIC BIO",
+   "ALFA AGROTEC",
+   "Fitorg",
+   "02001.030012/2023-89",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "METABOV; ATLASMIX; GRIFOS",
+   "ALISSON MACHADO",
+   "Fitorg",
+   "02001.034485/2023-55",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BV-BIO SC",
+   "APOENA",
+   "Fitorg",
+   "02001.041127/2023-07",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BV-BIO WP",
+   "APOENA",
+   "Fitorg",
+   "02001.041116/2023-19",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "FORCETY SC",
+   "APOENA",
+   "Fitorg",
+   "02001.041440/2023-37",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "FORCETY WP",
+   "APOENA",
+   "Fitorg",
+   "02001.039681/2023-16",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "T-SHIELD SC",
+   "APOENA",
+   "Fitorg",
+   "02001.000858/2024-75",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "T-SHIELD WP",
+   "APOENA",
+   "Fitorg",
+   "02001.000599/2024-82",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BOVEC; BONAMAX; BOVENOX",
+   "ARCONI",
+   "Fitorg",
+   "02001.001792/2024-31",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TRIONIL; TRICROSS; TRIZAP",
+   "ARCONI",
+   "Fitorg",
+   "02001.006029/2024-04",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BF0724",
+   "BALLAGRO",
+   "Fitorg",
+   "02001.016385/2024-28",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BF0824",
+   "BALLAGRO",
+   "Fitorg",
+   "02001.016453/2024-59",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TrichoCare G, Trichofort G, Ecotricho G",
+   "BC",
+   "Fitorg",
+   "02001.023661/2024-12",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "CRISOCARE, CRISOFORT, ECOCRISO",
+   "BC",
+   "Fitorg",
+   "02001.023663/2024-01",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TRICHOCARE P",
+   "BC",
+   "Fitorg",
+   "02001.023658/2024-91",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BOVEFORT",
+   "BEIFIUR",
+   "Fitorg",
+   "02001.015367/2024-29",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "METAFORT",
+   "BEIFIUR",
+   "Fitorg",
+   "02001.015440/2024-62",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BELLACOTESIA CONTROLE BIOLÓGICO",
+   "BELLACOTESIA",
+   "Fitorg",
+   "02001.014949/2025-79",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "BT TURBO",
+   "BEM DA TERRA",
+   "Fitorg",
+   "02001.008270/2024-60",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "AGBTI",
+   "BINOVA",
+   "Fitorg",
+   "02001.011244/2024-19",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "agNEXMMON PRO",
+   "BINOVA",
+   "Fitorg",
+   "02001.019861/2024-62",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "agTRIMMON PRO",
+   "BINOVA",
+   "Fitorg",
+   "02001.024804/2024-03",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BIOCAZ CONTROL",
+   "BIOCAZ",
+   "Fitorg",
+   "02001.016029/2024-12",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BIOCAZ POWER",
+   "BIOCAZ",
+   "Fitorg",
+   "02001.016032/2024-28",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "CERA TRAP",
+   "BIOCONTROLE",
+   "Fitorg",
+   "02001.012118/2025-62",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "BOVECOOP SC",
+   "BIOCOOP",
+   "Fitorg",
+   "02001.016091/2024-04",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BOVECOOP WP",
+   "BIOCOOP",
+   "Fitorg",
+   "02001.016129/2024-31",
+   2024,
+   "21016.003988/2024-45",
+   ""
+  ],
+  [
+   "HIZOCOOP SC",
+   "BIOCOOP",
+   "Fitorg",
+   "02001.016122/2024-19",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "HIZOCOOP WP",
+   "BIOCOOP",
+   "Fitorg",
+   "02001.016130/2024-65",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "METABIO SC",
+   "BIOCOOP",
+   "Fitorg",
+   "02001.016127/2024-41",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "METABIO WP",
+   "BIOCOOP",
+   "Fitorg",
+   "02001.016133/2024-07",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TRICOBIO SC",
+   "BIOCOOP",
+   "Fitorg",
+   "02001.016128/2024-96",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TRICOBIO WP",
+   "BIOCOOP",
+   "Fitorg",
+   "02001.016135/2024-98",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "LASSEN",
+   "BIOCROSS",
+   "Fitorg",
+   "02001.023850/2023-04",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "VIR PROTECTION 2",
+   "BIOMA",
+   "Fitorg",
+   "02001.039791/2023-88",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BPR TRICHO",
+   "BIOPAR",
+   "Fitorg",
+   "02001.016770/2025-56",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "MB CONTROL",
+   "BIOPAR",
+   "Fitorg",
+   "02001.023236/2024-15",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "MB CONTROL",
+   "BIOPAR",
+   "Fitorg",
+   "02001.024206/2024-26",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TRIXMA",
+   "BIOPAR",
+   "Fitorg",
+   "02001.006475/2025-91",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "BioMB",
+   "BIOSSÍNTESE",
+   "Fitorg",
+   "02001.034842/2024-66",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "ANISO",
+   "BIOTA",
+   "Fitorg",
+   "02001.036130/2025-62",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "BEAU",
+   "BIOTA",
+   "Fitorg",
+   "02001.005782/2024-74",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BETHA",
+   "BIOTA",
+   "Fitorg",
+   "02001.037887/2024-92",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BEVA",
+   "BIOTA",
+   "Fitorg",
+   "02001.006142/2024-81",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BEVA",
+   "BIOTA",
+   "Fitorg",
+   "02001.008114/2024-07",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BOVETA",
+   "BIOTA",
+   "Fitorg",
+   "02001.043892/2023-53",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "HARZIT",
+   "BIOTA",
+   "Fitorg",
+   "02001.002030/2024-51",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "INVER",
+   "BIOTA",
+   "Fitorg",
+   "02001.005575/2024-10",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "MENTHAR",
+   "BIOTA",
+   "Fitorg",
+   "02001.033081/2023-44",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "MERITA",
+   "BIOTA",
+   "Fitorg",
+   "02001.001086/2024-99",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "MTH",
+   "BIOTA",
+   "Fitorg",
+   "02001.005056/2024-51",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TRC",
+   "BIOTA",
+   "Fitorg",
+   "02001.003102/2024-88",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "ZIANO",
+   "BIOTA",
+   "Fitorg",
+   "02001.002601/2024-58",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "VIRELLO WP",
+   "BOSQUIROLI",
+   "Fitorg",
+   "02001.016101/2024-01",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BPT-01",
+   "BPLANT",
+   "Fitorg",
+   "02001.009253/2024-40",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BPT-02",
+   "BPLANT",
+   "Fitorg",
+   "02001.009244/2024-59",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BPT-03",
+   "BPLANT",
+   "Fitorg",
+   "02001.009428/2024-19",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BPT-04",
+   "BPLANT",
+   "Fitorg",
+   "02001.009257/2024-28",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BRANDT #66",
+   "BRANDT",
+   "Fitorg",
+   "02001.007524/2025-11",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "METTABASSI",
+   "CAFÉ BRASIL",
+   "Fitorg",
+   "02001.032356/2023-22",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "CANABOVEBIO",
+   "CANAOESTE",
+   "Fitorg",
+   "02001.040367/2023-86",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "BEMIEX",
+   "COMDEAGRO",
+   "Fitorg",
+   "02001.041105/2024-10",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TETRA",
+   "COMPOSTEC",
+   "Fitorg",
+   "02001.015796/2024-04",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TURIMAX",
+   "COMPOSTEC",
+   "Fitorg",
+   "02001.015546/2024-66",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "AGRITESIA",
+   "CONTROLE",
+   "Fitorg",
+   "02001.013253/2025-25",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "TRICHODEL",
+   "DILLON",
+   "Fitorg",
+   "02001.021073/2024-36",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "QUESTBEAUVE DRY",
+   "F1RST",
+   "Fitorg",
+   "02001.038622/2024-10",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "QUESTMETA DRY",
+   "F1RST",
+   "Fitorg",
+   "02001.038621/2024-67",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "QUESTTRICHO DRY",
+   "F1RST",
+   "Fitorg",
+   "02001.038623/2024-56",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "COTESIA DUCAMPO",
+   "FC",
+   "Fitorg",
+   "02001.024520/2024-17",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "GAIA CONTROL BOV",
+   "GAIA",
+   "Fitorg",
+   "02001.010325/2024-00",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "GAIA CONTROL NEEM",
+   "GAIA",
+   "Fitorg",
+   "02001.036124/2024-24",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "GAIA CONTROL RIZHIUM",
+   "GAIA",
+   "Fitorg",
+   "02001.010340/2024-40",
+   2024,
+   "21016.002456/2024-91",
+   ""
+  ],
+  [
+   "GAIA CONTROL TRICH",
+   "GAIA",
+   "Fitorg",
+   "02001.010337/2024-26",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BIOGENIUN TRICHO",
+   "GENETICA",
+   "Fitorg",
+   "02001.029989/2024-34",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "RESYD",
+   "GÊNICA",
+   "Fitorg",
+   "02001.005708/2024-58",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BOVEGEN",
+   "GENOMA",
+   "Fitorg",
+   "02001.042259/2024-29",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "HARZIGEN",
+   "GENOMA",
+   "Fitorg",
+   "02001.008387/2025-24",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "METAGEN",
+   "GENOMA",
+   "Fitorg",
+   "02001.042256/2024-95",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "CINERAGRO METARHIZUM",
+   "GHENVET",
+   "Fitorg",
+   "02001.029565/2025-51",
+   2025,
+   "21016.006234/2025-28",
+   ""
+  ],
+  [
+   "JATASPAN",
+   "GHENVET",
+   "Fitorg",
+   "02001.012727/2025-11",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "G BIO STERMINARE",
+   "GUERRA",
+   "Fitorg",
+   "02001.019241/2024-23",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "G BIO TRIX",
+   "GUERRA",
+   "Fitorg",
+   "02001.019578/2024-31",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BioFlex B.M",
+   "H.T.M",
+   "Fitorg",
+   "02001.028353/2025-56",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "CELITE 610 SA",
+   "IMERYS",
+   "Fitorg",
+   "02001.020331/2025-48",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "IN-24-29",
+   "INFLORA",
+   "Fitorg",
+   "02001.004473/2025-68",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "IN-24-32",
+   "INFLORA",
+   "Fitorg",
+   "02001.034470/2024-78",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "IN-24-34",
+   "INFLORA",
+   "Fitorg",
+   "02001.003787/2025-43",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "IN-24-35",
+   "INFLORA",
+   "Fitorg",
+   "02001.003801/2025-17",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "IN-24-40",
+   "INFLORA",
+   "Fitorg",
+   "02001.003810/2025-08",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "IN-24-41",
+   "INFLORA",
+   "Fitorg",
+   "02001.034474/2024-56",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "IN-24-42",
+   "INFLORA",
+   "Fitorg",
+   "02001.034477/2024-90",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "IN-24-45",
+   "INFLORA",
+   "Fitorg",
+   "02001.011581/2025-97",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "BIOMETATRIL",
+   "J.A. MOURA",
+   "Fitorg",
+   "02001.038389/2023-86",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "TRICHO-HARMAX",
+   "J.A. MOURA",
+   "Fitorg",
+   "02001.041512/2023-46",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "COTÉSIA - JLG",
+   "JLG",
+   "Fitorg",
+   "02001.030163/2024-18",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "EASY BBASSI",
+   "LEMMA",
+   "Fitorg",
+   "02001.008287/2024-17",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "EASY METANISO",
+   "LEMMA",
+   "Fitorg",
+   "02001.033766/2024-71",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "EASY SPIR",
+   "LEMMA",
+   "Fitorg",
+   "02001.008306/2024-13",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "EASY THARZ",
+   "LEMMA",
+   "Fitorg",
+   "02001.033765/2024-27",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BEAUVERIA LEVEN 03 WP",
+   "LEVEN",
+   "Fitorg",
+   "02001.025951/2024-92",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BEAUVERIA LEVEN L01 WP",
+   "LEVEN",
+   "Fitorg",
+   "02001.025935/2024-08",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "METARHIZIUM LEVEN 01 WP",
+   "LEVEN",
+   "Fitorg",
+   "02001.025957/2024-60",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "METARHIZIUM LEVEN 03 WP",
+   "LEVEN",
+   "Fitorg",
+   "02001.025968/2024-40",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "MAC BEUAVERIA",
+   "MAC-CAFE",
+   "Fitorg",
+   "02001.001684/2024-68",
+   2024,
+   "21016.000387/2024-81",
+   ""
+  ],
+  [
+   "SUPPLAY",
+   "MACROBIO",
+   "Fitorg",
+   "02001.014694/2025-44",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "SUPPLAY MIX",
+   "MACROBIO",
+   "Fitorg",
+   "02001.016066/2025-01",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "P&D149B",
+   "MASSEN",
+   "Fitorg",
+   "02001.033650/2023-51",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "TETRASTICHUS MCP",
+   "MCP",
+   "Fitorg",
+   "02001.041620/2023-19",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "CICLO COMBAT",
+   "MS BIO",
+   "Fitorg",
+   "02001.020656/2025-21",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "AGBOVE",
+   "NAVE",
+   "Fitorg",
+   "02001.005940/2025-77",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "AGTRICH",
+   "NAVE",
+   "Fitorg",
+   "02001.016911/2025-31",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "QUALYBIO META CONTROL",
+   "NAVE",
+   "Fitorg",
+   "02001.019664/2025-24",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "NODUBT",
+   "NODUAGRI",
+   "Fitorg",
+   "02001.039534/2023-46",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "NODUDERMA",
+   "NODUAGRI",
+   "Fitorg",
+   "02001.039362/2023-19",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "NODUMIX",
+   "NODUAGRI",
+   "Fitorg",
+   "02001.039333/2023-49",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "NODUMIX L",
+   "NODUAGRI",
+   "Fitorg",
+   "02001.040319/2023-98",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "NODURHIZIUM",
+   "NODUAGRI",
+   "Fitorg",
+   "02001.039307/2023-11",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "NODURHIZIUM L",
+   "NODUAGRI",
+   "Fitorg",
+   "02001.040300/2023-41",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "NODUVERIA",
+   "NODUAGRI",
+   "Fitorg",
+   "02001.039229/2023-54",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "NODUVERIA L",
+   "NODUAGRI",
+   "Fitorg",
+   "02001.040293/2023-88",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "DUETTUS",
+   "NOOA",
+   "Fitorg",
+   "02001.007136/2025-22",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "TRITER 19/17",
+   "NOOA",
+   "Fitorg",
+   "02001.008096/2024-55",
+   2024,
+   "21016.001934/2024-45",
+   ""
+  ],
+  [
+   "BIO SANUS BOVE SC",
+   "NOVA",
+   "Fitorg",
+   "02001.017828/2025-89",
+   2025,
+   "21016.003708/2025-80",
+   ""
+  ],
+  [
+   "BIONOVA SANUS META SC",
+   "NOVA",
+   "Fitorg",
+   "02001.017852/2025-18",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "DAUBKILL",
+   "ON FARM",
+   "Fitorg",
+   "02001.029062/2025-85",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "BDTBIO_TRI",
+   "PROPHYTO",
+   "Fitorg",
+   "02001.012039/2024-71",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "NATUK",
+   "RAWELL AGRO",
+   "Fitorg",
+   "02001.034704/2023-04",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "SMART BIO Cotesia",
+   "SÃO MARTINHO S.A",
+   "Fitorg",
+   "02001.007525/2025-58",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "SERQUIBIODERMA",
+   "SERQUIBIO",
+   "Fitorg",
+   "02001.016959/2024-68",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SERQUIBIOKOMBAT",
+   "SERQUIBIO",
+   "Fitorg",
+   "02001.016951/2024-00",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SERQUIBIOMETA",
+   "SERQUIBIO",
+   "Fitorg",
+   "02001.016954/2024-35",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SLT - 07",
+   "SOLATUS",
+   "Fitorg",
+   "02001.001796/2024-19",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SLT 05",
+   "SOLATUS",
+   "Fitorg",
+   "02001.004461/2024-52",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SLT-25",
+   "SOLATUS",
+   "Fitorg",
+   "02001.042194/2024-11",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "BVR LEWIS",
+   "SOLEFERT",
+   "Fitorg",
+   "02001.014407/2023-34",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "TEC FINISH OF",
+   "SOLUBIO",
+   "Fitorg",
+   "02001.037461/2023-58",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "TEC WHITE OF",
+   "SOLUBIO",
+   "Fitorg",
+   "02001.037470/2023-49",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "SIL-DRY",
+   "TECH CROP",
+   "Fitorg",
+   "02001.029708/2023-62",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "TEC-007-B",
+   "TECNOMYL",
+   "Fitorg",
+   "02001.006374/2025-11",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "NOBIC",
+   "TOPBIO",
+   "Fitorg",
+   "02001.023559/2024-17",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "SUPRESS-H",
+   "TOPBIO",
+   "Fitorg",
+   "02001.015095/2025-48",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "ECODUO",
+   "TOYOBO",
+   "Fitorg",
+   "02001.032526/2024-50",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "KOJI",
+   "TOYOBO",
+   "Fitorg",
+   "02001.003609/2024-31",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "NEO TACKLER",
+   "UPL",
+   "Fitorg",
+   "02001.015114/2025-36",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "TETRA-MAX",
+   "VALENTTO",
+   "Fitorg",
+   "02001.015540/2024-99",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "TRICHO-MAX",
+   "VALENTTO",
+   "Fitorg",
+   "02001.040982/2023-92",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "DERMAOURO",
+   "VALEOURO",
+   "Fitorg",
+   "02001.004363/2025-04",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "CB6642524 WP",
+   "VITTIA",
+   "Fitorg",
+   "02001.032682/2024-11",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "DOUBLECOMBAT",
+   "VIVA",
+   "Fitorg",
+   "02001.008502/2025-61",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "TRICHOCOMBAT SC",
+   "VIVA",
+   "Fitorg",
+   "02001.008412/2025-70",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "ARRIÉGUA",
+   "VSF AGRICULTURA",
+   "Fitorg",
+   "02001.014927/2025-17",
+   2025,
+   "",
+   ""
+  ],
+  [
+   "BARKCONTROL",
+   "VSF AGRICULTURA",
+   "Fitorg",
+   "02001.009408/2024-48",
+   2024,
+   "",
+   ""
+  ],
+  [
+   "CANINDÉ",
+   "VSF AGRICULTURA",
+   "Fitorg",
+   "02001.024974/2022-18",
+   2022,
+   "",
+   ""
+  ],
+  [
+   "QUERO-QUERO",
+   "VSF AGRICULTURA",
+   "Fitorg",
+   "02001.040037/2023-91",
+   2023,
+   "",
+   ""
+  ],
+  [
+   "KBR-MAWP",
+   "KOPPERT",
+   "",
+   "",
+   2025,
+   "21016.004818/2025-69",
+   "Ago/2026"
+  ]
+ ],
+ "colunasRegistrados": [
+  "produto",
+  "empresa",
+  "filaIbama",
+  "processoIbama",
+  "ano",
+  "processoMapa",
+  "listas"
+ ],
+ "unioes": [
+  [
+   "XTREEM OD",
+   "SUMITOMO",
+   "02001.005478/2025-16",
+   "21016.001213/2025-16",
+   "manual"
+  ],
+  [
+   "BEAUVERIA PLUS",
+   "OPHICINA",
+   "02001.016942/2025-91",
+   "21016.003559/2025-59",
+   "nome, empresa e ano"
+  ],
+  [
+   "BAC J",
+   "SOLUBIO",
+   "02001.020573/2025-31",
+   "21016.004243/2025-84",
+   "nome, empresa e ano"
+  ],
+  [
+   "BRV - 01",
+   "NITRO QUÍMICA",
+   "02001.020718/2025-02",
+   "21016.004264/2025-08",
+   "manual"
+  ],
+  [
+   "VITALLO",
+   "LEMMA",
+   "02001.023191/2024-89",
+   "21016.005503/2024-58",
+   "manual"
+  ],
+  [
+   "ADA FM 267/21 BR",
+   "ADAMA",
+   "02001.040499/2023-16",
+   "21016.007920/2023-54",
+   "nome, empresa e ano"
+  ],
+  [
+   "BNC 01",
+   "NITRO QUÍMICA",
+   "02001.040712/2024-62",
+   "21016.009011/2024-31",
+   "nome, empresa e ano"
+  ],
+  [
+   "THYMOX CONTROL",
+   "PROPHYTO",
+   "02001.041461/2023-52",
+   "21016.008086/2023-14",
+   "nome, empresa e ano"
+  ]
+ ],
+ "colunasUnioes": [
+  "produto",
+  "empresa",
+  "processoIbama",
+  "processoMapa",
+  "regra"
+ ],
+ "encerrados": [
+  [
+   "RUST",
+   "AGRIVALLE",
+   "Biológicos",
+   "02001.026083/2022-04",
+   2022,
+   "Cancelado"
+  ],
+  [
+   "TEC-003-B",
+   "TECNOMYL",
+   "Biológicos",
+   "02001.005358/2025-19",
+   2025,
+   "Cancelado"
+  ],
+  [
+   "BT2024",
+   "VITTIA",
+   "Biológicos",
+   "02001.011738/2024-01",
+   2024,
+   "Indeferido"
+  ],
+  [
+   "BTHD-1",
+   "VITTIA",
+   "Biológicos",
+   "02001.011845/2024-21",
+   2024,
+   "Indeferido"
+  ],
+  [
+   "NANOGRAN",
+   "AMAZON",
+   "Biológicos",
+   "02001.013525/2024-14",
+   2024,
+   "Indeferido"
+  ],
+  [
+   "IN-24-30",
+   "INFLORA",
+   "Fitorg",
+   "02001.021208/2024-63",
+   2024,
+   "Cancelado"
+  ],
+  [
+   "IN-24-31",
+   "INFLORA",
+   "Fitorg",
+   "02001.021211/2024-87",
+   2024,
+   "Cancelado"
+  ],
+  [
+   "BT MAXBIO",
+   "ERGON",
+   "Fitorg",
+   "02001.017613/2025-68",
+   2025,
+   "Indeferido"
+  ],
+  [
+   "BEAUVERIA SINGULAR",
+   "SINGULAR",
+   "Fitorg",
+   "02001.006521/2025-52",
+   2025,
+   "Indeferido"
+  ],
+  [
+   "BEAUVERIA SINGULAR",
+   "SINGULAR",
+   "Fitorg",
+   "02001.031336/2024-15",
+   2024,
+   "Indeferido"
+  ],
+  [
+   "METARHIZIUM ANISOPLIAE",
+   "SINGULAR",
+   "Fitorg",
+   "02001.002751/2025-42",
+   2025,
+   "Indeferido"
+  ],
+  [
+   "METARHIZIUM SINGULAR",
+   "SINGULAR",
+   "Fitorg",
+   "02001.006522/2025-05",
+   2025,
+   "Indeferido"
+  ],
+  [
+   "TRICHODERMA SINGULAR",
+   "SINGULAR",
+   "Fitorg",
+   "02001.006523/2025-41",
+   2025,
+   "Indeferido"
+  ]
+ ],
+ "colunasEncerrados": [
+  "produto",
+  "empresa",
+  "filaIbama",
+  "processoIbama",
+  "ano",
+  "situacaoIbama"
  ]
 }
