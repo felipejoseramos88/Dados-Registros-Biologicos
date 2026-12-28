@@ -2,6 +2,9 @@ name: Coleta Anvisa (fila de avaliação toxicológica de biológicos)
 on:
   schedule:
     - cron: "13 10 * * 1-5"   # 07h13 em Brasília, dias úteis: a lista de petições em andamento muda todo dia; o tamanho da fila, por mês
+  workflow_run:   # roda logo depois do Ibama, que a rotina das 07h44 dispara: o agendamento do GitHub costuma atrasar horas
+    workflows: ["Coleta Ibama (andamento de processos de biológicos e orgânicos)"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       forcar:
