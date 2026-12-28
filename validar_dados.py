@@ -146,6 +146,20 @@ if pi and base:
     if falta or vazios: falha("Produtos BioCAZ na visão por produto", "; ".join(([f"faltam {', '.join(falta)}"] if falta else []) + ([f"sem número de processo: {', '.join(vazios)}"] if vazios else [])))
     else: ok("Produtos BioCAZ na visão por produto", ", ".join(sorted(tem)) or "nenhum pedido em andamento")
 
+# 4d. inoculantes, biofertilizantes e Anvisa: nada fica de fora entre a fonte e a plataforma
+sip, anv = atual("sipeagro_produtos_bio.json"), atual("anvisa_toxicologia_bio.json")
+if base and sip and anv:
+    bl, probs = base.get("blocos") or {}, []
+    def itens(tipo): return [x for i in range(1, (base.get("partes") or {}).get(tipo, 0) + 1) for x in (atual(f"painel/registros_{tipo}_{i}.json") or {}).get("itens", [])]
+    li, la = itens("ino"), itens("anv")
+    if {x[5] for x in li} != {p["registro"] for p in sip["produtos"]}: probs.append(f"SIPEAGRO com {len(sip['produtos'])} produtos e plataforma com {len(li)}")
+    if len(la) != len(anv["peticoes"]): probs.append(f"Anvisa com {len(anv['peticoes'])} petições e plataforma com {len(la)}")
+    if probs: falha("Inoculantes e Anvisa", " · ".join(probs))
+    else: ok("Inoculantes e Anvisa", f"{len(li)} produtos do SIPEAGRO lidos em {sip['lidoEm']} e {len(la)} petições da Anvisa até {bl['anvisa']['ultimoMes']}")
+    novos = bl["inoculantes"].get("aClassificar") or []
+    if novos: alerta("Componentes do SIPEAGRO sem classificação", f"{len(novos)} fora das tabelas de blocos_sipeagro_anvisa.py: {', '.join(novos[:6])}")
+elif base: falha("Inoculantes e Anvisa", "sipeagro_produtos_bio.json ou anvisa_toxicologia_bio.json ausente")
+
 # 5. partes da plataforma
 if base:
     probs = []

@@ -1,5 +1,5 @@
 {
- "geradoEm": "28/12/2026 17h22",
+ "geradoEm": "28/12/2026 17h30",
  "status": "ok",
  "verificacoes": [
   {
@@ -40,7 +40,7 @@
   {
    "verificacao": "Volume · produtos no SIPEAGRO",
    "status": "ok",
-   "detalhe": "1175 → 1175"
+   "detalhe": "1177 → 1177"
   },
   {
    "verificacao": "Volume · vínculos do de-para pelo número do processo",
@@ -81,6 +81,11 @@
    "verificacao": "Produtos BioCAZ na visão por produto",
    "status": "ok",
    "detalhe": "ADERIA, SOMA, SPORAX"
+  },
+  {
+   "verificacao": "Inoculantes e Anvisa",
+   "status": "ok",
+   "detalhe": "1177 produtos do SIPEAGRO lidos em 28/12/2026 17h26 e 78 petições da Anvisa até 11/2026"
   },
   {
    "verificacao": "Partes da aba Registros",

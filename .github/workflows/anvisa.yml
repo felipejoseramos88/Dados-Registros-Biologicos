@@ -1,7 +1,7 @@
 name: Coleta Anvisa (fila de avaliação toxicológica de biológicos)
 on:
   schedule:
-    - cron: "13 10 6 * *"   # dia 6 às 07h13 em Brasília; a Anvisa publica mensalmente
+    - cron: "13 10 * * 1"   # segunda às 07h13 em Brasília; a Anvisa publica por mês, sem dia fixo
   workflow_dispatch:
   push:
     branches: [main]

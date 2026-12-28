@@ -1,7 +1,7 @@
 name: Coleta SIPEAGRO produtos (inoculantes e biofertilizantes)
 on:
   schedule:
-    - cron: "57 9 * * 1"   # segunda às 06h57 em Brasília
+    - cron: "57 9 * * 1-5"   # 06h57 em Brasília, dias úteis
   workflow_dispatch:
   push:
     branches: [main]

@@ -12,6 +12,7 @@ from identidade import AGENTES
 from mapa_filas_painel import mapa_filas
 from alvos_registros import resumo as _alvos_resumo
 import blocos_registros as blocos
+from blocos_sipeagro_anvisa import anvisa, inoculantes
 dp = json.load(open(D + "depara_registros.json")) if __import__("os").path.exists(D + "depara_registros.json") else None
 def _alvos_compacto(cc):
     r = _alvos_resumo(cc)
@@ -88,7 +89,8 @@ def _lista_mapa():
 
 def _fila():
     """Fila consolidada Ibama × MAPA. Vai dentro do arquivo base, junto com o de-para feito sobre ela: assim a leitura do
-    Ibama e o de-para chegam sempre juntos à plataforma. Os já registrados vão no de-para, com a prova de cada um."""
+    Ibama e o de-para chegam sempre juntos à plataforma. Os já registrados vão no de-para, com a prova de cada um.
+    As uniões e as mudanças do dia ficam só em dados/ibama_fila_processos.json."""
     if not __import__("os").path.exists(D + "ibama_fila_processos.json"): return None
     f = L("ibama_fila_processos.json"); p = f.get("painel") or {}
     planilha, agro = L("ibama_planilha.json"), L("agrofit_bio_produtos.json")
@@ -100,13 +102,18 @@ def _fila():
             "lidoEm": f["lidoEm"], "colunas": f["colunas"],
             "fontes": f["fontes"] + [f"MAPA · planilha de registros concedidos de {pl['arquivoDe']}", f"MAPA · Agrofit, dados abertos, lido em {agro['lidoEm'][:10]}",
                                      f"Diário Oficial da União, atos da CGAA lidos até {datas['dou']}"], "etapas": f["etapas"],
-            "pendentes": f["pendentes"], "encerrados": f.get("encerrados", []), "unioes": f.get("unioes", []),
-            **{k: v for k, v in p.items() if k not in ("lidoEm", "filas")},
-            "painelIbama": p.get("filas"), "mudancas": f.get("mudancas"), "leituras": (f.get("leituras") or [])[-12:]}
+            "pendentes": f["pendentes"], "encerrados": f.get("encerrados", []),
+            **{k: v for k, v in p.items() if k not in ("lidoEm", "filas")}, "leituras": (f.get("leituras") or [])[-12:]}
 
+
+# inoculantes e biofertilizantes (SIPEAGRO, conferidos com a Embrapa) e fila da Anvisa: o resumo vai no arquivo base e as
+# linhas em partes próprias; a plataforma junta os dois
+ino, ino_linhas = inoculantes(L("sipeagro_produtos_bio.json"), L("embrapa_inoculantes.json") if _os.path.exists(D + "embrapa_inoculantes.json") else None)
+anv = anvisa(L("anvisa_toxicologia_bio.json"))
+anv_linhas = anv.pop("linhas")
 
 snap = {
- "versao": 1, "geradoEm": conf["geradoEm"],
+ "versao": 1, "geradoEm": conf["geradoEm"], "blocos": {"inoculantes": ino, "anvisa": anv},
  "dou": {"lidoAte": br(per[-1]) if per else "", "desde": br(per[0]) if per else "",
          "atos": [a for a in dou["atos"] if a["tipo"] in ("concessao", "pedido")],
          "concedidos": [[c["publicacao"], c["ato"], c["registro"], c["marca"], c["titular"], c["agente"], c["processo"]] for c in conc],
@@ -135,24 +142,26 @@ for velho in [n for n in os.listdir(D + "painel") if n.startswith("registros_")]
     os.remove(D + "painel/" + velho)
 LIM = 55000        # partes do índice, do pós-registro, do de-para e dos pedidos
 LIM_BASE = 240000  # arquivo base, com a fila consolidada e os já registrados (o documento da base aceita até 256 KB)
-def partes(lista, nome):
-    blocos, atual = [], []
+def partes(lista, nome, lim=LIM, **junto):
+    """Divide a lista em arquivos de até `lim` bytes; `junto` vai no primeiro (dicionários de valores repetidos)."""
+    grupos, atual, tam = [], [], 0
     for item in lista:
-        atual.append(item)
-        if len(json.dumps(atual, ensure_ascii=False, separators=(",", ":")).encode()) > LIM:
-            atual.pop(); blocos.append(atual); atual = [item]
-    if atual: blocos.append(atual)
-    for i, b in enumerate(blocos, 1):
-        json.dump({"geradoEm": snap["geradoEm"], "parte": i, "itens": b}, open(D + f"painel/registros_{nome}_{i}.json", "w"),
+        t = len(json.dumps(item, ensure_ascii=False, separators=(",", ":")).encode()) + 1
+        if atual and tam + t > lim: grupos.append(atual); atual, tam = [], 0
+        atual.append(item); tam += t
+    if atual: grupos.append(atual)
+    for i, b in enumerate(grupos, 1):
+        json.dump({"geradoEm": snap["geradoEm"], "parte": i, **(junto if i == 1 else {}), "itens": b}, open(D + f"painel/registros_{nome}_{i}.json", "w"),
                   ensure_ascii=False, separators=(",", ":"))
-    return len(blocos)
+    return len(grupos)
 pos = snap["posRegistro"]
 pos_bio = [x[:4] + [x[4][:300]] + x[5:] for x in pos["bio"]]
 base = {k: v for k, v in snap.items() if k not in ("indice", "posRegistro")}
 base["posRegistro"] = {k: v for k, v in pos.items() if k != "bio"}
 base["dou"] = {k: v for k, v in snap["dou"].items() if k != "pedidos"}
 base["partes"] = {"indice": partes(snap["indice"], "indice"), "pos": partes(pos_bio, "pos"),
-                  "depara": partes(dp["itens"] if dp else [], "depara"), "pedidos": partes(snap["dou"]["pedidos"], "pedidos")}
+                  "depara": partes(dp["itens"] if dp else [], "depara"), "pedidos": partes(snap["dou"]["pedidos"], "pedidos"),
+                  "ino": partes(ino_linhas["itens"], "ino", 110000, dic=ino_linhas["dic"]), "anv": partes(anv_linhas, "anv")}
 b = json.dumps(base, ensure_ascii=False, separators=(",", ":"))
 if len(b.encode()) > LIM_BASE:
     raise SystemExit(f"parte base grande demais: {len(b.encode())} bytes")
