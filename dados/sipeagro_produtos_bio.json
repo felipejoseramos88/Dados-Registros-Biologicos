@@ -5,8 +5,8 @@
 "INOCULANTE",
 "BIOFERTILIZANTE"
 ],
-"lidoEm": "22/12/2026 08h13",
-"total": 1175,
+"lidoEm": "28/12/2026 17h26",
+"total": 1177,
 "produtos": [
 {
 "cnpj": "07956018000100",
@@ -23,8 +23,8 @@
 "solicitacao": "96776/2025",
 "microrganismos": [],
 "garantias": [
-"N Total 2 %",
 "Ca Total 2 %",
+"N Total 2 %",
 "Carbono orgânico 16 %",
 "K2O total 2 %"
 ],
@@ -616,8 +616,8 @@
 "solicitacao": "6612/2024",
 "microrganismos": [],
 "garantias": [
-"N Total 1 %",
 "K2O sol. H2O 5 %",
+"N Total 1 %",
 "Aminoácidos Livres 2,7 %",
 "Ácido fúlvico 7 %",
 "Ácido húmico 7 %"
@@ -989,10 +989,10 @@
 "solicitacao": "49381/2024",
 "microrganismos": [],
 "garantias": [
-"N Total 3 %",
 "Ca Total 3,8 %",
-"K2O total 1,8 %",
+"N Total 3 %",
 "P2O5 Total 2,2 %",
+"K2O total 1,8 %",
 "Ácido fúlvico 18 %",
 "Ácido húmico 15 %"
 ],
@@ -1553,9 +1553,9 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"ORIZA SATIVA",
+"ZEA MAYS",
 "TRITICUM SPP",
-"ZEA MAYS"
+"ORIZA SATIVA"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -1840,10 +1840,10 @@
 ],
 "culturas": [
 "CROTALARIA SPECTABILIS",
+"CROTALARIA JUNCEA",
 "CAJANUS CAJAN",
 "CANAVALIA ENSIFORMIS",
-"INDIGOFERA HIRSUTA",
-"CROTALARIA JUNCEA"
+"INDIGOFERA HIRSUTA"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -4156,8 +4156,8 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"PHASEOLUS VULGARIS",
 "ZEA MAYS",
+"PHASEOLUS VULGARIS",
 "SACCHARUM OFFICINARUM"
 ],
 "aplicacao": [
@@ -9817,15 +9817,15 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"ORIZA SATIVA",
-"TRITICUM SPP",
-"PHASEOLUS VULGARIS",
 "ZEA MAYS",
+"PHASEOLUS VULGARIS",
+"TRITICUM SPP",
+"ORIZA SATIVA",
 "GOSSYPIUM HIRSUTUM",
-"BRACHIARIA BRIZANTHA",
-"ABACAXI",
-"BRACHIARIA RUZIZIENSIS",
 "BRACHIARIA DECUMBES",
+"BRACHIARIA BRIZANTHA",
+"BRACHIARIA RUZIZIENSIS",
+"ABACAXI",
 "ABACATE"
 ],
 "aplicacao": [
@@ -11270,8 +11270,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 200000000 UFC/mL"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -11308,8 +11308,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 200000000 UFC/G"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -11486,8 +11486,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 300000000 UFC/mL"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -11917,8 +11917,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 400000000 UFC/mL"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -12831,6 +12831,84 @@
 "VIA SEMENTE"
 ],
 "colecao": "SEMIA 6144"
+},
+{
+"cnpj": "26936284000116",
+"empresa": "GCF BIO DO BRASIL LTDA",
+"uf": "",
+"municipio": "",
+"regEstab": "PR0047139",
+"registro": "PR0047139 11",
+"categoria": "INOCULANTE",
+"nome": "INOCULANTE",
+"natureza": "FLUIDO",
+"situacao": "Registrado",
+"dataRegistro": "23/12/2026",
+"solicitacao": "106576/2025",
+"microrganismos": [
+"CLORETO DE SODIO P/ INOCULANTES",
+"FOSFATO MONOPOTASSICO",
+"CLORETO DE CALCIO",
+"CLORETO DE AMONIO",
+"CLORETO FERRICO",
+"FOSFATO DIAMONICO (DAP)",
+"HIDROXIDO DE POTASSIO",
+"SULFATO DE MAGNESIO",
+"EXTRATO DE LEVEDURAS",
+"FOSFATO DIPOTASSICO P/ INOCULANTES",
+"GLICEROL P/ INOCULANTES",
+"Azospirillum brasilense",
+"TWEEN 20"
+],
+"garantias": [
+"CONCENTRAÇÃO CÉLULAS VIÁVEIS 400000000 UFC/mL"
+],
+"culturas": [
+"ZEA MAYS"
+],
+"aplicacao": [
+"VIA SEMENTE"
+],
+"colecao": "Ab-V6"
+},
+{
+"cnpj": "26936284000116",
+"empresa": "GCF BIO DO BRASIL LTDA",
+"uf": "",
+"municipio": "",
+"regEstab": "PR0047139",
+"registro": "PR0047139 12",
+"categoria": "INOCULANTE",
+"nome": "INOCULANTE",
+"natureza": "FLUIDO",
+"situacao": "Registrado",
+"dataRegistro": "23/12/2026",
+"solicitacao": "57287/2026",
+"microrganismos": [
+"CLORETO DE SODIO P/ INOCULANTES",
+"FOSFATO MONOPOTASSICO",
+"CLORETO DE CALCIO",
+"FOSFATO DIAMONICO (DAP)",
+"SULFATO DE MAGNESIO",
+"SULFATO DE MANGANES",
+"AGUA",
+"EXTRATO DE LEVEDURAS",
+"FOSFATO DIPOTASSICO P/ INOCULANTES",
+"GLICEROL P/ INOCULANTES",
+"GOMA XANTANA",
+"Pseudomonas fluorescens",
+"TWEEN 20"
+],
+"garantias": [
+"CONCENTRAÇÃO CÉLULAS VIÁVEIS 400000000 UFC/mL"
+],
+"culturas": [
+"GLYCINE MAX"
+],
+"aplicacao": [
+"VIA SEMENTE"
+],
+"colecao": "ATCC 13525"
 },
 {
 "cnpj": "26936284000116",
@@ -14373,8 +14451,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 10000000000 UFC/mL"
 ],
 "culturas": [
-"TRITICUM SPP",
 "ZEA MAYS",
+"TRITICUM SPP",
 "ACACIA ANGUSTISSIMA"
 ],
 "aplicacao": [
@@ -15922,8 +16000,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 500000000 UFC/mL"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA FOLIAR"
@@ -16011,8 +16089,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 500000000 UFC/mL"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA FOLIAR"
@@ -16464,8 +16542,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 500000000 UFC/mL"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA FOLIAR"
@@ -16883,9 +16961,9 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"ORIZA SATIVA",
+"ZEA MAYS",
 "TRITICUM SPP",
-"ZEA MAYS"
+"ORIZA SATIVA"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -16987,9 +17065,9 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"ORIZA SATIVA",
+"ZEA MAYS",
 "TRITICUM SPP",
-"ZEA MAYS"
+"ORIZA SATIVA"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -23306,8 +23384,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 400000000 UFC/mL"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -24264,13 +24342,13 @@
 ],
 "culturas": [
 "GLYCINE MAX",
+"ZEA MAYS",
+"PHASEOLUS VULGARIS",
+"TRITICUM SPP",
 "ARACHIS HYPOGAEA",
 "ORIZA SATIVA",
-"TRITICUM SPP",
-"PHASEOLUS VULGARIS",
-"ZEA MAYS",
-"MANIHOT ESCULENTA",
 "SOLANUM TUBEROSUM",
+"MANIHOT ESCULENTA",
 "LYCOPERSICON ESCULENTUM"
 ],
 "aplicacao": [
@@ -25164,8 +25242,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 500000000 UFC/mL"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -29006,10 +29084,10 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"ORIZA SATIVA",
-"TRITICUM SPP",
-"PHASEOLUS VULGARIS",
 "ZEA MAYS",
+"PHASEOLUS VULGARIS",
+"TRITICUM SPP",
+"ORIZA SATIVA",
 "BRACHIARIA BRIZANTHA"
 ],
 "aplicacao": [
@@ -29054,9 +29132,9 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 200000000 UFC/G"
 ],
 "culturas": [
-"ORIZA SATIVA",
+"ZEA MAYS",
 "TRITICUM SPP",
-"ZEA MAYS"
+"ORIZA SATIVA"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -29795,9 +29873,9 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"ORIZA SATIVA",
-"TRITICUM SPP",
 "ZEA MAYS",
+"TRITICUM SPP",
+"ORIZA SATIVA",
 "SACCHARUM OFFICINARUM"
 ],
 "aplicacao": [
@@ -29945,9 +30023,9 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"TRITICUM SPP",
-"PHASEOLUS VULGARIS",
 "ZEA MAYS",
+"PHASEOLUS VULGARIS",
+"TRITICUM SPP",
 "BRACHIARIA BRIZANTHA"
 ],
 "aplicacao": [
@@ -30128,9 +30206,9 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"TRITICUM SPP",
-"PHASEOLUS VULGARIS",
 "ZEA MAYS",
+"PHASEOLUS VULGARIS",
+"TRITICUM SPP",
 "BRACHIARIA BRIZANTHA",
 "BRACHIARIA RUZIZIENSIS"
 ],
@@ -30264,10 +30342,10 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"ORIZA SATIVA",
-"TRITICUM SPP",
-"PHASEOLUS VULGARIS",
 "ZEA MAYS",
+"PHASEOLUS VULGARIS",
+"TRITICUM SPP",
+"ORIZA SATIVA",
 "BRACHIARIA BRIZANTHA",
 "BRACHIARIA RUZIZIENSIS",
 "SACCHARUM OFFICINARUM"
@@ -30915,8 +30993,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 200000000 UFC/G"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -31312,10 +31390,10 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"ORIZA SATIVA",
-"TRITICUM SPP",
-"PHASEOLUS VULGARIS",
 "ZEA MAYS",
+"PHASEOLUS VULGARIS",
+"TRITICUM SPP",
+"ORIZA SATIVA",
 "BRACHIARIA BRIZANTHA",
 "BRACHIARIA RUZIZIENSIS"
 ],
@@ -31534,9 +31612,9 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"TRITICUM SPP",
-"PHASEOLUS VULGARIS",
 "ZEA MAYS",
+"PHASEOLUS VULGARIS",
+"TRITICUM SPP",
 "BRACHIARIA BRIZANTHA"
 ],
 "aplicacao": [
@@ -32069,8 +32147,8 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -32126,9 +32204,9 @@
 ],
 "culturas": [
 "GLYCINE MAX",
-"TRITICUM SPP",
+"ZEA MAYS",
 "PHASEOLUS VULGARIS",
-"ZEA MAYS"
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -36539,8 +36617,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 400000000 UFC/mL"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA SEMENTE"
@@ -38877,8 +38955,8 @@
 "CONCENTRAÇÃO CÉLULAS VIÁVEIS 200000000 UFC/mL"
 ],
 "culturas": [
-"TRITICUM SPP",
-"ZEA MAYS"
+"ZEA MAYS",
+"TRITICUM SPP"
 ],
 "aplicacao": [
 "VIA SOLO"
