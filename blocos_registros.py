@@ -9,9 +9,10 @@
 
 Só entra o que está escrito nas fontes. Usado por montar_painel_registros.py.
 """
-import collections, datetime, re
+import collections, re
 from identidade import AGENTE, grupo, n, ordem, processos
 from blocos_sipeagro_anvisa import ORGANICOS_ANVISA, processo_anvisa
+from ligar_anvisa import JANELAS
 
 BIOCAZ = re.compile(r"\bbio\s?caz\b", re.I)
 FECHADA = {"Indeferido", "Cancelado"}
@@ -21,10 +22,7 @@ FILA_MAPA = {"Orgânicos": "MAPA · fila de orgânicos", "Bioinsumos": "MAPA · 
 # ordem em que os registros de parceiros já apareciam na plataforma; os novos entram depois, por número
 ORDEM_PARCEIROS = ["07622", "02821", "08320", "14120", "37122", "42524"]
 num = lambda r: re.sub(r"\D", "", str(r or "")).lstrip("0")
-# Anvisa: códigos de assunto das petições de registro de biológicos (o 5064 é o de uso aprovado para agricultura orgânica) e das de
-# alteração, e distância máxima, em dias, entre a entrada na Anvisa e o protocolo no Ibama ou no MAPA para ligar a petição ao produto
-REGISTRO_ANVISA = {"5064", "5081", "5082", "5083", "5084", "5086", "5087", "5089", "5090", "5141"}
-POS_ANVISA, JANELA_ANVISA = "5138", 7
+POS_ANVISA = "5138"   # Anvisa: código de assunto das petições de alteração de produto já registrado
 
 
 def _planilha(p, bloco):
@@ -42,34 +40,15 @@ def _titular(t):
     return t.strip(" .,-")
 
 
-def _dias(a, b):
-    d = lambda s: datetime.date(int(s[6:10]), int(s[3:5]), int(s[:2]))
-    return abs((d(a) - d(b)).days)
-
-
-def _ligar_anvisa(produtos, fila_anv, emp):
-    """Petição de registro da BioCAZ na Anvisa -> produto. A Anvisa informa a empresa, não o produto: a ligação exige a mesma empresa, a mesma
-    categoria (orgânico ou não) e a entrada a até JANELA_ANVISA dias do protocolo no Ibama ou no MAPA, e só vale quando há uma única petição
-    possível para o produto e um único produto possível para a petição. Devolve {produto: petição} e as petições da fila sem produto."""
-    na_fila = {(p["processo"], p["expediente"]): p for p in fila_anv}
-    pets = []
-    for p in (emp or {}).get("biocaz", []):
-        if not p["principal"] or p["codigo"] not in REGISTRO_ANVISA: continue
-        k = processo_anvisa(p["processo"]); f = na_fila.get((k, p["expediente"]))
-        pets.append({"processo": k, "organico": p["codigo"] == "5064", "entrada": p["entrada"][:10], "situacao": (f or p)["situacao"], "publicacao": p["publicacao"],
-                     "posicao": f"≈{f['posicao']}º de {f['aguardam']}" if f and f.get("posicao") else "", "naFila": bool(f)})
-    cand = {}
-    for i, (_, nome, linhas) in enumerate(produtos):
-        organico = any("orgânic" in l[2] for l in linhas)
-        cand[i] = [j for j, p in enumerate(pets) if p["organico"] == organico and any(l[6] and _dias(l[6], p["entrada"]) <= JANELA_ANVISA for l in linhas)]
-    ligadas = {produtos[i][1]: pets[c[0]] for i, c in cand.items() if len(c) == 1 and sum(c[0] in x for x in cand.values()) == 1}
-    usadas = {p["processo"] for p in ligadas.values()}
-    return ligadas, [p for p in pets if p["naFila"] and p["processo"] not in usadas]
+def _anvisa_de(linhas, dep):
+    """Situação na Anvisa do produto, ligada por ligar_anvisa.py e achada pelo processo dele no Ibama ou no MAPA."""
+    i = next((dep["processos"][l[5]] for l in linhas if l[5] in dep["processos"]), None) if dep else None
+    return dict(zip(dep["colunas"], dep["pedidos"][i])) if i is not None else {}
 
 
 # ------------------------------------------------------------------ BioCAZ
 # colunas de processos: produto, agente, órgão · fila, situação, posição, processo, protocolo e, no pós-registro do MAPA, o nº do registro
-def biocaz(planilha, fila, depara, filas_mapa, dou, concedidos, registros, agrofit, datas, conferidas=(), fila_anv=(), emp=None):
+def biocaz(planilha, fila, depara, filas_mapa, dou, concedidos, registros, agrofit, datas, conferidas=(), dep_anvisa=None, emp=None):
     C = {c: i for i, c in enumerate(fila["colunas"])}
     ib = {x["processo"]: x | {"fila": nome} for nome, f in planilha["filas"].items() for x in _planilha(planilha, f)}
     aguardam = {nome: f["contagens"].get("Aguardando análise técnica", 0) for nome, f in planilha["filas"].items()}
@@ -117,12 +96,14 @@ def biocaz(planilha, fila, depara, filas_mapa, dou, concedidos, registros, agrof
         if BIOCAZ.search(p[2]) or BIOCAZ.search(p[3]):
             produtos.append((ordem(p[1] or p[0]), p[3].upper(), [[p[3].upper(), _agente(p[4]), "MAPA · Diário Oficial", "Pedido publicado", "", p[6], p[1]]]))
     produtos.sort(key=lambda x: (x[0], x[1]), reverse=True)   # protocolo mais recente primeiro
-    anv, anv_soltas = _ligar_anvisa(produtos, fila_anv, emp)
+    anv = {nome: _anvisa_de(linhas, dep_anvisa) for _, nome, linhas in produtos}
+    anv_soltas = [x for x in (dep_anvisa or {}).get("naFilaSemProduto", []) if BIOCAZ.search(x[1])]
     for _, nome, linhas in produtos:
-        if nome in anv:
-            p, i = anv[nome], sum(l[2].startswith("Ibama") for l in linhas)
+        p = anv[nome]
+        if p.get("situacao"):
+            i, pos = sum(l[2].startswith("Ibama") for l in linhas), p["posicao"].split("/")
             linhas.insert(i, [nome, linhas[0][1], "Anvisa · " + (ORGANICOS_ANVISA[0].lower() + ORGANICOS_ANVISA[1:] if p["organico"] else "registro de biológicos"),
-                              p["situacao"], p["posicao"], p["processo"], p["entrada"]])
+                              p["situacao"], f"≈{pos[0]}º de {pos[1]}" if len(pos) == 2 else "", p["processo"], p["entrada"]])
 
     # 2. alterações em produto já registrado, ainda em análise
     alteracoes = []
@@ -138,22 +119,23 @@ def biocaz(planilha, fila, depara, filas_mapa, dou, concedidos, registros, agrof
     # 3. registros próprios e marcas BioCAZ sobre registro de parceiro
     proprios = {}
     for p in registros.get("produtos", []):
-        if BIOCAZ.search(p["empresa"]): proprios[num(p["registro"])] = [p["marca"].upper(), p["registro"], p["aprovacao"]]
-    for c in concedidos:
-        if BIOCAZ.search(c["titular"]): proprios.setdefault(num(c["registro"]), [c["marca"].upper(), c["registro"], c["publicacao"]])
+        if BIOCAZ.search(p["empresa"]): proprios[num(p["registro"])] = [p["marca"].upper(), p["registro"], p["aprovacao"], p["aprovacao"], ""]
+    for c in concedidos:   # aprovação e publicação são datas diferentes: a planilha traz a primeira, o Diário Oficial, a segunda
+        if BIOCAZ.search(c["titular"]): proprios.setdefault(num(c["registro"]), [c["marca"].upper(), c["registro"], c["publicacao"], "", ""])[4] = c["publicacao"]
     A = {c: i for i, c in enumerate(agrofit["colunas"])}
     parceiros = {}
     for p in agrofit["produtos"]:
         reg, tit = str(p[A["registro"]]), p[A["titular"]] or ""
         marcas = [m.strip() for m in (p[A["marca"]] or "").split(";") if BIOCAZ.search(m)]
-        if BIOCAZ.search(tit): proprios.setdefault(num(reg), [marcas[0].upper() if marcas else "", reg, ""])
+        if BIOCAZ.search(tit): proprios.setdefault(num(reg), [marcas[0].upper() if marcas else "", reg, "", "", ""])
         else:
             for m in marcas:
                 curta = re.sub(r"^\s*bio\s?caz\s+", "", m, flags=re.I)
                 parceiros[(num(reg), n(m))] = [(m if AGENTE.fullmatch(curta) else curta) + " · " + reg, _titular(tit)]
     ord_par = {num(r): i for i, r in enumerate(ORDEM_PARCEIROS)}
     lista_par = [v for k, v in sorted(parceiros.items(), key=lambda kv: (ord_par.get(kv[0][0], 99), int(kv[0][0])))]
-    lista_pro = [[f"{m} · registro {r}", d] for m, r, d in sorted(proprios.values(), key=lambda x: (ordem(x[2]), x[0]))]
+    # nome e registro, data (a mais antiga conhecida), data de aprovação e data de publicação
+    lista_pro = [[f"{m} · registro {r}", d, apr, pub] for m, r, d, apr, pub in sorted(proprios.values(), key=lambda x: (ordem(x[2]), x[0]))]
 
     # 4. notas, sempre a partir dos dados
     # processo no Ibama de cada registro, pelo vínculo do de-para (registrados na consolidação e pedidos da fila já registrados)
@@ -181,12 +163,22 @@ def biocaz(planilha, fila, depara, filas_mapa, dou, concedidos, registros, agrof
             antes = f" (lista de {datas['mapa']})" if datas.get("mapa") else ""
             notas.append(f"{nome} ainda não aparece nas filas do MAPA{antes} nem nos pedidos do Diário Oficial lidos até {datas['dou']}"
                          + (f"; o protocolo no Ibama é de {prot}." if prot else "."))
-    if emp:
+    if dep_anvisa:
         for _, nome, linhas in produtos:
-            if nome in anv: notas.append(f"{nome}: petição {anv[nome]['processo']} na Anvisa, com entrada em {anv[nome]['entrada']}, ligada pela empresa e pela data, "
-                                         "porque a Anvisa não informa o produto.")
-            else: notas.append(f"{nome}: nenhuma petição de registro da BioCAZ na Anvisa a até {JANELA_ANVISA} dias do protocolo de {next((l[6] for l in linhas if l[6]), '')}.")
-        for p in anv_soltas: notas.append(f"Anvisa: petição de registro {p['processo']}, da BioCAZ, com entrada em {p['entrada']}, ainda sem produto identificado.")
+            p, prot = anv[nome], next((l[6] for l in linhas if l[6]), "")
+            if p.get("processo"):
+                notas.append(f"{nome}: petição {p['processo']} na Anvisa, com entrada em {p['entrada']}, ligada pela empresa e pela data, porque a Anvisa não informa o produto.")
+            elif p.get("situacao"):
+                notas.append(f"{nome}: a BioCAZ tem {p['peticoes']} petições de registro na Anvisa perto da data do protocolo, todas com a situação "
+                             f"\"{p['situacao'].lower()}\". A base não informa qual delas é a deste produto.")
+            else:
+                notas.append(f"{nome}: " + {
+                    "duvida": f"há mais de uma petição de registro da BioCAZ na Anvisa perto do protocolo de {prot}, com situações diferentes; a base não informa o produto.",
+                    "outra": f"a petição da BioCAZ na Anvisa da data do protocolo, {prot}, foi negada ou encerrada, e há outra depois; a base não informa o produto.",
+                    "data": "as bases ainda não trazem a data do protocolo, que é o que permite achar a petição na Anvisa.",
+                }.get(p.get("regra"), f"nenhuma petição de registro da BioCAZ na Anvisa a até {JANELAS[-1]} dias do protocolo de {prot}."))
+        for p in anv_soltas: notas.append(f"Anvisa: petição de registro {p[0]}, da BioCAZ, com entrada em {p[2]}, ainda sem produto identificado.")
+    if emp:
         for p in emp.get("biocaz", []):
             if p["codigo"] == POS_ANVISA:
                 notas.append(f"Anvisa: alteração de produto já registrado da BioCAZ, processo {processo_anvisa(p['processo'])}, com entrada em {p['entrada'][:10]}: "
@@ -205,7 +197,7 @@ def biocaz(planilha, fila, depara, filas_mapa, dou, concedidos, registros, agrof
     notas += [v["nota"] for v in conferidas if v.get("processo") not in vistos and not any(l[0] == v.get("produto") for l in alteracoes)]
     return {"lidoEm": planilha["lidoEm"], "processos": [l for _, _, linhas in produtos for l in linhas] + alteracoes,
             "proprios": lista_pro, "parceiros": lista_par, "registroAtual": atual, "notas": notas,
-            **({"anvisa": {"arquivoDe": emp["arquivoDe"], "semProduto": [p["processo"] for p in anv_soltas]}} if emp else {}),
+            **({"anvisa": {"arquivoDe": emp["arquivoDe"], "semProduto": [p[0] for p in anv_soltas]}} if emp and dep_anvisa else {}),
             "fontes": [f"{planilha['fonte']}, lida em {planilha['lidoEm']}", f"MAPA · filas conjuntas CGAA{', lista de ' + datas['mapa'] if datas.get('mapa') else ''}",
                        f"Diário Oficial da União, lido até {datas['dou']}", "MAPA · planilha de registros e Agrofit",
                        *([f"Anvisa · fila de avaliação toxicológica e Consulta à Situação de Documentos, arquivo de {emp['arquivoDe']}"] if emp else [])]}

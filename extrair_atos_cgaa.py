@@ -32,6 +32,9 @@ MESES = {m: i for i, m in enumerate("janeiro fevereiro março abril maio junho j
 ITEM_CONC = re.compile(r"\s0?(\d{1,3})\s*\.?\s*[-–—]{0,2}\s*a\s*[\)\.]\s*(?=Titular|Nome do requerente|Requerente|[^:]{3,170}?CNPJ)")
 ITEM_PED = re.compile(r"\s0?(\d{1,3})\s*\.{1,2}\s*Motivo da solicita[çc][ãa]o:\s*")
 ITEM_POS = re.compile(r"\s(?=\d{1,3}\s*\.{1,2}\s*(?:De\s?ac\s?ordo|Tornamos))")
+# data do protocolo no MAPA, escrita logo depois do número do processo: "protocolado em 18/07/2025", "Data de protocolo do processo 30/06/2025"
+PROT_CONC = re.compile(r"processo n[ºo°]\s*[\d.]+/\d{4}-\d{2}\s*[.,;]?\s*(?:protocolad\w*(?:\s+em)?|Data de protocolo(?:\s+do processo)?)\s*[.:]?\s*"
+                       r"(\d{2})/(\d{2})[/ ]\s?(\d{4}|\d{2})\b", re.I)
 FIM_ATO = re.compile(r"\s(?=JOS[ÉE] VICTOR TORRES|RETIFICA[ÇC][ÕO]ES|Retifica[çc][õo]es)")
 
 
@@ -60,6 +63,15 @@ def campo(txt, rotulos, ate):
 def dd(s):
     m = re.search(r"(\d{2})/(\d{2})/(\d{4})", s or "")
     return f"{m.group(1)}/{m.group(2)}/{m.group(3)}" if m else ""
+
+
+def protocolo_concessao(it):
+    """Data de protocolo do pedido no texto da concessão. Alguns atos escrevem o ano com dois dígitos ou deixam a data em branco."""
+    m = PROT_CONC.search(it)
+    if not m: return ""
+    d, mes, ano = m.groups()
+    ano = ano if len(ano) == 4 else "20" + ano
+    return f"{d}/{mes}/{ano}" if 1 <= int(d) <= 31 and 1 <= int(mes) <= 12 else ""
 
 
 def data_extenso(s):
@@ -145,7 +157,7 @@ for a in bruto["atos"]:
             agente = cient if not NAO.search(cient) else comum if AGENTE.search(comum) or EXTRATO.search(comum) else ""
             concedidos.append({**base, "item": int(partes[i]), "titular": re.sub(r"\s*\(CNPJ.*", "", titular),
                 "cnpj8": cnpj8(titular), "marca": campo(it, r"Marca comercial", ate),
-                "registro": reg.group(1) if reg else "", "processo": proc.group(1) if proc else "",
+                "registro": reg.group(1) if reg else "", "processo": proc.group(1) if proc else "", "protocolo": protocolo_concessao(it),
                 "tecnico": "técnico" in t[:500].lower(), "agente": agente, "comum": "" if NAO.search(comum) else comum[:300],
                 "indicacao": indicacao(it, ate), "biologico": bool(agente), "criterio": "agente" if agente else ""})
     elif "Motivo da solicita" in t[:1500]:

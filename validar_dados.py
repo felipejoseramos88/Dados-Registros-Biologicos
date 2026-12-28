@@ -45,6 +45,7 @@ METRICAS = [
     ("sipeagro_produtos_bio.json", "produtos no SIPEAGRO", lambda d: len(d.get("produtos", [])), 0.10, "alerta"),
     ("depara_registros.json", "vínculos do de-para pelo número do processo", lambda d: d.get("resumo", {}).get("regras", {}).get("processo", 0), 0.10, "falha"),
     ("cnpj_vistos.json", "empresas com CNPJ vistas nas fontes oficiais", lambda d: d.get("raizes", 0), 0.10, "alerta"),
+    ("anvisa_empresas.json", "petições de registro de biológicos na Anvisa", lambda d: len((d.get("registro") or {}).get("linhas", [])), 0.05, "alerta"),
 ]
 for arq, nome, f, lim, nivel in METRICAS:
     a, b = atual(arq), anterior(arq)
@@ -184,6 +185,50 @@ if base and sip and anv:
     novos = bl["inoculantes"].get("aClassificar") or []
     if novos: alerta("Componentes do SIPEAGRO sem classificação", f"{len(novos)} fora das tabelas de blocos_sipeagro_anvisa.py: {', '.join(novos[:6])}")
 elif base: falha("Inoculantes e Anvisa", "sipeagro_produtos_bio.json ou anvisa_toxicologia_bio.json ausente")
+
+# 4e. situação na Anvisa dos pedidos em andamento: a regra tem de acertar nos produtos já registrados e nos nomes publicados pela Anvisa,
+# e a tela tem de mostrar o mesmo na lista e nos cards da BioCAZ
+da = atual("depara_anvisa.json")
+if base and da and dp:
+    probs, r, c = [], da["resumo"], {x: i for i, x in enumerate(da["colunas"])}
+    pv = r["prova"]
+    pct = {k: 100 * pv[k]["coerentes"] / pv[k]["registrados"] if pv[k]["registrados"] else 100 for k in ("par", "grupo")}
+    for k, v in pct.items():
+        if v < 97: probs.append(f"só {v:.1f}% das ligações da regra {k} combinam com a data do registro ({pv[k]['coerentes']} de {pv[k]['registrados']})")
+    if pv["nomeOficial"]["errados"]: probs.append("produto diferente do publicado pela Anvisa: " + "; ".join(f"{p}, {m} e não {x}" for p, m, x in pv["nomeOficial"]["errados"]))
+    linhas_par = [x[c["processo"]] for x in da["pedidos"] if x[c["processo"]]]
+    if len(linhas_par) != len(set(linhas_par)): probs.append("uma petição ligada a mais de um pedido")
+    vivos = {x[0] for x in dp["itens"] if not x[5] and not x[16]}
+    na_tela = {x[0]: x[22:] for i in range(1, base["partes"]["depara"] + 1) for x in (atual(f"painel/registros_depara_{i}.json") or {}).get("itens", []) if len(x) > 22}
+    if vivos != set(na_tela): probs.append(f"{len(vivos)} pedidos em andamento e {len(na_tela)} com a coluna da Anvisa")
+    if da["filaDe"] != (anv or {}).get("lidoEm"): probs.append(f"ligação feita com a fila de {da['filaDe']}, e a fila atual é de {(anv or {}).get('lidoEm')}")
+    bz_lista = {x[c["processo"]] for x in da["pedidos"] if re.search(r"\bbio\s?caz\b", x[c["empresa"]], re.I) and x[c["etapa"]] != "encerrado" and x[c["processo"]]}
+    bz_cards = {x[5] for x in ((base.get("fila") or {}).get("biocaz") or {}).get("processos", []) if x[2].startswith("Anvisa") and x[5]}
+    if bz_lista - bz_cards: probs.append(f"petição da BioCAZ na lista e fora dos cards: {', '.join(sorted(bz_lista - bz_cards))}")
+    if probs: falha("Situação na Anvisa dos pedidos", " · ".join(probs))
+    else: ok("Situação na Anvisa dos pedidos", f"{r['ligados']} de {r['emAndamento']} pedidos com situação; a regra acerta {pv['par']['coerentes'] + pv['grupo']['coerentes']} de "
+             f"{pv['par']['registrados'] + pv['grupo']['registrados']} já registrados e {pv['nomeOficial']['ligados']} de {pv['nomeOficial']['ligados']} nomes publicados pela Anvisa")
+elif base: alerta("Situação na Anvisa dos pedidos", "depara_anvisa.json ausente; a coluna da Anvisa sai sem dado")
+
+# 4f. soma da planilha do MAPA com o Diário Oficial (ranking, grupos, meses e mediana), refeita aqui direto das fontes
+soma = (((base or {}).get("blocos") or {}).get("mapa") or {}).get("comDiario")
+if base and soma:
+    import statistics
+    num, prods, probs = (lambda v: re.sub(r"\D", "", str(v)).lstrip("0")), (atual("mapa_registros_concedidos_bio.json") or {}).get("produtos", []), []
+    ja = {num(p["registro"]) for p in prods}
+    novos = {num(x["registro"]): x for x in dou.get("concedidos", []) + (atual("dou_registros_lacuna.json") or {}).get("concedidos", []) if x["biologico"] and not x.get("tecnico") and num(x["registro"]) not in ja}
+    ano = str(soma["ano"])
+    esp = [sum(p["aprovacao"].endswith("/" + ano) for p in prods), sum(x["publicacao"].endswith("/" + ano) for x in novos.values())]
+    if soma["porAno"][ano] != esp: probs.append(f"{ano}: {soma['porAno'][ano]} no quadro e {esp} nas fontes")
+    if sum(g[3] for g in soma["grupos"]) != sum(esp): probs.append(f"grupos de {ano} somam {sum(g[3] for g in soma['grupos'])}, e são {sum(esp)} registros")
+    if sum(soma["meses"][ano]) != sum(esp): probs.append(f"meses de {ano} somam {sum(soma['meses'][ano])}, e são {sum(esp)} registros")
+    dia = lambda s: datetime.date(int(s[6:]), int(s[3:5]), int(s[:2]))
+    dias = [int(p["dias"]) for p in prods if p["aprovacao"].endswith("/" + ano) and str(p["dias"]).isdigit()] \
+        + [(dia(x["publicacao"]) - dia(x["protocolo"])).days for x in novos.values() if x["publicacao"].endswith("/" + ano) and x.get("protocolo")]
+    t = (base.get("fila") or {}).get("tramitacao") or {}
+    if (t.get("mediana"), t.get("n")) != (round(statistics.median(dias)), len(dias)): probs.append(f"mediana de {t.get('mediana')} dias ({t.get('n')}) no quadro e de {round(statistics.median(dias))} ({len(dias)}) nas fontes")
+    if probs: falha("Planilha do MAPA com o Diário Oficial", " · ".join(probs))
+    else: ok("Planilha do MAPA com o Diário Oficial", f"{ano}: {esp[0]} da planilha e {esp[1]} do Diário Oficial; mediana de {t['mediana']} dias em {t['n']} registros")
 
 # 5. partes da plataforma
 if base:

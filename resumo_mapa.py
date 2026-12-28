@@ -5,7 +5,6 @@ com o bloco pronto: totais por ano, meses, grupos, espécies, empresas, tempos e
 por amostra (cerca de 85% das linhas) feita antes por um site intermediário. Chamado por coleta_mapa.py quando a planilha muda.
 """
 import collections, io, re, statistics
-import openpyxl
 from identidade import _ascii, ordem
 
 NOTA = ("Inoculantes (Bradyrhizobium, Azospirillum) não aparecem nesta base: são registrados como insumos de nutrição no SIPEAGRO, "
@@ -18,10 +17,17 @@ APELIDO = {"Total": "Total Biotecnologia", "Nova": "Nova do Brasil", "Companhia"
 GRUPOS = [("Fungos entomopatogênicos e nematófagos", "Fungos entomopatogênicos", r"beauveria|metarhizium|metharizium|cordyceps|isaria|purpureocill?ium|paecilomyces|pochonia|akanthomyces|lecanicillium"),
           ("Trichoderma", "Trichoderma", r"trichoderma|tricoderma"),
           ("Bactérias (Bacillus e outras)", "Bactérias", r"bacillus|priestia|pseudomonas|burkholderia|chromobacterium|streptomyces|pasteuria|serratia|lysobacter|rhizobium"),
-          ("Macrobiológicos", "Macrobiológicos", r"trichogramma|tetrast?ichus|cotesia|neoseiulus|phytoseiulus|stratiolaelaps|amblyseius|anisopteromalus|palmistichus|chrysoperla|telenomus|trissolcus|orius|euborellia|cryptolaemus|ageniaspis|catolaccus|ooencyrtus|steinernema|heterorhabditis|doru\b|habrobracon"),
+          ("Macrobiológicos", "Macrobiológicos", r"trichogramma|tetras?tichus|cotesia|neoseiulus|phytoseiulus|stratiolaelaps|amblyseius|anisopteromalus|palmistichus|chrysoperla|telenomus|trissolcus|orius|euborellia|cryptolaemus|ageniaspis|catolaccus|ooencyrtus|steinernema|heterorhabditis|doru\b|habrobracon"),
           ("Vírus", "Vírus", r"v[ií]rus|nucleopoliedro|granulo"),
           ("Semioquímicos", "Semioquímicos", r"feromon|semioqu|acetato de|\(z\)|\(e\)|dodecen|tetradecen|hexadecen|octadecen|rincoforol|sordidin|gossyplure"),
           ("Extratos e bioquímicos", "Extratos e bioquímicos", r"extrato|oleo|azadirac|laminar|cerevisane|acido|terpen|citral|eugenol|matrin|sofora|melaleuca|quitosana|peptid|proteina|harpin|saponin|ascarosid|jasmon|giberel")]
+
+
+# espécie escrita com erro na fonte -> grafia correta (só erro de digitação; sinônimo científico fica como a fonte escreve)
+GRAFIAS = {"Metharizium anisopliae": "Metarhizium anisopliae", "Metarhizum anisopliae": "Metarhizium anisopliae", "Metharizium rileyi": "Metarhizium rileyi",
+           "Metarhizium riley": "Metarhizium rileyi", "Bacillus subtillis": "Bacillus subtilis", "Bacillus licheniformes": "Bacillus licheniformis",
+           "Bacillus thutingiensis": "Bacillus thuringiensis", "Purpureocilium lilacinum": "Purpureocillium lilacinum",
+           "Trichogramma pretiosium": "Trichogramma pretiosum", "Tetratichus howard": "Tetrastichus howardi", "Tetrastichus howard": "Tetrastichus howardi"}
 
 
 def _grupo(ing):
@@ -33,7 +39,7 @@ def _especies(ing):
     """Espécies citadas no ingrediente ('Beauveria bassiana, isolado IBCB 66; Metarhizium anisopliae, isolado ...')."""
     achadas = re.findall(r"\b([A-Z][a-z]{4,}) ((?:var\.? )?[a-z]{4,})\b", limpa(ing))
     fora = {"isolado", "cepa", "linhagem", "extrato", "acido", "oleo", "virus", "raca", "para", "com"}
-    return list(dict.fromkeys(f"{g} {e}" for g, e in achadas if _ascii(e).lower() not in fora and _grupo(g + " " + e)[0] not in ("Outros", "Extratos e bioquímicos", "Semioquímicos")))
+    return list(dict.fromkeys(GRAFIAS.get(f"{g} {e}", f"{g} {e}") for g, e in achadas if _ascii(e).lower() not in fora and _grupo(g + " " + e)[0] not in ("Outros", "Extratos e bioquímicos", "Semioquímicos")))
 
 
 def _agente_curto(ing, lim=62):
@@ -56,6 +62,7 @@ def _agente_curto(ing, lim=62):
 
 def montar(b, regs, hoje):
     """b: bytes da planilha; regs: saída de registros_concedidos() (só biológicos)."""
+    import openpyxl   # só a coleta do MAPA lê a planilha; o cruzamento usa as outras funções deste arquivo, sem instalar nada
     total, abas, tempos = collections.Counter(), collections.Counter(), collections.defaultdict(list)
     for ws in openpyxl.load_workbook(io.BytesIO(b), read_only=True, data_only=True).worksheets:
         m = re.match(r"^((?:19|20)\d{2})", ws.title.strip())

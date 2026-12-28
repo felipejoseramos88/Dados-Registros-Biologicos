@@ -12,7 +12,9 @@ from identidade import AGENTES
 from mapa_filas_painel import mapa_filas
 from alvos_registros import resumo as _alvos_resumo
 import blocos_registros as blocos
-from blocos_sipeagro_anvisa import anvisa, fila_anvisa, inoculantes
+from blocos_sipeagro_anvisa import anvisa, inoculantes
+from identidade import Empresas
+from resumo_registros import registros
 dp = json.load(open(D + "depara_registros.json")) if __import__("os").path.exists(D + "depara_registros.json") else None
 def _alvos_compacto(cc):
     r = _alvos_resumo(cc)
@@ -85,8 +87,34 @@ def pos_reg():
             "bio": [[p["publicacao"], p["tipo"], p["produto"], p["registro"], p["resumo"], p["processo"], p["ato"],
                      tit.get(p["registro"].lstrip("0"), "")] for p in B]}
 
-# empresa de cada petição da Anvisa (coleta_anvisa_empresas.py)
+# empresa de cada petição da Anvisa (coleta_anvisa_empresas.py) e petição de cada pedido em andamento (ligar_anvisa.py)
 ANV_EMP = L("anvisa_empresas.json") if _os.path.exists(D + "anvisa_empresas.json") else None
+ANV_DEP = L("depara_anvisa.json") if _os.path.exists(D + "depara_anvisa.json") else None
+COL_ANVISA = ["situacao", "posicao", "processo", "entrada", "publicacao", "regra", "peticoes"]
+
+
+def _com_anvisa():
+    """Acrescenta ao de-para, só nos pedidos em andamento, a situação na Anvisa ou o motivo de ela não ser conhecida."""
+    if not (dp and ANV_DEP): return
+    C = {c: i for i, c in enumerate(ANV_DEP["colunas"])}
+    por_chave = {r[C["chave"]]: [r[C[c]] for c in COL_ANVISA] for r in ANV_DEP["pedidos"]}
+    for x in dp["itens"]:
+        if not x[5] and not x[16] and x[0] in por_chave: x += por_chave[x[0]]
+    for p in dp["pedidosSemFila"]:
+        if p[6] in por_chave: p += por_chave[p[6]]
+    dp["colunas"] = dp["colunas"] + ["anvisa" + c[0].upper() + c[1:] for c in COL_ANVISA]
+    dp["anvisa"] = {"filaDe": ANV_DEP["filaDe"], "arquivoDe": ANV_DEP["arquivoDe"], "resumo": ANV_DEP["resumo"], "regras": ANV_DEP["regras"]}
+
+
+_com_anvisa()
+# registros da planilha do MAPA e do Diário Oficial somados: ranking, grupos, meses e tempo de tramitação
+SOMA = registros(pl["produtos"], conc, L("agrofit_bio_produtos.json"), Empresas(D), br(per[-1]) if per else "")
+
+
+def _tramitacao():
+    """Dias entre o protocolo no MAPA e o registro, no ano corrente, com o ano anterior para comparar. Recalculado a cada cruzamento."""
+    p, ano = SOMA["prazo"], str(SOMA["ano"])
+    return {"ano": SOMA["ano"], **p[ano], "ate": SOMA["ate"], "anterior": {"ano": SOMA["ano"] - 1, **p[str(SOMA["ano"] - 1)]}} if ano in p and str(SOMA["ano"] - 1) in p else {}
 
 
 def _lista_mapa():
@@ -105,14 +133,14 @@ def _fila():
     datas = {"mapa": _lista_mapa(), "dou": br(per[-1]) if per else ""}
     cruz, diverg = blocos.cruzamento(f, dp, fi, datas)
     return {"biocaz": blocos.biocaz(planilha, f, dp, fi, dou, dou["concedidos"] + (lac or {}).get("concedidos", []), pl, agro, datas, L("depara_manual.json").get("notasBiocaz", []),
-                                    fila_anvisa(L("anvisa_toxicologia_bio.json"), ANV_EMP), ANV_EMP),
+                                    ANV_DEP, ANV_EMP),
             "ibamaDetalhe": blocos.ibama_detalhe(planilha), "mapaCruzamento": cruz, "divergencias": diverg,
             "posRegistroMapa": blocos.pos_registro_mapa(fi, agro),
             "lidoEm": f["lidoEm"], "colunas": f["colunas"],
             "fontes": f["fontes"] + [f"MAPA · planilha de registros concedidos de {pl['arquivoDe']}", f"MAPA · Agrofit, dados abertos, lido em {agro['lidoEm'][:10]}",
                                      f"Diário Oficial da União, atos da CGAA lidos até {datas['dou']}"], "etapas": f["etapas"],
-            "pendentes": f["pendentes"], "encerrados": f.get("encerrados", []),
-            **{k: v for k, v in p.items() if k not in ("lidoEm", "filas")}, "leituras": (f.get("leituras") or [])[-12:]}
+            "pendentes": f["pendentes"], "encerrados": f.get("encerrados", []), **({"tramitacao": _tramitacao()} if _tramitacao() else {}),
+            **{k: v for k, v in p.items() if k not in ("lidoEm", "filas", "tramitacao")}, "leituras": (f.get("leituras") or [])[-12:]}
 
 
 # inoculantes e biofertilizantes (SIPEAGRO, conferidos com a Embrapa) e fila da Anvisa: o resumo vai no arquivo base e as
@@ -123,7 +151,7 @@ anv_linhas = anv.pop("linhas")
 
 snap = {
  "versao": 1, "geradoEm": conf["geradoEm"],
- "blocos": {"inoculantes": ino, "anvisa": anv, **({"mapa": L("mapa_registros_resumo.json")} if _os.path.exists(D + "mapa_registros_resumo.json") else {})},
+ "blocos": {"inoculantes": ino, "anvisa": anv, **({"mapa": L("mapa_registros_resumo.json") | {"comDiario": SOMA}} if _os.path.exists(D + "mapa_registros_resumo.json") else {})},
  "dou": {"lidoAte": br(per[-1]) if per else "", "desde": br(per[0]) if per else "",
          "atos": [a for a in dou["atos"] if a["tipo"] in ("concessao", "pedido")],
          "concedidos": [[c["publicacao"], c["ato"], c["registro"], c["marca"], c["titular"], c["agente"], c["processo"]] for c in conc],
@@ -137,7 +165,7 @@ snap = {
  "mapaFilas": mapa_filas(fi | {"atualizadoEm": _lista_mapa(), "conferidoEm": L("mapa_documentos.json").get("conferidoEm", "")[:10]}),
  "alvos": _alvos_compacto(conc),
  "depara": ({k: dp.get(k) for k in ("lidoIbama", "regras", "resumo", "divergencias", "ambiguos", "parecidos", "colunas",
-                                               "pedidosSemFila", "registrados", "colunasRegistrados", "manuais")} if dp else None),
+                                               "pedidosSemFila", "registrados", "colunasRegistrados", "manuais", "anvisa")} if dp else None),
  "lacuna": ({k: lac[k] for k in ("periodo", "conferidoEm", "metodo", "resultado")} | {"novos": len(_lac_conc)}) if lac else None,
  "conferencia": {k: conf[k] for k in ("resumo", "frescor", "registradoAindaNaFila", "registradoForaDoAgrofit", "pedidoAindaSemFila", "biocaz", "regras")},
  "situacoes": sits, "indice": idx,
