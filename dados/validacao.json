@@ -88,6 +88,11 @@
    "detalhe": "1177 produtos do SIPEAGRO lidos em 28/12/2026 17h32 e 71 petições da Anvisa até 11/2026"
   },
   {
+   "verificacao": "Resumo da planilha do MAPA",
+   "status": "ok",
+   "detalhe": "RegistrosConcedidos2000202613_08_2026.xlsx, 955 biológicos de 6303 registros desde 2014"
+  },
+  {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
    "detalhe": "geradoEm 28/12/2026 17h46"
