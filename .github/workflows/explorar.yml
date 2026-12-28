@@ -12,3 +12,8 @@ jobs:
           python-version: "3.12"
       - run: pip install openpyxl xlrd
       - run: python ferramentas/explorar.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: planilha-ibama
+          path: cconp.xlsx
+          retention-days: 1
