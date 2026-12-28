@@ -1,5 +1,5 @@
 {
- "geradoEm": "28/12/2026 17h57",
+ "geradoEm": "28/12/2026 18h56",
  "coletas": [
   {
    "coleta": "Cadastro CNPJ (Receita Federal)",
@@ -84,8 +84,18 @@
    "agenda": [
     "dia 7 às 07h17 em Brasília"
    ],
-   "ultima": null,
-   "ultimaComSucesso": null,
+   "ultima": {
+    "quando": "22/12/2026 08h12",
+    "origem": "manual",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51042824805"
+   },
+   "ultimaComSucesso": {
+    "quando": "22/12/2026 08h12",
+    "origem": "manual",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51042824805"
+   },
    "falhasSeguidas": 0
   },
   {
@@ -172,26 +182,37 @@
    "agenda": [
     "dias 8 e 22 às 07h53 (Brasília): crédito e importação saem mensalmente"
    ],
-   "ultima": null,
-   "ultimaComSucesso": null,
+   "ultima": {
+    "quando": "22/12/2026 08h26",
+    "origem": "agendada",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51045483976"
+   },
+   "ultimaComSucesso": {
+    "quando": "22/12/2026 08h26",
+    "origem": "agendada",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/51045483976"
+   },
    "falhasSeguidas": 0
   },
   {
    "coleta": "Cruzamento das bases e conferência",
    "agenda": [
-    "07h29 em Brasília, dias úteis, antes da leitura da plataforma (07h44)"
+    "07h29 em Brasília, dias úteis, antes da leitura da plataforma (07h44)",
+    " "
    ],
    "ultima": {
     "quando": "28/12/2026 17h57",
     "origem": "agendada",
-    "resultado": "in_progress",
+    "resultado": "concluída",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52384113129"
    },
    "ultimaComSucesso": {
-    "quando": "28/12/2026 17h50",
-    "origem": "após outra coleta",
+    "quando": "28/12/2026 17h57",
+    "origem": "agendada",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52382943150"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52384113129"
    },
    "falhasSeguidas": 0
   }

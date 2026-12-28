@@ -1,11 +1,12 @@
 """Registra a última execução de cada coleta automática (GitHub Actions) em dados/execucoes.json,
-com data e hora de Brasília, resultado e horário agendado. Lê a lista de execuções passada como argumento
-(saída de `gh api repos/<repo>/actions/runs`) e os arquivos de .github/workflows."""
+com data e hora de Brasília, resultado e horário agendado. Lê as listas de execuções passadas como argumento (uma por
+workflow, saída de `gh api repos/<repo>/actions/workflows/<arquivo>/runs`, para as coletas mensais também aparecerem) e os
+arquivos de .github/workflows."""
 import glob, json, re, sys
 from datetime import datetime, timedelta, timezone
 
 BRT = timezone(timedelta(hours=-3))
-runs = json.load(open(sys.argv[1]))["workflow_runs"]
+runs = sorted({r["id"]: r for f in sys.argv[1:] for r in json.load(open(f))["workflow_runs"]}.values(), key=lambda r: r["created_at"], reverse=True)
 
 
 def brt(iso):

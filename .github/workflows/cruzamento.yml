@@ -30,8 +30,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "repos/${{ github.repository }}/actions/runs?branch=main&per_page=100" > /tmp/runs.json
-          python -u registrar_execucoes.py /tmp/runs.json
+          for f in .github/workflows/*.yml; do
+            grep -q "cron:" "$f" || continue
+            gh api "repos/${{ github.repository }}/actions/workflows/$(basename "$f")/runs?branch=main&per_page=15" > "/tmp/runs_$(basename "$f" .yml).json"
+          done
+          python -u registrar_execucoes.py /tmp/runs_*.json
       - name: Empresas por raiz de CNPJ vistas nas fontes oficiais (Diário Oficial e SIPEAGRO)
         run: python -u coleta_cnpj.py --vistos
       - name: Aplicar a planilha do Ibama e as filas do MAPA à fila consolidada
