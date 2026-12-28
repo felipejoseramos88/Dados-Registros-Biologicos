@@ -203,10 +203,10 @@
     " "
    ],
    "ultima": {
-    "quando": "28/12/2026 17h57",
-    "origem": "agendada",
-    "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52384113129"
+    "quando": "28/12/2026 18h56",
+    "origem": "após alteração",
+    "resultado": "in_progress",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52393949301"
    },
    "ultimaComSucesso": {
     "quando": "28/12/2026 17h57",
