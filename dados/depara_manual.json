@@ -132,7 +132,7 @@
   {
    "produto": "BIOCAZ CONTROL",
    "processo": "02001.016029/2024-12",
-   "nota": "BIOCAZ CONTROL: a alteração de registro que o painel antigo do Ibama mostrava em 28º de 56 no pós-registro (leitura de 09/12/2026, processo 02001.016029/2024-12) não está na planilha atual do Ibama, nem entre as concluídas.",
+   "nota": "BIOCAZ CONTROL: o painel antigo do Ibama mostrava uma alteração de registro em 28º de 56 no pós-registro (leitura de 09/12/2026), com o número 02001.016029/2024-12. Na planilha atual, esse número é o do pedido de registro do produto, já concluído, e nenhuma aba traz pedido de alteração da BioCAZ (conferido em 28/12/2026).",
    "conferidoEm": "28/12/2026"
   }
  ]

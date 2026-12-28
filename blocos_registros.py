@@ -120,13 +120,26 @@ def biocaz(planilha, fila, depara, filas_mapa, dou, concedidos, registros, agrof
     lista_pro = [[f"{m} · registro {r}", d] for m, r, d in sorted(proprios.values(), key=lambda x: (ordem(x[2]), x[0]))]
 
     # 4. notas, sempre a partir dos dados
-    notas = []
+    # processo no Ibama de cada registro, pelo vínculo do de-para (registrados na consolidação e pedidos da fila já registrados)
+    R = {c: i for i, c in enumerate(depara.get("colunasRegistrados") or [])}
+    do_registro = {num(x[R["registro"]]): x[R["processoIbama"]] for x in depara.get("registrados", []) if x[R["processoIbama"]]} if R else {}
+    for x in depara["itens"]:
+        if x[7] and x[0] in ib: do_registro.setdefault(num(x[7]), x[0])
+    notas, atual = [], {}
     for _, nome, linhas in produtos:
         curto = n(re.sub(BIOCAZ, "", nome))
         par = next((p for p in lista_par if n(p[0].split(" · ")[0]) == curto), None)
-        if par: notas.append(f"{nome}, hoje vendido sobre o registro {par[0].split(' · ')[1]} da {par[1]}, tem pedido de registro próprio da BioCAZ em andamento.")
+        x = None
+        if par:
+            reg = par[0].split(" · ")[1]
+            notas.append(f"{nome}, hoje vendido sobre o registro {reg} da {par[1]}, tem pedido de registro próprio da BioCAZ em andamento.")
+            x = ib.get(do_registro.get(num(reg)))
+            # registro vendido hoje: marca, situação e processo dele na planilha do Ibama, que o traz com a marca original
+            if x: atual[nome] = [reg, par[1], x["produto"].upper(), x["situacao"], x["processo"]]
         if not any(l[2].startswith("Ibama") for l in linhas):   # os concluídos também ficam na planilha
-            notas.append(f"{nome} não aparece na planilha do Ibama lida em {planilha['lidoEm']}, nem entre os concluídos.")
+            notas.append(f"{nome}: o pedido próprio não aparece na planilha do Ibama lida em {planilha['lidoEm']}, nem entre os concluídos." if par else
+                         f"{nome} não aparece na planilha do Ibama lida em {planilha['lidoEm']}, nem entre os concluídos.")
+        if x: notas.append(f"{nome}: o registro {reg}, vendido hoje, está na planilha do Ibama com a marca {x['produto'].upper()}, da {par[1]}: {x['situacao'].lower()}, processo {x['processo']}.")
         if not any(l[2].startswith("MAPA") for l in linhas):
             prot = next((l[6] for l in linhas if l[6]), "")
             antes = f" (lista de {datas['mapa']})" if datas.get("mapa") else ""
@@ -143,9 +156,9 @@ def biocaz(planilha, fila, depara, filas_mapa, dou, concedidos, registros, agrof
             notas.append(f"{nm.upper()}: pedido de registro cancelado no Diário Oficial em {x[16]}.")
     # notas conferidas à mão (depara_manual.json, notasBiocaz), enquanto o produto não aparecer de novo com aquele processo
     vistos = {l[5] for l in alteracoes} | {l[5] for _, _, ls in produtos for l in ls}
-    notas += [v["nota"] for v in conferidas if v.get("processo") not in vistos]
+    notas += [v["nota"] for v in conferidas if v.get("processo") not in vistos and not any(l[0] == v.get("produto") for l in alteracoes)]
     return {"lidoEm": planilha["lidoEm"], "processos": [l for _, _, linhas in produtos for l in linhas] + alteracoes,
-            "proprios": lista_pro, "parceiros": lista_par, "notas": notas,
+            "proprios": lista_pro, "parceiros": lista_par, "registroAtual": atual, "notas": notas,
             "fontes": [f"{planilha['fonte']}, lida em {planilha['lidoEm']}", f"MAPA · filas conjuntas CGAA{', lista de ' + datas['mapa'] if datas.get('mapa') else ''}",
                        f"Diário Oficial da União, lido até {datas['dou']}", "MAPA · planilha de registros e Agrofit"]}
 
