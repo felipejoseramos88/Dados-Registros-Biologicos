@@ -154,6 +154,13 @@ if base and sip and anv:
     if len(la) != len(anv["peticoes"]): probs.append(f"Anvisa com {len(anv['peticoes'])} petições e plataforma com {len(la)}")
     if probs: falha("Inoculantes e Anvisa", " · ".join(probs))
     else: ok("Inoculantes e Anvisa", f"{len(li)} produtos do SIPEAGRO lidos em {sip['lidoEm']} e {len(la)} petições da Anvisa até {bl['anvisa']['ultimoMes']}")
+    rm, reg_mapa = bl.get("mapa"), atual("mapa_registros_concedidos_bio.json")
+    if rm and reg_mapa:
+        pares = {str(a): v for a, v in rm["bioAno"]}
+        dif = [a for a, v in pares.items() if v != reg_mapa["porAno"].get(a)]
+        tot = {str(a): v for a, v in rm["totalAno"]}
+        if rm["arquivo"] != reg_mapa["arquivo"] or dif or any(pares[a] > tot.get(a, 0) for a in pares): falha("Resumo da planilha do MAPA", f"não bate com a lista de registros ({', '.join(dif) or rm['arquivo']})")
+        else: ok("Resumo da planilha do MAPA", f"{rm['arquivo']}, {sum(pares.values())} biológicos de {sum(tot.values())} registros desde {rm['bioAno'][0][0]}")
     novos = bl["inoculantes"].get("aClassificar") or []
     if novos: alerta("Componentes do SIPEAGRO sem classificação", f"{len(novos)} fora das tabelas de blocos_sipeagro_anvisa.py: {', '.join(novos[:6])}")
 elif base: falha("Inoculantes e Anvisa", "sipeagro_produtos_bio.json ou anvisa_toxicologia_bio.json ausente")

@@ -1,0 +1,93 @@
+"""Resumo da planilha oficial de registros concedidos do MAPA, para o quadro "Planilha oficial do MAPA" da aba Registros.
+
+Lê a planilha inteira, linha a linha (todas as abas de ano, de 2000 ao ano atual), e grava dados/mapa_registros_resumo.json
+com o bloco pronto: totais por ano, meses, grupos, espécies, empresas, tempos e últimos registros. Substitui a leitura
+por amostra (cerca de 85% das linhas) feita antes por um site intermediário. Chamado por coleta_mapa.py quando a planilha muda.
+"""
+import collections, io, re, statistics
+import openpyxl
+from identidade import _ascii, ordem
+
+NOTA = ("Inoculantes (Bradyrhizobium, Azospirillum) não aparecem nesta base: são registrados como insumos de nutrição no SIPEAGRO, "
+        "não como defensivos no Agrofit.")
+limpa = lambda t: re.sub(r"\s+", " ", str(t if t is not None else "")).strip()
+# a planilha às vezes corta o nome da empresa na primeira palavra; o nome completo vem do titular do mesmo registro no Agrofit
+APELIDO = {"Total": "Total Biotecnologia", "Nova": "Nova do Brasil", "Companhia": "Nitro Química", "Companhia Nitro": "Nitro Química",
+           "Indústria de Fertilizantes": "Macrobio"}
+# grupo do quadro (primeira regra que casar) e nome curto usado na lista de últimos registros
+GRUPOS = [("Fungos entomopatogênicos e nematófagos", "Fungos entomopatogênicos", r"beauveria|metarhizium|metharizium|cordyceps|isaria|purpureocill?ium|paecilomyces|pochonia|akanthomyces|lecanicillium"),
+          ("Trichoderma", "Trichoderma", r"trichoderma|tricoderma"),
+          ("Bactérias (Bacillus e outras)", "Bactérias", r"bacillus|priestia|pseudomonas|burkholderia|chromobacterium|streptomyces|pasteuria|serratia|lysobacter|rhizobium"),
+          ("Macrobiológicos", "Macrobiológicos", r"trichogramma|tetrast?ichus|cotesia|neoseiulus|phytoseiulus|stratiolaelaps|amblyseius|anisopteromalus|palmistichus|chrysoperla|telenomus|trissolcus|orius|euborellia|cryptolaemus|ageniaspis|catolaccus|ooencyrtus|steinernema|heterorhabditis|doru\b|habrobracon"),
+          ("Vírus", "Vírus", r"v[ií]rus|nucleopoliedro|granulo"),
+          ("Semioquímicos", "Semioquímicos", r"feromon|semioqu|acetato de|\(z\)|\(e\)|dodecen|tetradecen|hexadecen|octadecen|rincoforol|sordidin|gossyplure"),
+          ("Extratos e bioquímicos", "Extratos e bioquímicos", r"extrato|oleo|azadirac|laminar|cerevisane|acido|terpen|citral|eugenol|matrin|sofora|melaleuca|quitosana|peptid|proteina|harpin|saponin|ascarosid|jasmon|giberel")]
+
+
+def _grupo(ing):
+    t = _ascii(ing).lower()
+    return next(((g, c) for g, c, rx in GRUPOS if re.search(rx, t)), ("Outros", "Outros"))
+
+
+def _especies(ing):
+    """Espécies citadas no ingrediente ('Beauveria bassiana, isolado IBCB 66; Metarhizium anisopliae, isolado ...')."""
+    achadas = re.findall(r"\b([A-Z][a-z]{4,}) ((?:var\.? )?[a-z]{4,})\b", limpa(ing))
+    fora = {"isolado", "cepa", "linhagem", "extrato", "acido", "oleo", "virus", "raca", "para", "com"}
+    return list(dict.fromkeys(f"{g} {e}" for g, e in achadas if _ascii(e).lower() not in fora and _grupo(g + " " + e)[0] not in ("Outros", "Extratos e bioquímicos", "Semioquímicos")))
+
+
+def montar(b, regs, hoje):
+    """b: bytes da planilha; regs: saída de registros_concedidos() (só biológicos)."""
+    total, abas, tempos = collections.Counter(), collections.Counter(), collections.defaultdict(list)
+    for ws in openpyxl.load_workbook(io.BytesIO(b), read_only=True, data_only=True).worksheets:
+        m = re.match(r"^((?:19|20)\d{2})", ws.title.strip())
+        if not m: continue
+        cab = None
+        for row in ws.iter_rows(values_only=True):
+            cel = [limpa(c) for c in row]
+            if cab is None:
+                if any(c.startswith("Nº Registro") for c in cel): cab = {c.lower(): i for i, c in enumerate(cel) if c}
+                continue
+            g = lambda nome: next((cel[i] for k, i in cab.items() if k.startswith(nome) and i < len(cel)), "")
+            if not g("nº registro") or not g("tipo") or re.search("anulad", g("tipo") + g("data de aprova"), re.I): continue
+            total[m.group(1)] += 1; abas[ws.title.strip()] += 1
+            if re.fullmatch(r"\d+(\.0)?", g("tempo total")): tempos[ws.title.strip()].append(int(float(g("tempo total"))))
+    P, ano = regs["produtos"], max(total)
+    ant = str(int(ano) - 1)
+    de = lambda a: [p for p in P if p["aba"][:4] == a]
+    tipo = lambda L: {"bio": sum(p["tipo"].lower() == "bio" for p in L), "bioOrg": sum(p["tipo"].lower() == "bio/org" for p in L)}
+    mes = lambda a: [sum(p["aprovacao"][3:5] == f"{i:02d}" for p in de(a)) for i in range(1, 13)]
+    ult = max((int(p["aprovacao"][3:5]) for p in de(ano) if ordem(p["aprovacao"])), default=1)
+    grupos = {g: [0, 0, 0] for g, _, _ in GRUPOS} | {"Outros": [0, 0, 0]}
+    for i, a in enumerate((str(int(ano) - 2), ant, ano)):
+        for p in de(a): grupos[_grupo(p["ingrediente"])[0]][i] += 1
+    rec = de(ant) + de(ano)
+    sem_forma = lambda e: re.sub(r"\s+(ltda|s\.?/?a\.?|eireli)\b.*$", "", limpa(e), flags=re.I).strip(" .,-")
+    emp = lambda e: APELIDO.get(sem_forma(e), sem_forma(e))
+    def curto(t):
+        t = re.sub(r"\s*,?\s*(?:isolado|cepa|linhagem)s?\s+", " ", limpa(t)).replace("; ", " + ")
+        return t if len(t) <= 110 else t[:110].rsplit(" ", 1)[0] + "…"
+    dias = lambda L: [int(p["dias"]) for p in L if str(p["dias"]).isdigit()]
+    abas_ano = {s: k for k in abas if k.startswith(ano) for s in ("PF", "PT") if k.upper().endswith(s)}
+    media = lambda ks: round(statistics.mean(x for k in ks for x in tempos[k])) if any(tempos[k] for k in ks) else None
+    anos = [a for a in sorted(total) if int(a) >= 2014]
+    return {
+        "arquivo": regs["arquivo"], "atualizadoEm": regs["arquivoDe"], "lidoEm": hoje, "ultimoRegistro": regs["ultimoRegistro"],
+        "bioAno": [[int(a), len(de(a))] for a in anos], "totalAno": [[int(a), total[a]] for a in anos],
+        f"bio{ano}": {"ate": regs["arquivoDe"], **tipo(de(ano)), "total": len(de(ano)), "pf": abas.get(abas_ano.get("PF"), 0), "pt": abas.get(abas_ano.get("PT"), 0)},
+        f"bio{ant}": tipo(de(ant)), f"mes{ant}": mes(ant), f"mes{ano}": mes(ano)[:ult],
+        "linhasLidas": {a: len(de(a)) for a in (str(int(ano) - 2), ant, ano)},
+        "grupos": [[g, *v] for g, v in grupos.items()],
+        "especies": [list(x) for x in collections.Counter(e for p in rec for e in _especies(p["ingrediente"])).most_common(9)],
+        "empresas": [list(x) for x in collections.Counter(emp(p["empresa"]) for p in rec).most_common(11)],
+        "diasBio": [[int(a), round(statistics.median(dias(de(a))))] for a in anos if dias(de(a))],
+        "diasGeral": [x for x in ([f"{ant}, todos os registros", media([k for k in abas if k.startswith(ant)])],
+                                  [f"{ano}, produtos formulados", media([abas_ano[s] for s in ("PF",) if s in abas_ano])],
+                                  [f"{ano}, produtos técnicos", media([abas_ano[s] for s in ("PT",) if s in abas_ano])]) if x[1] is not None],
+        "beauveria": sum("beauveria" in _ascii(p["ingrediente"]).lower() for p in P if p["aba"][:4] >= "2022"),
+        "metarhizium": sum("metarhizium" in _ascii(p["ingrediente"]).lower() for p in P if p["aba"][:4] >= "2022"),
+        "recentes": [[p["aprovacao"], p["tipo"], f"{p['marca']} · {curto(p['ingrediente'])}", emp(p["empresa"]), _grupo(p["ingrediente"])[1]]
+                     for p in sorted(de(ano), key=lambda p: ordem(p["aprovacao"]), reverse=True)[:12]],
+        "notaInoc": NOTA,
+        "fonte": f"MAPA · Registros concedidos 2000–{ano}, planilha atualizada em {regs['arquivoDe']} · lida por inteiro em {hoje}",
+    }

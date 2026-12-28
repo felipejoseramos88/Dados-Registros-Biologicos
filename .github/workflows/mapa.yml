@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [coleta_mapa.py, .github/workflows/mapa.yml]
+    paths: [coleta_mapa.py, resumo_mapa.py, .github/workflows/mapa.yml]
 permissions:
   contents: write
 jobs:

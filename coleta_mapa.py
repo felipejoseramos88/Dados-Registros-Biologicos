@@ -252,6 +252,12 @@ def main():
             r = registros_concedidos(b, url)
             json.dump(r, open("dados/mapa_registros_concedidos_bio.json", "w"), ensure_ascii=False, indent=1)
             print(f"registros concedidos: {r['total']} biológicos, último em {r['ultimoRegistro']}", flush=True)
+    if mudou["registros"] or not os.path.exists("dados/mapa_registros_resumo.json"):
+        for titulo, url, b in conteudo.get("registros", [])[-1:]:
+            from resumo_mapa import montar
+            r = montar(b, json.load(open("dados/mapa_registros_concedidos_bio.json", encoding="utf-8")), HOJE)
+            json.dump(r, open("dados/mapa_registros_resumo.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            print("resumo da planilha de registros:", r["bioAno"][-3:], r["totalAno"][-3:], flush=True)
     if mudou["filas"] or not os.path.exists("dados/mapa_filas_cgaa.json"):
         for titulo, url, b in conteudo.get("filas", [])[:1]:
             f = filas_cgaa(b, url)

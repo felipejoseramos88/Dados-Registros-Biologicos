@@ -92,6 +92,7 @@ Assim, 2026 segue o mesmo critério dos anos anteriores, que vêm da planilha do
 `coleta_mapa.py` lê as páginas públicas "Informações técnicas" e "Filas de registro de agrotóxicos" do MAPA, acha os arquivos pelo nome e pelo texto do link e guarda o hash de cada um em `dados/mapa_documentos.json`. Só baixa e processa de novo quando um arquivo aparece ou muda.
 
 - `dados/mapa_registros_concedidos_bio.json`: produtos biológicos (Tipo Bio e Bio/Org) da planilha oficial de registros concedidos, com registro, processo, protocolo, aprovação, dias de tramitação e contagem por ano.
+- `dados/mapa_registros_resumo.json` (`resumo_mapa.py`): quadro "Planilha oficial do MAPA" da plataforma, contado na planilha inteira: totais por ano, meses, grupos, espécies, empresas, tempos e últimos registros. Antes de 28/12/2026 esse quadro vinha de uma leitura parcial, com cerca de 85% das linhas.
 - `dados/mapa_filas_cgaa.json`: filas conjuntas CGAA de Bioinsumos, Orgânicos e pós-registro (bioinsumos, orgânicos e inclusão de alvo), com posição, empresa, processo, marca, ingrediente e status, e o resumo por status.
 - `dados/mapa_distribuicao.json`: processos liberados para análise nas listas de distribuição (Ato 62/2025), por lista e seção.
 
