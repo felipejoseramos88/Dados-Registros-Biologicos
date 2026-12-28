@@ -40,6 +40,7 @@ METRICAS = [
     ("dou_registros_cgaa.json", "pedidos de registro no Diário Oficial", lambda d: len(d.get("pedidos", [])), 0.02, "falha"),
     ("mapa_registros_concedidos_bio.json", "produtos da planilha de registros do MAPA", lambda d: len(d.get("produtos", [])), 0.05, "falha"),
     ("mapa_filas_cgaa.json", "itens das filas conjuntas da CGAA", lambda d: len(d.get("itens", [])), 0.30, "falha"),
+    ("ibama_planilha.json", "pedidos de registro na planilha do Ibama", lambda d: sum(f["total"] for f in d.get("filas", {}).values()), 0.10, "falha"),
     ("agrofit_bio.json", "biológicos no Agrofit", lambda d: d.get("biologicos") or 0, 0.10, "falha"),
     ("sipeagro_produtos_bio.json", "produtos no SIPEAGRO", lambda d: len(d.get("produtos", [])), 0.10, "alerta"),
     ("depara_registros.json", "vínculos do de-para pelo número do processo", lambda d: d.get("resumo", {}).get("regras", {}).get("processo", 0), 0.10, "falha"),
@@ -110,22 +111,42 @@ if dp and fila:
 else:
     falha("Integridade do de-para", "depara_registros.json ou ibama_fila_processos.json ausente")
 
-# 4b. leitura do painel do Ibama aplicada e conferida
-pi = atual("ibama_painel.json")
+# 4b. planilha do Ibama aplicada: cada processo dela está em uma linha da fila, e só em uma
+pi = atual("ibama_planilha.json")
 if pi and fila:
-    probs = []
-    for nome, f in pi.get("filas", {}).items():
-        c = {}
-        for r in f.get("linhas", []): c[r[3]] = c.get(r[3], 0) + 1
-        if f.get("contagensGrafico") and c != f["contagensGrafico"]:
-            probs.append(f"{nome}: linhas {c} diferentes do gráfico do painel {f['contagensGrafico']}")
-        if len(f.get("linhas", [])) != f.get("total"): probs.append(f"{nome}: total {f.get('total')} e {len(f.get('linhas', []))} linhas")
-    if fila.get("lidoEm") != pi.get("lidoEm"):
-        probs.append(f"fila consolidada de {fila.get('lidoEm')} e leitura do painel de {pi.get('lidoEm')} (montar_fila_ibama.py não aplicado)")
-    falha("Leitura do painel do Ibama", " · ".join(probs)) if probs else ok("Leitura do painel do Ibama", f"lida em {pi.get('lidoEm')}")
+    probs, col = [], {c: i for i, c in enumerate(pi["colunas"])}
+    onde = [r[6] for r in fila.get("pendentes", []) if r[6]] + [r[3] for r in fila.get("registrados", []) if r[3]] + [r[3] for r in fila.get("encerrados", [])]
+    lidos = [l[col["processo"]] for f in pi["filas"].values() for l in f["linhas"]]
+    falta, rep = [p for p in lidos if p not in onde], [p for p in set(onde) if onde.count(p) > 1]
+    if falta: probs.append(f"{len(falta)} processos da planilha fora da fila: {', '.join(falta[:5])}")
+    if rep: probs.append(f"processos em mais de uma linha: {', '.join(rep[:5])}")
+    if fila.get("lidoEm") != pi.get("lidoEm"): probs.append(f"fila de {fila.get('lidoEm')} e planilha lida em {pi.get('lidoEm')} (montar_fila_ibama.py não aplicado)")
+    falha("Planilha do Ibama na fila", " · ".join(probs)) if probs else ok("Planilha do Ibama na fila", f"{len(lidos)} pedidos, arquivo de {pi.get('arquivoDe')}, lida em {pi.get('lidoEm')}")
+    dias = (datetime.date.today() - datetime.date(*map(int, reversed(pi["lidoEm"].split("/"))))).days
+    if dias > 4: alerta("Planilha do Ibama em dia", f"última leitura há {dias} dias, em {pi['lidoEm']}")
+    else: ok("Planilha do Ibama em dia", f"lida em {pi['lidoEm']}")
+elif fila: falha("Planilha do Ibama na fila", "ibama_planilha.json ausente")
+
+# 4c. visão por produto da BioCAZ: todo pedido da empresa que está aberto numa fonte tem de aparecer nela
+base = atual("painel/registros_base.json")
+if pi and base:
+    eh, nm = re.compile(r"\bbio\s?caz\b", re.I), lambda t: re.sub(r"\s+", " ", t).strip().upper()
+    fim = {"Concluído", "Indeferido", "Cancelado"}
+    feitos = {c["processo"] for c in dou.get("concedidos", [])} | {p["processo"] for p in (atual("mapa_registros_concedidos_bio.json") or {}).get("produtos", [])} \
+        | {p["processo"] for p in dou.get("pleitos", []) if p.get("tipo") == "Cancelamento"}
+    esperados = {nm(l[1]): "planilha do Ibama" for f in [*pi["filas"].values(), pi["posRegistro"]] for l in f["linhas"] if eh.search(l[2]) and l[3] not in fim}
+    for x in (atual("mapa_filas_cgaa.json") or {}).get("itens", []):
+        if eh.search(x["empresa"]) and x["processo"] not in feitos and x["status"] != "Cancelado pela empresa": esperados.setdefault(nm(x["marca"]), "filas do MAPA")
+    for p in dou.get("pedidos", []):
+        if p.get("biologico") and eh.search(p["requerente"]) and p["processo"] not in feitos: esperados.setdefault(nm(p["marca"]), "Diário Oficial")
+    bz = (base.get("fila") or {}).get("biocaz") or {}
+    tem = {nm(x[0]) for x in bz.get("processos", [])}
+    falta = [f"{p} ({f})" for p, f in esperados.items() if p not in tem]
+    vazios = [x[0] for x in bz.get("processos", []) if not x[5]]
+    if falta or vazios: falha("Produtos BioCAZ na visão por produto", "; ".join(([f"faltam {', '.join(falta)}"] if falta else []) + ([f"sem número de processo: {', '.join(vazios)}"] if vazios else [])))
+    else: ok("Produtos BioCAZ na visão por produto", ", ".join(sorted(tem)) or "nenhum pedido em andamento")
 
 # 5. partes da plataforma
-base = atual("painel/registros_base.json")
 if base:
     probs = []
     for tipo, n in (base.get("partes") or {}).items():

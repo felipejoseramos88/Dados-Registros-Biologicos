@@ -3,12 +3,12 @@ on:
   schedule:
     - cron: "29 10 * * 1-5"   # 07h29 em Brasília, dias úteis, antes da leitura da plataforma (07h44)
   workflow_run:
-    workflows: ["Coleta Diário Oficial (atos de registro da CGAA/MAPA via INLABS)", "Coleta MAPA (registros concedidos, filas CGAA e distribuição)", "Coleta Agrofit", "Cadastro CNPJ (Receita Federal)"]
+    workflows: ["Coleta Diário Oficial (atos de registro da CGAA/MAPA via INLABS)", "Coleta MAPA (registros concedidos, filas CGAA e distribuição)", "Coleta Agrofit", "Cadastro CNPJ (Receita Federal)", "Coleta Ibama (andamento de processos de biológicos e orgânicos)"]
     types: [completed]
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [identidade.py, cruzar_bases.py, montar_painel_registros.py, mapa_filas_painel.py, depara_registros.py, alvos_registros.py, coleta_cnpj.py, validar_dados.py, dados/ibama_fila_processos.json, dados/ibama_painel.json, montar_fila_ibama.py, dados/depara_manual.json, dados/dou_registros_lacuna.json, registrar_execucoes.py, .github/workflows/cruzamento.yml]
+    paths: [identidade.py, cruzar_bases.py, montar_painel_registros.py, mapa_filas_painel.py, depara_registros.py, alvos_registros.py, coleta_cnpj.py, validar_dados.py, dados/ibama_fila_processos.json, dados/ibama_planilha.json, montar_fila_ibama.py, blocos_registros.py, dados/depara_manual.json, dados/dou_registros_lacuna.json, registrar_execucoes.py, .github/workflows/cruzamento.yml]
 concurrency:
   group: cruzamento
   cancel-in-progress: false
@@ -34,7 +34,7 @@ jobs:
           python -u registrar_execucoes.py /tmp/runs.json
       - name: Empresas por raiz de CNPJ vistas nas fontes oficiais (Diário Oficial e SIPEAGRO)
         run: python -u coleta_cnpj.py --vistos
-      - name: Aplicar a leitura mais recente do painel do Ibama à fila consolidada
+      - name: Aplicar a planilha do Ibama e as filas do MAPA à fila consolidada
         run: python -u montar_fila_ibama.py
       - name: De-para dos pedidos de registro entre as bases (Ibama, filas CGAA, Diário Oficial, planilha MAPA, CNPJ)
         run: python -u depara_registros.py

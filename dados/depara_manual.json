@@ -1,5 +1,5 @@
 {
- "nota": "Vínculos conferidos à mão entre um pedido da fila consolidada e um processo do MAPA. Use só quando houver prova documental (ato do Diário Oficial, planilha do MAPA ou consulta pública). Campos de vinculos: chave (processo do Ibama ou do MAPA), processoMapa, motivo, conferidoEm (dd/mm/aaaa). Em desvinculos ficam as ligações retiradas porque a prova mostra que o processo é de outro produto (mesmos campos).",
+ "nota": "Vínculos conferidos à mão entre um pedido da fila consolidada e um processo do MAPA. Use só quando houver prova documental (ato do Diário Oficial, planilha do MAPA ou consulta pública). Campos de vinculos: chave (processo do Ibama ou do MAPA), processoMapa, motivo, conferidoEm (dd/mm/aaaa). Em desvinculos ficam as ligações retiradas porque a prova mostra que o processo é de outro produto (mesmos campos). Em notasBiocaz ficam observações sobre produtos da BioCAZ mostradas na plataforma até o processo citado voltar a aparecer nas fontes.",
  "vinculos": [
   {
    "chave": "02001.025860/2026-19",
@@ -102,6 +102,12 @@
    "processoMapa": "21016.003708/2025-80",
    "motivo": "Ibama: 'BIO SANUS BOVE SC'. Planilha de registros do MAPA: 'BIONOVA SANUS BOVE SC', nº 19126, 18/05/2026, com Beauveria bassiana. Mesma empresa (Nova do Brasil) e mesmo ano de protocolo; o outro produto da linha é o META SC, com Metarhizium.",
    "conferidoEm": "28/12/2026"
+  },
+  {
+   "chave": "02001.020469/2026-28",
+   "processoMapa": "21016.001353/2026-75",
+   "motivo": "Ibama: 'IRONCORE', de 'Acay Agro SA', 2026. Fila de bioinsumos do MAPA: 'IRONCORE', de 'Acay Agro Brasil Comercio de Produtos Químicos Ltda', fosfato férrico, 2026. Mesma marca, mesmo ano e a mesma empresa com o nome escrito de duas formas; não há outro pedido com essa marca. O pedido saiu da planilha do Ibama e segue na fila do MAPA.",
+   "conferidoEm": "28/12/2026"
   }
  ],
  "desvinculos": [
@@ -119,6 +125,14 @@
    "processoMapa": "21016.004818/2025-69",
    "listas": "Ago/2026",
    "motivo": "Pedido que aparece na lista de distribuição de agosto/2026 do MAPA, sem par no painel do Ibama, e já estava registrado quando a fila consolidada foi montada (09/12/2026).",
+   "conferidoEm": "28/12/2026"
+  }
+ ],
+ "notasBiocaz": [
+  {
+   "produto": "BIOCAZ CONTROL",
+   "processo": "02001.016029/2024-12",
+   "nota": "BIOCAZ CONTROL: a alteração de registro que o painel antigo do Ibama mostrava em 28º de 56 no pós-registro (leitura de 09/12/2026, processo 02001.016029/2024-12) não está na planilha atual do Ibama, nem entre as concluídas.",
    "conferidoEm": "28/12/2026"
   }
  ]

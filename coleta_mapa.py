@@ -39,16 +39,22 @@ def baixar(url, tentativas=4):
     raise IOError(f"fonte indisponível: {url} ({erro})")
 
 
+PUBLICADO = {}   # endereço do arquivo -> data escrita ao lado do link na página
+
+
 def links(url):
     pg = baixar(url).decode("utf-8", "replace")
-    m = re.search(r"Atualizado em\s*([\d/]+\s*\d{2}h\d{2})", pg)
+    m = re.search(r"Atualizado em\s*(?:<[^>]+>\s*)*([\d/]+\s*\d{2}h\d{2})", pg)
     achados = []
-    for href, txt in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', pg, re.S):
+    for href, txt, depois in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>(?=(.{0,240}))', pg, re.S):
         t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", txt))).strip()
         h = urllib.parse.urljoin(url, html.unescape(href)).split("?")[0]
         h = re.sub(r"/view$", "", h)
         if h.startswith(BASE):
             achados.append((t, h))
+            # data que o MAPA escreve ao lado do link: "(atualizada em dd/mm/aaaa)"
+            d = re.search(r"atualizad[ao] em\s*(\d{2}/\d{2}/\d{4})", t + " " + re.sub(r"(?:<[^>]+>|\s)+", " ", html.unescape(depois.split("<a")[0])), re.I)
+            if d: PUBLICADO[h] = d.group(1)
     return achados, (m.group(1) if m else "")
 
 
@@ -230,6 +236,8 @@ def main():
         if d is None:
             d = docs[url] = {"tipo": tipo, "titulo": titulo, "vistoEm": HOJE}
         d.update({"titulo": titulo or d.get("titulo", ""), "bytes": len(b), "lidoEm": HOJE})
+        if PUBLICADO.get(url): d["publicadoEm"] = PUBLICADO[url]
+        elif novo: d.pop("publicadoEm", None)   # arquivo novo sem data na página: não herda a data do anterior
         if novo:
             rotulo = "alterado" if d.get("sha256") else "novo"
             d.update({"sha256": h, "alteradoEm": HOJE})

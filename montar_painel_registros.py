@@ -11,6 +11,7 @@ fi = L("mapa_filas_cgaa.json")
 from identidade import AGENTES
 from mapa_filas_painel import mapa_filas
 from alvos_registros import resumo as _alvos_resumo
+import blocos_registros as blocos
 dp = json.load(open(D + "depara_registros.json")) if __import__("os").path.exists(D + "depara_registros.json") else None
 def _alvos_compacto(cc):
     r = _alvos_resumo(cc)
@@ -79,12 +80,26 @@ def pos_reg():
             "bio": [[p["publicacao"], p["tipo"], p["produto"], p["registro"], p["resumo"], p["processo"], p["ato"],
                      tit.get(p["registro"].lstrip("0"), "")] for p in B]}
 
+def _lista_mapa():
+    """Data da lista das filas conjuntas, como o MAPA escreve na página ("atualizada em dd/mm/aaaa")."""
+    docs = L("mapa_documentos.json").get("documentos", {}).values()
+    return next((d["publicadoEm"] for d in docs if d.get("tipo") == "filas" and d.get("publicadoEm")), "")
+
+
 def _fila():
     """Fila consolidada Ibama × MAPA. Vai dentro do arquivo base, junto com o de-para feito sobre ela: assim a leitura do
     Ibama e o de-para chegam sempre juntos à plataforma. Os já registrados vão no de-para, com a prova de cada um."""
     if not __import__("os").path.exists(D + "ibama_fila_processos.json"): return None
     f = L("ibama_fila_processos.json"); p = f.get("painel") or {}
-    return {"lidoEm": f["lidoEm"], "fontes": f["fontes"], "colunas": f["colunas"], "etapas": f["etapas"],
+    planilha, agro = L("ibama_planilha.json"), L("agrofit_bio_produtos.json")
+    datas = {"mapa": _lista_mapa(), "dou": br(per[-1]) if per else ""}
+    cruz, diverg = blocos.cruzamento(f, dp, fi, datas)
+    return {"biocaz": blocos.biocaz(planilha, f, dp, fi, dou, dou["concedidos"] + (lac or {}).get("concedidos", []), pl, agro, datas, L("depara_manual.json").get("notasBiocaz", [])),
+            "ibamaDetalhe": blocos.ibama_detalhe(planilha), "mapaCruzamento": cruz, "divergencias": diverg,
+            "posRegistroMapa": blocos.pos_registro_mapa(fi, agro),
+            "lidoEm": f["lidoEm"], "colunas": f["colunas"],
+            "fontes": f["fontes"] + [f"MAPA · planilha de registros concedidos de {pl['arquivoDe']}", f"MAPA · Agrofit, dados abertos, lido em {agro['lidoEm'][:10]}",
+                                     f"Diário Oficial da União, atos da CGAA lidos até {datas['dou']}"], "etapas": f["etapas"],
             "pendentes": f["pendentes"], "encerrados": f.get("encerrados", []), "unioes": f.get("unioes", []),
             **{k: v for k, v in p.items() if k not in ("lidoEm", "filas")},
             "painelIbama": p.get("filas"), "mudancas": f.get("mudancas"), "leituras": (f.get("leituras") or [])[-12:]}
@@ -100,7 +115,7 @@ snap = {
               "ano2026": [[p["aprovacao"], p["registro"], p["marca"], p["empresa"], p["ingrediente"][:120], p["processo"], p["dias"]] for p in pl26]},
  "douAno": douAno,
  "filas": {"lidoEm": fi["lidoEm"], "resumo": fi["resumo"]},
- "mapaFilas": mapa_filas(fi),
+ "mapaFilas": mapa_filas(fi | {"atualizadoEm": _lista_mapa()}),
  "alvos": _alvos_compacto(conc),
  "depara": ({k: dp.get(k) for k in ("lidoIbama", "regras", "resumo", "divergencias", "ambiguos", "parecidos", "colunas",
                                                "pedidosSemFila", "registrados", "colunasRegistrados", "manuais")} if dp else None),

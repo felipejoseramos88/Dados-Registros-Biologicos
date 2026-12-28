@@ -1,0 +1,201 @@
+"""Blocos da aba Registros que antes eram preenchidos à mão e agora saem das bases a cada execução:
+
+- biocaz: um registro por produto da BioCAZ em processo de registro (pedido novo ou alteração), com a situação em cada
+  órgão, mais o portfólio já registrado. Produto novo aparece sozinho quando entra na planilha do Ibama, nas filas do MAPA
+  ou no Diário Oficial, e passa para o portfólio quando o registro é publicado;
+- ibama_detalhe: resumo da planilha do Ibama (pedidos, situação, tipo de produto, meses);
+- cruzamento e divergencias: situação no MAPA dos pedidos de cada etapa e casos em que as bases não concordam;
+- pos_registro_mapa: filas de pós-registro do MAPA, com o titular conferido no Agrofit.
+
+Só entra o que está escrito nas fontes. Usado por montar_painel_registros.py.
+"""
+import collections, re
+from identidade import AGENTE, grupo, n, ordem, processos
+
+BIOCAZ = re.compile(r"\bbio\s?caz\b", re.I)
+FECHADA = {"Indeferido", "Cancelado"}
+FIM = FECHADA | {"Concluído"}
+FILA_IBAMA = {"Fitorg": "Ibama · fitossanitários para agricultura orgânica", "Biológicos": "Ibama · biológicos"}
+FILA_MAPA = {"Orgânicos": "MAPA · fila de orgânicos", "Bioinsumos": "MAPA · fila de bioinsumos"}
+# ordem em que os registros de parceiros já apareciam na plataforma; os novos entram depois, por número
+ORDEM_PARCEIROS = ["07622", "02821", "08320", "14120", "37122", "42524"]
+num = lambda r: re.sub(r"\D", "", str(r or "")).lstrip("0")
+
+
+def _planilha(p, bloco):
+    return [dict(zip(p["colunas"], l)) for l in bloco["linhas"]]
+
+
+def _agente(ing):
+    """'Metarhizium anisopliae, isolado IBCB 425' -> 'Metarhizium anisopliae · IBCB 425'."""
+    return re.sub(r"\s*,\s*isolado\s*", " · ", re.sub(r"\s+", " ", ing or "")).strip()
+
+
+def _titular(t):
+    t = re.sub(r"\s*[-–]\s*[^-–]*/\s*[A-Z]{2}.*$", "", t or "")
+    t = re.sub(r"\s+(Innovations|Ci[eê]ncia|Biotecnologia|Biotec|Ind[uú]stria|Com[eé]rcio|Agro\w*|Ltda|S\.?\s?A|S/A)\b.*$", "", t, flags=re.I)
+    return t.strip(" .,-")
+
+
+# ------------------------------------------------------------------ BioCAZ
+# colunas de processos: produto, agente, órgão · fila, situação, posição, processo, protocolo e, no pós-registro do MAPA, o nº do registro
+def biocaz(planilha, fila, depara, filas_mapa, dou, concedidos, registros, agrofit, datas, conferidas=()):
+    C = {c: i for i, c in enumerate(fila["colunas"])}
+    ib = {x["processo"]: x | {"fila": nome} for nome, f in planilha["filas"].items() for x in _planilha(planilha, f)}
+    aguardam = {nome: f["contagens"].get("Aguardando análise técnica", 0) for nome, f in planilha["filas"].items()}
+    itens = filas_mapa.get("itens", [])
+    na_fila = collections.Counter(x["fila"] for x in itens if x["status"] == "Fila")
+    por_proc = {}
+    for x in itens:
+        for p in processos((x.get("processosTexto") or "") + " " + (x.get("processo") or "")): por_proc.setdefault(p, x)
+    pedidos = {p["processo"]: p for p in dou.get("pedidos", []) if p["processo"]}
+    sit_dp = {x[0]: x for x in depara["itens"]}
+
+    def linha_mapa(x, nome, agente, proc, protocolo):
+        pos = f'{x["posicao"]}º de {na_fila[x["fila"]]}' if str(x.get("posicao") or "").isdigit() and x["status"] == "Fila" else ""
+        rot = FILA_MAPA.get(x["fila"]) or "MAPA · " + x["fila"][0].lower() + x["fila"][1:]
+        return [nome, agente, rot, x["status"], pos, proc, protocolo] + ([str(x["registro"])] if x["fila"].startswith("Pós-registro") and x.get("registro") else [])
+
+    # 1. pedidos de registro em andamento: fila consolidada, menos os que já têm registro ou cancelamento publicado
+    produtos = []
+    for r in fila["pendentes"]:
+        dp = sit_dp.get(r[C["processoIbama"]] or r[C["processoMapa"]] or n(r[1]) + "|" + n(r[2]))
+        if not (BIOCAZ.search(r[2]) or BIOCAZ.search(r[1])) or (dp and (dp[5] or dp[16])): continue
+        nome, pi = r[1].upper(), r[C["processoIbama"]]
+        pm = r[C["processoMapa"]] or (dp[13] if dp else "")
+        x, ped, item = ib.get(pi) if pi else None, pedidos.get(pm) if pm else None, por_proc.get(pm) if pm else None
+        ag = _agente((ped or {}).get("ingrediente") or (item or {}).get("ingrediente") or (x or {}).get("ingrediente"))
+        prot = (ped or {}).get("protocolo") or ""
+        linhas = []
+        if x:
+            pos = f'{x["posicao"]}º de {aguardam[x["fila"]]}' if x["posicao"] else ""
+            linhas.append([nome, ag, FILA_IBAMA[x["fila"]], x["situacao"], pos, pi, x["protocolo"]])
+        if item: linhas.append(linha_mapa(item, nome, ag, pm, prot))
+        elif ped: linhas.append([nome, ag, "MAPA · Diário Oficial", "Pedido publicado", "", pm, prot])
+        elif pm: linhas.append([nome, ag, "MAPA", r[C["situacaoMapa"]] or "Processo aberto", "", pm, prot])
+        produtos.append((max([ordem(l[6]) for l in linhas] or [""]), nome, linhas))
+    for p in depara.get("pedidosSemFila", []):
+        if BIOCAZ.search(p[2]) or BIOCAZ.search(p[3]):
+            produtos.append((ordem(p[1] or p[0]), p[3].upper(), [[p[3].upper(), _agente(p[4]), "MAPA · Diário Oficial", "Pedido publicado", "", p[6], p[1]]]))
+    produtos.sort(key=lambda x: (x[0], x[1]), reverse=True)   # protocolo mais recente primeiro
+
+    # 2. alterações em produto já registrado, ainda em análise
+    alteracoes = []
+    aguarda_pos = planilha["posRegistro"]["contagens"].get("Aguardando análise técnica", 0)
+    for x in _planilha(planilha, planilha["posRegistro"]):
+        if (BIOCAZ.search(x["empresa"]) or BIOCAZ.search(x["produto"])) and x["situacao"] not in FIM:
+            alteracoes.append([x["produto"].upper(), _agente(x["ingrediente"]), "Ibama · pós-registro de biológicos", x["situacao"],
+                               f'{x["posicao"]}º de {aguarda_pos}' if x["posicao"] else "", x["processo"], x["protocolo"]])
+    for x in itens:
+        if x["fila"].startswith("Pós-registro") and (BIOCAZ.search(x["empresa"]) or BIOCAZ.search(x["marca"])):
+            alteracoes.append(linha_mapa(x, x["marca"].upper(), _agente(x.get("ingrediente")), x["processo"], ""))
+
+    # 3. registros próprios e marcas BioCAZ sobre registro de parceiro
+    proprios = {}
+    for p in registros.get("produtos", []):
+        if BIOCAZ.search(p["empresa"]): proprios[num(p["registro"])] = [p["marca"].upper(), p["registro"], p["aprovacao"]]
+    for c in concedidos:
+        if BIOCAZ.search(c["titular"]): proprios.setdefault(num(c["registro"]), [c["marca"].upper(), c["registro"], c["publicacao"]])
+    A = {c: i for i, c in enumerate(agrofit["colunas"])}
+    parceiros = {}
+    for p in agrofit["produtos"]:
+        reg, tit = str(p[A["registro"]]), p[A["titular"]] or ""
+        marcas = [m.strip() for m in (p[A["marca"]] or "").split(";") if BIOCAZ.search(m)]
+        if BIOCAZ.search(tit): proprios.setdefault(num(reg), [marcas[0].upper() if marcas else "", reg, ""])
+        else:
+            for m in marcas:
+                curta = re.sub(r"^\s*bio\s?caz\s+", "", m, flags=re.I)
+                parceiros[(num(reg), n(m))] = [(m if AGENTE.fullmatch(curta) else curta) + " · " + reg, _titular(tit)]
+    ord_par = {num(r): i for i, r in enumerate(ORDEM_PARCEIROS)}
+    lista_par = [v for k, v in sorted(parceiros.items(), key=lambda kv: (ord_par.get(kv[0][0], 99), int(kv[0][0])))]
+    lista_pro = [[f"{m} · registro {r}", d] for m, r, d in sorted(proprios.values(), key=lambda x: (ordem(x[2]), x[0]))]
+
+    # 4. notas, sempre a partir dos dados
+    notas = []
+    for _, nome, linhas in produtos:
+        curto = n(re.sub(BIOCAZ, "", nome))
+        par = next((p for p in lista_par if n(p[0].split(" · ")[0]) == curto), None)
+        if par: notas.append(f"{nome}, hoje vendido sobre o registro {par[0].split(' · ')[1]} da {par[1]}, tem pedido de registro próprio da BioCAZ em andamento.")
+        if not any(l[2].startswith("Ibama") for l in linhas):
+            notas.append(f"{nome} não aparece na planilha do Ibama lida em {planilha['lidoEm']}, nem entre os concluídos.")
+        if not any(l[2].startswith("MAPA") for l in linhas):
+            prot = next((l[6] for l in linhas if l[6]), "")
+            antes = f" (lista de {datas['mapa']})" if datas.get("mapa") else ""
+            notas.append(f"{nome} ainda não aparece nas filas do MAPA{antes} nem nos pedidos do Diário Oficial lidos até {datas['dou']}"
+                         + (f"; o protocolo no Ibama é de {prot}." if prot else "."))
+    # notas conferidas à mão (depara_manual.json, notasBiocaz), enquanto o produto não aparecer de novo com aquele processo
+    vistos = {l[5] for l in alteracoes} | {l[5] for _, _, ls in produtos for l in ls}
+    notas += [v["nota"] for v in conferidas if v.get("processo") not in vistos]
+    return {"lidoEm": planilha["lidoEm"], "processos": [l for _, _, linhas in produtos for l in linhas] + alteracoes,
+            "proprios": lista_pro, "parceiros": lista_par, "notas": notas,
+            "fontes": [f"{planilha['fonte']}, lida em {planilha['lidoEm']}", f"MAPA · filas conjuntas CGAA{', lista de ' + datas['mapa'] if datas.get('mapa') else ''}",
+                       f"Diário Oficial da União, lido até {datas['dou']}", "MAPA · planilha de registros e Agrofit"]}
+
+
+# ------------------------------------------------------------------ resumo da planilha do Ibama
+def ibama_detalhe(p):
+    L = [x for f in p["filas"].values() for x in _planilha(p, f)]
+    prot = sorted((x["protocolo"] for x in L if x["protocolo"]), key=ordem)
+    fim = sum(x["situacao"] in FIM for x in L)
+    tipos = collections.Counter(x["tipo"] if re.match(r"[A-Za-zÀ-ÿ]", x["tipo"] or "") else "Sem tipo na planilha" for x in L)
+    sem = tipos.pop("Sem tipo na planilha", 0)
+    mes = collections.Counter(int(x["protocolo"][3:5]) for x in L if x["protocolo"])
+    por_sit = lambda b: sorted(([s, v] for s, v in b["contagens"].items()), key=lambda x: -x[1])
+    return {"atualizadoEm": p["arquivoDe"][:10], "lidoEm": p["lidoEm"], "fonte": f"{p['fonte']}, lida em {p['lidoEm']}",
+            "total": len(L), "periodo": f"{prot[0]} a {prot[-1]}", "finalizados": fim, "pctFinal": round(100 * fim / len(L)), "aguardando": len(L) - fim,
+            "tipos": [list(x) for x in tipos.most_common()] + ([["Sem tipo na planilha", sem]] if sem else []),
+            "demandaMes": [mes.get(m, 0) for m in range(1, 13)],
+            "fila": por_sit(p["filas"]["Biológicos"]), "filaTotal": p["filas"]["Biológicos"]["total"], "posRegistro": por_sit(p["posRegistro"])}
+
+
+# ------------------------------------------------------------------ etapa no Ibama x situação no MAPA
+SITUACOES = ["Na fila", "Em análise", "Em exigência", "EPA emitido", "Cancelado pela empresa"]
+
+
+def cruzamento(fila, depara, filas_mapa, datas):
+    """Tabela etapa x situação no MAPA. As etapas em andamento são refeitas na página, depois do de-para."""
+    C = {c: i for i, c in enumerate(fila["colunas"])}
+    sit = {}
+    for x in filas_mapa.get("itens", []):
+        if x["fila"].startswith("Pós-registro"): continue
+        for p in processos((x.get("processosTexto") or "") + " " + (x.get("processo") or "")):
+            sit.setdefault(p, (x["fila"], {"Fila": "Na fila"}.get(x["status"], x["status"])))
+    conta = lambda etapa, S: [etapa, len(S), *[sum(1 for s in S if s == k) for k in SITUACOES], sum(1 for s in S if s not in SITUACOES)]
+    E = {c: i for i, c in enumerate(fila["colunasEncerrados"])}
+    linhas = [conta(e, [r[C["situacaoMapa"]] for r in fila["pendentes"] if r[0] == e]) for e in ("ibama", "mapa", "lista", "fmapa")]
+    linhas.append(conta("registrado", [sit.get(x[4], ("", ""))[1] for x in depara["registrados"]]))
+    linhas.append(conta("encerrado", [sit.get(r[E["processoMapa"]], ("", ""))[1] for r in fila["encerrados"]]))
+    div = []
+    for r in fila["encerrados"]:
+        f, s = sit.get(r[E["processoMapa"]], ("", ""))
+        if s: div.append(["encerrado", r[0], r[1], r[E["situacaoIbama"]], f, s, f"encerrado no Ibama, mas segue na fila do MAPA ({s})"])
+    for x in depara["registrados"]:
+        f, s = sit.get(x[4], ("", ""))
+        if s: div.append(["registrado", x[0], x[1], "Concluído", f, s, f"registrado e ainda listado na fila de {f} ({s})"])
+    for r in fila["pendentes"]:
+        m = re.search(r"marca já consta no Agrofit \([^)]*\)(?: · titular diferente)?", r[C["obs"]] or "")
+        if m: div.append([r[0], r[1], r[2], r[C["situacaoIbama"]], r[C["filaMapa"]], r[C["situacaoMapa"]], m.group(0)])
+    lista = f"planilha de {datas['mapa']}" if datas.get("mapa") else f"planilha lida em {filas_mapa.get('lidoEm')}"
+    return ({"situacoes": SITUACOES, "linhas": linhas,
+             "nota": f"Situação de cada pedido nas filas conjuntas CGAA/MAPA (bioinsumos e orgânicos, {lista}). Ligação pelo número do processo MAPA. "
+                     "'—' = não localizado nas filas: já saiu da fila, ainda não entrou nela ou está em outra fila do MAPA."}, div)
+
+
+# ------------------------------------------------------------------ filas de pós-registro do MAPA
+def pos_registro_mapa(filas_mapa, agrofit):
+    A = {c: i for i, c in enumerate(agrofit["colunas"])}
+    por_reg = {num(p[A["registro"]]): p for p in agrofit["produtos"]}
+    linhas, no_agrofit = [], 0
+    for x in filas_mapa.get("itens", []):
+        m = re.match(r"Pós-registro (Bioinsumos|Orgânicos)$", x["fila"])
+        if not m: continue
+        a = por_reg.get(num(x.get("registro")))
+        no_agrofit += bool(a)
+        tit = re.sub(r"\s*[-–]\s*[^-–]*/\s*[A-Z]{2}.*$", "", a[A["titular"]] or "") if a else x["empresa"]
+        linhas.append([m.group(1), int(x["posicao"]) if str(x.get("posicao") or "").isdigit() else None, x["marca"], str(x.get("registro") or ""),
+                       re.sub(r"\s+", " ", tit)[:60], {"Fila": "Na fila"}.get(x["status"], x["status"]), x["processo"],
+                       (a[A["grupo"]] if a else "") or ""])
+    linhas.sort(key=lambda l: (l[0], l[1] is None, l[1] or 0))
+    return {"total": len(linhas), "noAgrofit": no_agrofit, "situacoes": [list(x) for x in collections.Counter(l[5] for l in linhas).most_common()], "linhas": linhas,
+            "nota": "Pedidos de alteração de produtos já registrados nas filas de pós-registro do MAPA; número de registro e titular conferidos no Agrofit "
+                    "quando a planilha traz o registro."}

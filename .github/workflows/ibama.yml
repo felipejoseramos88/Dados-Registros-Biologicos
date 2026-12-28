@@ -1,0 +1,40 @@
+name: Coleta Ibama (andamento de processos de biológicos e orgânicos)
+on:
+  schedule:
+    - cron: "41 9 * * 1-5"   # 06h41 em Brasília, dias úteis: planilha pública de andamento de processos
+    - cron: "41 13 * * 1-5"  # nova leitura às 10h41
+    - cron: "11 18 * * 1-5"  # nova leitura às 15h11
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [coleta_ibama.py, .github/workflows/ibama.yml]
+concurrency:
+  group: ibama
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl
+      - name: Baixar e ler a planilha do Ibama
+        run: python -u coleta_ibama.py
+      - name: Gravar o resultado no repositório
+        run: |
+          git config user.name "coleta-ibama"
+          git config user.email "coleta-ibama@users.noreply.github.com"
+          git add dados/ibama_planilha.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Ibama: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          exit 1
