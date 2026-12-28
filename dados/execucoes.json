@@ -1,5 +1,5 @@
 {
- "geradoEm": "28/12/2026 19h46",
+ "geradoEm": "28/12/2026 20h06",
  "coletas": [
   {
    "coleta": "Cadastro CNPJ (Receita Federal)",
@@ -43,13 +43,13 @@
   {
    "coleta": "Coleta Anvisa (fila de avaliação toxicológica de biológicos)",
    "agenda": [
-    "segunda às 07h13 em Brasília; a Anvisa publica por mês, sem dia fixo"
+    "07h13 em Brasília, dias úteis: a lista de petições em andamento muda todo dia; o tamanho da fila, por mês"
    ],
    "ultima": {
-    "quando": "28/12/2026 17h31",
-    "origem": "após alteração",
-    "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52379733753"
+    "quando": "28/12/2026 20h06",
+    "origem": "manual",
+    "resultado": "in_progress",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52405138248"
    },
    "ultimaComSucesso": {
     "quando": "28/12/2026 17h31",
@@ -203,16 +203,16 @@
     " "
    ],
    "ultima": {
-    "quando": "28/12/2026 19h46",
+    "quando": "28/12/2026 20h06",
     "origem": "após alteração",
     "resultado": "in_progress",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52402019523"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52405124981"
    },
    "ultimaComSucesso": {
-    "quando": "28/12/2026 19h21",
-    "origem": "após outra coleta",
+    "quando": "28/12/2026 19h46",
+    "origem": "após alteração",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52398081985"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52402019523"
    },
    "falhasSeguidas": 0
   }
