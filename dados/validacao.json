@@ -1,5 +1,5 @@
 {
- "geradoEm": "28/12/2026 15h34",
+ "geradoEm": "28/12/2026 15h45",
  "status": "ok",
  "verificacoes": [
   {
@@ -65,12 +65,12 @@
   {
    "verificacao": "Leitura do painel do Ibama",
    "status": "ok",
-   "detalhe": "lida em 23/12/2026"
+   "detalhe": "lida em 28/12/2026"
   },
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 28/12/2026 15h34"
+   "detalhe": "geradoEm 28/12/2026 15h45"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",

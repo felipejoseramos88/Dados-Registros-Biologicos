@@ -1,7 +1,7 @@
 {
- "lidoEm": "23/12/2026",
+ "lidoEm": "28/12/2026",
  "fontes": [
-  "Ibama · Painel Bioinsumos (Power BI público), páginas Fila Biológicos e Fila Fitorg, lido em 23/12/2026",
+  "Ibama · Painel Bioinsumos (Power BI público), páginas Fila Biológicos e Fila Fitorg, lido em 28/12/2026",
   "MAPA · listas de distribuição de processos (Lei 14.785/2023, Ato 40/2025): nov/2025, 02/04/2026 e 14/08/2026",
   "MAPA · planilha de registros concedidos de 13/08/2026 (Bio e Bio/Org, 2022–2026)",
   "MAPA · Agrofit, dados abertos via API BioCAZ, lido em 09/12/2026 08h04",
@@ -6674,7 +6674,7 @@
  ],
  "nota": "Fila de bioinsumos do Ibama lida no painel público (Power BI, filas Biológicos e Fitorg) e ligada às listas de distribuição e filas do MAPA, um pedido por linha. Cada nova leitura do painel é gravada em dados/ibama_painel/ e aplicada aqui por montar_fila_ibama.py, sempre pelo número do processo no Ibama.",
  "painel": {
-  "lidoEm": "23/12/2026",
+  "lidoEm": "28/12/2026",
   "filas": {
    "Biológicos": {
     "total": 260,
@@ -6788,12 +6788,14 @@
   "semMudancaDesde": "18/11/2026"
  },
  "mudancas": {
-  "comparadoCom": "09/12/2026",
+  "comparadoCom": "23/12/2026",
   "entraram": [],
   "mudaramSituacao": [],
   "concluidos": [],
   "encerrados": [],
   "sumiram": [],
+  "ausentes": [],
+  "semMudanca": true,
   "possiveisPares": [
    [
     "EMC/NT 5-24",
@@ -6813,8 +6815,7 @@
     "BIOTA",
     "21016.007990/2025-74"
    ]
-  ],
-  "semMudanca": true
+  ]
  },
  "leituras": [
   {
@@ -6830,6 +6831,15 @@
   {
    "lidoEm": "23/12/2026",
    "comparadoCom": "09/12/2026",
+   "entraram": 0,
+   "mudaramSituacao": 0,
+   "concluidos": 0,
+   "encerrados": 0,
+   "sumiram": 0
+  },
+  {
+   "lidoEm": "28/12/2026",
+   "comparadoCom": "23/12/2026",
    "entraram": 0,
    "mudaramSituacao": 0,
    "concluidos": 0,
