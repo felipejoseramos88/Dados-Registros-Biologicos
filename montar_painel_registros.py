@@ -123,7 +123,8 @@ snap = {
               "ano2026": [[p["aprovacao"], p["registro"], p["marca"], p["empresa"], p["ingrediente"][:120], p["processo"], p["dias"]] for p in pl26]},
  "douAno": douAno,
  "filas": {"lidoEm": fi["lidoEm"], "resumo": fi["resumo"]},
- "mapaFilas": mapa_filas(fi | {"atualizadoEm": _lista_mapa()}),
+ # atualizadoEm: data que o MAPA escreve na lista; lidoEm: dia em que o arquivo mudou; conferidoEm: última conferência da página
+ "mapaFilas": mapa_filas(fi | {"atualizadoEm": _lista_mapa(), "conferidoEm": L("mapa_documentos.json").get("conferidoEm", "")[:10]}),
  "alvos": _alvos_compacto(conc),
  "depara": ({k: dp.get(k) for k in ("lidoIbama", "regras", "resumo", "divergencias", "ambiguos", "parecidos", "colunas",
                                                "pedidosSemFila", "registrados", "colunasRegistrados", "manuais")} if dp else None),

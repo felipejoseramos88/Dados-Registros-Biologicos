@@ -53,7 +53,7 @@ def mapa_filas(R):
     nota = (f"Na fila de bioinsumos, {nf} dos {len(bio_f)} pedidos aguardando distribuição foram protocolados em {a_atual} "
             f"e {nf1} em {a_atual - 1}; dos {len(bio_a)} em análise, {na1} são de {a_atual - 1}. "
             f"Na fila de orgânicos, {no} dos {len(org)} pedidos aguardando são de {a_atual}. Situações conforme publicadas pelo MAPA.")
-    return {"atualizadoEm": R.get("atualizadoEm"), "lidoEm": R.get("lidoEm"),
+    return {"atualizadoEm": R.get("atualizadoEm"), "lidoEm": R.get("lidoEm"), "conferidoEm": R.get("conferidoEm"),
             "fonte": "MAPA · Filas conjuntas CGAA/MAPA (planilha pública em gov.br/agricultura, filas de registro de agrotóxicos)",
             "resumo": resumo, "gruposBio": grupos("Bioinsumos", ["Fila", "Em análise", "EPA emitido"]),
             "gruposOrg": grupos("Orgânicos", col), "filaOrganicos": fila_org, "nota": nota}
