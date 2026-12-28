@@ -32,8 +32,8 @@
   },
   {
    "fonte": "Filas conjuntas CGAA",
-   "data": "21/12/2026",
-   "dias": 7,
+   "data": "02/12/2026",
+   "dias": 26,
    "limiteDias": 45,
    "alerta": false
   },
@@ -1124,7 +1124,7 @@
     "SOMA"
    ],
    "situacaoAtual": "na fila Orgânicos · Em análise",
-   "data": "21/12/2026",
+   "data": "02/12/2026",
    "fontes": [
     "Diário Oficial",
     "Filas conjuntas CGAA"
@@ -1136,7 +1136,7 @@
     "SPORAX"
    ],
    "situacaoAtual": "na fila Orgânicos · Fila",
-   "data": "21/12/2026",
+   "data": "02/12/2026",
    "fontes": [
     "Diário Oficial",
     "Filas conjuntas CGAA"
