@@ -10,12 +10,12 @@
   {
    "verificacao": "Volume · registros concedidos no Diário Oficial",
    "status": "ok",
-   "detalhe": "370 → 366"
+   "detalhe": "366 → 366"
   },
   {
    "verificacao": "Volume · pedidos de registro no Diário Oficial",
    "status": "ok",
-   "detalhe": "459 → 460"
+   "detalhe": "460 → 460"
   },
   {
    "verificacao": "Volume · produtos da planilha de registros do MAPA",
@@ -40,7 +40,7 @@
   {
    "verificacao": "Volume · vínculos do de-para pelo número do processo",
    "status": "ok",
-   "detalhe": "393 → 402"
+   "detalhe": "402 → 402"
   },
   {
    "verificacao": "Volume · empresas com CNPJ vistas nas fontes oficiais",
