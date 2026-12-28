@@ -1,9 +1,11 @@
-"""Teste: copia a planilha de registros concedidos do MAPA para este ramo, para desenvolver o resumo."""
-import sys, os
-sys.path.insert(0, os.getcwd())
-import coleta_mapa as c
-info, quando = c.links(c.PAG_INFO)
-for t, h in info:
-    nome = h.rsplit("/", 1)[-1]
-    if nome.lower().startswith("registrosconcedidos") and nome.lower().endswith(".xlsx"):
-        b = c.baixar(h); open("registros.xlsx", "wb").write(b); print(nome, len(b), quando)
+"""Teste: cabeçalho e amostra da base aberta "Consulta à Situação de Documentos" da Anvisa."""
+import json, time, urllib.request
+UA = {"User-Agent": "BioCAZ-inteligencia-de-mercado/1.0 (dados abertos)"}
+U = "https://dados.anvisa.gov.br/dados/CONSULTAS/DOCUMENTOS/TA_CONSULTA_SITUACAO_DOCUMENTO_TECNICO.CSV"
+r = urllib.request.urlopen(urllib.request.Request(U, headers=UA, method="HEAD"), timeout=120)
+print("HEAD", r.status, {k: v for k, v in r.headers.items() if k.lower() in ("content-length", "last-modified", "accept-ranges", "content-type", "etag")})
+def faixa(a, b):
+    q = urllib.request.urlopen(urllib.request.Request(U, headers=UA | {"Range": f"bytes={a}-{b}"}), timeout=120); return q.status, q.read()
+st, b = faixa(0, 6000); print("faixa", st, len(b)); print(b.decode("latin-1")[:5000])
+t = time.time(); st, b = faixa(3_000_000_000, 3_000_000_000 + 40_000_000); dt = time.time() - t
+print("velocidade", round(len(b) / dt / 1e6, 1), "MB/s em", round(dt, 1), "s"); print(b.decode("latin-1").split("\n")[1][:1500])
