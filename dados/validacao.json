@@ -1,5 +1,5 @@
 {
- "geradoEm": "28/12/2026 18h57",
+ "geradoEm": "28/12/2026 19h05",
  "status": "ok",
  "verificacoes": [
   {
@@ -81,6 +81,11 @@
    "verificacao": "Produtos BioCAZ na visão por produto",
    "status": "ok",
    "detalhe": "ADERIA, SOMA, SPORAX"
+  },
+  {
+   "verificacao": "Registros do ano na lista",
+   "status": "ok",
+   "detalhe": "123 registros de 2026"
   },
   {
    "verificacao": "Inoculantes e Anvisa",

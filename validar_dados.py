@@ -144,6 +144,18 @@ if pi and base and fila:
     if falta or vazios: falha("Produtos BioCAZ na visão por produto", "; ".join(([f"faltam {', '.join(falta)}"] if falta else []) + ([f"sem número de processo: {', '.join(vazios)}"] if vazios else [])))
     else: ok("Produtos BioCAZ na visão por produto", ", ".join(nomes) or "nenhum pedido em andamento")
 
+# 4c2. registros do ano atual e do anterior (a partir de 2026): todos os da planilha do MAPA e do Diário Oficial na lista da plataforma
+if base:
+    num, plan = (lambda v: re.sub(r"\D", "", str(v)).lstrip("0")), base.get("planilha") or {}
+    anos = {str(a) for a in range(max(2026, int(base["geradoEm"][6:10]) - 1), int(base["geradoEm"][6:10]) + 1)}
+    lista = {num(x[1]) for k, L in plan.items() if re.fullmatch(r"ano\d{4}", k) for x in L} | {num(x[2]) for x in (base.get("dou") or {}).get("concedidos", [])}
+    esperados = {num(p["registro"]): p["marca"] for p in (atual("mapa_registros_concedidos_bio.json") or {}).get("produtos", []) if p["aprovacao"][-4:] in anos} \
+        | {num(c["registro"]): c["marca"] for c in dou.get("concedidos", []) + (atual("dou_registros_lacuna.json") or {}).get("concedidos", [])
+           if c["biologico"] and not c.get("tecnico") and c["publicacao"][-4:] in anos}
+    falta = [f"{m} ({r})" for r, m in esperados.items() if r not in lista]
+    if falta: falha("Registros do ano na lista", f"{len(falta)} fora da plataforma: {', '.join(falta[:6])}")
+    else: ok("Registros do ano na lista", f"{len(esperados)} registros de {' e '.join(sorted(anos))}")
+
 # 4d. inoculantes, biofertilizantes e Anvisa: nada fica de fora entre a fonte e a plataforma
 sip, anv = atual("sipeagro_produtos_bio.json"), atual("anvisa_toxicologia_bio.json")
 if base and sip and anv:
@@ -178,7 +190,7 @@ if base:
     if os.path.getsize(D + "painel/registros_base.json") > 250_000: probs.append("registros_base.json com mais de 250 KB")
     # a leitura do Ibama e o de-para vão no mesmo arquivo e têm de ser da mesma data
     bf, bd = base.get("fila") or {}, base.get("depara") or {}
-    if not bf.get("pendentes"): probs.append("registros_base.json sem a fila consolidada")
+    if not bf.get("pendentes") and not (base.get("partes") or {}).get("fila"): probs.append("registros_base.json sem a fila consolidada")
     elif bf.get("lidoEm") != bd.get("lidoIbama"): probs.append(f"fila lida em {bf.get('lidoEm')} e de-para feito sobre a leitura de {bd.get('lidoIbama')}")
     falha("Partes da aba Registros", " · ".join(probs)) if probs else ok("Partes da aba Registros", f"geradoEm {base.get('geradoEm')}")
 else:

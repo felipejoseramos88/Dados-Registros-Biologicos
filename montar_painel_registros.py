@@ -31,13 +31,17 @@ conc = sorted([c for c in dou["concedidos"] if c["biologico"] and not c.get("tec
               + [c for c in _lac_conc if c["registro"].lstrip("0") not in _regs_dou | _regs_pl],
               key=lambda c: (o(c["publicacao"]), c["item"]), reverse=True)
 ped = sorted([p for p in dou["pedidos"] if p["biologico"]], key=lambda p: (o(p["publicacao"]), p["item"]), reverse=True)
-pl26 = sorted([p for p in pl["produtos"] if p["aprovacao"].endswith("/2026")], key=lambda p: o(p["aprovacao"]), reverse=True)
+# registros da planilha listados um a um: os do ano atual e os do anterior, a partir de 2026 (antes disso vai só a contagem por ano)
+ANO = int(conf["geradoEm"][6:10])
+pl_ano = {a: L for a, L in ((a, sorted([p for p in pl["produtos"] if p["aprovacao"].endswith(f"/{a}")], key=lambda p: o(p["aprovacao"]), reverse=True))
+                            for a in range(max(2026, ANO - 1), ANO + 1)) if L}
 douAno = {}
 for c in conc: douAno[c["publicacao"][-4:]] = douAno.get(c["publicacao"][-4:], 0) + 1
 def sub(p):
     s = p["situacaoAtual"]
     if s.startswith("na fila") or s.startswith("distribuído") or s.startswith("pedido"): return "entrando"
-    if s == "registrado" and (p.get("registradoEm") or "")[-4:] in ("2025", "2026"): return "registrado"
+    ano = (p.get("registradoEm") or "")[-4:]
+    if s == "registrado" and ano.isdigit() and ano >= "2025": return "registrado"
     return "mercado"
 import unicodedata
 def curto(s, n):
@@ -120,7 +124,8 @@ snap = {
          "concedidos": [[c["publicacao"], c["ato"], c["registro"], c["marca"], c["titular"], c["agente"], c["processo"]] for c in conc],
          "pedidos": [[p["publicacao"], p["protocolo"], p["requerente"], p["marca"], p["ingrediente"][:140], p["classe"], p["processo"], p["ato"]] for p in ped]},
  "planilha": {"arquivoDe": pl["arquivoDe"], "ultimoRegistro": pl["ultimoRegistro"], "porAno": pl["porAno"],
-              "ano2026": [[p["aprovacao"], p["registro"], p["marca"], p["empresa"], p["ingrediente"][:120], p["processo"], p["dias"]] for p in pl26]},
+              **{f"ano{a}": [[p["aprovacao"], p["registro"], p["marca"], p["empresa"], p["ingrediente"][:120], p["processo"], p["dias"]] for p in L]
+                 for a, L in pl_ano.items()}},
  "douAno": douAno,
  "filas": {"lidoEm": fi["lidoEm"], "resumo": fi["resumo"]},
  # atualizadoEm: data que o MAPA escreve na lista; lidoEm: dia em que o arquivo mudou; conferidoEm: última conferência da página
@@ -144,6 +149,7 @@ for velho in [n for n in os.listdir(D + "painel") if n.startswith("registros_")]
     os.remove(D + "painel/" + velho)
 LIM = 55000        # partes do índice, do pós-registro, do de-para e dos pedidos
 LIM_BASE = 240000  # arquivo base, com a fila consolidada e os já registrados (o documento da base aceita até 256 KB)
+FOLGA = int(_os.environ.get("FOLGA_BASE") or 228000)  # acima disso, as linhas da fila saem do arquivo base e vão em partes próprias
 def partes(lista, nome, lim=LIM, **junto):
     """Divide a lista em arquivos de até `lim` bytes; `junto` vai no primeiro (dicionários de valores repetidos)."""
     grupos, atual, tam = [], [], 0
@@ -165,8 +171,14 @@ base["partes"] = {"indice": partes(snap["indice"], "indice"), "pos": partes(pos_
                   "depara": partes(dp["itens"] if dp else [], "depara"), "pedidos": partes(snap["dou"]["pedidos"], "pedidos"),
                   "ino": partes(ino_linhas["itens"], "ino", 110000, dic=ino_linhas["dic"]), "anv": partes(anv_linhas, "anv")}
 b = json.dumps(base, ensure_ascii=False, separators=(",", ":"))
+if len(b.encode()) > FOLGA and (base["fila"] or {}).get("pendentes"):
+    # perto do limite do documento: a plataforma e o app já leem a fila em partes, com o mesmo geradoEm do arquivo base
+    base["partes"]["fila"] = partes(base["fila"]["pendentes"], "fila")
+    base["fila"] = {k: v for k, v in base["fila"].items() if k != "pendentes"}
+    b = json.dumps(base, ensure_ascii=False, separators=(",", ":"))
+    print("fila em", base["partes"]["fila"], "partes; arquivo base com", len(b.encode()), "bytes")
 if len(b.encode()) > LIM_BASE:
     raise SystemExit(f"parte base grande demais: {len(b.encode())} bytes")
 open(D + "painel/registros_base.json", "w").write(b)
 open(sys.argv[2] if len(sys.argv) > 2 else D + "painel_registros.json", "w").write(s)
-print(len(s), "bytes ·", len(conc), "concedidos ·", len(ped), "pedidos ·", len(pl26), "planilha 2026 ·", len(idx), "produtos", "· DOU até", snap["dou"]["lidoAte"])
+print(len(s), "bytes ·", len(conc), "concedidos ·", len(ped), "pedidos ·", *(f"{len(L)} planilha {a} ·" for a, L in pl_ano.items()), len(idx), "produtos", "· DOU até", snap["dou"]["lidoAte"])
