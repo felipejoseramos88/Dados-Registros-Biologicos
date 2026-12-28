@@ -12,7 +12,7 @@ from identidade import AGENTES
 from mapa_filas_painel import mapa_filas
 from alvos_registros import resumo as _alvos_resumo
 import blocos_registros as blocos
-from blocos_sipeagro_anvisa import anvisa, inoculantes
+from blocos_sipeagro_anvisa import anvisa, fila_anvisa, inoculantes
 dp = json.load(open(D + "depara_registros.json")) if __import__("os").path.exists(D + "depara_registros.json") else None
 def _alvos_compacto(cc):
     r = _alvos_resumo(cc)
@@ -85,6 +85,10 @@ def pos_reg():
             "bio": [[p["publicacao"], p["tipo"], p["produto"], p["registro"], p["resumo"], p["processo"], p["ato"],
                      tit.get(p["registro"].lstrip("0"), "")] for p in B]}
 
+# empresa de cada petição da Anvisa (coleta_anvisa_empresas.py)
+ANV_EMP = L("anvisa_empresas.json") if _os.path.exists(D + "anvisa_empresas.json") else None
+
+
 def _lista_mapa():
     """Data da lista das filas conjuntas, como o MAPA escreve na página ("atualizada em dd/mm/aaaa")."""
     docs = L("mapa_documentos.json").get("documentos", {}).values()
@@ -100,7 +104,8 @@ def _fila():
     planilha, agro = L("ibama_planilha.json"), L("agrofit_bio_produtos.json")
     datas = {"mapa": _lista_mapa(), "dou": br(per[-1]) if per else ""}
     cruz, diverg = blocos.cruzamento(f, dp, fi, datas)
-    return {"biocaz": blocos.biocaz(planilha, f, dp, fi, dou, dou["concedidos"] + (lac or {}).get("concedidos", []), pl, agro, datas, L("depara_manual.json").get("notasBiocaz", [])),
+    return {"biocaz": blocos.biocaz(planilha, f, dp, fi, dou, dou["concedidos"] + (lac or {}).get("concedidos", []), pl, agro, datas, L("depara_manual.json").get("notasBiocaz", []),
+                                    fila_anvisa(L("anvisa_toxicologia_bio.json"), ANV_EMP), ANV_EMP),
             "ibamaDetalhe": blocos.ibama_detalhe(planilha), "mapaCruzamento": cruz, "divergencias": diverg,
             "posRegistroMapa": blocos.pos_registro_mapa(fi, agro),
             "lidoEm": f["lidoEm"], "colunas": f["colunas"],
@@ -113,7 +118,7 @@ def _fila():
 # inoculantes e biofertilizantes (SIPEAGRO, conferidos com a Embrapa) e fila da Anvisa: o resumo vai no arquivo base e as
 # linhas em partes próprias; a plataforma junta os dois
 ino, ino_linhas = inoculantes(L("sipeagro_produtos_bio.json"), L("embrapa_inoculantes.json") if _os.path.exists(D + "embrapa_inoculantes.json") else None)
-anv = anvisa(L("anvisa_toxicologia_bio.json"))
+anv = anvisa(L("anvisa_toxicologia_bio.json"), ANV_EMP)
 anv_linhas = anv.pop("linhas")
 
 snap = {

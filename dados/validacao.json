@@ -1,5 +1,5 @@
 {
- "geradoEm": "28/12/2026 19h46",
+ "geradoEm": "28/12/2026 20h06",
  "status": "ok",
  "verificacoes": [
   {
@@ -91,6 +91,11 @@
    "verificacao": "Inoculantes e Anvisa",
    "status": "ok",
    "detalhe": "1177 produtos do SIPEAGRO lidos em 28/12/2026 17h32 e 71 petições da Anvisa até 11/2026"
+  },
+  {
+   "verificacao": "Empresas das petições da Anvisa",
+   "status": "ok",
+   "detalhe": "71 petições com empresa, arquivo de 28/12/2026 13h13"
   },
   {
    "verificacao": "Resumo da planilha do MAPA",

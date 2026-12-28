@@ -116,18 +116,40 @@ def inoculantes(s, emb=None):
 # ------------------------------------------------------------------ Anvisa
 FILAS_ANVISA = [("Registro de biológicos", "Biológicos via convencional"), ("Uso aprovado para agricultura orgânica", "Uso Aprovado para Agricultura Orgânica"),
                 ("Pós-registro de biológicos", "Toxicológica para pós-Registro"), ("Pós-registro simplificado de biológicos", "simplificada de Pós-Registro")]
-NOTA_ANVISA = ("A Anvisa publica a fila de avaliação toxicológica por número de processo, sem empresa nem produto; por isso ela aparece aqui como indicador e "
-               "não é cruzada pedido a pedido com Ibama e MAPA. A data de entrada é o início do ciclo atual na fila. Inoculantes e biofertilizantes não "
-               "passam pela Anvisa: nenhuma linha dos arquivos menciona esses produtos.")
+NOTA_ANVISA = ("A Anvisa publica a fila de avaliação toxicológica por número de processo, sem empresa nem produto. A empresa vem de outra base aberta da Anvisa, a "
+               "Consulta à Situação de Documentos, pelo mesmo processo e expediente; o nome do produto não é informado em nenhuma das duas. A data de entrada é o "
+               "início do ciclo atual na fila. Inoculantes e biofertilizantes não passam pela Anvisa: nenhuma linha dos arquivos menciona esses produtos.")
+ORGANICOS_ANVISA = "Uso aprovado para agricultura orgânica"   # nome da fila, em FILAS_ANVISA
 
 
-def anvisa(a):
+def fila_anvisa(a, emp):
+    """Petições em andamento, na ordem de entrada: fila (nome), processo, situação, entrada, empresa e posição entre as que aguardam análise
+    na mesma fila. A posição é calculada: a Anvisa publica as petições em andamento, mas não numera a fila."""
+    nome = lambda s: next((n for n, t in FILAS_ANVISA if t.lower() in s.lower()), s)
+    L = []
+    for p in a["peticoes"]:
+        e = (emp or {}).get("peticoes", {}).get(f"{p['processo']}|{p['expediente']}", {})
+        L.append({"fila": nome(p["subfila"]), "processo": processo_anvisa(p["processo"]), "expediente": p["expediente"], "situacao": p["situacao"], "dataSituacao": p["dataSituacao"],
+                  "entrada": p["entrada"], "hora": (e.get("entrada") or "")[11:], "empresa": e.get("empresa", ""), "assunto": limpa(p["assunto"])})
+    L.sort(key=lambda p: (ordem(p["entrada"]), p["hora"], p["expediente"]))
+    espera = collections.Counter()
+    for p in L:
+        if p["situacao"] == "Aguardando análise": espera[p["fila"]] += 1; p["posicao"] = espera[p["fila"]]
+    for p in L: p["aguardam"] = espera[p["fila"]]
+    return L
+
+
+def processo_anvisa(p):
+    return f"{p[:5]}.{p[5:11]}/{p[11:15]}-{p[15:]}" if re.fullmatch(r"\d{17}", p) else p
+
+
+def anvisa(a, emp=None):
+    """a: dados/anvisa_toxicologia_bio.json; emp: dados/anvisa_empresas.json (empresa de cada petição)."""
     ult, ano = a["ultimoMes"], a["ultimoMes"][:4]
-    nome_de, filas = {}, []
+    filas = []
     for nome, trecho in FILAS_ANVISA:
         sub = [k for k in a["subfilasBio"] if trecho.lower() in k.lower()]
         if len(sub) != 1: raise ValueError(f"subfila da Anvisa não encontrada ou repetida: {nome} ({len(sub)})")
-        nome_de[sub[0]] = nome
         S = sorted((x for x in a["serie"][sub[0]] if x["ANO_MES"] <= ult), key=lambda x: x["ANO_MES"])
         inteiro = lambda v: int(float(str(v).replace(",", "."))) if str(v or "").strip() else 0
         fim = S[-1]
@@ -136,11 +158,10 @@ def anvisa(a):
                       "ano": ano, "entradas2026": sum(inteiro(x["QTD_ENTRADA_FILA"]) for x in S if x["ANO_MES"][:4] == ano),
                       "saidas2026": sum(inteiro(x["QTD_SAIDA_FILA"]) for x in S if x["ANO_MES"][:4] == ano),
                       "serie": [[f'{x["ANO_MES"][4:]}/{x["ANO_MES"][2:4]}', inteiro(x["TAMANHO_FILA_FIM_MES"])] for x in S[-12:]]})
-    proc = lambda p: f"{p[:5]}.{p[5:11]}/{p[11:15]}-{p[15:]}" if re.fullmatch(r"\d{17}", p) else p
-    linhas = sorted(([p["entrada"], proc(p["processo"]), nome_de.get(p["subfila"], p["subfila"]), limpa(p["assunto"])[:110], p["situacao"], p["dataSituacao"]]
-                     for p in a["peticoes"]), key=lambda l: ordem(l[0]))
+    linhas = [[p["entrada"], p["processo"], p["fila"], p["assunto"][:110], p["situacao"], p["dataSituacao"], p["empresa"]] for p in fila_anvisa(a, emp)]
     if any(a.get("mencoesInoculante", {}).values()): nota = NOTA_ANVISA.split(" Inoculantes e biofertilizantes")[0]
     else: nota = NOTA_ANVISA
-    return {"lidoEm": a["lidoEm"], "ultimoMes": f"{ult[4:]}/{ano}", "ano": ano, "fonte": f"{a['fonte']}, lido em {a['lidoEm']}", "filas": filas,
+    fonte = f"{a['fonte']}, lido em {a['lidoEm']}" + (f"; empresa: Consulta à Situação de Documentos, arquivo de {emp['arquivoDe']}" if emp else "")
+    return {"lidoEm": a["lidoEm"], "ultimoMes": f"{ult[4:]}/{ano}", "ano": ano, "fonte": fonte, "filas": filas,
             "situacao": [list(x) for x in collections.Counter(p["situacao"] for p in a["peticoes"]).most_common()], "total": len(linhas),
-            "colunas": ["entrada", "processo", "fila", "assunto", "situacao", "dataSituacao"], "linhas": linhas, "nota": nota}
+            "colunas": ["entrada", "processo", "fila", "assunto", "situacao", "dataSituacao", "empresa"], "linhas": linhas, "nota": nota}

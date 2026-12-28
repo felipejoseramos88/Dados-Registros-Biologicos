@@ -166,6 +166,14 @@ if base and sip and anv:
     if len(la) != len(anv["peticoes"]): probs.append(f"Anvisa com {len(anv['peticoes'])} petições e plataforma com {len(la)}")
     if probs: falha("Inoculantes e Anvisa", " · ".join(probs))
     else: ok("Inoculantes e Anvisa", f"{len(li)} produtos do SIPEAGRO lidos em {sip['lidoEm']} e {len(la)} petições da Anvisa até {bl['anvisa']['ultimoMes']}")
+    # empresa de cada petição da Anvisa e petições da BioCAZ na visão por produto
+    emp = atual("anvisa_empresas.json")
+    if emp:
+        sem = [p["processo"] for p in anv["peticoes"] if f"{p['processo']}|{p['expediente']}" not in emp["peticoes"]]
+        soltas = (((base.get("fila") or {}).get("biocaz") or {}).get("anvisa") or {}).get("semProduto") or []
+        avisos = ([f"{len(sem)} petições sem empresa: {', '.join(sem[:4])}"] if sem else []) + ([f"petições da BioCAZ sem produto identificado: {', '.join(soltas)}"] if soltas else [])
+        if avisos: alerta("Empresas das petições da Anvisa", " · ".join(avisos))
+        else: ok("Empresas das petições da Anvisa", f"{len(anv['peticoes'])} petições com empresa, arquivo de {emp['arquivoDe']}")
     rm, reg_mapa = bl.get("mapa"), atual("mapa_registros_concedidos_bio.json")
     if rm and reg_mapa:
         pares = {str(a): v for a, v in rm["bioAno"]}

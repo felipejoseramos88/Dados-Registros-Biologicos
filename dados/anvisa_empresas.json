@@ -1,0 +1,559 @@
+{
+ "fonte": "Anvisa · dados abertos, Consulta à Situação de Documentos",
+ "url": "https://dados.anvisa.gov.br/dados/CONSULTAS/DOCUMENTOS/TA_CONSULTA_SITUACAO_DOCUMENTO_TECNICO.CSV",
+ "arquivoDe": "28/12/2026 13h13",
+ "lidoEm": "28/12/2026 19h59",
+ "linhas": 17128343,
+ "semEmpresa": [],
+ "peticoes": {
+  "25351007156202286|0064805221": {
+   "empresa": "EcONTROLE PESQUISA & CONSULTORIA LTDA - ME",
+   "cnpj": "20691848000111",
+   "entrada": "05/01/2022 10h00",
+   "situacao": "Processo Suspenso"
+  },
+  "25351065390202651|0363124268": {
+   "empresa": "GREENLIGHT BIOSCIENCES BRASIL PARTICIPACOES LTDA",
+   "cnpj": "52478494000118",
+   "entrada": "14/04/2026 15h01",
+   "situacao": "Aguardando análise do cumprimento de exigência"
+  },
+  "25351068328202611|0379966263": {
+   "empresa": "CTVA PROTECAO DE CULTIVOS LTDA.",
+   "cnpj": "47180625000146",
+   "entrada": "17/04/2026 15h01",
+   "situacao": "Em análise"
+  },
+  "25351075156202632|0417869266": {
+   "empresa": "SYNGENTA PROTECAO DE CULTIVOS LTDA",
+   "cnpj": "60744463000190",
+   "entrada": "29/04/2026 15h01",
+   "situacao": "Em exigência"
+  },
+  "25351086317202613|0476567262": {
+   "empresa": "AGRIVALLE BRASIL INDUSTRIA E COMERCIO DE PRODUTOS AGRICOLAS SA",
+   "cnpj": "05470581000220",
+   "entrada": "15/05/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351090942202660|0505030268": {
+   "empresa": "Vittia S.A.",
+   "cnpj": "45365558000109",
+   "entrada": "22/05/2026 18h05",
+   "situacao": "Aguardando análise"
+  },
+  "25351091236202635|0506338266": {
+   "empresa": "Vitale quimica ltda",
+   "cnpj": "11839969000410",
+   "entrada": "22/05/2026 21h01",
+   "situacao": "Em exigência"
+  },
+  "25351094421202681|0526548266": {
+   "empresa": "Ballagro Agro Tecnologia Ltda.",
+   "cnpj": "06789993000109",
+   "entrada": "28/05/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351097019202659|0541347268": {
+   "empresa": "AGRIVALLE BRASIL INDUSTRIA E COMERCIO DE PRODUTOS AGRICOLAS SA",
+   "cnpj": "05470581000220",
+   "entrada": "02/06/2026 18h03",
+   "situacao": "Aguardando análise"
+  },
+  "25351097926202606|0547226268": {
+   "empresa": "AGRIVALLE BRASIL INDUSTRIA E COMERCIO DE PRODUTOS AGRICOLAS SA",
+   "cnpj": "05470581000220",
+   "entrada": "03/06/2026 18h03",
+   "situacao": "Aguardando análise"
+  },
+  "25351102946202606|0576318264": {
+   "empresa": "PRODULIFE PESQUISA E DESENVOLVIMENTO DE AGENTES BIOLOGICOS LTDA",
+   "cnpj": "36390410000133",
+   "entrada": "11/06/2026 18h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351104231202680|0584775261": {
+   "empresa": "Companhia Nitro Química Brasileira",
+   "cnpj": "61150348001393",
+   "entrada": "15/06/2026 12h03",
+   "situacao": "Aguardando análise"
+  },
+  "25351113486202633|0634199269": {
+   "empresa": "scheffer industria e comercio de biodefensivos agricolas ltda",
+   "cnpj": "35794217000103",
+   "entrada": "26/06/2026 21h03",
+   "situacao": "Aguardando análise"
+  },
+  "25351113509202618|0634246267": {
+   "empresa": "scheffer industria e comercio de biodefensivos agricolas ltda",
+   "cnpj": "35794217000103",
+   "entrada": "26/06/2026 21h03",
+   "situacao": "Aguardando análise"
+  },
+  "25351120904202134|1211498263": {
+   "empresa": "VITAL BRASIL CHEMICAL INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS LTDA - ME",
+   "cnpj": "09258268000100",
+   "entrada": "16/11/2026 12h12",
+   "situacao": "Em análise"
+  },
+  "25351126426202681|0709564261": {
+   "empresa": "Companhia Nitro Química Brasileira",
+   "cnpj": "61150348001393",
+   "entrada": "17/07/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351130095202683|0735705267": {
+   "empresa": "Ballagro Agro Tecnologia Ltda.",
+   "cnpj": "06789993000109",
+   "entrada": "23/07/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351134728202622|0765903261": {
+   "empresa": "SYNGENTA PROTECAO DE CULTIVOS LTDA",
+   "cnpj": "60744463000190",
+   "entrada": "30/07/2026 15h06",
+   "situacao": "Aguardando análise"
+  },
+  "25351138578202626|0789662264": {
+   "empresa": "T R POZZOBON",
+   "cnpj": "15295508000131",
+   "entrada": "05/08/2026 18h03",
+   "situacao": "Aguardando análise"
+  },
+  "25351138675202619|0789918269": {
+   "empresa": "Ophicina Orgânica Fertilizantes Ltda.",
+   "cnpj": "00594546000118",
+   "entrada": "05/08/2026 18h04",
+   "situacao": "Em exigência"
+  },
+  "25351140236202676|0802200265": {
+   "empresa": "IMP BIOINSUMOS LTDA",
+   "cnpj": "12641589000277",
+   "entrada": "07/08/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351144034202601|0827806264": {
+   "empresa": "IMP BIOINSUMOS LTDA",
+   "cnpj": "12641589000277",
+   "entrada": "13/08/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351144035202648|0827807261": {
+   "empresa": "IMP BIOINSUMOS LTDA",
+   "cnpj": "12641589000277",
+   "entrada": "13/08/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351144036202692|0827808267": {
+   "empresa": "IMP BIOINSUMOS LTDA",
+   "cnpj": "12641589000277",
+   "entrada": "13/08/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351146648202610|0841993262": {
+   "empresa": "Koppert do Brasil Holding S.A.",
+   "cnpj": "11074190000108",
+   "entrada": "18/08/2026 03h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351149312202617|0858158264": {
+   "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA S.A.",
+   "cnpj": "23255514000274",
+   "entrada": "20/08/2026 18h03",
+   "situacao": "Aguardando análise"
+  },
+  "25351149336202668|0858269261": {
+   "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA S.A.",
+   "cnpj": "23255514000274",
+   "entrada": "20/08/2026 18h04",
+   "situacao": "Aguardando análise"
+  },
+  "25351149350202661|0858311267": {
+   "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA S.A.",
+   "cnpj": "23255514000274",
+   "entrada": "20/08/2026 18h04",
+   "situacao": "Aguardando análise"
+  },
+  "25351154620202656|0890388261": {
+   "empresa": "GREENLIGHT BIOSCIENCES BRASIL PARTICIPACOES LTDA",
+   "cnpj": "52478494000118",
+   "entrada": "28/08/2026 03h02",
+   "situacao": "Aguardando análise do cumprimento de exigência"
+  },
+  "25351164350202691|0950471267": {
+   "empresa": "Koppert do Brasil Holding S.A.",
+   "cnpj": "11074190000108",
+   "entrada": "14/09/2026 03h06",
+   "situacao": "Aguardando análise"
+  },
+  "25351165528202611|0958167265": {
+   "empresa": "SIMBIOSE BIOCIENCIAS S/A",
+   "cnpj": "08879643000169",
+   "entrada": "15/09/2026 12h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351167531202670|0969631260": {
+   "empresa": "Feican Criação de Animais para Controle Biológico Ltda - EPP",
+   "cnpj": "09616431000151",
+   "entrada": "17/09/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351171881202631|0999957261": {
+   "empresa": "UBY AGROQUIMICA S.A",
+   "cnpj": "21320221000117",
+   "entrada": "24/09/2026 12h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351176184202676|1031071261": {
+   "empresa": "Koppert do Brasil Holding S.A.",
+   "cnpj": "11074190000108",
+   "entrada": "01/10/2026 09h51",
+   "situacao": "Distribuído para a área responsável"
+  },
+  "25351177380202668|1037655265": {
+   "empresa": "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA",
+   "cnpj": "29194673000101",
+   "entrada": "02/10/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351178623202685|1046131265": {
+   "empresa": "J.A Moura Goncalves Fertilizantes LTDA",
+   "cnpj": "14484238000144",
+   "entrada": "05/10/2026 21h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351180725202661|1061572269": {
+   "empresa": "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA",
+   "cnpj": "11351422000128",
+   "entrada": "08/10/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351180729202649|1061576264": {
+   "empresa": "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA",
+   "cnpj": "11351422000128",
+   "entrada": "08/10/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351180813202662|1061773264": {
+   "empresa": "SYNGENTA PROTECAO DE CULTIVOS LTDA",
+   "cnpj": "60744463000190",
+   "entrada": "08/10/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351184128202613|1083793268": {
+   "empresa": "SANTO EXPEDITO 333 INDUSTRIA E COMERCIO DE PRODUTOS AGROPECUARIOS LTDA",
+   "cnpj": "21437308000250",
+   "entrada": "14/10/2026 18h04",
+   "situacao": "Aguardando análise"
+  },
+  "25351185618202629|1092511261": {
+   "empresa": "UBY AGROQUIMICA S.A",
+   "cnpj": "21320221000117",
+   "entrada": "16/10/2026 12h03",
+   "situacao": "Aguardando análise"
+  },
+  "25351190485202611|1125748265": {
+   "empresa": "IMP BIOINSUMOS LTDA",
+   "cnpj": "12641589000277",
+   "entrada": "23/10/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351194957202604|1153904268": {
+   "empresa": "IMP BIOINSUMOS LTDA",
+   "cnpj": "12641589000277",
+   "entrada": "30/10/2026 15h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351199953202612|1183763263": {
+   "empresa": "Itatijuca comercio e fabricacao de produtos agricolas ltda",
+   "cnpj": "19685012000125",
+   "entrada": "09/11/2026 18h03",
+   "situacao": "Aguardando análise"
+  },
+  "25351203010202693|1204698261": {
+   "empresa": "SUMITOMO CHEMICAL BRASIL INDUSTRIA QUIMICA S.A.",
+   "cnpj": "07467822000126",
+   "entrada": "13/11/2026 15h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351203581202547|1459579259": {
+   "empresa": "TOTAL BIOTECNOLOGIA INDUSTRIA E COMERCIO LTDA",
+   "cnpj": "07483401000199",
+   "entrada": "04/11/2025 18h02",
+   "situacao": "Em análise"
+  },
+  "25351204325202658|1214495265": {
+   "empresa": "Biocaz Ltda.",
+   "cnpj": "08058357000132",
+   "entrada": "16/11/2026 18h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351206192202654|1227069260": {
+   "empresa": "Noduagri Biotecnologia LTDA",
+   "cnpj": "44187259000169",
+   "entrada": "18/11/2026 18h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351206205202695|1227094264": {
+   "empresa": "Noduagri Biotecnologia LTDA",
+   "cnpj": "44187259000169",
+   "entrada": "18/11/2026 18h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351209658202673|1250289262": {
+   "empresa": "forbio agrociencia ltda",
+   "cnpj": "27053861000194",
+   "entrada": "25/11/2026 12h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351212751202665|1269547267": {
+   "empresa": "PROMIP MANEJO INTEGRADO DE PRAGAS LTDA",
+   "cnpj": "08256226000160",
+   "entrada": "30/11/2026 18h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351212775202614|1269609262": {
+   "empresa": "PROMIP MANEJO INTEGRADO DE PRAGAS LTDA",
+   "cnpj": "08256226000160",
+   "entrada": "30/11/2026 18h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351212814202683|1269743261": {
+   "empresa": "UBY AGROQUIMICA S.A",
+   "cnpj": "21320221000117",
+   "entrada": "30/11/2026 18h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351212905202619|1270050265": {
+   "empresa": "PROMIP MANEJO INTEGRADO DE PRAGAS LTDA",
+   "cnpj": "08256226000160",
+   "entrada": "30/11/2026 18h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351213803202611|1278572261": {
+   "empresa": "Plant Health Care Insumos Agricolas LTDA",
+   "cnpj": "24155104000133",
+   "entrada": "01/12/2026 18h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351220944202690|1330761260": {
+   "empresa": "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA",
+   "cnpj": "11351422000128",
+   "entrada": "14/12/2026 12h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351223880202689|1349596264": {
+   "empresa": "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA",
+   "cnpj": "11351422000128",
+   "entrada": "17/12/2026 18h02",
+   "situacao": "Aguardando análise"
+  },
+  "25351224632202655|1354167261": {
+   "empresa": "Vittia S.A.",
+   "cnpj": "45365558000109",
+   "entrada": "18/12/2026 18h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351226335202644|1366687264": {
+   "empresa": "BRANDT SOLUCOES EM AGRICULTURA LTDA",
+   "cnpj": "11516792000178",
+   "entrada": "23/12/2026 09h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351226610202620|1368761267": {
+   "empresa": "M B Enzymas LTDA",
+   "cnpj": "39922766000169",
+   "entrada": "23/12/2026 15h01",
+   "situacao": "Aguardando análise"
+  },
+  "25351226937202600|1372093265": {
+   "empresa": "Biocaz Ltda.",
+   "cnpj": "08058357000132",
+   "entrada": "24/12/2026 10h50",
+   "situacao": "Aguardando análise"
+  },
+  "25351234182202528|1615415254": {
+   "empresa": "BIOPAR PRODUTOS BIOLOGICOS DO PARANA LTDA",
+   "cnpj": "42167980000161",
+   "entrada": "17/12/2025 15h02",
+   "situacao": "Aguardando análise do cumprimento de exigência"
+  },
+  "25351292387202102|1322501262": {
+   "empresa": "Stoller do Brasil Ltda.",
+   "cnpj": "54995261000118",
+   "entrada": "11/12/2026 09h54",
+   "situacao": "Distribuído para a área responsável"
+  },
+  "25351385111201863|1321964269": {
+   "empresa": "Vittia S.A.",
+   "cnpj": "45365558000109",
+   "entrada": "11/12/2026 08h13",
+   "situacao": "Distribuído para a área responsável"
+  },
+  "25351385129201865|1326089269": {
+   "empresa": "Vittia S.A.",
+   "cnpj": "45365558000109",
+   "entrada": "11/12/2026 15h42",
+   "situacao": "Distribuído para a área responsável"
+  },
+  "25351385130201890|1320208266": {
+   "empresa": "Vittia S.A.",
+   "cnpj": "45365558000109",
+   "entrada": "10/12/2026 16h42",
+   "situacao": "Distribuído para a área responsável"
+  },
+  "25351667235202321|1359088261": {
+   "empresa": "SUMITOMO CHEMICAL BRASIL INDUSTRIA QUIMICA S.A.",
+   "cnpj": "07467822000126",
+   "entrada": "21/12/2026 15h28",
+   "situacao": "Distribuído para a área responsável"
+  },
+  "25351680161201932|1211031268": {
+   "empresa": "VITAL BRASIL CHEMICAL INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS LTDA - ME",
+   "cnpj": "09258268000100",
+   "entrada": "16/11/2026 11h54",
+   "situacao": "Em exigência"
+  },
+  "25351738247201961|1041753268": {
+   "empresa": "TESSENDERLO KERLEY BRASIL LTDA",
+   "cnpj": "46737978000131",
+   "entrada": "05/10/2026 09h01",
+   "situacao": "Em análise"
+  },
+  "25351778921202165|4570764215": {
+   "empresa": "MEZFER BR SOLUÇÕES AGRÍCOLAS LTDA",
+   "cnpj": "32415764000134",
+   "entrada": "18/11/2021 10h01",
+   "situacao": "Análise sobrestada externo"
+  },
+  "25351821380202364|1378025237": {
+   "empresa": "Noduagri Biotecnologia LTDA",
+   "cnpj": "44187259000169",
+   "entrada": "05/12/2023 10h00",
+   "situacao": "Análise sobrestada interno"
+  }
+ },
+ "biocaz": [
+  {
+   "processo": "25351226937202600",
+   "principal": true,
+   "codigo": "5064",
+   "assunto": "Produto Fitossanitário Aprovado para Agricultura Orgânica - Avaliação toxicológica de produto baseado em especificação de referência",
+   "expediente": "1372093265",
+   "situacao": "Aguardando análise",
+   "entrada": "24/12/2026 10h50",
+   "publicacao": "",
+   "naFila": true
+  },
+  {
+   "processo": "25351204325202658",
+   "principal": true,
+   "codigo": "5064",
+   "assunto": "Produto Fitossanitário Aprovado para Agricultura Orgânica - Avaliação toxicológica de produto baseado em especificação de referência",
+   "expediente": "1214495265",
+   "situacao": "Aguardando análise",
+   "entrada": "16/11/2026 18h01",
+   "publicacao": "",
+   "naFila": true
+  },
+  {
+   "processo": "25351312074202412",
+   "principal": false,
+   "codigo": "5031",
+   "assunto": "ADITAMENTO",
+   "expediente": "0859599264",
+   "situacao": "Distribuído para a área responsável",
+   "entrada": "21/08/2026 08h34",
+   "publicacao": "",
+   "naFila": false
+  },
+  {
+   "processo": "25351312074202412",
+   "principal": false,
+   "codigo": "5031",
+   "assunto": "ADITAMENTO",
+   "expediente": "0770786260",
+   "situacao": "Distribuído para a área responsável",
+   "entrada": "31/07/2026 13h56",
+   "publicacao": "",
+   "naFila": false
+  },
+  {
+   "processo": "25351312074202412",
+   "principal": false,
+   "codigo": "5138",
+   "assunto": "Avaliação Toxicológica para pós-Registro de agrotóxicos de origem biológica",
+   "expediente": "0576171263",
+   "situacao": "Concluída análise",
+   "entrada": "11/06/2026 18h02",
+   "publicacao": "",
+   "naFila": false
+  },
+  {
+   "processo": "25351312543202401",
+   "principal": false,
+   "codigo": "5140",
+   "assunto": "Notificação de alteração de marca comercial de produtos técnicos ou formulados",
+   "expediente": "1017298254",
+   "situacao": "Aditado ao processo",
+   "entrada": "07/08/2025 14h43",
+   "publicacao": "",
+   "naFila": false
+  },
+  {
+   "processo": "25351312074202412",
+   "principal": false,
+   "codigo": "5077",
+   "assunto": "Retificação de publicação - ANVISA",
+   "expediente": "1693635241",
+   "situacao": "Concluída análise",
+   "entrada": "11/12/2024 14h12",
+   "publicacao": "",
+   "naFila": false
+  },
+  {
+   "processo": "25351312543202401",
+   "principal": false,
+   "codigo": "5077",
+   "assunto": "Retificação de publicação - ANVISA",
+   "expediente": "1693589249",
+   "situacao": "Concluída análise",
+   "entrada": "11/12/2024 14h02",
+   "publicacao": "",
+   "naFila": false
+  },
+  {
+   "processo": "25351312074202412",
+   "principal": false,
+   "codigo": "5031",
+   "assunto": "ADITAMENTO",
+   "expediente": "1546474242",
+   "situacao": "Distribuído para a área responsável",
+   "entrada": "11/11/2024 07h13",
+   "publicacao": "",
+   "naFila": false
+  },
+  {
+   "processo": "25351312543202401",
+   "principal": true,
+   "codigo": "5064",
+   "assunto": "Produto Fitossanitário Aprovado para Agricultura Orgânica - Avaliação toxicológica de produto baseado em especificação de referência",
+   "expediente": "0707888247",
+   "situacao": "Publicado deferimento",
+   "entrada": "28/05/2024 06h01",
+   "publicacao": "25/11/2024",
+   "naFila": false
+  },
+  {
+   "processo": "25351312074202412",
+   "principal": true,
+   "codigo": "5064",
+   "assunto": "Produto Fitossanitário Aprovado para Agricultura Orgânica - Avaliação toxicológica de produto baseado em especificação de referência",
+   "expediente": "0707385245",
+   "situacao": "Publicado deferimento",
+   "entrada": "28/05/2024 06h00",
+   "publicacao": "25/11/2024",
+   "naFila": false
+  }
+ ]
+}

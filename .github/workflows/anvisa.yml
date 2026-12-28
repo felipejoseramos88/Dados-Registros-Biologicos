@@ -1,11 +1,16 @@
 name: Coleta Anvisa (fila de avaliação toxicológica de biológicos)
 on:
   schedule:
-    - cron: "13 10 * * 1"   # segunda às 07h13 em Brasília; a Anvisa publica por mês, sem dia fixo
+    - cron: "13 10 * * 1-5"   # 07h13 em Brasília, dias úteis: a lista de petições em andamento muda todo dia; o tamanho da fila, por mês
   workflow_dispatch:
+    inputs:
+      forcar:
+        description: Varrer a base de empresas mesmo sem petição nova
+        type: boolean
+        default: false
   push:
     branches: [main]
-    paths: [coleta_anvisa.py, .github/workflows/anvisa.yml]
+    paths: [coleta_anvisa.py, coleta_anvisa_empresas.py, .github/workflows/anvisa.yml]
 permissions:
   contents: write
 jobs:
@@ -19,11 +24,15 @@ jobs:
           python-version: "3.12"
       - name: Ler dados abertos de toxicologia da Anvisa
         run: python -u coleta_anvisa.py
+      - name: Empresa de cada petição (Consulta à Situação de Documentos)
+        id: empresas
+        continue-on-error: true
+        run: python -u coleta_anvisa_empresas.py ${{ inputs.forcar && '--forcar' || '' }}
       - name: Gravar o resultado no repositório
         run: |
           git config user.name "coleta-anvisa"
           git config user.email "coleta-anvisa@users.noreply.github.com"
-          git add dados/anvisa_toxicologia_bio.json
+          git add dados/anvisa_toxicologia_bio.json dados/anvisa_empresas.json
           git diff --cached --quiet && exit 0
           git commit -m "Anvisa: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
           for i in 1 2 3 4; do
@@ -32,3 +41,6 @@ jobs:
             sleep 15
           done
           exit 1
+      - name: Avisar se a leitura das empresas falhou
+        if: steps.empresas.outcome == 'failure'
+        run: echo "A fila foi gravada; a empresa das petições novas fica para a próxima execução." && exit 1

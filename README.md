@@ -12,7 +12,7 @@ Coletas automáticas de dados públicos para a aba Registros da plataforma de In
 | Cruzamento e conferência | Arquivos acima | Dias úteis, 07h29, e logo após Agrofit, Diário Oficial e MAPA | `dados/chaves_produtos.json`, `dados/conferencia.json`, `dados/painel_registros.json` |
 | SIPEAGRO estabelecimentos | Dados abertos do MAPA | Segunda, 06h37 | `dados/sipeagro_bio.json` |
 | SIPEAGRO produtos | Painel público SIPEAGRO - Fertilizantes (inoculantes e biofertilizantes) | Segunda, 06h57 | `dados/sipeagro_produtos_bio.json` |
-| Anvisa | Dados abertos de avaliação toxicológica | Mensal, dia 6, 07h13 | `dados/anvisa_toxicologia_bio.json` |
+| Anvisa | Dados abertos de avaliação toxicológica e Consulta à Situação de Documentos (empresa de cada petição) | Dias úteis, 07h13 | `dados/anvisa_toxicologia_bio.json`, `dados/anvisa_empresas.json` |
 | Embrapa | Catálogo público de inoculantes (ATER+ Digital), conferido com o SIPEAGRO | Mensal, dia 7, 07h17 | `dados/embrapa_inoculantes.json` |
 | Território e importação | Comex Stat, IBGE (PAM), Banco Central (SICOR), SIPEAGRO | Dias 8 e 22, 07h53 | `dados/comex_fertilizantes.json`, `dados/territorio.json`, `dados/territorio_municipios.csv` |
 
@@ -98,7 +98,8 @@ Assim, 2026 segue o mesmo critério dos anos anteriores, que vêm da planilha do
 
 ## SIPEAGRO produtos, Anvisa e Embrapa
 - `coleta_sipeagro_produtos.py` (dias úteis): produtos registrados das categorias inoculante e biofertilizante no painel público SIPEAGRO - Fertilizantes, aberto num navegador comum, sem login.
-- `coleta_anvisa.py` (segunda; a fonte muda uma vez por mês): filas de avaliação toxicológica de produtos biológicos e orgânicos nos dados abertos da Anvisa.
+- `coleta_anvisa.py` (dias úteis; a lista de petições em andamento muda todo dia, o tamanho da fila sai por mês): filas de avaliação toxicológica de produtos biológicos e orgânicos nos dados abertos da Anvisa. Traz processo, assunto e situação, sem empresa nem produto.
+- `coleta_anvisa_empresas.py` (na mesma execução): varre por partes a base aberta "Consulta à Situação de Documentos" (cerca de 6 GB, 17 milhões de linhas, sem guardar o arquivo) e traz a empresa e o CNPJ de cada petição da fila, pelo mesmo processo e expediente, e as petições de toxicologia da BioCAZ, inclusive as concluídas. Só varre quando há petição nova, quando uma petição da BioCAZ sai da fila ou a cada 7 dias. A Anvisa não informa o nome do produto: `blocos_registros.py` liga a petição ao produto da BioCAZ quando a empresa e a categoria são as mesmas, a entrada fica a até 7 dias do protocolo no Ibama ou no MAPA e existe um único par possível.
 - `coleta_embrapa.py` (mensal): catálogo público de inoculantes da Embrapa, conferido com os produtos do SIPEAGRO.
 
 ## Cruzamento das bases e conferência
