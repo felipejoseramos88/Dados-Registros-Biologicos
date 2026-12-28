@@ -1,7 +1,7 @@
 {
- "lidoEm": "23/12/2026",
- "lidoIso": "2026-12-23",
- "fonte": "Ibama · Painel Bioinsumos (Power BI público), páginas Fila Biológicos e Fila Fitorg, lido em 23/12/2026",
+ "lidoEm": "28/12/2026",
+ "lidoIso": "2026-12-28",
+ "fonte": "Ibama · Painel Bioinsumos (Power BI público), páginas Fila Biológicos e Fila Fitorg, lido em 28/12/2026",
  "metodo": "Tabela de cada página lida linha a linha no navegador (modo foco, rolagem completa); contagens por situação conferidas com o gráfico de rosca da mesma página.",
  "filas": {
   "Biológicos": {
