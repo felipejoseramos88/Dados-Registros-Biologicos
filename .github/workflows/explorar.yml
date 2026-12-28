@@ -1,6 +1,8 @@
 name: Explorar fontes
 on:
   workflow_dispatch: {}
+permissions:
+  contents: write
 jobs:
   explorar:
     runs-on: ubuntu-latest
@@ -12,8 +14,7 @@ jobs:
           python-version: "3.12"
       - run: pip install openpyxl xlrd
       - run: python ferramentas/explorar.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: planilha-ibama
-          path: cconp.xlsx
-          retention-days: 1
+      - name: Guardar a cópia neste ramo de teste
+        run: |
+          git config user.name "teste" && git config user.email "teste@users.noreply.github.com"
+          git add -f cconp.xlsx && git commit -qm "Teste: cópia da planilha do Ibama" && git push origin HEAD:teste-ibama
