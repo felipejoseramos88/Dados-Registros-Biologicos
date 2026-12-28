@@ -1,5 +1,5 @@
 {
- "geradoEm": "28/12/2026 20h50",
+ "geradoEm": "28/12/2026 20h52",
  "coletas": [
   {
    "coleta": "Cadastro CNPJ (Receita Federal)",
@@ -66,10 +66,10 @@
     "nova tentativa às 12h47 (lê só os dias que faltam)"
    ],
    "ultima": {
-    "quando": "28/12/2026 17h39",
+    "quando": "28/12/2026 20h52",
     "origem": "após alteração",
-    "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52381094029"
+    "resultado": "in_progress",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52411948752"
    },
    "ultimaComSucesso": {
     "quando": "28/12/2026 17h39",
@@ -126,10 +126,10 @@
     "nova tentativa às 13h03 (só processa arquivo novo)"
    ],
    "ultima": {
-    "quando": "28/12/2026 17h50",
+    "quando": "28/12/2026 20h52",
     "origem": "após alteração",
-    "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52382838290"
+    "resultado": "in_progress",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52411948574"
    },
    "ultimaComSucesso": {
     "quando": "28/12/2026 17h50",
@@ -203,16 +203,16 @@
     " "
    ],
    "ultima": {
-    "quando": "28/12/2026 20h50",
-    "origem": "após outra coleta",
+    "quando": "28/12/2026 20h52",
+    "origem": "após alteração",
     "resultado": "in_progress",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52411713112"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52411948623"
    },
    "ultimaComSucesso": {
-    "quando": "28/12/2026 20h12",
+    "quando": "28/12/2026 20h50",
     "origem": "após outra coleta",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52406128397"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52411713112"
    },
    "falhasSeguidas": 0
   }
