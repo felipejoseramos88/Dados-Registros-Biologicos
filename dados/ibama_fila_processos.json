@@ -10570,7 +10570,8 @@
    "",
    "18/03/2024",
    "",
-   ""
+   "",
+   "Bacillus amyloliquefaciens"
   ],
   [
    "BT2024",
@@ -10582,7 +10583,8 @@
    "21016.002802/2024-31",
    "22/04/2025",
    "",
-   ""
+   "",
+   "Bacillus thuringiensis"
   ],
   [
    "BTHD-1",
@@ -10594,7 +10596,8 @@
    "21016.002832/2024-47",
    "22/04/2025",
    "",
-   ""
+   "",
+   "Bacillus thuringiensis"
   ],
   [
    "NANOGRAN",
@@ -10606,7 +10609,8 @@
    "",
    "18/03/2025",
    "",
-   ""
+   "",
+   "Cálcio"
   ],
   [
    "TEC-003-B",
@@ -10618,7 +10622,8 @@
    "",
    "28/10/2025",
    "",
-   ""
+   "",
+   "Bacillus licheniformis + Bacillus subtilis + Bacillus thuringiensis"
   ],
   [
    "IN-24-30",
@@ -10630,7 +10635,8 @@
    "",
    "24/02/2025",
    "",
-   ""
+   "",
+   "Beauveria bassiana"
   ],
   [
    "IN-24-31",
@@ -10642,7 +10648,8 @@
    "",
    "26/12/2024",
    "",
-   ""
+   "",
+   "Metarhizium anisopliae"
   ],
   [
    "BEAUVERIA SINGULAR",
@@ -10654,7 +10661,8 @@
    "",
    "27/08/2025",
    "",
-   ""
+   "",
+   "Beauveria bassiana"
   ],
   [
    "METARHIZIUM ANISOPLIAE",
@@ -10666,7 +10674,8 @@
    "",
    "27/08/2025",
    "",
-   ""
+   "",
+   "Metarhizium anisopliae"
   ],
   [
    "BEAUVERIA SINGULAR",
@@ -10678,7 +10687,8 @@
    "21016.001368/2025-52",
    "19/12/2025",
    "",
-   ""
+   "",
+   "Beauveria bassiana"
   ],
   [
    "METARHIZIUM SINGULAR",
@@ -10690,7 +10700,8 @@
    "21016.001366/2025-63",
    "19/12/2025",
    "",
-   ""
+   "",
+   "Metarhizium anisopliae"
   ],
   [
    "TRICHODERMA SINGULAR",
@@ -10702,7 +10713,8 @@
    "21016.007441/2024-19",
    "24/12/2025",
    "",
-   ""
+   "",
+   "Trichoderma harzianum"
   ],
   [
    "BT MAXBIO",
@@ -10714,7 +10726,8 @@
    "21016.003628/2025-24",
    "22/06/2026",
    "",
-   ""
+   "",
+   "Bacillus thuringiensis"
   ],
   [
    "BRV - 01",
@@ -10726,7 +10739,8 @@
    "21016.004264/2025-08",
    "28/09/2026",
    "28/09/2026",
-   "Diário Oficial · ato nº 60, item 74"
+   "Diário Oficial · ato nº 60, item 74",
+   "Beauveria bassiana"
   ],
   [
    "MTR - 01",
@@ -10738,7 +10752,8 @@
    "21016.004266/2025-99",
    "28/09/2026",
    "14/09/2026",
-   "Diário Oficial · ato nº 55, item 21"
+   "Diário Oficial · ato nº 55, item 21",
+   "Metarhizium anisopliae"
   ],
   [
    "THRC - 01",
@@ -10750,7 +10765,8 @@
    "21016.004268/2025-88",
    "28/09/2026",
    "14/09/2026",
-   "Diário Oficial · ato nº 55, item 59"
+   "Diário Oficial · ato nº 55, item 59",
+   "Trichoderma harzianum"
   ],
   [
    "HARZENIX",
@@ -10762,7 +10778,8 @@
    "21016.009062/2025-44",
    "24/11/2026",
    "",
-   ""
+   "",
+   "Trichoderma harzianum"
   ],
   [
    "SARGA",
@@ -10774,7 +10791,8 @@
    "",
    "15/12/2026",
    "",
-   ""
+   "",
+   "Bacillus thuringiensis"
   ]
  ],
  "colunasEncerrados": [
@@ -10787,7 +10805,8 @@
   "processoMapa",
   "decididoEm",
   "canceladoEm",
-  "canceladoFonte"
+  "canceladoFonte",
+  "ingrediente"
  ],
  "ibamaVistos": [
   "02001.000182/2023-39",

@@ -312,13 +312,13 @@ pares = [[a["r"][1], a["r"][2], a["r"][P_IB], b["r"][0], b["r"][1], b["r"][2], b
          if a["ano"] == b["ano"] and emp.mesma(a["empresa"], b["empresa"]) and parecidos(a["todos"], b["todos"])]
 
 # 12. indeferidos e cancelados da planilha do Ibama, e os que saíram dela
-fila["colunasEncerrados"] = ["produto", "empresa", "filaIbama", "processoIbama", "ano", "situacaoIbama", "processoMapa", "decididoEm", "canceladoEm", "canceladoFonte"]
+fila["colunasEncerrados"] = ["produto", "empresa", "filaIbama", "processoIbama", "ano", "situacaoIbama", "processoMapa", "decididoEm", "canceladoEm", "canceladoFonte", "ingrediente"]
 canc_dou = {p["processo"]: p for p in dou.get("pleitos", []) if p["tipo"] == "Cancelamento" and not p.get("semEfeito")}
 fila["encerrados"] = []
 for x in [[p["produto"], rotulo(p["empresa"]), p["fila"], proc, ano_processo(proc), p["situacao"], mapa_de.get(proc, ""), p["atualizadoEm"]]
           for proc, p in cur.items() if p["situacao"] in FECHADA] + [f[:6] + [mapa_de.get(f[3], ""), ""] for f in fila["foraDaPlanilha"]]:
     c = canc_dou.get(x[6])
-    fila["encerrados"].append(x + ([c["publicacao"], f'Diário Oficial · ato nº {c["ato"]}, item {c["item"]}'] if c else ["", ""]))
+    fila["encerrados"].append(x + ([c["publicacao"], f'Diário Oficial · ato nº {c["ato"]}, item {c["item"]}'] if c else ["", ""]) + [(cur.get(x[3]) or {}).get("ingrediente", "")[:120]])
 
 # ------------------------------------------------------------------ contagens
 ordem_etapa = {e[0]: i for i, e in enumerate(fila["etapas"])}

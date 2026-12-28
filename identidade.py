@@ -137,7 +137,19 @@ class Empresas:
 
     def marcas(self, texto, emp):
         """Conjunto de nomes normalizados das marcas de um campo ('A; B', 'A, B', 'A / B')."""
-        return {x for x in (self.nome_produto(m, emp) for m in separar_marcas(texto)) if x}
+        nomes = {x for x in (self.nome_produto(m, emp) for m in separar_marcas(texto)) if x}
+        # nome da empresa na frente da marca ("BioCAZ Aderia" / "Aderia"): vale também a marca sem ele
+        te = self.tokens(emp) - GENERICAS_MARCA
+        for m in separar_marcas(texto):
+            tk = toks(m)
+            while len(tk) > 1 and tk[0] in te: tk.pop(0)
+            curta = self.nome_produto(" ".join(tk), emp)
+            if len(curta) >= 4 and not curta.isdigit(): nomes.add(curta)
+        return nomes
+
+
+# palavras comuns em nome de empresa que também abrem nome de produto: não contam como "nome da empresa na frente da marca"
+GENERICAS_MARCA = set("bio agro bioagro agri tec control protect mix max plus soil green total nova nutri super".split())
 
 
 def separar_marcas(texto):

@@ -127,24 +127,22 @@ if pi and fila:
     else: ok("Planilha do Ibama em dia", f"lida em {pi['lidoEm']}")
 elif fila: falha("Planilha do Ibama na fila", "ibama_planilha.json ausente")
 
-# 4c. visão por produto da BioCAZ: todo pedido da empresa que está aberto numa fonte tem de aparecer nela
+# 4c. visão por produto da BioCAZ: todo pedido da empresa que está aberto numa fonte tem de aparecer nela, pelo número do processo
 base = atual("painel/registros_base.json")
-if pi and base:
-    eh, nm = re.compile(r"\bbio\s?caz\b", re.I), lambda t: re.sub(r"\s+", " ", t).strip().upper()
-    fim = {"Concluído", "Indeferido", "Cancelado"}
+if pi and base and fila:
+    eh, fim = re.compile(r"\bbio\s?caz\b", re.I), {"Concluído", "Indeferido", "Cancelado"}
+    # pedidos já decididos: registro ou cancelamento publicado, pelo processo do MAPA ou pelo pedido do Ibama ligado a ele
     feitos = {c["processo"] for c in dou.get("concedidos", [])} | {p["processo"] for p in (atual("mapa_registros_concedidos_bio.json") or {}).get("produtos", [])} \
-        | {p["processo"] for p in dou.get("pleitos", []) if p.get("tipo") == "Cancelamento"}
-    esperados = {nm(l[1]): "planilha do Ibama" for f in [*pi["filas"].values(), pi["posRegistro"]] for l in f["linhas"] if eh.search(l[2]) and l[3] not in fim}
-    for x in (atual("mapa_filas_cgaa.json") or {}).get("itens", []):
-        if eh.search(x["empresa"]) and x["processo"] not in feitos and x["status"] != "Cancelado pela empresa": esperados.setdefault(nm(x["marca"]), "filas do MAPA")
-    for p in dou.get("pedidos", []):
-        if p.get("biologico") and eh.search(p["requerente"]) and p["processo"] not in feitos: esperados.setdefault(nm(p["marca"]), "Diário Oficial")
+        | {p["processo"] for p in dou.get("pleitos", []) if p.get("tipo") == "Cancelamento"} | {x[0] for x in (dp or {}).get("itens", []) if x[5] or x[16]} \
+        | {x for r in (dp or {}).get("registrados", []) for x in (r[3], r[4])} | {x for r in fila.get("encerrados", []) for x in (r[3], r[6])}
+    esperados = {l[4]: f"{l[1]}, planilha do Ibama" for f in [*pi["filas"].values(), pi["posRegistro"]] for l in f["linhas"] if (eh.search(l[2]) or eh.search(l[1])) and l[3] not in fim}
+    esperados |= {x["processo"]: f"{x['marca']}, filas do MAPA" for x in (atual("mapa_filas_cgaa.json") or {}).get("itens", []) if eh.search(x["empresa"]) and x["status"] != "Cancelado pela empresa"}
+    esperados |= {p["processo"]: f"{p['marca']}, Diário Oficial" for p in dou.get("pedidos", []) if p.get("biologico") and eh.search(p["requerente"])}
     bz = (base.get("fila") or {}).get("biocaz") or {}
-    tem = {nm(x[0]) for x in bz.get("processos", [])}
-    falta = [f"{p} ({f})" for p, f in esperados.items() if p not in tem]
-    vazios = [x[0] for x in bz.get("processos", []) if not x[5]]
+    tem, nomes = {x[5] for x in bz.get("processos", [])}, sorted({x[0] for x in bz.get("processos", [])})
+    falta, vazios = [f"{v} ({p})" for p, v in esperados.items() if p and p not in tem | feitos], [x[0] for x in bz.get("processos", []) if not x[5]]
     if falta or vazios: falha("Produtos BioCAZ na visão por produto", "; ".join(([f"faltam {', '.join(falta)}"] if falta else []) + ([f"sem número de processo: {', '.join(vazios)}"] if vazios else [])))
-    else: ok("Produtos BioCAZ na visão por produto", ", ".join(sorted(tem)) or "nenhum pedido em andamento")
+    else: ok("Produtos BioCAZ na visão por produto", ", ".join(nomes) or "nenhum pedido em andamento")
 
 # 4d. inoculantes, biofertilizantes e Anvisa: nada fica de fora entre a fonte e a plataforma
 sip, anv = atual("sipeagro_produtos_bio.json"), atual("anvisa_toxicologia_bio.json")

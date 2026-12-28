@@ -285,7 +285,8 @@ for x in sem_registro:
 if any(not x[3] for x in diverg): print("atenção: registro não localizado para", [x[0] for x in diverg if not x[3]])
 
 # pedidos publicados no Diário Oficial que não se ligam a nenhum pedido da fila consolidada e ainda não têm registro
-fechados = {c["processo"] for c in dou.get("concedidos", []) + lac.get("concedidos", [])} | {p["processo"] for p in planilha.get("produtos", [])} | set(cancelados)
+fechados = {c["processo"] for c in dou.get("concedidos", []) + lac.get("concedidos", [])} | {p["processo"] for p in planilha.get("produtos", [])} | set(cancelados) \
+    | {r[6] for r in fila.get("encerrados", []) if len(r) > 6 and r[6]}
 na_fila = {p for x in linhas for p in [x["proc"]] if p} | {x[4] for x in registrados if x[4]}
 pedidos_sem_fila = [[p["publicacao"], p.get("protocolo") or "", p["requerente"], p["marca"], p.get("ingrediente") or "", p.get("classe") or "",
                      p["processo"], p["ato"], grupo(p.get("ingrediente"))]

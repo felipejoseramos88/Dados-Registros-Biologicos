@@ -74,6 +74,15 @@ def biocaz(planilha, fila, depara, filas_mapa, dou, concedidos, registros, agrof
         elif ped: linhas.append([nome, ag, "MAPA · Diário Oficial", "Pedido publicado", "", pm, prot])
         elif pm: linhas.append([nome, ag, "MAPA", r[C["situacaoMapa"]] or "Processo aberto", "", pm, prot])
         produtos.append((max([ordem(l[6]) for l in linhas] or [""]), nome, linhas))
+    # indeferido ou cancelado no Ibama com o processo ainda na fila do MAPA: segue na tela, com a situação dos dois órgãos
+    for r in fila["encerrados"]:
+        item = por_proc.get(r[6]) if r[6] and not r[8] else None
+        if item and (BIOCAZ.search(r[1]) or BIOCAZ.search(r[0])):
+            ped = pedidos.get(r[6])
+            ag = _agente((ped or {}).get("ingrediente") or item.get("ingrediente") or r[10])
+            prot = ib.get(r[3], {}).get("protocolo") or ""
+            produtos.append((ordem(prot), r[0].upper(), [[r[0].upper(), ag, FILA_IBAMA.get(r[2], "Ibama"), r[5], "", r[3], prot],
+                                                         linha_mapa(item, r[0].upper(), ag, r[6], (ped or {}).get("protocolo") or "")]))
     for p in depara.get("pedidosSemFila", []):
         if BIOCAZ.search(p[2]) or BIOCAZ.search(p[3]):
             produtos.append((ordem(p[1] or p[0]), p[3].upper(), [[p[3].upper(), _agente(p[4]), "MAPA · Diário Oficial", "Pedido publicado", "", p[6], p[1]]]))
@@ -116,13 +125,22 @@ def biocaz(planilha, fila, depara, filas_mapa, dou, concedidos, registros, agrof
         curto = n(re.sub(BIOCAZ, "", nome))
         par = next((p for p in lista_par if n(p[0].split(" · ")[0]) == curto), None)
         if par: notas.append(f"{nome}, hoje vendido sobre o registro {par[0].split(' · ')[1]} da {par[1]}, tem pedido de registro próprio da BioCAZ em andamento.")
-        if not any(l[2].startswith("Ibama") for l in linhas):
+        if not any(l[2].startswith("Ibama") for l in linhas):   # os concluídos também ficam na planilha
             notas.append(f"{nome} não aparece na planilha do Ibama lida em {planilha['lidoEm']}, nem entre os concluídos.")
         if not any(l[2].startswith("MAPA") for l in linhas):
             prot = next((l[6] for l in linhas if l[6]), "")
             antes = f" (lista de {datas['mapa']})" if datas.get("mapa") else ""
             notas.append(f"{nome} ainda não aparece nas filas do MAPA{antes} nem nos pedidos do Diário Oficial lidos até {datas['dou']}"
                          + (f"; o protocolo no Ibama é de {prot}." if prot else "."))
+    # pedido da BioCAZ encerrado não some da tela sem explicação
+    for r in fila["encerrados"]:
+        if BIOCAZ.search(r[1]) or BIOCAZ.search(r[0]):
+            fim_ = f"cancelado no Diário Oficial em {r[8]}" if r[8] else f"{r[5].lower()} no Ibama" + (f" em {r[7]}" if r[7] else "")
+            notas.append(f"{r[0].upper()}: pedido de registro {fim_} (processo {r[3]}).")
+    for x in depara["itens"]:
+        if x[16] and (BIOCAZ.search(x[1] or "") or any(BIOCAZ.search(r[2]) for r in fila["pendentes"] if x[0] in (r[C["processoIbama"]], r[C["processoMapa"]]))):
+            nm = next((r[1] for r in fila["pendentes"] if x[0] in (r[C["processoIbama"]], r[C["processoMapa"]])), "")
+            notas.append(f"{nm.upper()}: pedido de registro cancelado no Diário Oficial em {x[16]}.")
     # notas conferidas à mão (depara_manual.json, notasBiocaz), enquanto o produto não aparecer de novo com aquele processo
     vistos = {l[5] for l in alteracoes} | {l[5] for _, _, ls in produtos for l in ls}
     notas += [v["nota"] for v in conferidas if v.get("processo") not in vistos]
