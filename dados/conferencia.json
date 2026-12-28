@@ -1,5 +1,5 @@
 {
- "geradoEm": "28/12/2026 15h33",
+ "geradoEm": "28/12/2026 15h34",
  "resumo": {
   "produtos": 1482,
   "registrosLidos": 2762,
@@ -18,8 +18,8 @@
  "frescor": [
   {
    "fonte": "Diário Oficial",
-   "data": "24/12/2026",
-   "dias": 4,
+   "data": "28/12/2026",
+   "dias": 0,
    "limiteDias": 5,
    "alerta": false
   },
