@@ -1,0 +1,446 @@
+{
+ "arquivo": "RegistrosConcedidos2000202613_08_2026.xlsx",
+ "atualizadoEm": "13/08/2026",
+ "lidoEm": "28/12/2026",
+ "ultimoRegistro": "24/07/2026",
+ "bioAno": [
+  [
+   2014,
+   8
+  ],
+  [
+   2015,
+   31
+  ],
+  [
+   2016,
+   39
+  ],
+  [
+   2017,
+   42
+  ],
+  [
+   2018,
+   52
+  ],
+  [
+   2019,
+   43
+  ],
+  [
+   2020,
+   95
+  ],
+  [
+   2021,
+   92
+  ],
+  [
+   2022,
+   136
+  ],
+  [
+   2023,
+   90
+  ],
+  [
+   2024,
+   106
+  ],
+  [
+   2025,
+   162
+  ],
+  [
+   2026,
+   59
+  ]
+ ],
+ "totalAno": [
+  [
+   2014,
+   148
+  ],
+  [
+   2015,
+   139
+  ],
+  [
+   2016,
+   277
+  ],
+  [
+   2017,
+   404
+  ],
+  [
+   2018,
+   449
+  ],
+  [
+   2019,
+   475
+  ],
+  [
+   2020,
+   493
+  ],
+  [
+   2021,
+   562
+  ],
+  [
+   2022,
+   652
+  ],
+  [
+   2023,
+   555
+  ],
+  [
+   2024,
+   663
+  ],
+  [
+   2025,
+   912
+  ],
+  [
+   2026,
+   574
+  ]
+ ],
+ "bio2026": {
+  "ate": "13/08/2026",
+  "bio": 18,
+  "bioOrg": 41,
+  "total": 59,
+  "pf": 323,
+  "pt": 251
+ },
+ "bio2025": {
+  "bio": 87,
+  "bioOrg": 75
+ },
+ "mes2025": [
+  8,
+  16,
+  2,
+  7,
+  37,
+  10,
+  20,
+  17,
+  17,
+  3,
+  10,
+  15
+ ],
+ "mes2026": [
+  4,
+  11,
+  4,
+  15,
+  4,
+  13,
+  8
+ ],
+ "linhasLidas": {
+  "2024": 106,
+  "2025": 162,
+  "2026": 59
+ },
+ "grupos": [
+  [
+   "Fungos entomopatogênicos e nematófagos",
+   51,
+   55,
+   24
+  ],
+  [
+   "Trichoderma",
+   16,
+   31,
+   12
+  ],
+  [
+   "Bactérias (Bacillus e outras)",
+   22,
+   44,
+   9
+  ],
+  [
+   "Macrobiológicos",
+   0,
+   7,
+   9
+  ],
+  [
+   "Vírus",
+   3,
+   8,
+   0
+  ],
+  [
+   "Semioquímicos",
+   3,
+   3,
+   1
+  ],
+  [
+   "Extratos e bioquímicos",
+   8,
+   9,
+   3
+  ],
+  [
+   "Outros",
+   3,
+   5,
+   1
+  ]
+ ],
+ "especies": [
+  [
+   "Beauveria bassiana",
+   47
+  ],
+  [
+   "Metarhizium anisopliae",
+   36
+  ],
+  [
+   "Trichoderma harzianum",
+   33
+  ],
+  [
+   "Bacillus subtilis",
+   19
+  ],
+  [
+   "Bacillus velezensis",
+   18
+  ],
+  [
+   "Bacillus thuringiensis",
+   15
+  ],
+  [
+   "Bacillus amyloliquefaciens",
+   14
+  ],
+  [
+   "Bacillus licheniformis",
+   9
+  ],
+  [
+   "Trichoderma viride",
+   7
+  ]
+ ],
+ "empresas": [
+  [
+   "Total Biotecnologia",
+   10
+  ],
+  [
+   "Gênica",
+   9
+  ],
+  [
+   "Inflora",
+   9
+  ],
+  [
+   "Biota",
+   8
+  ],
+  [
+   "Superbac",
+   8
+  ],
+  [
+   "Nitro Química",
+   6
+  ],
+  [
+   "Coopavel",
+   5
+  ],
+  [
+   "Serquibio",
+   5
+  ],
+  [
+   "Solatus",
+   5
+  ],
+  [
+   "Koppert",
+   5
+  ],
+  [
+   "Simbiose",
+   4
+  ]
+ ],
+ "diasBio": [
+  [
+   2014,
+   463
+  ],
+  [
+   2015,
+   461
+  ],
+  [
+   2016,
+   527
+  ],
+  [
+   2017,
+   429
+  ],
+  [
+   2018,
+   266
+  ],
+  [
+   2019,
+   287
+  ],
+  [
+   2020,
+   222
+  ],
+  [
+   2021,
+   180
+  ],
+  [
+   2022,
+   223
+  ],
+  [
+   2023,
+   291
+  ],
+  [
+   2024,
+   371
+  ],
+  [
+   2025,
+   373
+  ],
+  [
+   2026,
+   421
+  ]
+ ],
+ "diasGeral": [
+  [
+   "2025, todos os registros",
+   1681
+  ],
+  [
+   "2026, produtos formulados",
+   1326
+  ],
+  [
+   "2026, produtos técnicos",
+   1479
+  ]
+ ],
+ "beauveria": 105,
+ "metarhizium": 96,
+ "recentes": [
+  [
+   "24/07/2026",
+   "Bio",
+   "FRUGIPERDA PRO SPRAY · Acetato de (Z)-9-tetradecenila + Acetato de (Z)-11-hexadecenila + Acetato de (Z)-7-dodecenila",
+   "Prophyto",
+   "Semioquímicos"
+  ],
+  [
+   "24/07/2026",
+   "Bio/Org",
+   "CELITE 610 SA · Dióxido de silício (Terra de diatomácea)",
+   "Imerys",
+   "Outros"
+  ],
+  [
+   "23/07/2026",
+   "Bio",
+   "TEC-003-B · Bacillus licheniformis CCT 2473 + Bacillus subtilis subsp. subtilis CCT 3131 + Bacillus thuringiensis var.…",
+   "Tecnomyl",
+   "Bactérias"
+  ],
+  [
+   "22/07/2026",
+   "Bio/Org",
+   "SLT-25 · Beauveria bassiana IBCB 66 + Metarhizium anisopliae IBCB 425",
+   "Solatus",
+   "Fungos entomopatogênicos"
+  ],
+  [
+   "15/07/2026",
+   "Bio/Org",
+   "BIOFLEX B.M · Beauveria bassiana IBCB 66 + Metarhizium anisopliae IBCB 425",
+   "H.T.M",
+   "Fungos entomopatogênicos"
+  ],
+  [
+   "15/07/2026",
+   "Bio/Org",
+   "BPR TRICHO 10 / HARZITOP · Trichoderma harzianum IB 19/17",
+   "Biopar",
+   "Trichoderma"
+  ],
+  [
+   "14/07/2026",
+   "Bio/Org",
+   "ANISO · Metarhizium anisopliae IBCB 425",
+   "Biota",
+   "Fungos entomopatogênicos"
+  ],
+  [
+   "01/07/2026",
+   "Bio",
+   "METABOLIC PROTECTION · Pseudomonas fluorescens CCT 8242",
+   "Simbiose",
+   "Bactérias"
+  ],
+  [
+   "26/06/2026",
+   "Bio",
+   "KBR-BAH57WP-01 · Bacillus amyloliquefaciens UMAF6614",
+   "Koppert",
+   "Bactérias"
+  ],
+  [
+   "26/06/2026",
+   "Bio/Org",
+   "HARZIGEN · Trichoderma harzianum Cepa IB 19/17",
+   "Genoma",
+   "Trichoderma"
+  ],
+  [
+   "25/06/2026",
+   "Bio",
+   "KBR-MAWP · Metarhizium anisopliae (Metsch) Sorok E9",
+   "Koppert(i)",
+   "Fungos entomopatogênicos"
+  ],
+  [
+   "18/06/2026",
+   "Bio",
+   "PROVILAR® PLUS · Bacillus velezensis RTI301 + Bacillus subtilis RTI477",
+   "FMC",
+   "Bactérias"
+  ]
+ ],
+ "notaInoc": "Inoculantes (Bradyrhizobium, Azospirillum) não aparecem nesta base: são registrados como insumos de nutrição no SIPEAGRO, não como defensivos no Agrofit.",
+ "fonte": "MAPA · Registros concedidos 2000–2026, planilha atualizada em 13/08/2026 · lida por inteiro em 28/12/2026"
+}
