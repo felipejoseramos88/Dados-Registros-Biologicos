@@ -265,6 +265,10 @@
    6
   ],
   [
+   "Koppert",
+   6
+  ],
+  [
    "Coopavel",
    5
   ],
@@ -274,10 +278,6 @@
   ],
   [
    "Solatus",
-   5
-  ],
-  [
-   "Koppert",
    5
   ],
   [
@@ -359,7 +359,7 @@
   [
    "24/07/2026",
    "Bio",
-   "FRUGIPERDA PRO SPRAY · Acetato de (Z)-9-tetradecenila + Acetato de (Z)-11-hexadecenila + Acetato de (Z)-7-dodecenila",
+   "FRUGIPERDA PRO SPRAY · Acetato de (Z)-9-tetradecenila + 2 componentes",
    "Prophyto",
    "Semioquímicos"
   ],
@@ -373,21 +373,21 @@
   [
    "23/07/2026",
    "Bio",
-   "TEC-003-B · Bacillus licheniformis CCT 2473 + Bacillus subtilis subsp. subtilis CCT 3131 + Bacillus thuringiensis var.…",
+   "TEC-003-B · Bacillus licheniformis + B. subtilis + B. thuringiensis",
    "Tecnomyl",
    "Bactérias"
   ],
   [
    "22/07/2026",
    "Bio/Org",
-   "SLT-25 · Beauveria bassiana IBCB 66 + Metarhizium anisopliae IBCB 425",
+   "SLT-25 · Beauveria bassiana + Metarhizium anisopliae",
    "Solatus",
    "Fungos entomopatogênicos"
   ],
   [
    "15/07/2026",
    "Bio/Org",
-   "BIOFLEX B.M · Beauveria bassiana IBCB 66 + Metarhizium anisopliae IBCB 425",
+   "BIOFLEX B.M · Beauveria bassiana + Metarhizium anisopliae",
    "H.T.M",
    "Fungos entomopatogênicos"
   ],
@@ -422,21 +422,21 @@
   [
    "26/06/2026",
    "Bio/Org",
-   "HARZIGEN · Trichoderma harzianum Cepa IB 19/17",
+   "HARZIGEN · Trichoderma harzianum IB 19/17",
    "Genoma",
    "Trichoderma"
   ],
   [
    "25/06/2026",
    "Bio",
-   "KBR-MAWP · Metarhizium anisopliae (Metsch) Sorok E9",
-   "Koppert(i)",
+   "KBR-MAWP · Metarhizium anisopliae E9",
+   "Koppert",
    "Fungos entomopatogênicos"
   ],
   [
    "18/06/2026",
    "Bio",
-   "PROVILAR® PLUS · Bacillus velezensis RTI301 + Bacillus subtilis RTI477",
+   "PROVILAR® PLUS · Bacillus velezensis + B. subtilis",
    "FMC",
    "Bactérias"
   ]

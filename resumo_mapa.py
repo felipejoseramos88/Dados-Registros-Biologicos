@@ -36,6 +36,24 @@ def _especies(ing):
     return list(dict.fromkeys(f"{g} {e}" for g, e in achadas if _ascii(e).lower() not in fora and _grupo(g + " " + e)[0] not in ("Outros", "Extratos e bioquímicos", "Semioquímicos")))
 
 
+def _agente_curto(ing, lim=62):
+    """Agente em uma linha: 'Bacillus licheniformis + B. subtilis'; com um agente só, vai também a cepa ('Beauveria bassiana IBCB 66')."""
+    partes, nomes, genero, vistos = [limpa(p) for p in re.split(r";|\s\+\s", limpa(ing)) if limpa(p)], [], "", set()
+    for p in partes:
+        m = re.match(r"([A-Z][a-z]{4,}) (?:\([^)]*\) )?([a-z]{4,})\b", p)
+        if not m: nomes.append(p); continue
+        if m.groups() in vistos: continue
+        vistos.add(m.groups())
+        nome = f"{m.group(1)[0]}. {m.group(2)}" if m.group(1) == genero else f"{m.group(1)} {m.group(2)}"
+        genero = m.group(1)
+        cepa = re.search(r"(?:isolado|cepa|linhagem)s?\s+(.+)$|\s([A-Z]{2,}[\w./-]*(?: [\w./-]*\d[\w./-]*)?)$", p, flags=re.I if re.search("isolado|cepa|linhagem", p, re.I) else 0)
+        c = re.sub(r"^(?:isolado|cepa|linhagem)s?\s+", "", limpa(next((x for x in (cepa.groups() if cepa else ()) if x), "")), flags=re.I)
+        nomes.append(nome + (f" {c}" if c and len(partes) == 1 and len(c) <= 18 else ""))
+    nomes = list(dict.fromkeys(nomes)); t = " + ".join(nomes)
+    if len(t) > lim and len(nomes) > 1: t = f"{nomes[0]} + {len(nomes) - 1} componente{'s' if len(nomes) > 2 else ''}"
+    return t if len(t) <= lim + 12 else t[:lim].rsplit(" ", 1)[0] + "…"
+
+
 def montar(b, regs, hoje):
     """b: bytes da planilha; regs: saída de registros_concedidos() (só biológicos)."""
     total, abas, tempos = collections.Counter(), collections.Counter(), collections.defaultdict(list)
@@ -63,10 +81,7 @@ def montar(b, regs, hoje):
         for p in de(a): grupos[_grupo(p["ingrediente"])[0]][i] += 1
     rec = de(ant) + de(ano)
     sem_forma = lambda e: re.sub(r"\s+(ltda|s\.?/?a\.?|eireli)\b.*$", "", limpa(e), flags=re.I).strip(" .,-")
-    emp = lambda e: APELIDO.get(sem_forma(e), sem_forma(e))
-    def curto(t):
-        t = re.sub(r"\s*,?\s*(?:isolado|cepa|linhagem)s?\s+", " ", limpa(t)).replace("; ", " + ")
-        return t if len(t) <= 110 else t[:110].rsplit(" ", 1)[0] + "…"
+    emp = lambda e: APELIDO.get(sem_forma(e), re.sub(r"\(\w+\)$", "", sem_forma(e)).strip())
     dias = lambda L: [int(p["dias"]) for p in L if str(p["dias"]).isdigit()]
     abas_ano = {s: k for k in abas if k.startswith(ano) for s in ("PF", "PT") if k.upper().endswith(s)}
     media = lambda ks: round(statistics.mean(x for k in ks for x in tempos[k])) if any(tempos[k] for k in ks) else None
@@ -86,7 +101,7 @@ def montar(b, regs, hoje):
                                   [f"{ano}, produtos técnicos", media([abas_ano[s] for s in ("PT",) if s in abas_ano])]) if x[1] is not None],
         "beauveria": sum("beauveria" in _ascii(p["ingrediente"]).lower() for p in P if p["aba"][:4] >= "2022"),
         "metarhizium": sum("metarhizium" in _ascii(p["ingrediente"]).lower() for p in P if p["aba"][:4] >= "2022"),
-        "recentes": [[p["aprovacao"], p["tipo"], f"{p['marca']} · {curto(p['ingrediente'])}", emp(p["empresa"]), _grupo(p["ingrediente"])[1]]
+        "recentes": [[p["aprovacao"], p["tipo"], f"{p['marca']} · {_agente_curto(p['ingrediente'])}", emp(p["empresa"]), _grupo(p["ingrediente"])[1]]
                      for p in sorted(de(ano), key=lambda p: ordem(p["aprovacao"]), reverse=True)[:12]],
         "notaInoc": NOTA,
         "fonte": f"MAPA · Registros concedidos 2000–{ano}, planilha atualizada em {regs['arquivoDe']} · lida por inteiro em {hoje}",
