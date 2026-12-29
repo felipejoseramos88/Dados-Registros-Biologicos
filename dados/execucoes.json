@@ -1,5 +1,5 @@
 {
- "geradoEm": "29/12/2026 14h45",
+ "geradoEm": "29/12/2026 14h53",
  "coletas": [
   {
    "coleta": "Cadastro CNPJ (Receita Federal)",
@@ -128,7 +128,7 @@
    "ultima": {
     "quando": "29/12/2026 14h41",
     "origem": "agendada",
-    "resultado": "in_progress",
+    "resultado": "falhou",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52577353733"
    },
    "ultimaComSucesso": {
@@ -137,7 +137,7 @@
     "resultado": "concluída",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52417431529"
    },
-   "falhasSeguidas": 0
+   "falhasSeguidas": 1
   },
   {
    "coleta": "Coleta SIPEAGRO",
@@ -203,16 +203,16 @@
     " "
    ],
    "ultima": {
-    "quando": "29/12/2026 14h45",
+    "quando": "29/12/2026 14h52",
     "origem": "após outra coleta",
     "resultado": "in_progress",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52578057468"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52579410261"
    },
    "ultimaComSucesso": {
-    "quando": "29/12/2026 14h33",
+    "quando": "29/12/2026 14h45",
     "origem": "após outra coleta",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52575896760"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52578057468"
    },
    "falhasSeguidas": 0
   }
