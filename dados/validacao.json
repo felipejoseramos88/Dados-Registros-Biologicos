@@ -1,5 +1,5 @@
 {
- "geradoEm": "29/12/2026 20h30",
+ "geradoEm": "30/12/2026 11h55",
  "status": "ok",
  "verificacoes": [
   {
@@ -75,12 +75,12 @@
   {
    "verificacao": "Planilha do Ibama na fila",
    "status": "ok",
-   "detalhe": "524 pedidos, arquivo de 28/12/2026 15h30, lida em 29/12/2026"
+   "detalhe": "524 pedidos, arquivo de 28/12/2026 15h30, lida em 30/12/2026"
   },
   {
    "verificacao": "Planilha do Ibama em dia",
    "status": "ok",
-   "detalhe": "lida em 29/12/2026"
+   "detalhe": "lida em 30/12/2026"
   },
   {
    "verificacao": "Produtos BioCAZ na visão por produto",
@@ -120,7 +120,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 29/12/2026 20h30"
+   "detalhe": "geradoEm 30/12/2026 11h54"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
