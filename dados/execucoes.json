@@ -68,14 +68,14 @@
    "ultima": {
     "quando": "30/12/2026 12h43",
     "origem": "após alteração",
-    "resultado": "in_progress",
+    "resultado": "concluída",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52783705952"
    },
    "ultimaComSucesso": {
-    "quando": "30/12/2026 12h01",
+    "quando": "30/12/2026 12h43",
     "origem": "após alteração",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52775978972"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52783705952"
    },
    "falhasSeguidas": 0
   },
@@ -203,16 +203,16 @@
     " "
    ],
    "ultima": {
-    "quando": "30/12/2026 12h43",
-    "origem": "após alteração",
+    "quando": "30/12/2026 12h44",
+    "origem": "após outra coleta",
     "resultado": "in_progress",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52783706065"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52783778168"
    },
    "ultimaComSucesso": {
-    "quando": "30/12/2026 12h08",
-    "origem": "após outra coleta",
+    "quando": "30/12/2026 12h43",
+    "origem": "após alteração",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52777224781"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52783706065"
    },
    "falhasSeguidas": 0
   }
