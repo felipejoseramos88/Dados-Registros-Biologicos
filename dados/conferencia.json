@@ -1,15 +1,15 @@
 {
- "geradoEm": "30/12/2026 11h54",
+ "geradoEm": "30/12/2026 11h55",
  "resumo": {
-  "produtos": 1482,
-  "registrosLidos": 2762,
+  "produtos": 1493,
+  "registrosLidos": 2773,
   "nivelA": 1046,
   "nivelB": 38,
-  "fonteUnica": 398,
+  "fonteUnica": 409,
   "registradoAindaNaFila": 20,
   "registradoForaDoAgrofit": 60,
   "divergenciaDeEmpresa": 3,
-  "pedidoAindaSemFila": 2,
+  "pedidoAindaSemFila": 13,
   "possiveisMesmaMarca": 10,
   "fontesComAlerta": [
    "Planilha de registros do MAPA"
@@ -18,8 +18,8 @@
  "frescor": [
   {
    "fonte": "Diário Oficial",
-   "data": "29/12/2026",
-   "dias": 1,
+   "data": "30/12/2026",
+   "dias": 0,
    "limiteDias": 5,
    "alerta": false
   },
@@ -859,6 +859,116 @@
  ],
  "pedidoAindaSemFila": [
   {
+   "id": "21016.008730/2026-05",
+   "marcas": [
+    "NEMATRIX"
+   ],
+   "empresas": [
+    "AGROBIOLÓGICA SOLUÇÕES NATURAIS LTDA"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.008835/2026-56",
+   "marcas": [
+    "CHROMOTRIX"
+   ],
+   "empresas": [
+    "AGROBIOLÓGICA SOLUÇÕES NATURAIS LTDA"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.008884/2026-99",
+   "marcas": [
+    "BVF9625 OD"
+   ],
+   "empresas": [
+    "VITTIA S.A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.008989/2026-48",
+   "marcas": [
+    "VO-NEM 2"
+   ],
+   "empresas": [
+    "VALEOURO BIOTEC S/A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009071/2026-16",
+   "marcas": [
+    "QuestBt Pro"
+   ],
+   "empresas": [
+    "F1RST AGBIOTECH LTDA"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009112/2026-74",
+   "marcas": [
+    "METAFORTE"
+   ],
+   "empresas": [
+    "BIOTECH TERRA FORTE BRASIL S.A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009114/2026-63",
+   "marcas": [
+    "TRICHOFORTE"
+   ],
+   "empresas": [
+    "BIOTECH TERRA FORTE BRASIL S.A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009115/2026-16",
+   "marcas": [
+    "BAUFORTE"
+   ],
+   "empresas": [
+    "BIOTECH TERRA FORTE BRASIL S.A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009127/2026-32",
+   "marcas": [
+    "BUVCONTROL"
+   ],
+   "empresas": [
+    "ERGON TECNOLOGIA AMBIENTAL LTDA"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009313/2026-71",
+   "marcas": [
+    "ADERIA"
+   ],
+   "empresas": [
+    "BIOCAZ LTDA"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009376/2026-28",
+   "marcas": [
+    "BT 010"
+   ],
+   "empresas": [
+    "BEM DA TERRA BIOLÓGICOS S.A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
    "id": "21016.005283/2026-24",
    "marcas": [
     "4BAC SC"
@@ -1118,6 +1228,17 @@
   }
  ],
  "biocaz": [
+  {
+   "id": "21016.009313/2026-71",
+   "marcas": [
+    "ADERIA"
+   ],
+   "situacaoAtual": "pedido publicado",
+   "data": "30/12/2026",
+   "fontes": [
+    "Diário Oficial"
+   ]
+  },
   {
    "id": "21016.006574/2026-30",
    "marcas": [
