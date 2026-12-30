@@ -1,6 +1,11 @@
 name: Explorar fontes
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Dias a olhar (aaaa-mm-dd, separados por espaço)"
+        required: false
+        default: ""
 jobs:
   explorar:
     runs-on: ubuntu-latest
@@ -10,5 +15,9 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install openpyxl xlrd
+      - run: pip install openpyxl xlrd requests
       - run: python ferramentas/explorar.py
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
+          DIAS: ${{ inputs.dias }}
