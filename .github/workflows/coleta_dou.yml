@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [coleta_dou.py, extrair_atos_cgaa.py, identidade.py, .github/workflows/coleta_dou.yml]
+    paths: [coleta_dou.py, extrair_atos_cgaa.py, extrair_resolucoes_anvisa.py, identidade.py, .github/workflows/coleta_dou.yml]
 permissions:
   contents: write
 jobs:
@@ -26,11 +26,13 @@ jobs:
           INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
       - name: Extrair registros e pedidos
         run: python extrair_atos_cgaa.py
+      - name: Extrair os resultados da avaliação toxicológica da Anvisa
+        run: python extrair_resolucoes_anvisa.py
       - name: Gravar o resultado no repositório
         run: |
           git config user.name "coleta-dou"
           git config user.email "coleta-dou@users.noreply.github.com"
-          git add dados/dou_atos_cgaa_bruto.json dados/dou_registros_cgaa.json
+          git add dados/dou_atos_cgaa_bruto.json dados/dou_registros_cgaa.json dados/dou_anvisa_bruto.json dados/dou_anvisa_toxicologia.json
           git diff --cached --quiet && exit 0
           git commit -m "Diário Oficial: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
           for i in 1 2 3; do
