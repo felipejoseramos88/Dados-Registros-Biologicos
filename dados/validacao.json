@@ -1,6 +1,6 @@
 {
- "geradoEm": "30/12/2026 11h55",
- "status": "ok",
+ "geradoEm": "30/12/2026 11h59",
+ "status": "alerta",
  "verificacoes": [
   {
    "verificacao": "Arquivos JSON válidos",
@@ -95,12 +95,12 @@
   {
    "verificacao": "Inoculantes e Anvisa",
    "status": "ok",
-   "detalhe": "1177 produtos do SIPEAGRO lidos em 30/12/2026 11h55 e 71 petições da Anvisa até 11/2026"
+   "detalhe": "1177 produtos do SIPEAGRO lidos em 30/12/2026 11h55 e 72 petições da Anvisa até 11/2026"
   },
   {
    "verificacao": "Empresas das petições da Anvisa",
-   "status": "ok",
-   "detalhe": "71 petições com empresa, arquivo de 28/12/2026 13h13"
+   "status": "alerta",
+   "detalhe": "1 petições sem empresa: 25351227775202619"
   },
   {
    "verificacao": "Resumo da planilha do MAPA",
@@ -110,7 +110,7 @@
   {
    "verificacao": "Situação na Anvisa dos pedidos",
    "status": "ok",
-   "detalhe": "106 de 333 pedidos com situação; a regra acerta 583 de 585 já registrados e 8 de 8 nomes publicados pela Anvisa"
+   "detalhe": "104 de 333 pedidos com situação; a regra acerta 583 de 585 já registrados e 8 de 8 nomes publicados pela Anvisa"
   },
   {
    "verificacao": "Planilha do MAPA com o Diário Oficial",
@@ -120,7 +120,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 30/12/2026 11h55"
+   "detalhe": "geradoEm 30/12/2026 11h59"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
