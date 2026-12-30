@@ -63,15 +63,22 @@ dou = atual("dou_registros_cgaa.json") or {}
 NOME_ATO = {"concessao": "registros concedidos", "pedido": "pedidos de registro", "pos_registro": "pós-registro"}
 zerados, faltam, lidos, no_texto = [], [], 0, 0
 for a in dou.get("atos", []):
-    if a.get("tipo") not in ("concessao", "pedido"): continue
+    if a.get("tipo") not in NOME_ATO: continue
     t, l = a.get("itensTexto") or 0, a.get("itensLidos") or 0
+    if a["tipo"] == "pos_registro":   # alteração não lida é aviso: não muda registro nem pedido por si
+        if l < t or not t: faltam.append(f"ato {a['ato']} de {a['publicacao']} ({NOME_ATO[a['tipo']]}): {l} de {t} itens")
+        continue
     lidos += min(l, t); no_texto += t
     rot = f"ato {a['ato']} de {a['publicacao']} ({NOME_ATO[a['tipo']]}): {l} de {t} itens"
     if not l: zerados.append(rot)
     elif l < t: faltam.append(rot)
+# ato que outro tornou sem efeito e que deveria estar entre os lidos
+inicio = (dou.get("periodo") or [""])[0]
+for x in dou.get("atosDesfeitos", []):
+    if not x["achado"] and "-".join(x["assinatura"].split("/")[::-1]) >= inicio: faltam.append(f"o ato {x['peloAto']} de {x['em']} torna sem efeito o ato {x['ato']} de {x['assinatura']}, que não foi encontrado")
 if zerados: falha("Leitura dos atos do Diário Oficial", "ato lido com zero itens · " + "; ".join(zerados))
 elif faltam: alerta("Leitura dos atos do Diário Oficial", "; ".join(faltam))
-else: ok("Leitura dos atos do Diário Oficial", f"{lidos} de {no_texto} itens de registros e pedidos lidos")
+else: ok("Leitura dos atos do Diário Oficial", f"{lidos} de {no_texto} itens de registros e pedidos lidos; {(dou.get('resumo') or {}).get('semEfeito', 0)} tornados sem efeito por ato posterior e fora da conta")
 
 # 3. formato das datas
 erros = []
@@ -94,6 +101,7 @@ if dp and fila:
     regs, etapas = {}, {}
     for x in dp.get("itens", []):
         if x[7]: regs.setdefault(x[7].lstrip("0"), []).append(x[0])
+        if x[5] and not (x[7] and x[8] and x[9]): probs.append(f"{x[0]} contado como registrado sem número, fonte ou regra do registro")
     for x in dp.get("registrados", []):
         if not x[6] or not x[7]: probs.append(f"{x[0]} contado como registrado sem número ou fonte do registro")
         else: regs.setdefault(x[6].lstrip("0"), []).append(x[3] or x[4])
@@ -196,7 +204,8 @@ if base and da and dp:
     for k, v in pct.items():
         if v < 97: probs.append(f"só {v:.1f}% das ligações da regra {k} combinam com a data do registro ({pv[k]['coerentes']} de {pv[k]['registrados']})")
     if pv["nomeOficial"]["errados"]: probs.append("produto diferente do publicado pela Anvisa: " + "; ".join(f"{p}, {m} e não {x}" for p, m, x in pv["nomeOficial"]["errados"]))
-    linhas_par = [x[c["processo"]] for x in da["pedidos"] if x[c["processo"]]]
+    # pelo nome publicado, o mesmo pedido pode aparecer nas duas listas (Ibama e só MAPA); pelas datas, a petição é de um pedido só
+    linhas_par = [x[c["processo"]] for x in da["pedidos"] if x[c["processo"]] and not x[c["regra"]].startswith("nome")]
     if len(linhas_par) != len(set(linhas_par)): probs.append("uma petição ligada a mais de um pedido")
     vivos = {x[0] for x in dp["itens"] if not x[5] and not x[16]}
     na_tela = {x[0]: x[22:] for i in range(1, base["partes"]["depara"] + 1) for x in (atual(f"painel/registros_depara_{i}.json") or {}).get("itens", []) if len(x) > 22}
@@ -206,9 +215,17 @@ if base and da and dp:
     bz_cards = {x[5] for x in ((base.get("fila") or {}).get("biocaz") or {}).get("processos", []) if x[2].startswith("Anvisa") and x[5]}
     if bz_lista - bz_cards: probs.append(f"petição da BioCAZ na lista e fora dos cards: {', '.join(sorted(bz_lista - bz_cards))}")
     if probs: falha("Situação na Anvisa dos pedidos", " · ".join(probs))
-    else: ok("Situação na Anvisa dos pedidos", f"{r['ligados']} de {r['emAndamento']} pedidos com situação; a regra acerta {pv['par']['coerentes'] + pv['grupo']['coerentes']} de "
-             f"{pv['par']['registrados'] + pv['grupo']['registrados']} já registrados e {pv['nomeOficial']['ligados']} de {pv['nomeOficial']['ligados']} nomes publicados pela Anvisa")
+    else: ok("Situação na Anvisa dos pedidos", f"{r['ligados']} de {r['emAndamento']} pedidos com situação, {r.get('nome', 0)} deles pelo nome publicado no Diário Oficial; a regra das datas acerta "
+             f"{pv['par']['coerentes'] + pv['grupo']['coerentes']} de {pv['par']['registrados'] + pv['grupo']['registrados']} já registrados e {pv['nomeOficial']['ligados']} de {pv['nomeOficial']['ligados']} nomes publicados pela Anvisa")
 elif base: alerta("Situação na Anvisa dos pedidos", "depara_anvisa.json ausente; a coluna da Anvisa sai sem dado")
+
+# 4e-2. resoluções da Anvisa: todo processo do anexo tem de virar um item, e a leitura tem de estar em dia com a dos atos do MAPA
+ra = atual("dou_anvisa_toxicologia.json")
+if ra:
+    dias = [d for d in (atual("dou_atos_cgaa_bruto.json") or {}).get("diasLidos", []) if d > (ra.get("lidoAte") or "")]
+    if ra["controle"]: alerta("Resoluções da Anvisa no Diário Oficial", "a conferir: " + "; ".join(f"{x[1]} de {x[0]} ({x[2]}), {x[3]} processos no anexo e {x[4]} lidos" + (f", {x[6]} petições de biológico sem processo" if x[6] else "") for x in ra["controle"][:5]))
+    elif dias: alerta("Resoluções da Anvisa no Diário Oficial", f"lidas até {ra.get('lidoAte')}; faltam {len(dias)} dias já lidos para o MAPA")
+    else: ok("Resoluções da Anvisa no Diário Oficial", f"{ra['resolucoes']} resoluções lidas até {ra['lidoAte']}, com {ra['resumo']['itens']} resultados de produtos biológicos")
 
 # 4f. soma da planilha do MAPA com o Diário Oficial (ranking, grupos, meses e mediana), refeita aqui direto das fontes
 soma = (((base or {}).get("blocos") or {}).get("mapa") or {}).get("comDiario")

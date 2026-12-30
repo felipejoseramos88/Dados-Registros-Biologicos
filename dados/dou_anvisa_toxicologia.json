@@ -7,804 +7,27 @@
  "lidoAte": "2026-12-30",
  "resolucoes": 98,
  "porTipo": {
-  "outro": 98
+  "aprovado": 63,
+  "ret": 9,
+  "consulta pública": 12,
+  "desistencia": 6,
+  "retificação": 2,
+  "reprovado": 6
  },
  "resumo": {
-  "itens": 83,
-  "pos_outro": 32,
-  "registro_outro": 51
+  "itens": 93,
+  "pos_aprovado": 40,
+  "pos_reprovado": 2,
+  "registro_aprovado": 42,
+  "registro_desistencia": 7,
+  "registro_reprovado": 2
  },
- "controle": [
-  [
-   "08/09/2026",
-   "RE nº 3.483",
-   "outro",
-   27,
-   27,
-   "515_20260908_24332450.xml"
-  ],
-  [
-   "08/09/2026",
-   "RE nº 3.485",
-   "outro",
-   31,
-   31,
-   "515_20260908_24332452.xml"
-  ],
-  [
-   "08/09/2026",
-   "RE nº 3.486",
-   "outro",
-   1,
-   1,
-   "515_20260908_24332453.xml"
-  ],
-  [
-   "08/09/2026",
-   "RE nº 3.484",
-   "outro",
-   3,
-   3,
-   "515_20260908_24332451.xml"
-  ],
-  [
-   "08/09/2026",
-   "RE nº 3.487",
-   "outro",
-   1,
-   1,
-   "515_20260908_24332454.xml"
-  ],
-  [
-   "14/09/2026",
-   "CONSULTA PÚBLICA Nº 1.419",
-   "outro",
-   1,
-   0,
-   "515_20260914_24358294.xml"
-  ],
-  [
-   "14/09/2026",
-   "RE N° 3.562",
-   "outro",
-   7,
-   7,
-   "515_20260914_24355294.xml"
-  ],
-  [
-   "14/09/2026",
-   "RE N° 3.563",
-   "outro",
-   12,
-   12,
-   "515_20260914_24355296.xml"
-  ],
-  [
-   "14/09/2026",
-   "RE N° 3.564",
-   "outro",
-   15,
-   15,
-   "515_20260914_24355297.xml"
-  ],
-  [
-   "21/09/2026",
-   "RE Nº 3.680",
-   "outro",
-   36,
-   36,
-   "515_20260921_24386797.xml"
-  ],
-  [
-   "21/09/2026",
-   "RE Nº 3.681",
-   "outro",
-   0,
-   0,
-   "515_20260921_24386871.xml"
-  ],
-  [
-   "21/09/2026",
-   "RE Nº 3.682",
-   "outro",
-   1,
-   1,
-   "515_20260921_24386879.xml"
-  ],
-  [
-   "21/09/2026",
-   "RETIFICAÇÃO",
-   "outro",
-   0,
-   0,
-   "515_20260921_24385344.xml"
-  ],
-  [
-   "21/09/2026",
-   "RE nº 3.676",
-   "outro",
-   24,
-   23,
-   "515_20260921_24385321.xml"
-  ],
-  [
-   "21/09/2026",
-   "RE nº 3.677",
-   "outro",
-   1,
-   1,
-   "515_20260921_24385322.xml"
-  ],
-  [
-   "21/09/2026",
-   "RE nº 3.678",
-   "outro",
-   1,
-   1,
-   "515_20260921_24385323.xml"
-  ],
-  [
-   "21/09/2026",
-   "RE nº 3.679",
-   "outro",
-   1,
-   1,
-   "515_20260921_24385324.xml"
-  ],
-  [
-   "28/09/2026",
-   "RE Nº 3.792",
-   "outro",
-   20,
-   20,
-   "515_20260928_24418980.xml"
-  ],
-  [
-   "28/09/2026",
-   "RE Nº 3.793",
-   "outro",
-   1,
-   1,
-   "515_20260928_24418981.xml"
-  ],
-  [
-   "28/09/2026",
-   "RE Nº 3.794",
-   "outro",
-   5,
-   5,
-   "515_20260928_24418982.xml"
-  ],
-  [
-   "28/09/2026",
-   "RE Nº 3.795",
-   "outro",
-   1,
-   1,
-   "515_20260928_24418983.xml"
-  ],
-  [
-   "28/09/2026",
-   "RE Nº 3.796",
-   "outro",
-   1,
-   1,
-   "515_20260928_24418984.xml"
-  ],
-  [
-   "07/10/2026",
-   "Resolução nº 3.945",
-   "outro",
-   1,
-   1,
-   "515_20261007_24463445.xml"
-  ],
-  [
-   "07/10/2026",
-   "RE nº 3.940",
-   "outro",
-   21,
-   21,
-   "515_20261007_24463509.xml"
-  ],
-  [
-   "07/10/2026",
-   "RE nº 3.941",
-   "outro",
-   24,
-   24,
-   "515_20261007_24463510.xml"
-  ],
-  [
-   "07/10/2026",
-   "RE nº 3.942",
-   "outro",
-   1,
-   1,
-   "515_20261007_24463511.xml"
-  ],
-  [
-   "07/10/2026",
-   "RE nº 3.943",
-   "outro",
-   1,
-   1,
-   "515_20261007_24463512.xml"
-  ],
-  [
-   "07/10/2026",
-   "RE nº 3.944",
-   "outro",
-   8,
-   8,
-   "515_20261007_24463513.xml"
-  ],
-  [
-   "08/10/2026",
-   "CONSULTA PÚBLICA Nº 1.428",
-   "outro",
-   3,
-   0,
-   "515_20261008_24468978.xml"
-  ],
-  [
-   "08/10/2026",
-   "Consulta Pública nº 1.429",
-   "outro",
-   2,
-   0,
-   "515_20261008_24469053.xml"
-  ],
-  [
-   "13/10/2026",
-   "RE nº 4.003",
-   "outro",
-   1,
-   1,
-   "515_20261013_24481023.xml"
-  ],
-  [
-   "13/10/2026",
-   "RE nº 4.004",
-   "outro",
-   15,
-   15,
-   "515_20261013_24481022.xml"
-  ],
-  [
-   "13/10/2026",
-   "RE nº 4.005",
-   "outro",
-   5,
-   5,
-   "515_20261013_24481021.xml"
-  ],
-  [
-   "13/10/2026",
-   "RE nº 4.006",
-   "outro",
-   1,
-   1,
-   "515_20261013_24481020.xml"
-  ],
-  [
-   "15/10/2026",
-   "CONSULTA PÚBLICA Nº 1.430",
-   "outro",
-   2,
-   0,
-   "515_20261015_24491640.xml"
-  ],
-  [
-   "15/10/2026",
-   "CONSULTA PÚBLICA Nº 1.432",
-   "outro",
-   2,
-   0,
-   "515_20261015_24491639.xml"
-  ],
-  [
-   "16/10/2026",
-   "CONSULTA PÚBLICA Nº 1.431",
-   "outro",
-   2,
-   0,
-   "515_20261016_24501698.xml"
-  ],
-  [
-   "19/10/2026",
-   "RE Nº 4.111",
-   "outro",
-   8,
-   8,
-   "515_20261019_24515226.xml"
-  ],
-  [
-   "19/10/2026",
-   "RE nº 4.112",
-   "outro",
-   1,
-   1,
-   "515_20261019_24515278.xml"
-  ],
-  [
-   "19/10/2026",
-   "RE nº 4.113",
-   "outro",
-   2,
-   2,
-   "515_20261019_24515286.xml"
-  ],
-  [
-   "26/10/2026",
-   "RE nº 4.207",
-   "outro",
-   30,
-   30,
-   "515_20261026_24545626.xml"
-  ],
-  [
-   "26/10/2026",
-   "RE nº 4.208",
-   "outro",
-   1,
-   1,
-   "515_20261026_24545674.xml"
-  ],
-  [
-   "26/10/2026",
-   "RE nº 4.209",
-   "outro",
-   1,
-   1,
-   "515_20261026_24545673.xml"
-  ],
-  [
-   "26/10/2026",
-   "RE nº 4.210",
-   "outro",
-   1,
-   1,
-   "515_20261026_24545672.xml"
-  ],
-  [
-   "03/11/2026",
-   "RE Nº 4.271",
-   "outro",
-   3,
-   3,
-   "515_20261103_24569415.xml"
-  ],
-  [
-   "03/11/2026",
-   "Resolução- nº 4.269",
-   "outro",
-   1,
-   1,
-   "515_20261103_24569429.xml"
-  ],
-  [
-   "03/11/2026",
-   "RE nº 4.268",
-   "outro",
-   1,
-   1,
-   "515_20261103_24569430.xml"
-  ],
-  [
-   "03/11/2026",
-   "RE nº 4.270",
-   "outro",
-   27,
-   26,
-   "515_20261103_24569428.xml"
-  ],
-  [
-   "03/11/2026",
-   "RE nº 4.272",
-   "outro",
-   1,
-   1,
-   "515_20261103_24569427.xml"
-  ],
-  [
-   "03/11/2026",
-   "RE nº 4.273",
-   "outro",
-   1,
-   1,
-   "515_20261103_24569426.xml"
-  ],
-  [
-   "05/11/2026",
-   "Consulta Pública nº 1.434",
-   "outro",
-   1,
-   0,
-   "515_20261105_24582683.xml"
-  ],
-  [
-   "06/11/2026",
-   "CONSULTA PÚBLICA Nº 1.433",
-   "outro",
-   3,
-   0,
-   "515_20261106_24585953.xml"
-  ],
-  [
-   "09/11/2026",
-   "RE Nº 4.337",
-   "outro",
-   14,
-   14,
-   "515_20261109_24593321.xml"
-  ],
-  [
-   "09/11/2026",
-   "RE Nº 4.338",
-   "outro",
-   6,
-   6,
-   "515_20261109_24593322.xml"
-  ],
-  [
-   "09/11/2026",
-   "RE Nº 4.339",
-   "outro",
-   1,
-   1,
-   "515_20261109_24593323.xml"
-  ],
-  [
-   "13/11/2026",
-   "CONSULTA PÚBLICA Nº 1.436",
-   "outro",
-   1,
-   0,
-   "515_20261113_24619561.xml"
-  ],
-  [
-   "16/11/2026",
-   "RE Nº 4.477",
-   "outro",
-   30,
-   30,
-   "515_20261116_24626174.xml"
-  ],
-  [
-   "16/11/2026",
-   "RE Nº 4.478",
-   "outro",
-   37,
-   37,
-   "515_20261116_24626175.xml"
-  ],
-  [
-   "16/11/2026",
-   "RE Nº 4.479",
-   "outro",
-   1,
-   1,
-   "515_20261116_24626176.xml"
-  ],
-  [
-   "16/11/2026",
-   "RE Nº 4.480",
-   "outro",
-   1,
-   1,
-   "515_20261116_24626177.xml"
-  ],
-  [
-   "16/11/2026",
-   "RE Nº 4.481",
-   "outro",
-   1,
-   1,
-   "515_20261116_24626178.xml"
-  ],
-  [
-   "16/11/2026",
-   "ReTIFICAÇÃO",
-   "outro",
-   0,
-   0,
-   "515_20261116_24622426.xml"
-  ],
-  [
-   "16/11/2026",
-   "RE nº 4.467",
-   "outro",
-   4,
-   4,
-   "515_20261116_24622428.xml"
-  ],
-  [
-   "16/11/2026",
-   "RE nº 4.468",
-   "outro",
-   18,
-   18,
-   "515_20261116_24622427.xml"
-  ],
-  [
-   "18/11/2026",
-   "Consulta Pública nº 1.437",
-   "outro",
-   1,
-   0,
-   "515_20261118_24634834.xml"
-  ],
-  [
-   "23/11/2026",
-   "RESOLUÇÃO Nº 4.537",
-   "outro",
-   9,
-   9,
-   "515_20261123_24649648.xml"
-  ],
-  [
-   "23/11/2026",
-   "Resolução nº 4.538",
-   "outro",
-   1,
-   1,
-   "515_20261123_24649652.xml"
-  ],
-  [
-   "23/11/2026",
-   "Resolução nº 4.539",
-   "outro",
-   1,
-   1,
-   "515_20261123_24649651.xml"
-  ],
-  [
-   "23/11/2026",
-   "Resolução nº 4.540",
-   "outro",
-   1,
-   1,
-   "515_20261123_24649650.xml"
-  ],
-  [
-   "23/11/2026",
-   "Resolução nº 4.541",
-   "outro",
-   24,
-   24,
-   "515_20261123_24649649.xml"
-  ],
-  [
-   "25/11/2026",
-   "Consulta Pública nº 1.438",
-   "outro",
-   1,
-   0,
-   "515_20261125_24660688.xml"
-  ],
-  [
-   "30/11/2026",
-   "RE nº 4.643",
-   "outro",
-   4,
-   4,
-   "515_20261130_24674555.xml"
-  ],
-  [
-   "30/11/2026",
-   "RE nº 4.644",
-   "outro",
-   28,
-   28,
-   "515_20261130_24674554.xml"
-  ],
-  [
-   "30/11/2026",
-   "RE nº 4.645",
-   "outro",
-   1,
-   1,
-   "515_20261130_24674553.xml"
-  ],
-  [
-   "30/11/2026",
-   "RE nº 4.646",
-   "outro",
-   4,
-   4,
-   "515_20261130_24674550.xml"
-  ],
-  [
-   "30/11/2026",
-   "RE nº 4.647",
-   "outro",
-   3,
-   3,
-   "515_20261130_24674549.xml"
-  ],
-  [
-   "30/11/2026",
-   "RE nº 4.648",
-   "outro",
-   24,
-   24,
-   "515_20261130_24674548.xml"
-  ],
-  [
-   "07/12/2026",
-   "RE nº 4.769",
-   "outro",
-   6,
-   6,
-   "515_20261207_24714290.xml"
-  ],
-  [
-   "07/12/2026",
-   "RE nº 4.768",
-   "outro",
-   12,
-   12,
-   "515_20261207_24714289.xml"
-  ],
-  [
-   "07/12/2026",
-   "RE nº 4.770",
-   "outro",
-   1,
-   1,
-   "515_20261207_24714291.xml"
-  ],
-  [
-   "07/12/2026",
-   "RE nº 4.771",
-   "outro",
-   1,
-   1,
-   "515_20261207_24714281.xml"
-  ],
-  [
-   "08/12/2026",
-   "Consulta Pública nº 1.441",
-   "outro",
-   1,
-   0,
-   "515_20261208_24722565.xml"
-  ],
-  [
-   "14/12/2026",
-   "RE Nº 4.857",
-   "outro",
-   1,
-   1,
-   "515_20261214_24748777.xml"
-  ],
-  [
-   "14/12/2026",
-   "RE Nº 4.858",
-   "outro",
-   14,
-   14,
-   "515_20261214_24748778.xml"
-  ],
-  [
-   "14/12/2026",
-   "RE Nº 4.859",
-   "outro",
-   4,
-   4,
-   "515_20261214_24748779.xml"
-  ],
-  [
-   "14/12/2026",
-   "RE Nº 4.860",
-   "outro",
-   1,
-   1,
-   "515_20261214_24748780.xml"
-  ],
-  [
-   "21/12/2026",
-   "RE Nº 4.942",
-   "outro",
-   28,
-   28,
-   "515_20261221_24776378.xml"
-  ],
-  [
-   "21/12/2026",
-   "RE Nº 4.943",
-   "outro",
-   1,
-   1,
-   "515_20261221_24776379.xml"
-  ],
-  [
-   "21/12/2026",
-   "RE Nº 4.944",
-   "outro",
-   1,
-   1,
-   "515_20261221_24776380.xml"
-  ],
-  [
-   "21/12/2026",
-   "RE Nº 4.945",
-   "outro",
-   1,
-   1,
-   "515_20261221_24776381.xml"
-  ],
-  [
-   "21/12/2026",
-   "RE Nº 4.946",
-   "outro",
-   1,
-   1,
-   "515_20261221_24776382.xml"
-  ],
-  [
-   "21/12/2026",
-   "RE Nº 4.947",
-   "outro",
-   7,
-   7,
-   "515_20261221_24776459.xml"
-  ],
-  [
-   "21/12/2026",
-   "RE Nº 4.948",
-   "outro",
-   3,
-   3,
-   "515_20261221_24776460.xml"
-  ],
-  [
-   "29/12/2026",
-   "RE nº 5.024",
-   "outro",
-   11,
-   11,
-   "515_20261229_24804937.xml"
-  ],
-  [
-   "29/12/2026",
-   "RE nº 5.027",
-   "outro",
-   1,
-   1,
-   "515_20261229_24804943.xml"
-  ],
-  [
-   "29/12/2026",
-   "RE nº 5.025",
-   "outro",
-   1,
-   1,
-   "515_20261229_24804940.xml"
-  ],
-  [
-   "29/12/2026",
-   "RE nº 5.026",
-   "outro",
-   6,
-   6,
-   "515_20261229_24804942.xml"
-  ],
-  [
-   "29/12/2026",
-   "RE nº 5.028",
-   "outro",
-   10,
-   10,
-   "515_20261229_24804945.xml"
-  ]
- ],
+ "controle": [],
  "itens": [
   {
    "data": "08/09/2026",
    "ato": "RE nº 3.483",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Companhia Nitro Química Brasileira",
    "cnpj": "61150348001393",
@@ -812,13 +35,13 @@
    "processo": "25351.039024/2026-47",
    "codigo": "5086",
    "expediente": "0213429/26-8",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo CROPCHEM LTDA - 03.625.679/0001-00",
    "arquivo": "515_20260908_24332450.xml"
   },
   {
    "data": "08/09/2026",
    "ato": "RE nº 3.483",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "J.A Moura Goncalves Fertilizantes LTDA",
    "cnpj": "14484238000144",
@@ -826,13 +49,13 @@
    "processo": "25351.116416/2025-56",
    "codigo": "5086",
    "expediente": "0904786/25-1",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo NELLTY DO BRASIL COMÉRCIO, IMPORTAÇÃO, EXPORTAÇÃO, REGULAMENTAÇÃO E REGISTRO LTDA - 05.308.212/0001-54",
    "arquivo": "515_20260908_24332450.xml"
   },
   {
    "data": "08/09/2026",
    "ato": "RE nº 3.483",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "PROPHYTO COMERCIO E SERVICOS LTDA.",
    "cnpj": "07118820000121",
@@ -840,13 +63,13 @@
    "processo": "25351.118361/2025-19",
    "codigo": "5083",
    "expediente": "0914284/25-8",
-   "classificacao": "Não Classificado - Produto Não Classificado",
+   "classificacao": "Não Classificado - Produto Não Classificado PROVENTIS LIFESCIENCE DEFENSIVOS AGRÍCOLAS LTDA. - 14.497.712/0001-72",
    "arquivo": "515_20260908_24332450.xml"
   },
   {
    "data": "08/09/2026",
    "ato": "RE nº 3.483",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Vittia S.A.",
    "cnpj": "45365558000109",
@@ -860,7 +83,7 @@
   {
    "data": "08/09/2026",
    "ato": "RE nº 3.483",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Vittia S.A.",
    "cnpj": "45365558000109",
@@ -868,13 +91,13 @@
    "processo": "25351.003417/2026-12",
    "codigo": "5086",
    "expediente": "0018586/26-1",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo WILLOWOOD AGRISCIENCE REPRESENTAÇÃO COMERCIAL LTDA - 40.503.635/0001-26",
    "arquivo": "515_20260908_24332450.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.562",
-   "resultado": "outro",
+   "resultado": "desistencia",
    "fase": "registro",
    "empresa": "Companhia Nitro Química Brasileira",
    "cnpj": "61150348001393",
@@ -888,7 +111,7 @@
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.562",
-   "resultado": "outro",
+   "resultado": "desistencia",
    "fase": "registro",
    "empresa": "Companhia Nitro Química Brasileira",
    "cnpj": "61150348001393",
@@ -902,7 +125,7 @@
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.562",
-   "resultado": "outro",
+   "resultado": "desistencia",
    "fase": "registro",
    "empresa": "Companhia Nitro Química Brasileira",
    "cnpj": "61150348001393",
@@ -910,13 +133,13 @@
    "processo": "25351.120472/2025-95",
    "codigo": "5086",
    "expediente": "0924404/25-6",
-   "classificacao": "",
+   "classificacao": "CROPCHEM LTDA - 03.625.679/0001-00",
    "arquivo": "515_20260914_24355294.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA S.A.",
    "cnpj": "23255514000274",
@@ -930,7 +153,7 @@
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA S.A.",
    "cnpj": "23255514000274",
@@ -944,7 +167,7 @@
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA S.A.",
    "cnpj": "23255514000274",
@@ -952,13 +175,13 @@
    "processo": "25351.350216/2024-40",
    "codigo": "5138",
    "expediente": "0222096/26-8",
-   "classificacao": "",
+   "classificacao": "INFLORA BIOCIENCIA LTDA - 05.755.199/0001-81",
    "arquivo": "515_20260914_24355296.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "INFLORA BIOCIENCIA LTDA",
    "cnpj": "05755199000181",
@@ -966,13 +189,13 @@
    "processo": "25351.335368/2024-12",
    "codigo": "5138",
    "expediente": "0138018/26-0",
-   "classificacao": "",
+   "classificacao": "LESAFFRE DO BRASIL PRODUTOS ALIMENTCIOS LTDA - 35.829.290/0006-70",
    "arquivo": "515_20260914_24355296.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "LESAFFRE DO BRASIL PRODUTOS ALIMENTCIOS LTDA",
    "cnpj": "35829290000670",
@@ -980,13 +203,13 @@
    "processo": "25351.566467/2019-87",
    "codigo": "5138",
    "expediente": "0521588/26-0",
-   "classificacao": "",
+   "classificacao": "NOOA CIENCIA E TECNOLOGIA AGRICOLA LTDA - 26.142.665/0001-23",
    "arquivo": "515_20260914_24355296.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "NOOA CIENCIA E TECNOLOGIA AGRICOLA LTDA",
    "cnpj": "26142665000123",
@@ -994,13 +217,13 @@
    "processo": "25351.102549/2024-64",
    "codigo": "5138",
    "expediente": "0151390/26-6",
-   "classificacao": "",
+   "classificacao": "NORTOX S/A - 75.263.400/0001-99",
    "arquivo": "515_20260914_24355296.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "NORTOX S/A",
    "cnpj": "75263400000199",
@@ -1008,13 +231,13 @@
    "processo": "25351.666807/2022-74",
    "codigo": "5138",
    "expediente": "0332717/26-7",
-   "classificacao": "",
+   "classificacao": "OMEX AGRIFLUIDS DO BRASIL PRODUTOS AGRÍCOLAS LTDA. - 11.210.387/0001-27",
    "arquivo": "515_20260914_24355296.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "OMEX AGRIFLUIDS DO BRASIL PRODUTOS AGRÍCOLAS LTDA.",
    "cnpj": "11210387000127",
@@ -1022,13 +245,13 @@
    "processo": "25351.503618/2019-96",
    "codigo": "5138",
    "expediente": "0072831/26-0",
-   "classificacao": "",
+   "classificacao": "Oxiquímica Agrociência Ltda - 65.011.967/0001-14",
    "arquivo": "515_20260914_24355296.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "Oxiquímica Agrociência Ltda",
    "cnpj": "65011967000114",
@@ -1036,13 +259,13 @@
    "processo": "25351.547029/2023-04",
    "codigo": "5138",
    "expediente": "0444737/26-0",
-   "classificacao": "",
+   "classificacao": "PROPHYTO COMERCIO E SERVICOS LTDA. - 07.118.820/0001-21",
    "arquivo": "515_20260914_24355296.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "PROPHYTO COMERCIO E SERVICOS LTDA.",
    "cnpj": "07118820000121",
@@ -1050,13 +273,13 @@
    "processo": "25351.846891/2023-99",
    "codigo": "5138",
    "expediente": "0274168/26-0",
-   "classificacao": "",
+   "classificacao": "Stoller do Brasil Ltda. - 54.995.261/0001-18",
    "arquivo": "515_20260914_24355296.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "SUMITOMO CHEMICAL BRASIL INDUSTRIA QUIMICA S.A.",
    "cnpj": "07467822000126",
@@ -1070,7 +293,7 @@
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.563",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "Stoller do Brasil Ltda.",
    "cnpj": "54995261000118",
@@ -1078,13 +301,13 @@
    "processo": "25351.292387/2021-02",
    "codigo": "5138",
    "expediente": "0272070/26-2",
-   "classificacao": "",
+   "classificacao": "SUMITOMO CHEMICAL BRASIL INDUSTRIA QUIMICA S.A. - 07.467.822/0001-26",
    "arquivo": "515_20260914_24355296.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.564",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA",
    "cnpj": "29194673000101",
@@ -1098,7 +321,7 @@
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.564",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA",
    "cnpj": "29194673000101",
@@ -1106,13 +329,13 @@
    "processo": "25351.058440/2025-63",
    "codigo": "5086",
    "expediente": "0521178/25-8",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo HELM DO BRASIL MERCANTIL LTDA - 47.176.755/0001-05",
    "arquivo": "515_20260914_24355297.xml"
   },
   {
    "data": "14/09/2026",
    "ato": "RE N° 3.564",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Indigo Brazil Agricultura Ltda",
    "cnpj": "28689723000169",
@@ -1120,13 +343,153 @@
    "processo": "25351.113515/2025-86",
    "codigo": "5086",
    "expediente": "0888311/25-7",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo PERTERRA INSUMOS AGROPECUÁRIOS S.A - 33.824.613/0001-00",
    "arquivo": "515_20260914_24355297.xml"
   },
   {
    "data": "21/09/2026",
+   "ato": "RE Nº 3.681",
+   "resultado": "aprovado",
+   "fase": "pos",
+   "empresa": "APOENA BIOSOLUÇÕES DO BRASIL EIRELI",
+   "cnpj": "31638886000127",
+   "marca": "BV-BIO SC",
+   "processo": "25351.840467/2023-31",
+   "codigo": "5138",
+   "expediente": "0527139/26-2",
+   "classificacao": "",
+   "arquivo": "515_20260921_24386871.xml"
+  },
+  {
+   "data": "21/09/2026",
+   "ato": "RE Nº 3.681",
+   "resultado": "aprovado",
+   "fase": "pos",
+   "empresa": "APOENA BIOSOLUÇÕES DO BRASIL EIRELI",
+   "cnpj": "31638886000127",
+   "marca": "FORCETY SC",
+   "processo": "25351.840266/2023-33",
+   "codigo": "5138",
+   "expediente": "0527015/26-1",
+   "classificacao": "",
+   "arquivo": "515_20260921_24386871.xml"
+  },
+  {
+   "data": "21/09/2026",
+   "ato": "RE Nº 3.681",
+   "resultado": "aprovado",
+   "fase": "pos",
+   "empresa": "APOENA BIOSOLUÇÕES DO BRASIL EIRELI",
+   "cnpj": "31638886000127",
+   "marca": "T-SHIELD SC",
+   "processo": "25351.840266/2023-33",
+   "codigo": "5138",
+   "expediente": "0526991/26-7",
+   "classificacao": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA LTDA. - 23.255.514/0002-74",
+   "arquivo": "515_20260921_24386871.xml"
+  },
+  {
+   "data": "21/09/2026",
+   "ato": "RE Nº 3.681",
+   "resultado": "aprovado",
+   "fase": "pos",
+   "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA LTDA.",
+   "cnpj": "23255514000274",
+   "marca": "AMANÁ",
+   "processo": "25351.422952/2024-15",
+   "codigo": "5138",
+   "expediente": "0711198/26-8",
+   "classificacao": "",
+   "arquivo": "515_20260921_24386871.xml"
+  },
+  {
+   "data": "21/09/2026",
+   "ato": "RE Nº 3.681",
+   "resultado": "aprovado",
+   "fase": "pos",
+   "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA LTDA.",
+   "cnpj": "23255514000274",
+   "marca": "GLADIADOR",
+   "processo": "25351.142997/2024-09",
+   "codigo": "5138",
+   "expediente": "0724200/26-6",
+   "classificacao": "KOPPERT DO BRASIL HOLDING S.A. - 11.074.190/0001-08",
+   "arquivo": "515_20260921_24386871.xml"
+  },
+  {
+   "data": "21/09/2026",
+   "ato": "RE Nº 3.681",
+   "resultado": "aprovado",
+   "fase": "pos",
+   "empresa": "KOPPERT DO BRASIL HOLDING S.A.",
+   "cnpj": "11074190000108",
+   "marca": "KBR-S39M1-01",
+   "processo": "25351.162103/2023-16",
+   "codigo": "5138",
+   "expediente": "0704788/26-8",
+   "classificacao": "LALLEMAND SOLUÇÕES BIOLÓGICAS LTDA - 27.268.763/0001-74",
+   "arquivo": "515_20260921_24386871.xml"
+  },
+  {
+   "data": "21/09/2026",
+   "ato": "RE Nº 3.681",
+   "resultado": "aprovado",
+   "fase": "pos",
+   "empresa": "LALLEMAND SOLUÇÕES BIOLÓGICAS LTDA",
+   "cnpj": "27268763000174",
+   "marca": "LALGUARD C99 WP",
+   "processo": "25351.164853/2021-52",
+   "codigo": "5138",
+   "expediente": "0655056/26-2",
+   "classificacao": "OXIQUÍMICA AGROCIÊNCIA LTDA. - 65.011.967/0001-14",
+   "arquivo": "515_20260921_24386871.xml"
+  },
+  {
+   "data": "21/09/2026",
+   "ato": "RE Nº 3.681",
+   "resultado": "aprovado",
+   "fase": "pos",
+   "empresa": "OXIQUÍMICA AGROCIÊNCIA LTDA.",
+   "cnpj": "65011967000114",
+   "marca": "MIRA",
+   "processo": "25351.547029/2023-04",
+   "codigo": "5138",
+   "expediente": "0822109/26-3",
+   "classificacao": "TOTAL BIOTECNOLOGIA INDUSTRIA E COMERCIO S.A. - 07.483.401/0001-99",
+   "arquivo": "515_20260921_24386871.xml"
+  },
+  {
+   "data": "21/09/2026",
+   "ato": "RE Nº 3.681",
+   "resultado": "aprovado",
+   "fase": "pos",
+   "empresa": "TOTAL BIOTECNOLOGIA INDUSTRIA E COMERCIO S.A.",
+   "cnpj": "07483401000199",
+   "marca": "BTP 011-19",
+   "processo": "25351.067210/2021-61",
+   "codigo": "5138",
+   "expediente": "0637871/26-0",
+   "classificacao": "",
+   "arquivo": "515_20260921_24386871.xml"
+  },
+  {
+   "data": "21/09/2026",
+   "ato": "RE Nº 3.681",
+   "resultado": "aprovado",
+   "fase": "pos",
+   "empresa": "TOTAL BIOTECNOLOGIA INDUSTRIA E COMERCIO S.A.",
+   "cnpj": "07483401000199",
+   "marca": "SIMETRIA",
+   "processo": "25351.033441/2022-52",
+   "codigo": "5138",
+   "expediente": "0627019/26-9",
+   "classificacao": "",
+   "arquivo": "515_20260921_24386871.xml"
+  },
+  {
+   "data": "21/09/2026",
    "ato": "RE nº 3.676",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA",
    "cnpj": "29194673000101",
@@ -1134,13 +497,13 @@
    "processo": "25351.203690/2025-64",
    "codigo": "5086",
    "expediente": "1460122/25-9",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo CCAB AGRO S.A - 08.938.255/0001-01",
    "arquivo": "515_20260921_24385321.xml"
   },
   {
    "data": "21/09/2026",
    "ato": "RE nº 3.677",
-   "resultado": "outro",
+   "resultado": "reprovado",
    "fase": "pos",
    "empresa": "Total Biotecnologia Industria e Comercio S.A.",
    "cnpj": "07483401000199",
@@ -1154,7 +517,7 @@
   {
    "data": "28/09/2026",
    "ato": "RE Nº 3.792",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA",
    "cnpj": "29194673000101",
@@ -1162,13 +525,13 @@
    "processo": "25351.210576/2025-91",
    "codigo": "5086",
    "expediente": "1493396/25-1",
-   "classificacao": "CATEGORIA 5 - PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO",
+   "classificacao": "CATEGORIA 5 - PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO BIORISK ASSESSORIA E COMÉRCIO DE PRODUTOS AGRÍCOLAS LTDA - 08.911.564/0001-98",
    "arquivo": "515_20260928_24418980.xml"
   },
   {
    "data": "07/10/2026",
    "ato": "RE nº 3.941",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "SIMBIOSE BIOCIENCIAS S/A",
    "cnpj": "08879643000169",
@@ -1176,13 +539,13 @@
    "processo": "25351.146216/2025-28",
    "codigo": "5086",
    "expediente": "1118005/25-2",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo Syncrom Assessoria e Comércio de Produtos Agropecuários Ltda. - 06.876.953/0001-02",
    "arquivo": "515_20261007_24463510.xml"
   },
   {
    "data": "07/10/2026",
    "ato": "RE nº 3.941",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Total Biotecnologia Industria e Comercio S.A.",
    "cnpj": "07483401000199",
@@ -1196,7 +559,7 @@
   {
    "data": "07/10/2026",
    "ato": "RE nº 3.944",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "Ballagro Agro Tecnologia Ltda.",
    "cnpj": "06789993000109",
@@ -1204,13 +567,13 @@
    "processo": "25351.047337/2025-98",
    "codigo": "5138",
    "expediente": "0950727/26-1",
-   "classificacao": "",
+   "classificacao": "Biocaz Ltda. - 08.058.357/0001-32",
    "arquivo": "515_20261007_24463513.xml"
   },
   {
    "data": "07/10/2026",
    "ato": "RE nº 3.944",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "Biocaz Ltda.",
    "cnpj": "08058357000132",
@@ -1218,13 +581,13 @@
    "processo": "25351.312074/2024-12",
    "codigo": "5138",
    "expediente": "0576171/26-3",
-   "classificacao": "",
+   "classificacao": "CROPCHEM LTDA - 03.625.679/0001-00",
    "arquivo": "515_20261007_24463513.xml"
   },
   {
    "data": "07/10/2026",
    "ato": "RE nº 3.944",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "Plant Health Care Insumos Agricolas LTDA",
    "cnpj": "24155104000133",
@@ -1232,13 +595,13 @@
    "processo": "25351.654880/2022-01",
    "codigo": "5138",
    "expediente": "0147146/26-7",
-   "classificacao": "",
+   "classificacao": "SYNGENTA PROTEÇÃO DE CULTIVOS LTDA - 60.744.463/0001-90",
    "arquivo": "515_20261007_24463513.xml"
   },
   {
    "data": "07/10/2026",
    "ato": "RE nº 3.944",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "SYNGENTA PROTEÇÃO DE CULTIVOS LTDA",
    "cnpj": "60744463000190",
@@ -1252,7 +615,7 @@
   {
    "data": "07/10/2026",
    "ato": "RE nº 3.944",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "SYNGENTA PROTEÇÃO DE CULTIVOS LTDA",
    "cnpj": "60744463000190",
@@ -1266,7 +629,7 @@
   {
    "data": "07/10/2026",
    "ato": "RE nº 3.944",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "SYNGENTA PROTEÇÃO DE CULTIVOS LTDA",
    "cnpj": "60744463000190",
@@ -1280,7 +643,7 @@
   {
    "data": "13/10/2026",
    "ato": "RE nº 4.004",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "IHARABRAS S.A INDÚSTRIAS QUÍMICAS",
    "cnpj": "61142550000130",
@@ -1288,13 +651,13 @@
    "processo": "25351.128684/2025-11",
    "codigo": "5087",
    "expediente": "0973203/25-1",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo PILARQUIM BR COMERCIAL LTDA - 00.642.795/0001-31",
    "arquivo": "515_20261013_24481022.xml"
   },
   {
    "data": "13/10/2026",
    "ato": "RE nº 4.004",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Total Biotecnologia Industria e Comercio S.A.",
    "cnpj": "07483401000199",
@@ -1308,7 +671,7 @@
   {
    "data": "13/10/2026",
    "ato": "RE nº 4.004",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Total Biotecnologia Industria e Comercio S.A.",
    "cnpj": "07483401000199",
@@ -1322,7 +685,7 @@
   {
    "data": "13/10/2026",
    "ato": "RE nº 4.006",
-   "resultado": "outro",
+   "resultado": "reprovado",
    "fase": "pos",
    "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA LTDA.",
    "cnpj": "23255514000274",
@@ -1336,7 +699,7 @@
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Ballagro Agro Tecnologia Ltda.",
    "cnpj": "06789993000109",
@@ -1350,7 +713,7 @@
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Ballagro Agro Tecnologia Ltda.",
    "cnpj": "06789993000109",
@@ -1364,7 +727,7 @@
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Ballagro Agro Tecnologia Ltda.",
    "cnpj": "06789993000109",
@@ -1372,13 +735,13 @@
    "processo": "25351.009221/2026-31",
    "codigo": "5086",
    "expediente": "0046072/26-8",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo BRA DEFENSIVOS AGRÍCOLAS LTDA - 07.057.944/0001-44",
    "arquivo": "515_20261026_24545626.xml"
   },
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "GCF BIO DO BRASIL LTDA",
    "cnpj": "26936284000116",
@@ -1392,7 +755,7 @@
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "GCF BIO DO BRASIL LTDA",
    "cnpj": "26936284000116",
@@ -1406,7 +769,7 @@
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "GCF BIO DO BRASIL LTDA",
    "cnpj": "26936284000116",
@@ -1420,7 +783,7 @@
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "GCF BIO DO BRASIL LTDA",
    "cnpj": "26936284000116",
@@ -1428,13 +791,13 @@
    "processo": "25351.153963/2026-01",
    "codigo": "5064",
    "expediente": "0887117/26-1",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo HEMANI AGRO DO BRASIL LTDA - 49.314.609/0001-24",
    "arquivo": "515_20261026_24545626.xml"
   },
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "MORSOLETTO SANTOS & VICENTE CANO LTDA - EPP",
    "cnpj": "00270502000132",
@@ -1442,13 +805,13 @@
    "processo": "25351.058694/2026-62",
    "codigo": "5064",
    "expediente": "0322408/26-1",
-   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo PERTERRA INSUMOS AGROPECUÁRIOS S.A - 33.824.613/0001-00",
    "arquivo": "515_20261026_24545626.xml"
   },
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Total Biotecnologia Industria e Comercio S.A.",
    "cnpj": "07483401000199",
@@ -1462,7 +825,7 @@
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Total Biotecnologia Industria e Comercio S.A.",
    "cnpj": "07483401000199",
@@ -1476,7 +839,7 @@
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Total Biotecnologia Industria e Comercio S.A.",
    "cnpj": "07483401000199",
@@ -1490,7 +853,7 @@
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Total Biotecnologia Industria e Comercio S.A.",
    "cnpj": "07483401000199",
@@ -1498,13 +861,13 @@
    "processo": "25351.103366/2025-47",
    "codigo": "5086",
    "expediente": "0823530/25-6",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo UBY AGROQUÍMICA S.A - 21.320.221/0001-17",
    "arquivo": "515_20261026_24545626.xml"
   },
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "UBY AGROQUÍMICA S.A",
    "cnpj": "21320221000117",
@@ -1512,13 +875,13 @@
    "processo": "25351.152639/2026-68",
    "codigo": "5064",
    "expediente": "0879433/26-4",
-   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5 - Produto Improvável de Causar Dano Agudo YONON BRASIL DEFENSIVOS AGRÍCOLAS LTDA - 47.172.452/0001-14",
    "arquivo": "515_20261026_24545626.xml"
   },
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.207",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "braz e costa produtos biologicos ltda",
    "cnpj": "04200541000114",
@@ -1526,13 +889,13 @@
    "processo": "25351.085126/2026-34",
    "codigo": "5064",
    "expediente": "0470513/26-8",
-   "classificacao": "Não classificado",
+   "classificacao": "Não classificado CHANGQING DO BRASIL PRODUTOS AGRÍCOLAS LTDA. - 45.614.580/0001-45",
    "arquivo": "515_20261026_24545626.xml"
   },
   {
    "data": "26/10/2026",
    "ato": "RE nº 4.210",
-   "resultado": "outro",
+   "resultado": "reprovado",
    "fase": "registro",
    "empresa": "BIOMIX INDUSTRIA E COMERCIO DE INSUMOS ORGANICOS LTDA",
    "cnpj": "72948037000157",
@@ -1546,7 +909,7 @@
   {
    "data": "09/11/2026",
    "ato": "RE Nº 4.338",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "TOTAL BIOTECNOLOGIA INDUSTRIA E COMERCIO S.A.",
    "cnpj": "07483401000199",
@@ -1560,7 +923,7 @@
   {
    "data": "09/11/2026",
    "ato": "RE Nº 4.338",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "TOTAL BIOTECNOLOGIA INDUSTRIA E COMERCIO S.A.",
    "cnpj": "07483401000199",
@@ -1568,13 +931,13 @@
    "processo": "25351.062734/2026-71",
    "codigo": "5086",
    "expediente": "0345058/26-7",
-   "classificacao": "CATEGORIA 5 - PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO",
+   "classificacao": "CATEGORIA 5 - PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO UPL DO BRASIL INDÚSTRIA E COMÉRCIO DE INSUMOS AGROPECUÁRIOS S.A. - 02.794.733/0001-52",
    "arquivo": "515_20261109_24593322.xml"
   },
   {
    "data": "09/11/2026",
    "ato": "RE Nº 4.339",
-   "resultado": "outro",
+   "resultado": "reprovado",
    "fase": "registro",
    "empresa": "Ballagro Agro Tecnologia Ltda.",
    "cnpj": "06789993000109",
@@ -1588,7 +951,7 @@
   {
    "data": "23/11/2026",
    "ato": "RESOLUÇÃO Nº 4.537",
-   "resultado": "outro",
+   "resultado": "desistencia",
    "fase": "registro",
    "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA S.A.",
    "cnpj": "23255514000274",
@@ -1602,7 +965,7 @@
   {
    "data": "23/11/2026",
    "ato": "RESOLUÇÃO Nº 4.537",
-   "resultado": "outro",
+   "resultado": "desistencia",
    "fase": "registro",
    "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA S.A.",
    "cnpj": "23255514000274",
@@ -1616,7 +979,7 @@
   {
    "data": "23/11/2026",
    "ato": "RESOLUÇÃO Nº 4.537",
-   "resultado": "outro",
+   "resultado": "desistencia",
    "fase": "registro",
    "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA S.A.",
    "cnpj": "23255514000274",
@@ -1630,7 +993,7 @@
   {
    "data": "23/11/2026",
    "ato": "RESOLUÇÃO Nº 4.537",
-   "resultado": "outro",
+   "resultado": "desistencia",
    "fase": "registro",
    "empresa": "GÊNICA INOVAÇÃO BIOTECNOLÓGICA S.A.",
    "cnpj": "23255514000274",
@@ -1644,7 +1007,7 @@
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.644",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "BEM DA TERRA BIOLOGICOS LTDA",
    "cnpj": "12306235000195",
@@ -1658,7 +1021,7 @@
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.644",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "BEM DA TERRA BIOLOGICOS LTDA",
    "cnpj": "12306235000195",
@@ -1666,13 +1029,13 @@
    "processo": "25351.131119/2026-11",
    "codigo": "5064",
    "expediente": "0742721/26-4",
-   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo BIORISK ASSESSORIA E COMÉRCIO DE PRODUTOS AGRÍCOLAS LTDA - 08.911.564/0001-98",
    "arquivo": "515_20261130_24674554.xml"
   },
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.644",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA",
    "cnpj": "29194673000101",
@@ -1680,13 +1043,13 @@
    "processo": "25351.132793/2026-13",
    "codigo": "5064",
    "expediente": "0754567/26-5",
-   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo CHDS DO BRASIL COMÉRCIO DE INSUMOS AGRÍCOLAS LTDA - 18.858.234/0001-30",
    "arquivo": "515_20261130_24674554.xml"
   },
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.644",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "IMP BIOINSUMOS LTDA",
    "cnpj": "12641589000277",
@@ -1694,13 +1057,13 @@
    "processo": "25351.140235/2026-21",
    "codigo": "5064",
    "expediente": "0802199/26-7",
-   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo Indigo Brazil Agricultura Ltda - 28.689.723/0001-69",
    "arquivo": "515_20261130_24674554.xml"
   },
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.644",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Indigo Brazil Agricultura Ltda",
    "cnpj": "28689723000169",
@@ -1714,7 +1077,7 @@
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.644",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Indigo Brazil Agricultura Ltda",
    "cnpj": "28689723000169",
@@ -1722,13 +1085,13 @@
    "processo": "25351.241941/2025-17",
    "codigo": "5064",
    "expediente": "1659502/25-0",
-   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo MAXUNITECH DO BRASIL LTDA - 53.309.291/0001-60",
    "arquivo": "515_20261130_24674554.xml"
   },
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.644",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "MS bio biotecnologia e soluções agrícolas ltda",
    "cnpj": "14575397000154",
@@ -1736,13 +1099,13 @@
    "processo": "25351.067566/2026-18",
    "codigo": "5064",
    "expediente": "0375051/26-1",
-   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo PILARQUIM BR COMERCIAL LTDA - 00.642.795/0001-31",
    "arquivo": "515_20261130_24674554.xml"
   },
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.644",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Vitale quimica ltda",
    "cnpj": "11839969000410",
@@ -1756,7 +1119,7 @@
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.644",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Vitale quimica ltda",
    "cnpj": "11839969000410",
@@ -1770,7 +1133,7 @@
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.644",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Vitale quimica ltda",
    "cnpj": "11839969000410",
@@ -1778,13 +1141,13 @@
    "processo": "25351.087273/2026-49",
    "codigo": "5064",
    "expediente": "0482373/26-1",
-   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo",
+   "classificacao": "Categoria 5: Produto Improvável de Causar Dano Agudo Vittia Fertilizantes e Biológicos S.A. - 45.365.558/0001-09",
    "arquivo": "515_20261130_24674554.xml"
   },
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.644",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "registro",
    "empresa": "Vittia Fertilizantes e Biológicos S.A.",
    "cnpj": "45365558000109",
@@ -1798,7 +1161,7 @@
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.646",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "Total Biotecnologia Industria e Comercio S.A.",
    "cnpj": "07483401000199",
@@ -1812,7 +1175,7 @@
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.646",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "rAFAELNETTO M.GARCIA - ME",
    "cnpj": "08899707000193",
@@ -1826,7 +1189,7 @@
   {
    "data": "30/11/2026",
    "ato": "RE nº 4.646",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "rAFAELNETTO M.GARCIA - ME",
    "cnpj": "08899707000193",
@@ -1834,13 +1197,13 @@
    "processo": "25351.110428/2023-13",
    "codigo": "5138",
    "expediente": "0906563/26-7",
-   "classificacao": "",
+   "classificacao": "SUMITOMO CHEMICAL BRASIL INDUSTRIA QUIMICA S.A - 07.467.822/0001-26",
    "arquivo": "515_20261130_24674550.xml"
   },
   {
    "data": "29/12/2026",
    "ato": "RE nº 5.028",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "Ballagro Agro Tecnologia Ltda.",
    "cnpj": "06789993000109",
@@ -1848,13 +1211,13 @@
    "processo": "25351.047337/2025-98",
    "codigo": "5138",
    "expediente": "1009936/26-3",
-   "classificacao": "",
+   "classificacao": "EXCELLENCE INDÚSTRIA E COMÉRCIO DE PRODUTOS BIOLÓGICOS LTDA. - 25.071.206/0002-14",
    "arquivo": "515_20261229_24804945.xml"
   },
   {
    "data": "29/12/2026",
    "ato": "RE nº 5.028",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "EXCELLENCE INDÚSTRIA E COMÉRCIO DE PRODUTOS BIOLÓGICOS LTDA.",
    "cnpj": "25071206000214",
@@ -1868,7 +1231,7 @@
   {
    "data": "29/12/2026",
    "ato": "RE nº 5.028",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "EXCELLENCE INDÚSTRIA E COMÉRCIO DE PRODUTOS BIOLÓGICOS LTDA.",
    "cnpj": "25071206000214",
@@ -1876,13 +1239,13 @@
    "processo": "25351.163177/2018-02",
    "codigo": "5138",
    "expediente": "0558253/26-1",
-   "classificacao": "",
+   "classificacao": "rAFAELNETTO M.GARCIA - ME - 08.899.707/0001-93",
    "arquivo": "515_20261229_24804945.xml"
   },
   {
    "data": "29/12/2026",
    "ato": "RE nº 5.028",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "SOLUBIO TECNOLOGIAS AGRICOLAS S/A",
    "cnpj": "16952307000203",
@@ -1896,7 +1259,7 @@
   {
    "data": "29/12/2026",
    "ato": "RE nº 5.028",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "SOLUBIO TECNOLOGIAS AGRICOLAS S/A",
    "cnpj": "16952307000203",
@@ -1904,13 +1267,13 @@
    "processo": "25351.568449/2023-16",
    "codigo": "5138",
    "expediente": "1182165/25-7",
-   "classificacao": "",
+   "classificacao": "SUMITOMO CHEMICAL BRASIL INDUSTRIA QUIMICA S.A. - 07.467.822/0001-26",
    "arquivo": "515_20261229_24804945.xml"
   },
   {
    "data": "29/12/2026",
    "ato": "RE nº 5.028",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "SUMITOMO CHEMICAL BRASIL INDUSTRIA QUIMICA S.A.",
    "cnpj": "07467822000126",
@@ -1924,7 +1287,7 @@
   {
    "data": "29/12/2026",
    "ato": "RE nº 5.028",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "Total Biotecnologia Industria e Comercio S.A.",
    "cnpj": "07483401000199",
@@ -1938,7 +1301,7 @@
   {
    "data": "29/12/2026",
    "ato": "RE nº 5.028",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "Total Biotecnologia Industria e Comercio S.A.",
    "cnpj": "07483401000199",
@@ -1952,7 +1315,7 @@
   {
    "data": "29/12/2026",
    "ato": "RE nº 5.028",
-   "resultado": "outro",
+   "resultado": "aprovado",
    "fase": "pos",
    "empresa": "rAFAELNETTO M.GARCIA - ME",
    "cnpj": "08899707000193",
@@ -1960,7 +1323,7 @@
    "processo": "25351.409671/2023-88",
    "codigo": "5138",
    "expediente": "0910664/26-9",
-   "classificacao": "",
+   "classificacao": "SOLUBIO TECNOLOGIAS AGRICOLAS S/A - 16.952.307/0002-03",
    "arquivo": "515_20261229_24804945.xml"
   }
  ]

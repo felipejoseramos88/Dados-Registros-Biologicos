@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [identidade.py, cruzar_bases.py, montar_painel_registros.py, mapa_filas_painel.py, depara_registros.py, alvos_registros.py, coleta_cnpj.py, validar_dados.py, dados/ibama_fila_processos.json, dados/ibama_planilha.json, montar_fila_ibama.py, blocos_registros.py, blocos_sipeagro_anvisa.py, ligar_anvisa.py, resumo_registros.py, resumo_mapa.py, dados/depara_manual.json, dados/dou_registros_lacuna.json, registrar_execucoes.py, .github/workflows/cruzamento.yml]
+    paths: [identidade.py, cruzar_bases.py, montar_painel_registros.py, mapa_filas_painel.py, depara_registros.py, alvos_registros.py, coleta_cnpj.py, validar_dados.py, dados/ibama_fila_processos.json, dados/ibama_planilha.json, montar_fila_ibama.py, blocos_registros.py, blocos_sipeagro_anvisa.py, ligar_anvisa.py, resumo_registros.py, resumo_mapa.py, dados/depara_manual.json, dados/dou_registros_lacuna.json, registrar_execucoes.py, "testes/**", .github/workflows/cruzamento.yml]
 concurrency:
   group: cruzamento
   cancel-in-progress: false
@@ -24,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Testes de leitura e das regras de ligação
+        run: python -m unittest discover -s testes -p "test_*.py"
       - name: Cruzar as bases e gerar a conferência
         run: python -u cruzar_bases.py
       - name: Registrar a última execução de cada coleta

@@ -6,13 +6,14 @@ assunto e datas. Por isso serve para confirmar a ligação entre o pedido (Ibama
 
 Formato do anexo, um campo por parágrafo, repetido por empresa (separadas por uma linha de traços):
     RAZÃO SOCIAL - CNPJ / marca / processo / código - assunto, expediente / classificação toxicológica
-Controle: todo número de processo que aparece no anexo tem de virar um item; a diferença aparece em `controle`.
+O número do processo sai com ou sem pontuação (25351.840467/2023-31 ou 25351840467202331); aqui fica sempre com pontuação.
+Controle: todo número de processo e toda petição de biológico que aparecem no anexo têm de estar em um item; a diferença aparece em `controle`.
 Saída: dados/dou_anvisa_toxicologia.json."""
 import collections, json, os, re
 
 ENTRADA, SAIDA = "dados/dou_anvisa_bruto.json", "dados/dou_anvisa_toxicologia.json"
-PROC = re.compile(r"\b(2\d{4}\.?\d{6}/\d{4}-\d{2})\b")
-SO_PROC = re.compile(r"^\W*2\d{4}\.?\d{6}/\d{4}-\d{2}\W*$")
+PROC = re.compile(r"(?<!\d)(2\d{4}\.?\d{6}/?\d{4}-?\d{2})(?!\d)")
+SO_PROC = re.compile(r"^\W*2\d{4}\.?\d{6}/?\d{4}-?\d{2}\W*$")
 CNPJ = re.compile(r"\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}")
 TRACOS = re.compile(r"^[-_–—\s]{8,}$")
 PETICAO = re.compile(r"^(\d{4,5})\s*[-–—]\s*(.+?),?\s*(\d{6,8}/\d{2}-\d)")
@@ -21,9 +22,14 @@ REGISTRO = {"5064", "5081", "5082", "5083", "5084", "5086", "5087", "5089", "509
 BIOLOGICOS = REGISTRO | {"5138"}
 
 
+def numero(processo):
+    d = re.sub(r"\D", "", processo)
+    return f"{d[:5]}.{d[5:11]}/{d[11:15]}-{d[15:]}"
+
+
 def tipo_da_resolucao(texto):
     """Resultado que a resolução dá a todos os itens do anexo, pelo artigo 1º."""
-    m = re.search(r"Art\.?\s*1[ºo°]?(.*?)(?:Art\.?\s*2|$)", texto, re.S | re.I)
+    m = re.search(r"\bArt\.?\s*1\s*[ºo°](.*?)(?:\bArt\.?\s*2\s*[ºo°]|\bANEXO\b|$)", texto, re.S)   # "art.114", do cabeçalho, não tem o sinal de ordinal
     t = m.group(1) if m else texto[:900]
     if re.search(r"Registro Especial Tempor[áa]rio|\bRET\b", t): return "ret"
     if re.search(r"desist[êe]ncia", t, re.I): return "desistencia"
@@ -34,10 +40,12 @@ def tipo_da_resolucao(texto):
 
 
 def itens_do_anexo(paragrafos):
-    """Lista de itens do anexo, na ordem em que saíram."""
+    """Lista de itens do anexo, na ordem em que saíram, e quantas petições de biológico do anexo ficaram fora deles."""
     ini = next((i for i, p in enumerate(paragrafos) if re.match(r"^\W*ANEXO\b", p, re.I)), None)
-    if ini is None: return []
-    corpo, itens, empresa, cnpj = paragrafos[ini + 1:], [], "", ""
+    if ini is None: return [], 0
+    # às vezes a marca, o processo e a petição saem no mesmo parágrafo: separa em volta do número do processo
+    corpo = [x.strip() for p in paragrafos[ini + 1:] for x in (PROC.split(p) if PROC.search(p) else [p]) if x and x.strip(" -–—:;.")]
+    itens, empresa, cnpj = [], "", ""
     for i, p in enumerate(corpo):
         c = CNPJ.search(p)
         if c and not PROC.search(p):
@@ -49,24 +57,29 @@ def itens_do_anexo(paragrafos):
         if fim < len(corpo) and SO_PROC.match(corpo[fim]): fim -= 1
         bloco = corpo[i + 1:fim]
         pets = [m.groups() for m in (PETICAO.match(x) for x in bloco) if m]
-        itens.append({"empresa": empresa, "cnpj": cnpj, "marca": marca, "processo": PROC.search(p).group(1),
+        itens.append({"empresa": empresa, "cnpj": cnpj, "marca": marca, "processo": numero(PROC.search(p).group(1)),
                       "peticoes": [[a, re.sub(r"\s+", " ", b).strip(" ,"), e] for a, b, e in pets],
                       "classificacao": " ".join(x for x in bloco if not PETICAO.match(x))})
-    return itens
+    codigos = [m.group(1) for m in map(PETICAO.match, corpo) if m], [p[0] for x in itens for p in x["peticoes"]]
+    no_anexo, lidas = (sum(c in BIOLOGICOS for c in lista) for lista in codigos)
+    return itens, no_anexo - lidas
 
 
 def extrair(bruto):
     itens, controle, tipos = [], [], collections.Counter()
     for r in bruto["resolucoes"]:
-        ps = r["paragrafos"]; texto = "\n".join(ps); tipo = tipo_da_resolucao(texto); tipos[tipo] += 1
-        if tipo == "ret": continue            # experimento, sem marca comercial
-        todos = itens_do_anexo(ps)
+        ps = r["paragrafos"]; texto = "\n".join(ps)
+        tipo = "consulta pública" if re.match(r"\W*consulta", r["identifica"], re.I) else "retificação" if re.match(r"\W*retifica", r["identifica"], re.I) else tipo_da_resolucao(texto)
+        tipos[tipo] += 1
+        if tipo in ("ret", "consulta pública"): continue     # experimento, sem marca comercial, e proposta de norma
+        todos, soltas = itens_do_anexo(ps)
         ini = next((i for i, p in enumerate(ps) if re.match(r"^\W*ANEXO\b", p, re.I)), len(ps))
         no_anexo = len(PROC.findall("\n".join(ps[ini + 1:])))
         ato = re.sub(r"(?i)^resolu[çc][ãa]o\s*-?\s*RE\s*", "RE ", re.split(r",\s*DE\b", r["identifica"], flags=re.I)[0]).strip()
         bios = [x for x in todos if any(p[0] in BIOLOGICOS for p in x["peticoes"])]
-        if no_anexo != len(todos) or tipo in ("outro", "sem efeito"):
-            controle.append([r["data"], ato, tipo, no_anexo, len(todos), r["arquivo"]])
+        if tipo == "retificação" and not any(m.group(1) in BIOLOGICOS for m in map(PETICAO.match, ps) if m): continue   # correção de produto químico
+        if no_anexo != len(todos) or soltas or tipo in ("outro", "sem efeito", "retificação"):
+            controle.append([r["data"], ato, tipo, no_anexo, len(todos), r["arquivo"], soltas])
         for x in bios:
             cod, assunto, exp = next(p for p in x["peticoes"] if p[0] in BIOLOGICOS)
             itens.append({"data": r["data"], "ato": ato, "resultado": tipo, "fase": "registro" if cod in REGISTRO else "pos", "empresa": x["empresa"], "cnpj": x["cnpj"],

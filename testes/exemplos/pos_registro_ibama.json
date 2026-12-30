@@ -1,0 +1,696 @@
+{
+ "_sobre": "Linhas reais das bases públicas lidas em 30/12/2026: pedidos que o Ibama já mostra no pós-registro, com outra marca ou com a mesma, e as fontes que dizem (ou não) o número do registro.",
+ "ibama_fila_processos.json": {
+  "lidoEm": "30/12/2026",
+  "colunas": [
+   "etapa",
+   "produto",
+   "empresa",
+   "filaIbama",
+   "posicao",
+   "situacaoIbama",
+   "processoIbama",
+   "ano",
+   "processoMapa",
+   "listas",
+   "agente",
+   "filaMapa",
+   "posicaoMapa",
+   "situacaoMapa",
+   "obs"
+  ],
+  "colunasRegistrados": [
+   "produto",
+   "empresa",
+   "filaIbama",
+   "processoIbama",
+   "ano",
+   "processoMapa",
+   "listas"
+  ],
+  "registrados": [],
+  "encerrados": [],
+  "pendentes": [
+   [
+    "ibama",
+    "SHANEMA, TENSHI, NUC",
+    "PI AGSCIENCES",
+    "Biológicos",
+    17,
+    "Aguardando análise técnica",
+    "02001.041220/2026-56",
+    2026,
+    "21016.000859/2026-67",
+    "",
+    "Extratos e outros",
+    "Bioinsumos",
+    62,
+    "Na fila",
+    ""
+   ],
+   [
+    "mapa",
+    "BTP 170-21",
+    "TOTAL",
+    "Biológicos",
+    null,
+    "Concluído",
+    "02001.035532/2023-88",
+    2023,
+    "",
+    "",
+    "",
+    "",
+    null,
+    "",
+    ""
+   ],
+   [
+    "mapa",
+    "COGREGGA PRO",
+    "GÊNICA",
+    "Biológicos",
+    null,
+    "Concluído",
+    "02001.009711/2024-41",
+    2024,
+    "",
+    "",
+    "",
+    "",
+    null,
+    "",
+    ""
+   ],
+   [
+    "mapa",
+    "DEF-MIC-067-23A",
+    "TOTAL",
+    "Biológicos",
+    null,
+    "Concluído",
+    "02001.010351/2025-19",
+    2025,
+    "21016.002039/2025-29",
+    "Ago/2026 nº 25",
+    "Pseudomonas",
+    "Bioinsumos",
+    null,
+    "EPA emitido",
+    ""
+   ],
+   [
+    "mapa",
+    "GNC004B",
+    "GÊNICA",
+    "Biológicos",
+    null,
+    "Concluído",
+    "02001.017525/2024-85",
+    2024,
+    "",
+    "",
+    "",
+    "",
+    null,
+    "",
+    ""
+   ],
+   [
+    "mapa",
+    "HARVESTHOLD FRESH",
+    "PROPHYTO",
+    "Biológicos",
+    null,
+    "Concluído",
+    "02001.041771/2023-77",
+    2023,
+    "",
+    "",
+    "",
+    "",
+    null,
+    "",
+    ""
+   ],
+   [
+    "mapa",
+    "OXYMAX",
+    "AVGUST",
+    "Biológicos",
+    null,
+    "Concluído",
+    "02001.024520/2023-28",
+    2023,
+    "",
+    "",
+    "",
+    "",
+    null,
+    "",
+    ""
+   ],
+   [
+    "mapa",
+    "SANKARI",
+    "GLOBACHEM",
+    "Biológicos",
+    null,
+    "Concluído",
+    "02001.000182/2023-39",
+    2023,
+    "",
+    "",
+    "",
+    "",
+    null,
+    "",
+    ""
+   ],
+   [
+    "mapa",
+    "SIGOLI",
+    "GLOBACHEM",
+    "Biológicos",
+    null,
+    "Concluído",
+    "02001.043283/2023-02",
+    2023,
+    "",
+    "",
+    "",
+    "",
+    null,
+    "",
+    ""
+   ]
+  ]
+ },
+ "ibama_planilha.json": {
+  "colunas": [
+   "posicao",
+   "produto",
+   "empresa",
+   "situacao",
+   "processo",
+   "protocolo",
+   "ingrediente",
+   "tipo",
+   "atualizadoEm",
+   "obs"
+  ],
+  "filas": {
+   "Biológicos": {
+    "linhas": [
+     [
+      null,
+      "SANKARI",
+      "GLOBACHEM",
+      "Concluído",
+      "02001.000182/2023-39",
+      "03/01/2023",
+      "Ácido Nonanóico",
+      "Bioquímico",
+      "07/10/2024",
+      ""
+     ],
+     [
+      null,
+      "OXYMAX",
+      "AVGUST",
+      "Concluído",
+      "02001.024520/2023-28",
+      "12/07/2023",
+      "Oxymatrine",
+      "Fitoquímico",
+      "22/06/2026",
+      "Extensão de prazo até 24/03/2026"
+     ],
+     [
+      null,
+      "BTP 170-21",
+      "TOTAL",
+      "Concluído",
+      "02001.035532/2023-88",
+      "19/10/2023",
+      "Melaleuca alternifolia",
+      "Fitoquímico",
+      "22/04/2024",
+      ""
+     ],
+     [
+      null,
+      "HARVESTHOLD FRESH",
+      "PROPHYTO",
+      "Concluído",
+      "02001.041771/2023-77",
+      "13/12/2023",
+      "1-metilciclopropeno",
+      "Bioquímico",
+      "22/04/2025",
+      ""
+     ],
+     [
+      null,
+      "SIGOLI",
+      "GLOBACHEM",
+      "Concluído",
+      "02001.043283/2023-02",
+      "22/12/2023",
+      "Ácido Nonanóico",
+      "Bioquímico",
+      "07/10/2024",
+      ""
+     ],
+     [
+      null,
+      "COGREGGA PRO",
+      "GÊNICA",
+      "Concluído",
+      "02001.009711/2024-41",
+      "28/03/2024",
+      "Trichoderma asperellum",
+      "Microbiológico",
+      "07/10/2024",
+      ""
+     ],
+     [
+      null,
+      "GNC004B",
+      "GENICA",
+      "Concluído",
+      "02001.017525/2024-85",
+      "10/06/2024",
+      "Bacillus amyloliquefaciens + Bacillus licheniformis + Bacillus subtilis + Bacillus velezensis + Priestia megaterium",
+      "Microbiológico",
+      "31/12/2024",
+      ""
+     ],
+     [
+      null,
+      "DEF-MIC-067-23A",
+      "TOTAL",
+      "Concluído",
+      "02001.010351/2025-19",
+      "28/03/2025",
+      "Pseudomonas fluorescens",
+      "Microbiológico",
+      "06/02/2026",
+      "MAPA Ato 62"
+     ],
+     [
+      17,
+      "SHANEMA, TENSHI, NUC",
+      "PI AGSCIENCES",
+      "Aguardando análise técnica",
+      "02001.041220/2026-56",
+      "17/11/2026",
+      "",
+      "",
+      "17/11/2026",
+      "PTE"
+     ]
+    ]
+   },
+   "Fitorg": {
+    "linhas": []
+   }
+  },
+  "posRegistro": {
+   "linhas": [
+    [
+     null,
+     "SANKARI *",
+     "GLOBACHEM",
+     "Concluído",
+     "02001.000182/2023-39",
+     "03/06/2025",
+     "",
+     "",
+     "31/12/2025",
+     ""
+    ],
+    [
+     null,
+     "SIGOLI *",
+     "GLOBACHEM",
+     "Concluído",
+     "02001.043283/2023-02",
+     "03/06/2025",
+     "",
+     "",
+     "09/01/2025",
+     ""
+    ],
+    [
+     null,
+     "SANKARI *",
+     "GLOBACHEM",
+     "Concluído",
+     "02001.000182/2023-39",
+     "08/09/2025",
+     "",
+     "",
+     "31/12/2025",
+     ""
+    ],
+    [
+     null,
+     "SIGOLI *",
+     "GLOBACHEM",
+     "Concluído",
+     "02001.043283/2023-02",
+     "08/09/2025",
+     "",
+     "",
+     "09/01/2026",
+     ""
+    ],
+    [
+     null,
+     "HARVESTHOLD FRESH*",
+     "PROPHYTO",
+     "Concluído",
+     "02001.041771/2023-77",
+     "23/09/2025",
+     "",
+     "",
+     "19/05/2026",
+     ""
+    ],
+    [
+     null,
+     "QUORUM",
+     "TOTAL",
+     "Concluído",
+     "02001.035532/2023-88",
+     "02/03/2026",
+     "",
+     "",
+     "20/08/2026",
+     ""
+    ],
+    [
+     null,
+     "DULIA PRO",
+     "GÊNICA",
+     "Concluído",
+     "02001.017525/2024-85",
+     "06/03/2026",
+     "",
+     "",
+     "30/07/2026",
+     ""
+    ],
+    [
+     null,
+     "HARVESTHOLD FRESH*",
+     "VIGNA",
+     "Concluído",
+     "02001.041771/2023-77",
+     "20/03/2026",
+     "",
+     "",
+     "19/05/2026",
+     ""
+    ],
+    [
+     25,
+     "DEF-MIC-067-23A",
+     "TOTAL BIOTECNOLOGIA",
+     "Aguardando análise técnica",
+     "02001.010351/2025-19",
+     "30/06/2026",
+     "",
+     "",
+     "30/06/2026",
+     ""
+    ],
+    [
+     33,
+     "GLADIADOR",
+     "GENICA",
+     "Aguardando análise técnica",
+     "02001.009711/2024-41",
+     "21/07/2026",
+     "",
+     "",
+     "21/07/2026",
+     ""
+    ],
+    [
+     42,
+     "OXYMAX; AMANTIK",
+     "AVGUST",
+     "Aguardando análise técnica",
+     "02001.024520/2023-28",
+     "19/08/2026",
+     "",
+     "",
+     "19/08/2026",
+     ""
+    ],
+    [
+     58,
+     "SHANEMA, TENSHI, NUC",
+     "PI AGSCIENCES",
+     "Aguardando análise técnica",
+     "02001.041220/2026-56",
+     "03/12/2026",
+     "",
+     "",
+     "03/12/2026",
+     ""
+    ]
+   ]
+  }
+ },
+ "agrofit_bio_produtos.json": {
+  "colunas": [
+   "registro",
+   "marca",
+   "ingrediente ativo",
+   "titular",
+   "grupo",
+   "nº culturas",
+   "nº pragas"
+  ],
+  "produtos": [
+   [
+    "14726",
+    "BTP 170-21A",
+    "Melaleuca alternifolia, Extrato de folhas (terpenos) (309.62 g/L)",
+    "Total Biotecnologia Industria e Comercio S/A - Curitiba/PR",
+    "Extratos e bioquímicos",
+    3,
+    3
+   ],
+   [
+    "27220",
+    "Congregga",
+    "Trichoderma asperellum, isolado CBMAI 1622* (Produto Microbiológico) (100 g/kg)",
+    "Genica Inovação Biotecnologica S.A.. - Planta 2/Piracicaba/SP",
+    "Trichoderma",
+    1,
+    1
+   ],
+   [
+    "04325",
+    "Congregga PRO",
+    "Trichoderma asperellum , isolado T2 (Biológico) (50 g/kg)",
+    "Genica Inovação Biotecnologica S.A.. - Planta 2/Piracicaba/SP",
+    "Trichoderma",
+    1,
+    2
+   ],
+   [
+    "08725",
+    "Dulia PRO",
+    "Bacillus amyloliquefaciens , Cepa Ba30 (Biológico) (10 g/L) + Bacillus licheniformis , Cepa GNC004A (Biológico) (20 g/L)",
+    "Genica Inovação Biotecnologica S.A.. - Planta 2/Piracicaba/SP",
+    "Bactérias (Bacillus e outras)",
+    1,
+    2
+   ],
+   [
+    "34425",
+    "Gladiador",
+    "Trichoderma asperellum, isolado CBMAI 1622* (Produto Microbiológico) (50 g/kg)",
+    "Genica Inovação Biotecnologica S.A.. - Planta 2/Piracicaba/SP",
+    "Trichoderma",
+    1,
+    2
+   ],
+   [
+    "23325",
+    "Quorum",
+    "Melaleuca alternifolia, Extrato de folhas (terpenos) (309.62 g/L)",
+    "Total Biotecnologia Industria e Comercio S/A - Curitiba/PR",
+    "Extratos e bioquímicos",
+    3,
+    4
+   ]
+  ]
+ },
+ "mapa_registros_concedidos_bio.json": {
+  "produtos": [
+   {
+    "registro": "8725",
+    "processo": "21016.004319/2024-91",
+    "protocolo": "10/06/2024",
+    "marca": "DULIA PRO",
+    "ingrediente": "Bacillus amyloliquefaciens, Cepa Ba30; Bacillus licheniformis, Cepa GNC004A; Bacillus subtilis, Cepa Bs34; Bacillus velezensis, Cepa GNC004C; Bacillus subtilis, Cepa BSS; Priestia megaterium, Cepa PM60",
+    "tipo": "Bio",
+    "empresa": "Gênica",
+    "aprovacao": "01/04/2025",
+    "dias": "295",
+    "aba": "2025"
+   },
+   {
+    "registro": "17825",
+    "processo": "21016.005045/2024-57",
+    "protocolo": "05/07/2024",
+    "marca": "GNC004C",
+    "ingrediente": "Bacillus amyloliquefaciens (Ba30); Bacillus licheniformis (GNC004A); Bacillus subtilis (Bs34); Bacillus velezensis (GNC004C); Bacillus pumilus (BPU)​",
+    "tipo": "Bio",
+    "empresa": "Gênica",
+    "aprovacao": "14/05/2025",
+    "dias": "313",
+    "aba": "2025"
+   },
+   {
+    "registro": "34425",
+    "processo": "21016.002311/2024-90",
+    "protocolo": "28/03/2024",
+    "marca": "GNC006B",
+    "ingrediente": "Trichoderma asperellum (CBMAI 1622)",
+    "tipo": "Bio",
+    "empresa": "Gênica",
+    "aprovacao": "26/08/2025",
+    "dias": "516",
+    "aba": "2025"
+   },
+   {
+    "registro": "27220",
+    "processo": "21000.042285/2020-88",
+    "protocolo": "01/07/2020",
+    "marca": "Congregga",
+    "ingrediente": "Trichoderma asperellum",
+    "tipo": "Bio/Org",
+    "empresa": "GENICA",
+    "aprovacao": "07/12/2020",
+    "dias": "159",
+    "aba": "2020"
+   }
+  ]
+ },
+ "mapa_filas_cgaa.json": {
+  "itens": []
+ },
+ "dou_registros_cgaa.json": {
+  "concedidos": [],
+  "pedidos": [],
+  "pleitos": [],
+  "posRegistro": [
+   {
+    "ato": "53",
+    "publicacao": "03/09/2026",
+    "fonte": "DOU seção 1 · INLABS",
+    "item": 65,
+    "tipo": "Importação (empresa autorizada ou excluída)",
+    "registro": "37624",
+    "produto": "Sigoli, Alkidi",
+    "processo": "21000.068203/2026-11",
+    "resumo": "Foi aprovada a exclusão da empresa Sowin Agronegócio Ltda, CPJ Nº 48.644.897/0001-12-São Paulo/SP, e suas Filiais: CNPJ Nº 48.644.897/0002-01-Paulínia/SP, CNPJ Nº 48.644.897/0003-84-Cuiabá/MT, CNPJ Nº 48.644.897/0004-65-Luis Eduardo Magalhães/BA, como importador do produto Sigoli, Alkidi, registro nº 37624, conforme processo nº 21000.068203/2026-11"
+   },
+   {
+    "ato": "53",
+    "publicacao": "03/09/2026",
+    "fonte": "DOU seção 1 · INLABS",
+    "item": 84,
+    "tipo": "Fábrica incluída ou excluída",
+    "registro": "37624",
+    "produto": "Sigoli, Alkidi",
+    "processo": "21000.068819/2026-91",
+    "resumo": "Foi aprovada a inclusão do formulador Indústrias Químicas Lorena Ltda-Roseira/SP, no produto Sigoli, Alkidi, registro nº 37624, conforme processo nº 21000.068819/2026-91"
+   },
+   {
+    "ato": "53",
+    "publicacao": "03/09/2026",
+    "fonte": "DOU seção 1 · INLABS",
+    "item": 102,
+    "tipo": "Fábrica incluída ou excluída",
+    "registro": "33424",
+    "produto": "Sankari, Pulvini",
+    "processo": "21000.068834/2026-30",
+    "resumo": "Foi aprovada a inclusão do formulador Indústrias Químicas Lorena Ltda-Roseira/SP, no produto Sankari, Pulvini, registro nº 33424, conforme processo nº 21000.068834/2026-30"
+   },
+   {
+    "ato": "64",
+    "publicacao": "20/10/2026",
+    "fonte": "DOU seção 1 · INLABS",
+    "item": 6,
+    "tipo": "Fábrica incluída ou excluída",
+    "registro": "26726",
+    "produto": "Oxymax, Amantik",
+    "processo": "21000.078577/2026-44",
+    "resumo": "Foi aprovada a inclusão dos formuladores August Inc, endereço 1, Zavodskaya Street, Vurnary Settlement - Chuvash Republic, 429220, Rússia, CJSC August-Bel, endereço A utility building with an entrance checkpoint on the territory of CJSC \"August-Bel\", 18 Dukora Village Council, Pukhovichi District - Minsk Region, 222840, Bielorrússia, LLC August-Alabuga, endereço Building 6/5, SH-2 Street - (Alabuga SEZ), Yelabuzhskiy"
+   },
+   {
+    "ato": "70",
+    "publicacao": "10/11/2026",
+    "fonte": "DOU seção 1 · INLABS",
+    "item": 12,
+    "tipo": "Fábrica incluída ou excluída",
+    "registro": "37624",
+    "produto": "Sigoli, Alkidi",
+    "processo": "21000.083487/2026-75",
+    "resumo": "Foi aprovada a inclusão de manipulador Alpha Pack Ltda-Barueri/SP, no produto Sigoli, Alkidi, registro nº 37624, conforme processo nº 21000.083487/2026-75"
+   },
+   {
+    "ato": "70",
+    "publicacao": "10/11/2026",
+    "fonte": "DOU seção 1 · INLABS",
+    "item": 98,
+    "tipo": "Nova cultura ou alvo",
+    "registro": "28725",
+    "produto": "Harvesthold Fresh",
+    "processo": "21016.002001/2026-37",
+    "resumo": "Foram aprovadas as alterações nas recomendações de uso do produto, com a inclusão da cultura Lima-ácida, no produto Harvesthold Fresh, registro nº 28725, conforme processo nº 21016.002001/2026-37"
+   },
+   {
+    "ato": "72",
+    "publicacao": "18/11/2026",
+    "fonte": "DOU seção 1 · INLABS",
+    "item": 19,
+    "tipo": "Fábrica incluída ou excluída",
+    "registro": "33424",
+    "produto": "SANKARI, Pulvini",
+    "processo": "21000.086086/2026-77",
+    "resumo": "Foi aprovada a inclusão do formulador Alpha Pack Ltda-Barueri/SP, no produto SANKARI, Pulvini, registro nº 33424, conforme processo nº 21000.086086/2026-77"
+   },
+   {
+    "ato": "72",
+    "publicacao": "18/11/2026",
+    "fonte": "DOU seção 1 · INLABS",
+    "item": 70,
+    "tipo": "Importação (empresa autorizada ou excluída)",
+    "registro": "26726",
+    "produto": "OxyMax, Amantik",
+    "processo": "21000.086748/2026-17",
+    "resumo": "Autorizamos a empresa Bio Controle Métodos de Controle de Pragas Ltda, CNPJ Nº 01.841.604-0001/23-Indaiatuba/SP, a importar o produto OxyMax, Amantik, registro nº 26726, conforme processo nº 21000.086748/2026-17"
+   },
+   {
+    "ato": "72",
+    "publicacao": "18/11/2026",
+    "fonte": "DOU seção 1 · INLABS",
+    "item": 70,
+    "tipo": "Importação (empresa autorizada ou excluída)",
+    "registro": "26726",
+    "produto": "OxyMax, Amantik",
+    "processo": "21000.086748/2026-17",
+    "resumo": "Autorizamos a empresa Bio Controle Métodos de Controle de Pragas Ltda, CNPJ Nº 01.841.604-0001/23-Indaiatuba/SP, a importar o produto OxyMax, Amantik, registro nº 26726, conforme processo nº 21000.086748/2026-17"
+   }
+  ]
+ }
+}

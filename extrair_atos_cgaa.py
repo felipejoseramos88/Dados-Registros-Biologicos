@@ -7,6 +7,10 @@ Leitura completa: em cada ato, o número de itens do texto é contado por uma ma
 lidos (itensTexto e itensLidos). validar_dados.py reprova ato de concessão ou de pedidos lido com zero itens e avisa
 quando falta algum.
 
+Item tornado sem efeito por ato posterior não conta como registro nem como pedido: sai de "concedidos" e de "pedidos" e fica em
+"semEfeito", com o ato que o desfez. Quando o ato desfeito é o inteiro, vale a edição do Diário Oficial citada no texto; se os mesmos
+itens também saíram em outra edição que continua valendo, eles contam por ela.
+
 Biológico, em registro concedido ou pedido (campo criterio):
   agente       · o ato informa o agente biológico em "Nome científico", "Nome comum" ou "Ingrediente ativo";
   classe       · a classe de uso informada no pedido é de produto biológico, bioquímico ou semioquímico;
@@ -31,7 +35,7 @@ MESES = {m: i for i, m in enumerate("janeiro fevereiro março abril maio junho j
 # início de item de concessão. O Diário Oficial varia a grafia: "1-a)", "01 - a)", "45--a.", "68.-a.", "7a."
 ITEM_CONC = re.compile(r"\s0?(\d{1,3})\s*\.?\s*[-–—]{0,2}\s*a\s*[\)\.]\s*(?=Titular|Nome do requerente|Requerente|[^:]{3,170}?CNPJ)")
 ITEM_PED = re.compile(r"\s0?(\d{1,3})\s*\.{1,2}\s*Motivo da solicita[çc][ãa]o:\s*")
-ITEM_POS = re.compile(r"\s(?=\d{1,3}\s*\.{1,2}\s*(?:De\s?ac\s?ordo|Tornamos))")
+ITEM_POS = re.compile(r"\s(?=\d{1,3}\s*\.{1,2}\s*(?:De\s?ac\s?ordo|Torna(?:mos)?\b))")
 # data do protocolo no MAPA, escrita logo depois do número do processo: "protocolado em 18/07/2025", "Data de protocolo do processo 30/06/2025"
 PROT_CONC = re.compile(r"processo n[ºo°]\s*[\d.]+/\d{4}-\d{2}\s*[.,;]?\s*(?:protocolad\w*(?:\s+em)?|Data de protocolo(?:\s+do processo)?)\s*[.:]?\s*"
                        r"(\d{2})/(\d{2})[/ ]\s?(\d{4}|\d{2})\b", re.I)
@@ -77,6 +81,14 @@ def protocolo_concessao(it):
 def data_extenso(s):
     m = re.search(r"(\d{1,2})º? de ([a-zç]+) de (\d{4})", s or "", re.I)
     return f"{int(m.group(1)):02d}/{MESES[m.group(2).lower()]:02d}/{m.group(3)}" if m and m.group(2).lower() in MESES else ""
+
+
+def ato_desfeito(texto):
+    """Ato inteiro tornado sem efeito: (número, data de assinatura, data da edição do Diário Oficial, quando o texto diz)."""
+    m = re.search(r"sem efeito\s+o Ato\s*(?:n[ºo°])?\s*(\d+)\s*,?\s*de\s+(\d{1,2}º? de [a-zç]+ de \d{4})(.*)", texto, re.I | re.S)
+    if not m: return None
+    ed = re.match(r".{0,40}?publicad[oa].{0,60}?(\d{2}/\d{2}/\d{4}|\d{1,2}º? de [a-zç]+ de \d{4})", m.group(3), re.I | re.S)
+    return m.group(1), data_extenso(m.group(2)), (dd(ed.group(1)) or data_extenso(ed.group(1))) if ed else ""
 
 
 def cnpj8(s):
@@ -132,7 +144,7 @@ def resumo_item(texto):
 
 
 concedidos, pedidos, atos, posreg, pleitos = [], [], [], [], []
-anulacoes, retificacoes = [], []
+anulacoes, atos_desfeitos, retificacoes = [], [], []
 bruto = json.load(open(ENT, encoding="utf-8"))
 for a in bruto["atos"]:
     if "Agrot" not in a["categoria"]:
@@ -184,10 +196,12 @@ for a in bruto["atos"]:
         itens = [(int(m.group(1)), m.group(2)) for m in itens if m]
         no_texto, lidos = max([i for i, _ in itens] or [0]), len({i for i, _ in itens})
         for item, texto in itens:
-            if texto.startswith("Tornamos"):
+            if texto.startswith("Torna"):
+                pelo, inteiro = {"em": base["publicacao"], "peloAto": num, "peloItem": item}, ato_desfeito(texto)
+                if inteiro: atos_desfeitos.append({"ato": inteiro[0], "assinatura": inteiro[1], "edicao": inteiro[2], **pelo}); continue
                 alvo = re.search(r"Ato\s*(?:n[ºo°])?\s*(\d+)|\bdo\s+(\d+)\s*,", texto)
                 for x in re.findall(r"\d+", (re.search(r"ite(?:m|ns)\s*([\d\s,e]+)", texto) or [None, ""])[1]):
-                    if alvo: anulacoes.append({"ato": alvo.group(1) or alvo.group(2), "item": int(x), "em": base["publicacao"], "peloAto": num, "peloItem": item})
+                    if alvo: anulacoes.append({"ato": alvo.group(1) or alvo.group(2), "item": int(x), **pelo})
                 continue
             corpo = resumo_item(texto)
             pleitos += ler_pleito(corpo, base, item)
@@ -216,11 +230,20 @@ for r in retificacoes:
     antes = len(pleitos)
     pleitos = [p for p in pleitos if not (p["ato"] == r["ato"] and p["item"] == r["item"] and p["publicacao"] == r["publicacao"])]
     if novos or len(pleitos) < antes: pleitos += novos
-# itens tornados sem efeito por ato posterior
+# itens tornados sem efeito por ato posterior, um a um ou com o ato inteiro
+por_ato = lambda x: {"em": x["em"], "ato": x["peloAto"], "item": x["peloItem"]}
 for x in anulacoes:
-    for p in pleitos + posreg:
-        if p["ato"] == x["ato"] and p["item"] == x["item"] and ordem(p["publicacao"]) < ordem(x["em"]):
-            p["semEfeito"] = {"em": x["em"], "ato": x["peloAto"], "item": x["peloItem"]}
+    for p in pleitos + posreg + concedidos + pedidos:
+        if p["ato"] == x["ato"] and p["item"] == x["item"] and ordem(p["publicacao"]) < ordem(x["em"]): p["semEfeito"] = por_ato(x)
+for x in atos_desfeitos:
+    x["achado"] = False
+    for a in atos:
+        if a["ato"] == x["ato"] and data_extenso(a["identifica"]) == x["assinatura"] and x["edicao"] in ("", a["publicacao"]) and ordem(a["publicacao"]) < ordem(x["em"]):
+            x["achado"] = True; a["semEfeito"] = por_ato(x)
+            for p in pleitos + posreg + concedidos + pedidos:
+                if (p["ato"], p["publicacao"]) == (a["ato"], a["publicacao"]): p["semEfeito"] = por_ato(x)
+sem_efeito = [{"tipo": tp, **p} for tp, lista in (("registro", concedidos), ("pedido", pedidos)) for p in lista if p.get("semEfeito")]
+concedidos, pedidos = ([p for p in lista if not p.get("semEfeito")] for lista in (concedidos, pedidos))
 pleitos.sort(key=lambda p: (ordem(p["publicacao"]), p["item"]))
 # ato publicado de novo em outra edição (mesmo número e mesma data de assinatura): cada item conta uma vez
 def sem_repeticao(lista):
@@ -274,8 +297,8 @@ bio_c = [c for c in concedidos if c["biologico"] and not c["tecnico"]]
 bio_p = [p for p in pedidos if p["biologico"]]
 saida = {"periodo": bruto["periodo"], "atos": atos,
          "resumo": {"concedidos": len(concedidos), "concedidosBio": len(bio_c), "pedidos": len(pedidos), "pedidosBio": len(bio_p),
-                    "posRegistro": len(posreg), "pleitos": len(pleitos)},
-         "posRegistro": posreg, "pleitos": pleitos,
+                    "posRegistro": len(posreg), "pleitos": len(pleitos), "semEfeito": len(sem_efeito)},
+         "posRegistro": posreg, "pleitos": pleitos, "semEfeito": sem_efeito, "atosDesfeitos": atos_desfeitos,
          "concedidos": concedidos, "pedidos": pedidos}
 json.dump(saida, open(SAI, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(json.dumps(saida["resumo"], ensure_ascii=False))

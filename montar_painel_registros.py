@@ -103,7 +103,7 @@ def _com_anvisa():
     for p in dp["pedidosSemFila"]:
         if p[6] in por_chave: p += por_chave[p[6]]
     dp["colunas"] = dp["colunas"] + ["anvisa" + c[0].upper() + c[1:] for c in COL_ANVISA]
-    dp["anvisa"] = {"filaDe": ANV_DEP["filaDe"], "arquivoDe": ANV_DEP["arquivoDe"], "resumo": ANV_DEP["resumo"], "regras": ANV_DEP["regras"]}
+    dp["anvisa"] = {"filaDe": ANV_DEP["filaDe"], "arquivoDe": ANV_DEP["arquivoDe"], "diarioAte": ANV_DEP.get("diarioAte", ""), "resumo": ANV_DEP["resumo"], "regras": ANV_DEP["regras"]}
 
 
 _com_anvisa()

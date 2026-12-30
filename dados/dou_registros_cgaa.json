@@ -77,7 +77,12 @@
    "publicacao": "18/09/2026",
    "fonte": "DOU seção 1 · INLABS",
    "identifica": "ATO  Nº 59, DE 17 DE SETEMBRO DE 2026",
-   "tipo": "outro"
+   "tipo": "outro",
+   "semEfeito": {
+    "em": "16/12/2026",
+    "ato": "80",
+    "item": 42
+   }
   },
   {
    "ato": "60",
@@ -289,7 +294,12 @@
    "identifica": "ATO Nº 82, DE 21 DE DEZEMBRO DE 2026",
    "tipo": "concessao",
    "itensTexto": 24,
-   "itensLidos": 24
+   "itensLidos": 24,
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
   },
   {
    "ato": "83",
@@ -316,7 +326,7 @@
    "identifica": "ATO Nº 86, DE 28 DE DEZEMBRO DE 2026",
    "tipo": "pos_registro",
    "itensTexto": 128,
-   "itensLidos": 127
+   "itensLidos": 128
   },
   {
    "ato": "87",
@@ -340,10 +350,11 @@
  "resumo": {
   "concedidos": 366,
   "concedidosBio": 63,
-  "pedidos": 471,
-  "pedidosBio": 77,
+  "pedidos": 469,
+  "pedidosBio": 76,
   "posRegistro": 2009,
-  "pleitos": 173
+  "pleitos": 173,
+  "semEfeito": 26
  },
  "posRegistro": [
   {
@@ -21593,7 +21604,7 @@
    "registro": "33018",
    "produto": "Fludioxonil Técnico Sumitomo",
    "processo": "21000.098897/2026-11",
-   "resumo": "Art. 14, cancelamos a pedido o registro do produto Fludioxonil Técnico Sumitomo, registro nº 33018, conforme processo nº 21000.098897/2026-11. 30.Torna sem efeito o Ato nº 82 de 21 de dezembro de 2026, publicado no DOU Edição Nº 241 de 23/12/2026 - Pág. 131"
+   "resumo": "Art. 14, cancelamos a pedido o registro do produto Fludioxonil Técnico Sumitomo, registro nº 33018, conforme processo nº 21000.098897/2026-11"
   },
   {
    "ato": "86",
@@ -24846,6 +24857,646 @@
    "empresaNova": "",
    "solicitacao": "21000.097694/2026-15",
    "texto": "Art. 14, cancelamos a pedido o pleito de registro do produto S-METOLACHLOR TÉCNICO CQ, constante no processo nº 21000.086650/2023-17, conforme processo nº 21000.097694/2026-15"
+  }
+ ],
+ "semEfeito": [
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 1,
+   "titular": "Agriconnection Importadora e Exportadora de Insumos Agrícolas Ltda. - Barueri / SP",
+   "cnpj8": "",
+   "marca": "CHLORPIRIFOS TÉCNICO 975 AGCN",
+   "registro": "TC33426",
+   "processo": "21000.008233/2020-82",
+   "protocolo": "04/02/2020",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Clorpirifós",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 2,
+   "titular": "Syngenta Proteção de Cultivos Ltda. - São Paulo / SP",
+   "cnpj8": "",
+   "marca": "SEDAXANE TÉCNICO",
+   "registro": "TC33526",
+   "processo": "21000.101483/2021-71",
+   "protocolo": "26/11/2021",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Sedaxane",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 3,
+   "titular": "AGX do Brasil Ltda. - São Paulo / SP",
+   "cnpj8": "",
+   "marca": "DIUROM TÉCNICO AGX",
+   "registro": "TC33626",
+   "processo": "21000.090358/2023-91",
+   "protocolo": "22/12/2022",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Diurom",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 4,
+   "titular": "Biorisk Assessoria e Comércio de Produtos Agrícolas Ltda. - São Paulo / SP",
+   "cnpj8": "",
+   "marca": "PIRACLOSTROBINA TÉCNICO AGX",
+   "registro": "TC33726",
+   "processo": "21000.007867/2024-41",
+   "protocolo": "09/02/2024",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Piraclostrobina",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 5,
+   "titular": "Helm do Brasil Mercantil Ltda. - São Paulo / SP",
+   "cnpj8": "",
+   "marca": "LAMBDA-CIALOTRINA TÉCNICO CHD'S II",
+   "registro": "TC33826",
+   "processo": "21000.091434/2021-13",
+   "protocolo": "28/10/2021",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Lambda-Cialotrina",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 6,
+   "titular": "Hemani Agro do Brasil Ltda. - Porto Alegre / RS",
+   "cnpj8": "",
+   "marca": "V CLOMAZONE TECHNICAL",
+   "registro": "TC33926",
+   "processo": "21000.065109/2023-67",
+   "protocolo": "25/08/2023",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Clomazona",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 7,
+   "titular": "Hemani Agro do Brasil Lta. - Porto Alegre / SP",
+   "cnpj8": "",
+   "marca": "V AZOXYSTROBIN TÉCNICO",
+   "registro": "TC34026",
+   "processo": "21000.012536/2024-23",
+   "protocolo": "06/03/2024",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Azoxistrobina",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 8,
+   "titular": "Solagro Soluções Agrícolas Ltda. - São Paulo / SP",
+   "cnpj8": "",
+   "marca": "CLORANSULAM TÉCNICO REPONT",
+   "registro": "TC34126",
+   "processo": "21000.035671/2024-47",
+   "protocolo": "20/06/2024",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Cloransulam metílico",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 9,
+   "titular": "Adama Brasil S.A. - Londrina / PR",
+   "cnpj8": "",
+   "marca": "ETIPROLE TÉCNICO ADAMA BRASIL",
+   "registro": "TC34226",
+   "processo": "21000.027682/2018-13",
+   "protocolo": "30/07/2018",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Etiprole",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 10,
+   "titular": "Nortox S/A. - Arapongas / PR",
+   "cnpj8": "",
+   "marca": "INDOXACARBE TÉCNICO NORTOX V",
+   "registro": "TC34326",
+   "processo": "21000.031412/2023-66",
+   "protocolo": "20/04/2023",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Indoxacarbe",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 11,
+   "titular": "Solagro Soluções Agrícolas Ltda. - São Paulo / SP",
+   "cnpj8": "",
+   "marca": "FLONICAMID TÉCNICO SN PURE",
+   "registro": "TC34426",
+   "processo": "21000.011620/2025-19",
+   "protocolo": "13/02/2025",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Flonicamida",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 12,
+   "titular": "Cropchem Ltda. - Porto Alegre / RS",
+   "cnpj8": "",
+   "marca": "ETIPROLE TÉCNICO CROPCHEM",
+   "registro": "TC34526",
+   "processo": "21000.043781/2018-34",
+   "protocolo": "23/10/2018",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Etiprole",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 13,
+   "titular": "Irarabras S.A. Indústrias Químicas - Sorocaba / SP",
+   "cnpj8": "",
+   "marca": "DICLOSULAM TÉCNICO IHARA I",
+   "registro": "",
+   "processo": "21000.064364/2023-92",
+   "protocolo": "23/08/2023",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Diclosulam",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 14,
+   "titular": "Pilarquim Br Comercial Ltda. - Vinhedo / SP",
+   "cnpj8": "",
+   "marca": "PIRACLOSTROBIN TÉCNICO PILARQUIM",
+   "registro": "",
+   "processo": "21000.028696/2018-46",
+   "protocolo": "03/08/2018",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Piraclostrobina",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 15,
+   "titular": "Solagro Soluções Agrícolas Ltda. - São Paulo / SP",
+   "cnpj8": "",
+   "marca": "LUFENURON TÉCNICO LF",
+   "registro": "",
+   "processo": "21000.084808/2023-14",
+   "protocolo": "29/11/2023",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Lufenurom",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 16,
+   "titular": "Solagro Soluções Agrícolas Ltda. - São Paulo / SP",
+   "cnpj8": "",
+   "marca": "BIFENTRINA TÉCNICO HERANBA",
+   "registro": "TC34926",
+   "processo": "21000.089641/2023-70",
+   "protocolo": "20/12/2013",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Bifentrina",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 17,
+   "titular": "Alta - América Latina Tecnologia Agrícola Ltda. - Curitiba / PR",
+   "cnpj8": "",
+   "marca": "INDOXACARBE TÉCNICO ALTA",
+   "registro": "TC35026",
+   "processo": "21000.063422/2024-41",
+   "protocolo": "31/10/2024",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Indoxacarbe",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 18,
+   "titular": "Tecnomyl Brasil Distribuidora de Produtos Agrícolas Ltda. - Foz do Iguaçu / PR",
+   "cnpj8": "",
+   "marca": "INDOXACARB TÉCNICO TECNOMYL II",
+   "registro": "TC35126",
+   "processo": "21000.043495/2024-17",
+   "protocolo": "28/07/2024",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Indoxacarbe",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 19,
+   "titular": "Biorisk Assessoria e Comércio de Produtos Agrícolas Ltda. - São Paulo / SP",
+   "cnpj8": "",
+   "marca": "PROTHIOCONAZOLE TÉCNICO CRYSTAL",
+   "registro": "TC35226",
+   "processo": "21000.045601/2025-88",
+   "protocolo": "04/07/2025",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Protioconazol",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 20,
+   "titular": "Syncrom Assessoria e Comércio de Produtos Agropecuários Ltda. - São Paulo / SP",
+   "cnpj8": "",
+   "marca": "CHLORFENAPYR TÉCNICO EA",
+   "registro": "TC35326",
+   "processo": "21000.051781/2020-22",
+   "protocolo": "11/08/2020",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Clorfenapir",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 21,
+   "titular": "ProRegistros Registros de Produtos Ltda. - Porto Alegre / RS",
+   "cnpj8": "",
+   "marca": "SAFLUFENACIL TÉCNICO GREENCHEM",
+   "registro": "TC05426",
+   "processo": "21000.076240/2021-98",
+   "protocolo": "18/02/2025",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Saflufenacil",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 22,
+   "titular": "Biorisk Assessoria e Comércio de Produtos Agrícolas Ltda. - São Paulo / SP",
+   "cnpj8": "",
+   "marca": "THIAMETHOXAM TÉCNICO SJ",
+   "registro": "TC35526",
+   "processo": "21000.045607/2025-55",
+   "protocolo": "04/07/2025",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Tiametoxam",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 22,
+   "titular": "Adama Brasil S.A. - Londrina / PR",
+   "cnpj8": "",
+   "marca": "INDOXACARBE TÉCNICO ADA BR",
+   "registro": "TC35626",
+   "processo": "21000.066981/2019-46",
+   "protocolo": "18/09/2019",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Indoxacarbe",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "registro",
+   "ato": "82",
+   "publicacao": "23/12/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 23,
+   "titular": "Nortox S/A. - Arapongas / PR",
+   "cnpj8": "",
+   "marca": "DIMETOMORFE TÉCNICO NORTOX III",
+   "registro": "TC35726",
+   "processo": "21000.087781/2023-11",
+   "protocolo": "13/12/2023",
+   "tecnico": true,
+   "agente": "",
+   "comum": "Dimetomorfe",
+   "indicacao": "Trata-se produto técnico",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "30/12/2026",
+    "ato": "86",
+    "item": 30
+   }
+  },
+  {
+   "tipo": "pedido",
+   "ato": "54",
+   "publicacao": "10/09/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 52,
+   "motivo": "Registro",
+   "protocolo": "",
+   "requerente": "Alta - América Latina Tecnologia Agrícola Ltda",
+   "marca": "PIROXASSULFONA TÉCNICO ALTA",
+   "ingrediente": "",
+   "classe": "Herbicida",
+   "processo": "21016.005293/2026-60",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "28/09/2026",
+    "ato": "60",
+    "item": 106
+   }
+  },
+  {
+   "tipo": "pedido",
+   "ato": "71",
+   "publicacao": "10/11/2026",
+   "fonte": "DOU seção 1 · INLABS",
+   "item": 1,
+   "motivo": "Registro",
+   "protocolo": "19/06/2026",
+   "requerente": "Prophyto Comércio e Serviços Ltda",
+   "marca": "PromisinTM 200 SL",
+   "ingrediente": "",
+   "classe": "fungicida",
+   "processo": "21016.004427/2026-25",
+   "biologico": false,
+   "criterio": "",
+   "semEfeito": {
+    "em": "18/11/2026",
+    "ato": "72",
+    "item": 179
+   }
+  }
+ ],
+ "atosDesfeitos": [
+  {
+   "ato": "59",
+   "assinatura": "17/09/2026",
+   "edicao": "",
+   "em": "16/12/2026",
+   "peloAto": "80",
+   "peloItem": 42,
+   "achado": true
+  },
+  {
+   "ato": "82",
+   "assinatura": "21/12/2026",
+   "edicao": "23/12/2026",
+   "em": "30/12/2026",
+   "peloAto": "86",
+   "peloItem": 30,
+   "achado": true
   }
  ],
  "concedidos": [
@@ -29761,8 +30412,7 @@
    "comum": "Clorpirifós",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29780,8 +30430,7 @@
    "comum": "Sedaxane",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29799,8 +30448,7 @@
    "comum": "Diurom",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29818,8 +30466,7 @@
    "comum": "Piraclostrobina",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29837,8 +30484,7 @@
    "comum": "Lambda-Cialotrina",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29856,8 +30502,7 @@
    "comum": "Clomazona",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29875,8 +30520,7 @@
    "comum": "Azoxistrobina",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29894,8 +30538,7 @@
    "comum": "Cloransulam metílico",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29913,8 +30556,7 @@
    "comum": "Etiprole",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29932,8 +30574,7 @@
    "comum": "Indoxacarbe",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29951,8 +30592,7 @@
    "comum": "Flonicamida",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29970,8 +30610,7 @@
    "comum": "Etiprole",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -29989,8 +30628,7 @@
    "comum": "Diclosulam",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -30008,8 +30646,7 @@
    "comum": "Piraclostrobina",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -30027,8 +30664,7 @@
    "comum": "Lufenurom",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -30046,8 +30682,7 @@
    "comum": "Bifentrina",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -30065,8 +30700,7 @@
    "comum": "Indoxacarbe",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -30084,8 +30718,7 @@
    "comum": "Indoxacarbe",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -30103,8 +30736,7 @@
    "comum": "Protioconazol",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -30122,8 +30754,7 @@
    "comum": "Clorfenapir",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -30141,8 +30772,7 @@
    "comum": "Saflufenacil",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -30160,8 +30790,7 @@
    "comum": "Tiametoxam",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -30179,8 +30808,7 @@
    "comum": "Indoxacarbe",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -30198,8 +30826,7 @@
    "comum": "Dimetomorfe",
    "indicacao": "Trata-se produto técnico",
    "biologico": false,
-   "criterio": "",
-   "republicadoEm": "23/12/2026"
+   "criterio": ""
   },
   {
    "ato": "82",
@@ -33672,21 +34299,6 @@
    "ato": "54",
    "publicacao": "10/09/2026",
    "fonte": "DOU seção 1 · INLABS",
-   "item": 52,
-   "motivo": "Registro",
-   "protocolo": "",
-   "requerente": "Alta - América Latina Tecnologia Agrícola Ltda",
-   "marca": "PIROXASSULFONA TÉCNICO ALTA",
-   "ingrediente": "",
-   "classe": "Herbicida",
-   "processo": "21016.005293/2026-60",
-   "biologico": false,
-   "criterio": ""
-  },
-  {
-   "ato": "54",
-   "publicacao": "10/09/2026",
-   "fonte": "DOU seção 1 · INLABS",
    "item": 53,
    "motivo": "Registro",
    "protocolo": "28/07/2026",
@@ -35017,21 +35629,6 @@
    "processo": "21016.007723/2026-88",
    "biologico": true,
    "criterio": "agente"
-  },
-  {
-   "ato": "71",
-   "publicacao": "10/11/2026",
-   "fonte": "DOU seção 1 · INLABS",
-   "item": 1,
-   "motivo": "Registro",
-   "protocolo": "19/06/2026",
-   "requerente": "Prophyto Comércio e Serviços Ltda",
-   "marca": "PromisinTM 200 SL",
-   "ingrediente": "",
-   "classe": "fungicida",
-   "processo": "21016.004427/2026-25",
-   "biologico": true,
-   "criterio": "fila MAPA"
   },
   {
    "ato": "71",

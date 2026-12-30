@@ -12,10 +12,14 @@ Regras, nesta ordem:
               sem acento, espaço e pontuação, marca a marca, e sem o sufixo com o nome da empresa que o Ibama costuma
               acrescentar. Quando os dois nomes de empresa se resolvem no cadastro por raiz de CNPJ, a raiz tem de ser
               a mesma. Com dois ou mais candidatos, fica como "ambíguo" e não é ligado;
-  manual    · vínculo conferido à mão e registrado em dados/depara_manual.json (com data e motivo).
+  manual    · vínculo conferido à mão e registrado em dados/depara_manual.json (com data e motivo);
+  pós-registro · o Ibama repete o número do processo do pedido na aba de pós-registro, com a marca de hoje ("BTP 170-21" virou
+              "Quorum"), e essa marca tem um único número de registro, do ano do protocolo em diante: na planilha do MAPA,
+              no Diário Oficial ou no Agrofit, com a mesma empresa, ou em ato de pós-registro do MAPA. Estar na aba de
+              pós-registro não basta, porque pedido ainda em análise também recebe alteração.
 
-Um pedido aparece como registrado quando uma dessas regras o liga a um registro publicado no Diário Oficial ou na
-planilha do MAPA. A data da leitura do Ibama não entra na regra: um registro continua valendo quando sai leitura nova.
+Um pedido aparece como registrado quando uma dessas regras o liga a um registro publicado no Diário Oficial, na
+planilha do MAPA ou, pela regra do pós-registro, no Agrofit. A data da leitura do Ibama não entra na regra: um registro continua valendo quando sai leitura nova.
 Mesmo produto e mesma empresa com outro ano de protocolo, ou com outro processo no MAPA, vai para "divergencias" e
 não é aplicado.
 
@@ -163,12 +167,59 @@ def valido(regra, f):
     return regra == "processo" or (regra == "nome" and alvo(f) not in por_proc and uso_nome.get(alvo(f), 0) == 1)
 
 
+# ------------------------------------------------------------------ registro pela marca que o Ibama mostra no pós-registro
+planilha_ibama = L("ibama_planilha.json") or {}
+CI = {c: i for i, c in enumerate(planilha_ibama.get("colunas") or [])}
+ingrediente_ibama = {l[CI["processo"]]: l[CI["ingrediente"]] for f in planilha_ibama.get("filas", {}).values() for l in f["linhas"] if l[CI["ingrediente"]]}
+marcas_no_pos = {}   # processo do pedido -> marcas com que ele aparece no pós-registro
+for l in (planilha_ibama.get("posRegistro") or {}).get("linhas", []):
+    if l[CI["processo"]] and l[CI["produto"]]: marcas_no_pos.setdefault(l[CI["processo"]], []).append(re.sub(r"[\s*]+$", "", l[CI["produto"]]))
+numero_em_ato = {}   # marca -> {número de registro: item do ato de pós-registro do MAPA}
+for p in dou.get("posRegistro", []):
+    if p.get("semEfeito") or p["tipo"] == "Cancelamento" or not p["registro"].isdigit(): continue   # "TC..." é produto técnico
+    for m in re.split(r"[,;]", p["produto"]):
+        if len(n(m)) >= 4: numero_em_ato.setdefault(n(m), {}).setdefault(num(p["registro"]), p)
+sem_local = lambda t: re.sub(r"\s*[-–]\s*[^-–]*/\s*[A-Z]{2}.*$", "", t or "")
+ano_registro = lambda k: 2000 + int(k[-2:])
+ja_ligados = {num(f["dados"]["registro"]) for x in linhas + UNICOS for b in REGISTRO for g, f, _ in [x["cc"][b]] if f and valido(g, f)}
+
+
+def registro_pelo_pos(r):
+    """Registro de um pedido cujo processo já está no pós-registro do Ibama, ou {} quando a marca não leva a um número só."""
+    marcas = marcas_no_pos.get(r[6]) if r[6] else None
+    if not marcas: return {}
+    nomes, cand = nomes_de(r[1], r[2], *marcas), {}
+    for p in agro["produtos"]:
+        if nomes & emp.marcas(re.sub(r"\((?:Alt|Rep)\)", "", p[AG["marca"]]), p[AG["titular"]]) and (emp.mesma(sem_local(p[AG["titular"]]), r[2]) or tokset(r[2]) & tokset(p[AG["titular"]])):
+            cand[num(p[AG["registro"]])] = {"fonte": "Agrofit, produto em vigor", "ingrediente": p[AG["ingrediente ativo"]]}
+    for m in nomes:
+        for k, p in numero_em_ato.get(m, {}).items():
+            if k not in titular_agrofit or k in cand: cand.setdefault(k, {"fonte": f'Pós-registro no Diário Oficial, ato nº {p["ato"]} de {p["publicacao"]}', "ingrediente": ""})
+    for b in REGISTRO:   # a planilha e o ato de concessão têm a data e o processo; valem mais que as outras fontes
+        for f in POR_BASE[b]:
+            k = num(f["dados"]["registro"])
+            if k in cand or (nomes & f["nomes"] and mesma_empresa(f, r[2])): cand[k] = dict(f["dados"])
+    cand = {k: v for k, v in cand.items() if k not in ja_ligados and ano_registro(k) >= (r[7] or 0)}
+    if len(cand) != 1: return {}
+    k, d = next(iter(cand.items()))
+    outras = [m for m in marcas if not nomes_de(m, r[2]) & nomes_de(r[1], r[2])]
+    return {"data": "", "ato": "", "processo": "", **d, "registro": k, "regra": "pós-registro", "marca": outras[0] if outras else ""}
+
+
+for x in linhas:
+    tem = any(f and valido(g, f) for b in REGISTRO for g, f, _ in [x["cc"][b]])
+    x["pos"] = {} if tem else registro_pelo_pos(x["r"])
+disputa = [x["pos"]["registro"] for x in linhas if x["pos"]]
+for x in linhas:
+    if x["pos"] and disputa.count(x["pos"]["registro"]) > 1: x["pos"] = {}   # o mesmo registro para dois pedidos: não liga nenhum
+
+
 # ------------------------------------------------------------------ 2ª passada: pedidos da fila
 saida, diverg, ambig = [], [], []
 pedidos_ligados, dono = set(), {}   # dono: processo do registro -> pedido que já o usa
 cont = {"total": 0, "agenteJaInformado": 0, "agentePreenchido": 0, "semAgente": 0,
         "registradoAposLeitura": 0, "registradoAntesDaLeitura": 0, "canceladoNoDiarioOficial": 0, "marcaTrocada": 0,
-        "regras": {"processo": 0, "nome": 0, "manual": 0}}
+        "regras": {"processo": 0, "nome": 0, "manual": 0, "pós-registro": 0}}
 FONTE_AG = {"pedido": "Diário Oficial (pedido de registro)", "filas": "Filas conjuntas da CGAA",
             "concedido": "Diário Oficial (registro concedido)", "planilha": "Planilha de registros do MAPA"}
 for x in linhas:
@@ -199,12 +250,17 @@ for x in linhas:
         if base in REGISTRO and not reg:
             reg = {**dados, "regra": regra, "marca": marca_registro(f, x["nomes"])}
             dono[(dados["processo"])] = r[6] or r[8]
+    if x["pos"]:
+        reg = x["pos"]; cont["regras"]["pós-registro"] += 1
+        if reg["processo"]: dono[reg["processo"]] = r[6]
+    if not ag["grupo"] and grupo(ingrediente_ibama.get(r[6])):   # nenhuma base do MAPA diz o agente: vale o ingrediente da planilha do Ibama, pelo processo
+        ag = {"grupo": grupo(ingrediente_ibama[r[6]]), "detalhe": ingrediente_ibama[r[6]][:140], "fonte": "Planilha do Ibama", "regra": "processo"}
     if agente: cont["agenteJaInformado"] += 1
     elif ag["grupo"]: cont["agentePreenchido"] += 1
     else: cont["semAgente"] += 1
     st = ""
     if reg:   # "apos" = publicado depois da leitura do Ibama; "antes" = já registrado antes dela
-        st = "apos" if ordem(reg["data"]) > ordem(lido_ibama) else "antes"
+        st = "apos" if reg["data"] and ordem(reg["data"]) > ordem(lido_ibama) else "antes"
         cont["registradoAposLeitura" if st == "apos" else "registradoAntesDaLeitura"] += 1
     canc = None if reg else next((cancelados[p] for p in sorted(procs) if p in cancelados), None)
     if canc: cont["canceladoNoDiarioOficial"] += 1
