@@ -1,5 +1,5 @@
 {
- "geradoEm": "30/12/2026 14h52",
+ "geradoEm": "30/12/2026 17h27",
  "coletas": [
   {
    "coleta": "Cadastro CNPJ (Receita Federal)",
@@ -46,10 +46,10 @@
     "07h13 em Brasília, dias úteis: a lista de petições em andamento muda todo dia; o tamanho da fila, por mês"
    ],
    "ultima": {
-    "quando": "30/12/2026 14h38",
-    "origem": "agendada",
-    "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52804356075"
+    "quando": "30/12/2026 17h27",
+    "origem": "após outra coleta",
+    "resultado": "in_progress",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52833553201"
    },
    "ultimaComSucesso": {
     "quando": "30/12/2026 14h38",
@@ -106,16 +106,16 @@
     "nova leitura às 15h11"
    ],
    "ultima": {
-    "quando": "30/12/2026 14h15",
+    "quando": "30/12/2026 17h26",
     "origem": "agendada",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52800348741"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52833455189"
    },
    "ultimaComSucesso": {
-    "quando": "30/12/2026 14h15",
+    "quando": "30/12/2026 17h26",
     "origem": "agendada",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52800348741"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52833455189"
    },
    "falhasSeguidas": 0
   },
@@ -203,16 +203,16 @@
     " "
    ],
    "ultima": {
-    "quando": "30/12/2026 14h51",
-    "origem": "agendada",
+    "quando": "30/12/2026 17h27",
+    "origem": "após outra coleta",
     "resultado": "in_progress",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52806740325"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52833553284"
    },
    "ultimaComSucesso": {
-    "quando": "30/12/2026 14h38",
-    "origem": "após outra coleta",
+    "quando": "30/12/2026 14h51",
+    "origem": "agendada",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52804431002"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52806740325"
    },
    "falhasSeguidas": 0
   }
