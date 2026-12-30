@@ -1,5 +1,5 @@
 {
- "geradoEm": "30/12/2026 12h08",
+ "geradoEm": "30/12/2026 12h44",
  "fontes": {
   "Diário Oficial": "30/12/2026",
   "Planilha de registros do MAPA": "13/08/2026",
@@ -6820,13 +6820,11 @@
    ],
    "registro": [],
    "empresas": [
-    "PROPHYTO COMÉRCIO E SERVIÇOS LTDA",
-    "Prophyto Comércio e Serviços Ltda"
+    "PROPHYTO COMÉRCIO E SERVIÇOS LTDA"
    ],
    "cnpj8": [],
    "marcas": [
     "Promisin TM SL 200",
-    "PromisinTM 200 SL",
     "PromisinTM SL 200"
    ],
    "agente": "Polipeptídeos, MP19919 + MP20227",
@@ -6843,14 +6841,6 @@
      "fonte": "Diário Oficial · pedido de registro",
      "situacao": "pedido publicado",
      "data": "02/10/2026",
-     "processos": [
-      "21016.004427/2026-25"
-     ]
-    },
-    {
-     "fonte": "Diário Oficial · pedido de registro",
-     "situacao": "pedido publicado",
-     "data": "10/11/2026",
      "processos": [
       "21016.004427/2026-25"
      ]

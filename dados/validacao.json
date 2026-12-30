@@ -1,5 +1,5 @@
 {
- "geradoEm": "30/12/2026 12h09",
+ "geradoEm": "30/12/2026 12h44",
  "status": "alerta",
  "verificacoes": [
   {
@@ -15,7 +15,7 @@
   {
    "verificacao": "Volume · pedidos de registro no Diário Oficial",
    "status": "ok",
-   "detalhe": "471 → 471"
+   "detalhe": "469 → 469"
   },
   {
    "verificacao": "Volume · produtos da planilha de registros do MAPA",
@@ -60,7 +60,7 @@
   {
    "verificacao": "Leitura dos atos do Diário Oficial",
    "status": "ok",
-   "detalhe": "861 de 861 itens de registros e pedidos lidos"
+   "detalhe": "861 de 861 itens de registros e pedidos lidos; 26 tornados sem efeito por ato posterior e fora da conta"
   },
   {
    "verificacao": "Datas no formato dd/mm/aaaa",
@@ -110,7 +110,12 @@
   {
    "verificacao": "Situação na Anvisa dos pedidos",
    "status": "ok",
-   "detalhe": "104 de 333 pedidos com situação; a regra acerta 583 de 585 já registrados e 8 de 8 nomes publicados pela Anvisa"
+   "detalhe": "113 de 326 pedidos com situação, 33 deles pelo nome publicado no Diário Oficial; a regra das datas acerta 585 de 587 já registrados e 23 de 23 nomes publicados pela Anvisa"
+  },
+  {
+   "verificacao": "Resoluções da Anvisa no Diário Oficial",
+   "status": "ok",
+   "detalhe": "98 resoluções lidas até 2026-12-30, com 93 resultados de produtos biológicos"
   },
   {
    "verificacao": "Planilha do MAPA com o Diário Oficial",
@@ -120,7 +125,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 30/12/2026 12h08"
+   "detalhe": "geradoEm 30/12/2026 12h44"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
