@@ -128,16 +128,16 @@
    "ultima": {
     "quando": "30/12/2026 11h54",
     "origem": "manual",
-    "resultado": "in_progress",
+    "resultado": "concluída",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52774662763"
    },
    "ultimaComSucesso": {
-    "quando": "28/12/2026 21h30",
-    "origem": "agendada",
+    "quando": "30/12/2026 11h54",
+    "origem": "manual",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52417431529"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52774662763"
    },
-   "falhasSeguidas": 2
+   "falhasSeguidas": 0
   },
   {
    "coleta": "Coleta SIPEAGRO",
@@ -205,14 +205,14 @@
    "ultima": {
     "quando": "30/12/2026 11h55",
     "origem": "após outra coleta",
-    "resultado": "pending",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52774873736"
+    "resultado": "in_progress",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52774928294"
    },
    "ultimaComSucesso": {
     "quando": "30/12/2026 11h54",
     "origem": "após outra coleta",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52774730132"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52774761458"
    },
    "falhasSeguidas": 0
   }
