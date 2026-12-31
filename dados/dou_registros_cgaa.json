@@ -26263,7 +26263,7 @@
    "comum": "Ascarosídeo Ascr#18",
    "indicacao": "nas culturas de milho e soja",
    "biologico": true,
-   "criterio": "fila MAPA"
+   "criterio": "ingrediente"
   },
   {
    "ato": "58",
@@ -26281,7 +26281,7 @@
    "comum": "Ascarosídeo Ascr#18",
    "indicacao": "nas culturas de milho e soja",
    "biologico": true,
-   "criterio": "fila MAPA"
+   "criterio": "ingrediente"
   },
   {
    "ato": "58",
@@ -26299,7 +26299,7 @@
    "comum": "Ascarosídeo Ascr#18",
    "indicacao": "nas culturas de milho e soja",
    "biologico": true,
-   "criterio": "fila MAPA"
+   "criterio": "ingrediente"
   },
   {
    "ato": "58",
@@ -26875,7 +26875,7 @@
    "comum": "Ascarosídeo ascr # 18",
    "indicacao": "Trata-se produto técnico",
    "biologico": true,
-   "criterio": "fila Ibama"
+   "criterio": "ingrediente"
   },
   {
    "ato": "65",
@@ -29017,7 +29017,7 @@
    "comum": "Brassinosteróide 14-hidroxilado",
    "indicacao": "Na cultura do feijão",
    "biologico": true,
-   "criterio": "fila Ibama"
+   "criterio": "ingrediente"
   },
   {
    "ato": "68",
