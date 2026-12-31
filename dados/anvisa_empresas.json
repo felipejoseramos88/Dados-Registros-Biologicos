@@ -1,12 +1,10 @@
 {
  "fonte": "Anvisa · dados abertos, Consulta à Situação de Documentos",
  "url": "https://dados.anvisa.gov.br/dados/CONSULTAS/DOCUMENTOS/TA_CONSULTA_SITUACAO_DOCUMENTO_TECNICO.CSV",
- "arquivoDe": "30/12/2026 12h39",
- "lidoEm": "30/12/2026 14h16",
- "linhas": 17132153,
- "semEmpresa": [
-  "25351227775202619"
- ],
+ "arquivoDe": "31/12/2026 12h41",
+ "lidoEm": "31/12/2026 14h29",
+ "linhas": 17134751,
+ "semEmpresa": [],
  "peticoes": {
   "25351007156202286|0064805221": {
    "empresa": "EcONTROLE PESQUISA & CONSULTORIA LTDA - ME",
@@ -198,7 +196,7 @@
    "empresa": "Feican Criação de Animais para Controle Biológico Ltda - EPP",
    "cnpj": "09616431000151",
    "entrada": "17/09/2026 15h02",
-   "situacao": "Aguardando análise"
+   "situacao": "Em análise"
   },
   "25351171881202631|0999957261": {
    "empresa": "UBY AGROQUIMICA S.A",
@@ -216,7 +214,7 @@
    "empresa": "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA",
    "cnpj": "29194673000101",
    "entrada": "02/10/2026 15h02",
-   "situacao": "Aguardando análise"
+   "situacao": "Em análise"
   },
   "25351178623202685|1046131265": {
    "empresa": "J.A Moura Goncalves Fertilizantes LTDA",
@@ -228,13 +226,13 @@
    "empresa": "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA",
    "cnpj": "11351422000128",
    "entrada": "08/10/2026 15h02",
-   "situacao": "Aguardando análise"
+   "situacao": "Em análise"
   },
   "25351180729202649|1061576264": {
    "empresa": "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA",
    "cnpj": "11351422000128",
    "entrada": "08/10/2026 15h02",
-   "situacao": "Aguardando análise"
+   "situacao": "Em análise"
   },
   "25351180813202662|1061773264": {
    "empresa": "SYNGENTA PROTECAO DE CULTIVOS LTDA",
@@ -258,19 +256,19 @@
    "empresa": "IMP BIOINSUMOS LTDA",
    "cnpj": "12641589000277",
    "entrada": "23/10/2026 15h02",
-   "situacao": "Aguardando análise"
+   "situacao": "Em análise"
   },
   "25351194957202604|1153904268": {
    "empresa": "IMP BIOINSUMOS LTDA",
    "cnpj": "12641589000277",
    "entrada": "30/10/2026 15h02",
-   "situacao": "Aguardando análise"
+   "situacao": "Em análise"
   },
   "25351199953202612|1183763263": {
    "empresa": "Itatijuca comercio e fabricacao de produtos agricolas ltda",
    "cnpj": "19685012000125",
    "entrada": "09/11/2026 18h03",
-   "situacao": "Aguardando análise"
+   "situacao": "Em análise"
   },
   "25351203010202693|1204698261": {
    "empresa": "SUMITOMO CHEMICAL BRASIL INDUSTRIA QUIMICA S.A.",
@@ -288,7 +286,7 @@
    "empresa": "Biocaz Ltda.",
    "cnpj": "08058357000132",
    "entrada": "16/11/2026 18h01",
-   "situacao": "Aguardando análise"
+   "situacao": "Em análise"
   },
   "25351206192202654|1227069260": {
    "empresa": "Noduagri Biotecnologia LTDA",
@@ -342,7 +340,7 @@
    "empresa": "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA",
    "cnpj": "11351422000128",
    "entrada": "14/12/2026 12h02",
-   "situacao": "Aguardando análise"
+   "situacao": "Em análise"
   },
   "25351223880202689|1349596264": {
    "empresa": "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA",
@@ -372,6 +370,12 @@
    "empresa": "Biocaz Ltda.",
    "cnpj": "08058357000132",
    "entrada": "24/12/2026 10h50",
+   "situacao": "Aguardando análise"
+  },
+  "25351227775202619|1379271266": {
+   "empresa": "BEM DA TERRA BIOLOGICOS S.A.",
+   "cnpj": "12306235000195",
+   "entrada": "29/12/2026 15h01",
    "situacao": "Aguardando análise"
   },
   "25351234182202528|1615415254": {
@@ -453,7 +457,7 @@
    "codigo": "5064",
    "assunto": "Produto Fitossanitário Aprovado para Agricultura Orgânica - Avaliação toxicológica de produto baseado em especificação de referência",
    "expediente": "1214495265",
-   "situacao": "Aguardando análise",
+   "situacao": "Em análise",
    "entrada": "16/11/2026 18h01",
    "publicacao": "",
    "naFila": true
@@ -1618,21 +1622,21 @@
   ["25351154620202656", "0890388261", "5087", "GREENLIGHT BIOSCIENCES BRASIL PARTICIPACOES LTDA", "52478494000118", "28/08/2026 03h02", "Aguardando análise do cumprimento de exigência", ""],
   ["25351164350202691", "0950471267", "5086", "Koppert do Brasil Holding S.A.", "11074190000108", "14/09/2026 03h06", "Aguardando análise", ""],
   ["25351165528202611", "0958167265", "5086", "SIMBIOSE BIOCIENCIAS S/A", "08879643000169", "15/09/2026 12h02", "Aguardando análise", ""],
-  ["25351167531202670", "0969631260", "5064", "Feican Criação de Animais para Controle Biológico Ltda - EPP", "09616431000151", "17/09/2026 15h02", "Aguardando análise", ""],
+  ["25351167531202670", "0969631260", "5064", "Feican Criação de Animais para Controle Biológico Ltda - EPP", "09616431000151", "17/09/2026 15h02", "Em análise", ""],
   ["25351171881202631", "0999957261", "5086", "UBY AGROQUIMICA S.A", "21320221000117", "24/09/2026 12h02", "Aguardando análise", ""],
   ["25351176184202676", "1031071261", "5141", "Koppert do Brasil Holding S.A.", "11074190000108", "01/10/2026 09h51", "Distribuído para a área responsável", ""],
-  ["25351177380202668", "1037655265", "5064", "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA", "29194673000101", "02/10/2026 15h02", "Aguardando análise", ""],
+  ["25351177380202668", "1037655265", "5064", "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA", "29194673000101", "02/10/2026 15h02", "Em análise", ""],
   ["25351178623202685", "1046131265", "5086", "J.A Moura Goncalves Fertilizantes LTDA", "14484238000144", "05/10/2026 21h02", "Aguardando análise", ""],
-  ["25351180725202661", "1061572269", "5064", "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA", "11351422000128", "08/10/2026 15h02", "Aguardando análise", ""],
-  ["25351180729202649", "1061576264", "5064", "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA", "11351422000128", "08/10/2026 15h02", "Aguardando análise", ""],
+  ["25351180725202661", "1061572269", "5064", "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA", "11351422000128", "08/10/2026 15h02", "Em análise", ""],
+  ["25351180729202649", "1061576264", "5064", "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA", "11351422000128", "08/10/2026 15h02", "Em análise", ""],
   ["25351180813202662", "1061773264", "5086", "SYNGENTA PROTECAO DE CULTIVOS LTDA", "60744463000190", "08/10/2026 15h02", "Aguardando análise", ""],
   ["25351184128202613", "1083793268", "5086", "SANTO EXPEDITO 333 INDUSTRIA E COMERCIO DE PRODUTOS AGROPECUARIOS LTDA", "21437308000250", "14/10/2026 18h04", "Aguardando análise", ""],
   ["25351185618202629", "1092511261", "5086", "UBY AGROQUIMICA S.A", "21320221000117", "16/10/2026 12h03", "Aguardando análise", ""],
-  ["25351190485202611", "1125748265", "5064", "IMP BIOINSUMOS LTDA", "12641589000277", "23/10/2026 15h02", "Aguardando análise", ""],
-  ["25351194957202604", "1153904268", "5064", "IMP BIOINSUMOS LTDA", "12641589000277", "30/10/2026 15h02", "Aguardando análise", ""],
-  ["25351199953202612", "1183763263", "5064", "Itatijuca comercio e fabricacao de produtos agricolas ltda", "19685012000125", "09/11/2026 18h03", "Aguardando análise", ""],
+  ["25351190485202611", "1125748265", "5064", "IMP BIOINSUMOS LTDA", "12641589000277", "23/10/2026 15h02", "Em análise", ""],
+  ["25351194957202604", "1153904268", "5064", "IMP BIOINSUMOS LTDA", "12641589000277", "30/10/2026 15h02", "Em análise", ""],
+  ["25351199953202612", "1183763263", "5064", "Itatijuca comercio e fabricacao de produtos agricolas ltda", "19685012000125", "09/11/2026 18h03", "Em análise", ""],
   ["25351203010202693", "1204698261", "5086", "SUMITOMO CHEMICAL BRASIL INDUSTRIA QUIMICA S.A.", "07467822000126", "13/11/2026 15h01", "Aguardando análise", ""],
-  ["25351204325202658", "1214495265", "5064", "Biocaz Ltda.", "08058357000132", "16/11/2026 18h01", "Aguardando análise", ""],
+  ["25351204325202658", "1214495265", "5064", "Biocaz Ltda.", "08058357000132", "16/11/2026 18h01", "Em análise", ""],
   ["25351206192202654", "1227069260", "5086", "Noduagri Biotecnologia LTDA", "44187259000169", "18/11/2026 18h01", "Aguardando análise", ""],
   ["25351206205202695", "1227094264", "5064", "Noduagri Biotecnologia LTDA", "44187259000169", "18/11/2026 18h01", "Aguardando análise", ""],
   ["25351209658202673", "1250289262", "5086", "forbio agrociencia ltda", "27053861000194", "25/11/2026 12h01", "Aguardando análise", ""],
@@ -1641,11 +1645,12 @@
   ["25351212814202683", "1269743261", "5086", "UBY AGROQUIMICA S.A", "21320221000117", "30/11/2026 18h01", "Aguardando análise", ""],
   ["25351212905202619", "1270050265", "5064", "PROMIP MANEJO INTEGRADO DE PRAGAS LTDA", "08256226000160", "30/11/2026 18h01", "Aguardando análise", ""],
   ["25351213803202611", "1278572261", "5083", "Plant Health Care Insumos Agricolas LTDA", "24155104000133", "01/12/2026 18h01", "Aguardando análise", ""],
-  ["25351220944202690", "1330761260", "5064", "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA", "11351422000128", "14/12/2026 12h02", "Aguardando análise", ""],
+  ["25351220944202690", "1330761260", "5064", "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA", "11351422000128", "14/12/2026 12h02", "Em análise", ""],
   ["25351223880202689", "1349596264", "5064", "LEMMA AGRONEGOCIOS IMPORTACAO E EXPORTACAO LTDA", "11351422000128", "17/12/2026 18h02", "Aguardando análise", ""],
   ["25351224632202655", "1354167261", "5087", "Vittia S.A.", "45365558000109", "18/12/2026 18h01", "Aguardando análise", ""],
   ["25351226335202644", "1366687264", "5087", "BRANDT SOLUCOES EM AGRICULTURA LTDA", "11516792000178", "23/12/2026 09h01", "Aguardando análise", ""],
   ["25351226610202620", "1368761267", "5064", "M B Enzymas LTDA", "39922766000169", "23/12/2026 15h01", "Aguardando análise", ""],
-  ["25351226937202600", "1372093265", "5064", "Biocaz Ltda.", "08058357000132", "24/12/2026 10h50", "Aguardando análise", ""]
+  ["25351226937202600", "1372093265", "5064", "Biocaz Ltda.", "08058357000132", "24/12/2026 10h50", "Aguardando análise", ""],
+  ["25351227775202619", "1379271266", "5064", "BEM DA TERRA BIOLOGICOS S.A.", "12306235000195", "29/12/2026 15h01", "Aguardando análise", ""]
  ]}
 }
