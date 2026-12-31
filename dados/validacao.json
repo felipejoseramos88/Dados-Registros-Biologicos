@@ -1,6 +1,6 @@
 {
- "geradoEm": "31/12/2026 14h31",
- "status": "alerta",
+ "geradoEm": "31/12/2026 14h35",
+ "status": "ok",
  "verificacoes": [
   {
    "verificacao": "Arquivos JSON válidos",
@@ -45,17 +45,17 @@
   {
    "verificacao": "Volume · vínculos do de-para pelo número do processo",
    "status": "ok",
-   "detalhe": "401 → 404"
+   "detalhe": "404 → 404"
   },
   {
    "verificacao": "Volume · empresas com CNPJ vistas nas fontes oficiais",
    "status": "ok",
-   "detalhe": "275 → 278"
+   "detalhe": "278 → 278"
   },
   {
    "verificacao": "Volume · petições de registro de biológicos na Anvisa",
    "status": "ok",
-   "detalhe": "1088 → 1088"
+   "detalhe": "1089 → 1089"
   },
   {
    "verificacao": "Leitura dos atos do Diário Oficial",
@@ -99,8 +99,8 @@
   },
   {
    "verificacao": "Empresas das petições da Anvisa",
-   "status": "alerta",
-   "detalhe": "1 petições sem empresa: 25351227775202619"
+   "status": "ok",
+   "detalhe": "72 petições com empresa, arquivo de 31/12/2026 12h41"
   },
   {
    "verificacao": "Resumo da planilha do MAPA",
@@ -110,7 +110,7 @@
   {
    "verificacao": "Situação na Anvisa dos pedidos",
    "status": "ok",
-   "detalhe": "110 de 323 pedidos com situação, 31 deles pelo nome publicado no Diário Oficial; a regra das datas acerta 587 de 589 já registrados e 23 de 23 nomes publicados pela Anvisa"
+   "detalhe": "111 de 323 pedidos com situação, 31 deles pelo nome publicado no Diário Oficial; a regra das datas acerta 587 de 589 já registrados e 23 de 23 nomes publicados pela Anvisa"
   },
   {
    "verificacao": "Resoluções da Anvisa no Diário Oficial",
@@ -125,7 +125,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 31/12/2026 14h31"
+   "detalhe": "geradoEm 31/12/2026 14h35"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
