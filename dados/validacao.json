@@ -1,5 +1,5 @@
 {
- "geradoEm": "31/12/2026 14h35",
+ "geradoEm": "31/12/2026 14h42",
  "status": "ok",
  "verificacoes": [
   {
@@ -20,7 +20,7 @@
   {
    "verificacao": "Volume · produtos da planilha de registros do MAPA",
    "status": "ok",
-   "detalhe": "1062 → 1062"
+   "detalhe": "1145 → 1145"
   },
   {
    "verificacao": "Volume · itens das filas conjuntas da CGAA",
@@ -45,7 +45,7 @@
   {
    "verificacao": "Volume · vínculos do de-para pelo número do processo",
    "status": "ok",
-   "detalhe": "404 → 404"
+   "detalhe": "404 → 458"
   },
   {
    "verificacao": "Volume · empresas com CNPJ vistas nas fontes oficiais",
@@ -90,7 +90,7 @@
   {
    "verificacao": "Registros do ano na lista",
    "status": "ok",
-   "detalhe": "126 registros de 2026"
+   "detalhe": "146 registros de 2026"
   },
   {
    "verificacao": "Inoculantes e Anvisa",
@@ -105,12 +105,12 @@
   {
    "verificacao": "Resumo da planilha do MAPA",
    "status": "ok",
-   "detalhe": "RegistrosConcedidos2000202613_08_2026.xlsx, 955 biológicos de 6303 registros desde 2014"
+   "detalhe": "RegistrosConcedidos20002026final.xlsx, 1038 biológicos de 6813 registros desde 2014"
   },
   {
    "verificacao": "Situação na Anvisa dos pedidos",
    "status": "ok",
-   "detalhe": "111 de 323 pedidos com situação, 31 deles pelo nome publicado no Diário Oficial; a regra das datas acerta 587 de 589 já registrados e 23 de 23 nomes publicados pela Anvisa"
+   "detalhe": "103 de 309 pedidos com situação, 29 deles pelo nome publicado no Diário Oficial; a regra das datas acerta 596 de 598 já registrados e 23 de 23 nomes publicados pela Anvisa"
   },
   {
    "verificacao": "Resoluções da Anvisa no Diário Oficial",
@@ -120,12 +120,12 @@
   {
    "verificacao": "Planilha do MAPA com o Diário Oficial",
    "status": "ok",
-   "detalhe": "2026: 59 da planilha e 67 do Diário Oficial; mediana de 474 dias em 106 registros"
+   "detalhe": "2026: 142 da planilha e 4 do Diário Oficial; mediana de 492 dias em 146 registros"
   },
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 31/12/2026 14h35"
+   "detalhe": "geradoEm 31/12/2026 14h42"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",

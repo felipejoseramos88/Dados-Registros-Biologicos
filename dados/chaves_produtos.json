@@ -1,8 +1,8 @@
 {
- "geradoEm": "31/12/2026 14h35",
+ "geradoEm": "31/12/2026 14h42",
  "fontes": {
   "Diário Oficial": "31/12/2026",
-  "Planilha de registros do MAPA": "13/08/2026",
+  "Planilha de registros do MAPA": "",
   "Filas conjuntas CGAA": "02/12/2026",
   "Distribuição de processos": "21/12/2026",
   "Agrofit": "31/12/2026"
@@ -16,6 +16,7 @@
    "registro": "59826",
    "empresas": [
     "INDIGO BRAZIL AGRICULTURA LTDA",
+    "Indigo",
     "Indigo Brazil Agricultura Ltda. - CNPJ: 28.689.723/0001-69"
    ],
    "cnpj8": [
@@ -32,13 +33,23 @@
    "nivel": "A",
    "fontes": [
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "31/12/2026",
+     "processos": [
+      "21016.000894/2026-86"
+     ],
+     "registro": "59826"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "18/12/2026",
      "processos": [
       "21016.000894/2026-86"
      ],
@@ -62,6 +73,7 @@
    "registro": "59626",
    "empresas": [
     "VITALE QUIMICA LTDA",
+    "Vitale",
     "Vitale Quimica Ltda. - CNPJ: 11.839.969/0004-10"
    ],
    "cnpj8": [
@@ -77,13 +89,23 @@
    "nivel": "A",
    "fontes": [
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "31/12/2026",
+     "processos": [
+      "21016.002290/2026-74"
+     ],
+     "registro": "59626"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "18/12/2026",
      "processos": [
       "21016.002290/2026-74"
      ],
@@ -106,6 +128,7 @@
    ],
    "registro": "59726",
    "empresas": [
+    "Agrivalle",
     "Agrivalle Brasil Indústria e Comércio de Produtos Agrícolas S.A.",
     "Agrivalle Brasil Indústria e Comércio de Produtos Agrícolas S.A. - CNPJ: 05.470.581/0002-20"
    ],
@@ -124,13 +147,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "31/12/2026",
+     "processos": [
+      "21016.003687/2025-01"
+     ],
+     "registro": "59726"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "18/12/2026",
      "processos": [
       "21016.003687/2025-01"
      ],
@@ -507,12 +540,383 @@
    ]
   },
   {
+   "id": "21016.001052/2022-18",
+   "processos": [
+    "21016.001052/2022-18"
+   ],
+   "registro": "65026",
+   "empresas": [
+    "Stockton"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "TIMOREX ACT"
+   ],
+   "agente": "Extrato de Melaleuca alternifolia",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "29/12/2026",
+   "registradoEm": "29/12/2026",
+   "nivel": "fonte única",
+   "fontes": [
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "29/12/2026",
+     "processos": [
+      "21016.001052/2022-18"
+     ],
+     "registro": "65026"
+    }
+   ]
+  },
+  {
+   "id": "21016.002511/2025-23",
+   "processos": [
+    "21016.002511/2025-23"
+   ],
+   "registro": "65926",
+   "empresas": [
+    "Total",
+    "Total Biotecnologia Industria E Comercio S/A"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "DUOFORCE"
+   ],
+   "agente": "Metarhizium anisopliae, isolado CMFPN458 + Beauveria bassiana, isolado CMFPP363",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "29/12/2026",
+   "registradoEm": "29/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "29/12/2026",
+     "processos": [
+      "21016.002511/2025-23"
+     ],
+     "registro": "65926"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Bioinsumos · Em análise",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.002511/2025-23"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.002511/2025-23"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.003559/2025-59",
+   "processos": [
+    "21016.003559/2025-59"
+   ],
+   "registro": "64526",
+   "empresas": [
+    "Ophicina",
+    "Ophicina Orgânica Fertilizantes Ltda"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "BEAUVERIA PLUS"
+   ],
+   "agente": "Beauveria bassiana, isolado IBCB 66",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "29/12/2026",
+   "registradoEm": "29/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "29/12/2026",
+     "processos": [
+      "21016.003559/2025-59"
+     ],
+     "registro": "64526"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Orgânicos · Em análise",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.003559/2025-59"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.003699/2025-27",
+   "processos": [
+    "21016.003699/2025-27"
+   ],
+   "registro": "65226",
+   "empresas": [
+    "Indigo",
+    "Indigo Brazil Agricultura Ltda."
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "BIOTRINSIC NEMATRIX 2.0",
+    "Biotrinsic Nematrix 2.0"
+   ],
+   "agente": "Pseudomonas oryzihabitans, Cepa SYM23945",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "29/12/2026",
+   "registradoEm": "29/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "29/12/2026",
+     "processos": [
+      "21016.003699/2025-27"
+     ],
+     "registro": "65226"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Bioinsumos · EPA emitido",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.003699/2025-27"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.003699/2025-27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.004060/2025-69",
+   "processos": [
+    "21016.004060/2025-69"
+   ],
+   "registro": "63326",
+   "empresas": [
+    "Nave",
+    "Nave Bio Science Ltda"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "QUALYBIO BOLT VERIA"
+   ],
+   "agente": "Beauveria bassiana, isolado IBCB 66",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "29/12/2026",
+   "registradoEm": "29/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "29/12/2026",
+     "processos": [
+      "21016.004060/2025-69"
+     ],
+     "registro": "63326"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Orgânicos · EPA emitido",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.004060/2025-69"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.004060/2025-69"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.004456/2025-14",
+   "processos": [
+    "21016.004456/2025-14"
+   ],
+   "registro": "64026",
+   "empresas": [
+    "Excellence",
+    "Excellence Indústria e Comércio de Produto de Biológicos Ltda."
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "AGP 7965"
+   ],
+   "agente": "Trichoderma harzianum, isolado IB 19/17",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "29/12/2026",
+   "registradoEm": "29/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "29/12/2026",
+     "processos": [
+      "21016.004456/2025-14"
+     ],
+     "registro": "64026"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Orgânicos · EPA emitido",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.004456/2025-14"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.004456/2025-14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.002443/2025-01",
+   "processos": [
+    "21016.002443/2025-01"
+   ],
+   "registro": "61826",
+   "empresas": [
+    "Total",
+    "Total Biotecnologia Industria E Comercio S/A"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "DEF-MIC-067-23A-1"
+   ],
+   "agente": "Pseudomonas fluorescens, CCTB03",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "28/12/2026",
+   "registradoEm": "28/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "28/12/2026",
+     "processos": [
+      "21016.002443/2025-01"
+     ],
+     "registro": "61826"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Bioinsumos · Em análise",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.002443/2025-01"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.002443/2025-01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.008481/2025-69",
+   "processos": [
+    "21016.008481/2025-69"
+   ],
+   "registro": "62826",
+   "empresas": [
+    "Gênica"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "GNC014B"
+   ],
+   "agente": "Bacillus subtilis, isolado Bs34(Coleção CBMAI2872); Bacillus velezensis, isolado BV59 (Coleção CBMAI 2947)",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "28/12/2026",
+   "registradoEm": "28/12/2026",
+   "nivel": "fonte única",
+   "fontes": [
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "28/12/2026",
+     "processos": [
+      "21016.008481/2025-69"
+     ],
+     "registro": "62826"
+    }
+   ]
+  },
+  {
    "id": "21016.002774/2025-32",
    "processos": [
     "21016.002774/2025-32"
    ],
    "registro": "53826",
    "empresas": [
+    "Total",
     "Total Biotecnologia Industria E Comercio S/A",
     "Total Biotecnologia Indústria e Comércio S.A. - CNPJ: 07.483.401/0001-99"
    ],
@@ -530,13 +934,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "23/12/2026",
+     "processos": [
+      "21016.002774/2025-32"
+     ],
+     "registro": "53826"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "09/12/2026",
      "processos": [
       "21016.002774/2025-32"
      ],
@@ -567,6 +981,7 @@
    ],
    "registro": "53626",
    "empresas": [
+    "UBY",
     "UBY Agroquímica S.A. - CNPJ: 21.320.221/0001-17",
     "Uby Agroquímica S.A."
    ],
@@ -584,13 +999,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "23/12/2026",
+     "processos": [
+      "21016.004928/2025-21"
+     ],
+     "registro": "53626"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "09/12/2026",
      "processos": [
       "21016.004928/2025-21"
      ],
@@ -621,6 +1046,7 @@
    ],
    "registro": "53526",
    "empresas": [
+    "Iharabras",
     "Iharabras S.A. - Indústrias Químicas - CNPJ: 61.142.550/0001-30",
     "Iharabras S.A. Indústrias Químicas"
    ],
@@ -638,13 +1064,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "23/12/2026",
+     "processos": [
+      "21016.005031/2025-14"
+     ],
+     "registro": "53526"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "09/12/2026",
      "processos": [
       "21016.005031/2025-14"
      ],
@@ -714,12 +1150,160 @@
    ]
   },
   {
+   "id": "21016.001953/2026-33",
+   "processos": [
+    "21016.001953/2026-33"
+   ],
+   "registro": "59226",
+   "empresas": [
+    "BEM DA TERRA BIOLÓGICOS S.A.",
+    "Bem da Terra"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "BT 02"
+   ],
+   "agente": "Bacillus thuringiensis, kurstaki S1450 Btk",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "18/12/2026",
+   "registradoEm": "18/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "18/12/2026",
+     "processos": [
+      "21016.001953/2026-33"
+     ],
+     "registro": "59226"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Orgânicos · EPA emitido",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.001953/2026-33"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.002947/2025-12",
+   "processos": [
+    "21016.002947/2025-12"
+   ],
+   "registro": "59326",
+   "empresas": [
+    "Ophicina",
+    "Ophicina Orgânica Fertilizantes Ltda"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "METAGOLD"
+   ],
+   "agente": "Metarhizium anisopliae, isolado IBCB 425",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "18/12/2026",
+   "registradoEm": "18/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "18/12/2026",
+     "processos": [
+      "21016.002947/2025-12"
+     ],
+     "registro": "59326"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Orgânicos · EPA emitido",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.002947/2025-12"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.002947/2025-12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.004048/2025-54",
+   "processos": [
+    "21016.004048/2025-54"
+   ],
+   "registro": "59426",
+   "empresas": [
+    "Total",
+    "Total Biotecnologia Industria E Comercio S/A"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "DEF-MIC-057-23A-1"
+   ],
+   "agente": "Bacillus subtilis, isolado CMFMA009",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "18/12/2026",
+   "registradoEm": "18/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "18/12/2026",
+     "processos": [
+      "21016.004048/2025-54"
+     ],
+     "registro": "59426"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Bioinsumos · Em análise",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.004048/2025-54"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.004048/2025-54"
+     ]
+    }
+   ]
+  },
+  {
    "id": "21000.020931/2025-61",
    "processos": [
     "21000.020931/2025-61"
    ],
    "registro": "52126",
    "empresas": [
+    "Ballagro",
     "Ballagro Agro Tecnologia Ltda",
     "Ballagro Agro Tecnologia Ltda."
    ],
@@ -737,13 +1321,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21000.020931/2025-61"
+     ],
+     "registro": "52126"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "30/11/2026",
      "processos": [
       "21000.020931/2025-61"
      ],
@@ -776,6 +1370,7 @@
    "registro": "52226",
    "empresas": [
     "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA",
+    "Biota",
     "Biota Innovations Industria e Comércio de Bioprodutos Ltda",
     "Biota Innovations Indústria e Comércio de Bioprodutos Ltda."
    ],
@@ -792,13 +1387,23 @@
    "nivel": "B",
    "fontes": [
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.007050/2025-85"
+     ],
+     "registro": "52226"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "30/11/2026",
      "processos": [
       "21016.007050/2025-85"
      ],
@@ -868,6 +1473,15 @@
     {
      "fonte": "Planilha de registros do MAPA",
      "situacao": "registrado",
+     "data": "29/10/2026",
+     "processos": [
+      "21016.001437/2025-28"
+     ],
+     "registro": "45326"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
      "data": "09/05/2022",
      "processos": [
       "21000.041272/2020-91"
@@ -897,6 +1511,7 @@
    ],
    "registro": "46526",
    "empresas": [
+    "Iharabras",
     "Iharabras S.A. - Indústrias Químicas"
    ],
    "cnpj8": [
@@ -912,13 +1527,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21000.042157/2025-49"
+     ],
+     "registro": "46526"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "04/11/2026",
      "processos": [
       "21000.042157/2025-49"
      ],
@@ -941,6 +1566,7 @@
    ],
    "registro": "46326",
    "empresas": [
+    "Zhongshan",
     "Zhongshan Química do Brasil Ltda."
    ],
    "cnpj8": [
@@ -953,15 +1579,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "11/12/2026",
    "registradoEm": "11/12/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21000.090597/2022-60"
+     ],
+     "registro": "46326"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "03/11/2026",
      "processos": [
       "21000.090597/2022-60"
      ],
@@ -976,6 +1612,7 @@
    ],
    "registro": "46226",
    "empresas": [
+    "Zhongshan",
     "Zhongshan Química do Brasil Ltda."
    ],
    "cnpj8": [
@@ -988,15 +1625,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "11/12/2026",
    "registradoEm": "11/12/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21000.091269/2022-81"
+     ],
+     "registro": "46226"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "03/11/2026",
      "processos": [
       "21000.091269/2022-81"
      ],
@@ -1011,6 +1658,7 @@
    ],
    "registro": "49226",
    "empresas": [
+    "VITTIA",
     "VITTIA S.A.",
     "Vittia S.A."
    ],
@@ -1027,13 +1675,23 @@
    "nivel": "A",
    "fontes": [
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.000258/2026-54"
+     ],
+     "registro": "49226"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "16/11/2026",
      "processos": [
       "21016.000258/2026-54"
      ],
@@ -1056,6 +1714,7 @@
    ],
    "registro": "52026",
    "empresas": [
+    "Qilu",
     "Qilu Pharmaceutical Latin América Comércio de Medicamentos Ltda."
    ],
    "cnpj8": [
@@ -1073,13 +1732,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.003269/2025-13"
+     ],
+     "registro": "52026"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "30/11/2026",
      "processos": [
       "21016.003269/2025-13"
      ],
@@ -1110,6 +1779,7 @@
    ],
    "registro": "49926",
    "empresas": [
+    "Total",
     "Total Biotecnologia Industria E Comercio S/A",
     "Total Biotecnologia Indústria e Comércio Ltda."
    ],
@@ -1127,13 +1797,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.003729/2025-03"
+     ],
+     "registro": "49926"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "23/11/2026",
      "processos": [
       "21016.003729/2025-03"
      ],
@@ -1164,6 +1844,7 @@
    ],
    "registro": "47526",
    "empresas": [
+    "Total",
     "Total Biotecnologia Indústria e Comércio Ltda."
    ],
    "cnpj8": [
@@ -1179,13 +1860,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.003967/2025-19"
+     ],
+     "registro": "47526"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "11/11/2026",
      "processos": [
       "21016.003967/2025-19"
      ],
@@ -1208,6 +1899,7 @@
    ],
    "registro": "47026",
    "empresas": [
+    "Solubio",
     "Solubio Tecnologias Agrícolas S.A.",
     "Solubio Tecnologias Agrícolas S/A"
    ],
@@ -1225,13 +1917,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.004096/2025-42"
+     ],
+     "registro": "47026"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "16/11/2026",
      "processos": [
       "21016.004096/2025-42"
      ],
@@ -1262,6 +1964,7 @@
    ],
    "registro": "47626",
    "empresas": [
+    "Indigo",
     "Indigo Brazil Agricultura Ltda."
    ],
    "cnpj8": [
@@ -1277,13 +1980,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.004348/2025-33"
+     ],
+     "registro": "47626"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "11/11/2026",
      "processos": [
       "21016.004348/2025-33"
      ],
@@ -1307,6 +2020,7 @@
    "registro": "46726",
    "empresas": [
     "PROPHYTO COMÉRCIO E SERVIÇOS LTDA",
+    "Prophyto",
     "Prophyto Comércio e Serviços Ltda."
    ],
    "cnpj8": [
@@ -1323,7 +2037,8 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
@@ -1344,6 +2059,15 @@
      ]
     },
     {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "06/11/2026",
+     "processos": [
+      "21016.004666/2025-02"
+     ],
+     "registro": "46726"
+    },
+    {
      "fonte": "Distribuição de processos",
      "situacao": "distribuído para análise",
      "data": "",
@@ -1360,6 +2084,7 @@
    ],
    "registro": "49326",
    "empresas": [
+    "J. A. Moura",
     "J. A. Moura Goncalves Fertilizantes Eireli",
     "J. A. Moura Gonçalves Fertilizantes EIRELI"
    ],
@@ -1377,13 +2102,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.004746/2025-50"
+     ],
+     "registro": "49326"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "16/11/2026",
      "processos": [
       "21016.004746/2025-50"
      ],
@@ -1447,6 +2182,15 @@
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.008960/2025-85"
+     ],
+     "registro": "49026"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "16/11/2026",
      "processos": [
       "21016.008960/2025-85"
      ],
@@ -1528,6 +2272,7 @@
    ],
    "registro": "49826",
    "empresas": [
+    "Total",
     "Total Biotecnologia Industria E Comercio S/A",
     "Total Biotecnologia Indústria e Comércio S/A"
    ],
@@ -1545,13 +2290,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.006928/2025-65"
+     ],
+     "registro": "49826"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "17/11/2026",
      "processos": [
       "21016.006928/2025-65"
      ],
@@ -1582,6 +2337,7 @@
    ],
    "registro": "51726",
    "empresas": [
+    "Total",
     "Total Biotecnologia Industria E Comercio S/A",
     "Total Biotecnologia Indústria e Comércio Ltda."
    ],
@@ -1600,13 +2356,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.006931/2025-89"
+     ],
+     "registro": "51726"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "30/11/2026",
      "processos": [
       "21016.006931/2025-89"
      ],
@@ -1638,6 +2404,7 @@
    "registro": "51926",
    "empresas": [
     "MORSOLETTO CONTROLE BIOLOGICO LTDA",
+    "Morsoletto",
     "Morsoletto Controle Biológico Ltda."
    ],
    "cnpj8": [
@@ -1653,13 +2420,23 @@
    "nivel": "A",
    "fontes": [
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.007353/2025-06"
+     ],
+     "registro": "51926"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "30/11/2026",
      "processos": [
       "21016.007353/2025-06"
      ],
@@ -1682,6 +2459,7 @@
    ],
    "registro": "47226",
    "empresas": [
+    "Braz e Costa",
     "Braz e Costa Produtos Biológicos Ltda."
    ],
    "cnpj8": [
@@ -1694,15 +2472,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "11/12/2026",
    "registradoEm": "11/12/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.007676/2025-91"
+     ],
+     "registro": "47226"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "11/11/2026",
      "processos": [
       "21016.007676/2025-91"
      ],
@@ -1717,6 +2505,7 @@
    ],
    "registro": "46426",
    "empresas": [
+    "Genetica",
     "Genetica Tecnologias Ambientais Ltda."
    ],
    "cnpj8": [
@@ -1729,15 +2518,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "11/12/2026",
    "registradoEm": "11/12/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.007840/2024-80"
+     ],
+     "registro": "46426"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "03/11/2026",
      "processos": [
       "21016.007840/2024-80"
      ],
@@ -1752,6 +2551,7 @@
    ],
    "registro": "49426",
    "empresas": [
+    "Adama",
     "Adama Brasil S/A"
    ],
    "cnpj8": [
@@ -1767,13 +2567,23 @@
    "nivel": "A",
    "fontes": [
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.007920/2023-54"
+     ],
+     "registro": "49426"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "17/11/2026",
      "processos": [
       "21016.007920/2023-54"
      ],
@@ -1796,6 +2606,7 @@
    ],
    "registro": "45426",
    "empresas": [
+    "Total",
     "Total Biotecnologia Indústria e Comércio Ltda."
    ],
    "cnpj8": [
@@ -1811,13 +2622,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.009430/2024-73"
+     ],
+     "registro": "45426"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "29/10/2026",
      "processos": [
       "21016.009430/2024-73"
      ],
@@ -1840,6 +2661,7 @@
    ],
    "registro": "45626",
    "empresas": [
+    "Total",
     "Total Biotecnologia Indústria e Comércio S.A."
    ],
    "cnpj8": [
@@ -1855,13 +2677,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.009433/2024-15"
+     ],
+     "registro": "45626"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "29/10/2026",
      "processos": [
       "21016.009433/2024-15"
      ],
@@ -1884,6 +2716,7 @@
    ],
    "registro": "45526",
    "empresas": [
+    "Total",
     "Total Biotecnologia Indústria e Comércio S.A."
    ],
    "cnpj8": [
@@ -1899,13 +2732,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "11/12/2026",
+     "processos": [
+      "21016.009437/2024-95"
+     ],
+     "registro": "45526"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "29/10/2026",
      "processos": [
       "21016.009437/2024-95"
      ],
@@ -1940,9 +2783,10 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "11/12/2026",
    "registradoEm": "11/12/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
@@ -1953,6 +2797,223 @@
       "21016.009496/2025-44"
      ],
      "registro": "46626"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "04/11/2026",
+     "processos": [
+      "21016.009496/2025-44"
+     ],
+     "registro": "46626"
+    }
+   ]
+  },
+  {
+   "id": "21016.002039/2025-29",
+   "processos": [
+    "21016.002039/2025-29"
+   ],
+   "registro": "54626",
+   "empresas": [
+    "Total",
+    "Total Biotecnologia Industria E Comercio S/A"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "DEF-MIC-067-23A"
+   ],
+   "agente": "Pseudomonas fluorescens, cepa CCTB03",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "10/12/2026",
+   "registradoEm": "10/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "10/12/2026",
+     "processos": [
+      "21016.002039/2025-29"
+     ],
+     "registro": "54626"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Bioinsumos · EPA emitido",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.002039/2025-29"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.002039/2025-29"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.004039/2025-63",
+   "processos": [
+    "21016.004039/2025-63"
+   ],
+   "registro": "55026",
+   "empresas": [
+    "Solubio",
+    "Solubio Tecnologias Agrícolas S/A"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "FUNG 04"
+   ],
+   "agente": "Purpureocillium lilacinum CCT 8029",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "10/12/2026",
+   "registradoEm": "10/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "10/12/2026",
+     "processos": [
+      "21016.004039/2025-63"
+     ],
+     "registro": "55026"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Bioinsumos · Em análise",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.004039/2025-63"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.004039/2025-63"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.009414/2024-81",
+   "processos": [
+    "21016.009414/2024-81"
+   ],
+   "registro": "55626",
+   "empresas": [
+    "TOTAL",
+    "Total"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "DEF-MIC-059-23B"
+   ],
+   "agente": "Bacillus aryabhattai, CMFMA529",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "10/12/2026",
+   "registradoEm": "10/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "10/12/2026",
+     "processos": [
+      "21016.009414/2024-81"
+     ],
+     "registro": "55626"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Bioinsumos · EPA emitido",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.009414/2024-81"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.009414/2024-81"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.009440/2024-17",
+   "processos": [
+    "21016.009440/2024-17"
+   ],
+   "registro": "55526",
+   "empresas": [
+    "TOTAL",
+    "Total"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "DEF-MIC-059-23C"
+   ],
+   "agente": "Bacillus aryabhattai, CMFMA529",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "10/12/2026",
+   "registradoEm": "10/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "10/12/2026",
+     "processos": [
+      "21016.009440/2024-17"
+     ],
+     "registro": "55526"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Bioinsumos · EPA emitido",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.009440/2024-17"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.009440/2024-17"
+     ]
     }
    ]
   },
@@ -3551,79 +4612,6 @@
    ]
   },
   {
-   "id": "21016.001953/2026-33",
-   "processos": [
-    "21016.001953/2026-33"
-   ],
-   "registro": [],
-   "empresas": [
-    "BEM DA TERRA BIOLÓGICOS S.A."
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "BT 02"
-   ],
-   "agente": "Bacillus thuringiensis, isolado HD-1 (S1450) (CCT 1306)",
-   "situacaoAtual": "na fila Orgânicos · EPA emitido",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "fonte única",
-   "fontes": [
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Orgânicos · EPA emitido",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.001953/2026-33"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21016.002039/2025-29",
-   "processos": [
-    "21016.002039/2025-29"
-   ],
-   "registro": [],
-   "empresas": [
-    "Total Biotecnologia Industria E Comercio S/A"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "DEF-MIC-067-23A"
-   ],
-   "agente": "Pseudomonas fluorescens",
-   "situacaoAtual": "na fila Bioinsumos · EPA emitido",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Bioinsumos · EPA emitido",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.002039/2025-29"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.002039/2025-29"
-     ]
-    }
-   ]
-  },
-  {
    "id": "21016.002056/2026-47",
    "processos": [
     "21016.002056/2026-47"
@@ -3912,47 +4900,6 @@
    ]
   },
   {
-   "id": "21016.002443/2025-01",
-   "processos": [
-    "21016.002443/2025-01"
-   ],
-   "registro": [],
-   "empresas": [
-    "Total Biotecnologia Industria E Comercio S/A"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "DEF-MIC-067-23A-1"
-   ],
-   "agente": "Pseudomonas fluorescens",
-   "situacaoAtual": "na fila Bioinsumos · Em análise",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Bioinsumos · Em análise",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.002443/2025-01"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.002443/2025-01"
-     ]
-    }
-   ]
-  },
-  {
    "id": "21016.002455/2025-27",
    "processos": [
     "21016.002455/2025-27"
@@ -4062,47 +5009,6 @@
      "data": "02/12/2026",
      "processos": [
       "21016.002479/2025-86"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21016.002511/2025-23",
-   "processos": [
-    "21016.002511/2025-23"
-   ],
-   "registro": [],
-   "empresas": [
-    "Total Biotecnologia Industria E Comercio S/A"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "DUOFORCE"
-   ],
-   "agente": "Beauveria bassiana; Metarhizium anisopliae",
-   "situacaoAtual": "na fila Bioinsumos · Em análise",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Bioinsumos · Em análise",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.002511/2025-23"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.002511/2025-23"
      ]
     }
    ]
@@ -4869,47 +5775,6 @@
    ]
   },
   {
-   "id": "21016.002947/2025-12",
-   "processos": [
-    "21016.002947/2025-12"
-   ],
-   "registro": [],
-   "empresas": [
-    "Ophicina Orgânica Fertilizantes Ltda"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "METAGOLD"
-   ],
-   "agente": "Metarhizium anisopliae, isolado IBCB 425",
-   "situacaoAtual": "na fila Orgânicos · EPA emitido",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Orgânicos · EPA emitido",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.002947/2025-12"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.002947/2025-12"
-     ]
-    }
-   ]
-  },
-  {
    "id": "21016.003030/2026-16",
    "processos": [
     "21016.003030/2026-16"
@@ -5532,38 +6397,6 @@
    ]
   },
   {
-   "id": "21016.003559/2025-59",
-   "processos": [
-    "21016.003559/2025-59"
-   ],
-   "registro": [],
-   "empresas": [
-    "Ophicina Orgânica Fertilizantes Ltda"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "BEAUVERIA PLUS"
-   ],
-   "agente": "Beauveria bassiana",
-   "situacaoAtual": "na fila Orgânicos · Em análise",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "fonte única",
-   "fontes": [
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Orgânicos · Em análise",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.003559/2025-59"
-     ]
-    }
-   ]
-  },
-  {
    "id": "21016.003578/2025-85",
    "processos": [
     "21016.003578/2025-85"
@@ -5810,47 +6643,6 @@
      "data": "02/12/2026",
      "processos": [
       "21016.003644/2026-06"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21016.003699/2025-27",
-   "processos": [
-    "21016.003699/2025-27"
-   ],
-   "registro": [],
-   "empresas": [
-    "Indigo Brazil Agricultura Ltda."
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "Biotrinsic Nematrix 2.0"
-   ],
-   "agente": "Pseudomonas oryzihabitans",
-   "situacaoAtual": "na fila Bioinsumos · EPA emitido",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Bioinsumos · EPA emitido",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.003699/2025-27"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.003699/2025-27"
      ]
     }
    ]
@@ -6212,47 +7004,6 @@
    ]
   },
   {
-   "id": "21016.004039/2025-63",
-   "processos": [
-    "21016.004039/2025-63"
-   ],
-   "registro": [],
-   "empresas": [
-    "Solubio Tecnologias Agrícolas S/A"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "FUNG 04"
-   ],
-   "agente": "Purpureocillium lilacinum",
-   "situacaoAtual": "na fila Bioinsumos · Em análise",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Bioinsumos · Em análise",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.004039/2025-63"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.004039/2025-63"
-     ]
-    }
-   ]
-  },
-  {
    "id": "21016.004047/2026-91",
    "processos": [
     "21016.004047/2026-91"
@@ -6280,47 +7031,6 @@
      "data": "02/12/2026",
      "processos": [
       "21016.004047/2026-91"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21016.004048/2025-54",
-   "processos": [
-    "21016.004048/2025-54"
-   ],
-   "registro": [],
-   "empresas": [
-    "Total Biotecnologia Industria E Comercio S/A"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "DEF-MIC-057-23A-1"
-   ],
-   "agente": "Bacillus subtilis",
-   "situacaoAtual": "na fila Bioinsumos · Em análise",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Bioinsumos · Em análise",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.004048/2025-54"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.004048/2025-54"
      ]
     }
    ]
@@ -6362,47 +7072,6 @@
      "data": "",
      "processos": [
       "21016.004050/2025-23"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21016.004060/2025-69",
-   "processos": [
-    "21016.004060/2025-69"
-   ],
-   "registro": [],
-   "empresas": [
-    "Nave Bio Science Ltda"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "QUALYBIO BOLT VERIA"
-   ],
-   "agente": "Beauveria bassiana",
-   "situacaoAtual": "na fila Orgânicos · EPA emitido",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Orgânicos · EPA emitido",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.004060/2025-69"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.004060/2025-69"
      ]
     }
    ]
@@ -6933,47 +7602,6 @@
      "data": "",
      "processos": [
       "21016.004437/2025-80"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21016.004456/2025-14",
-   "processos": [
-    "21016.004456/2025-14"
-   ],
-   "registro": [],
-   "empresas": [
-    "Excellence Indústria e Comércio de Produto de Biológicos Ltda."
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "AGP 7965"
-   ],
-   "agente": "Trichoderma harzianum",
-   "situacaoAtual": "na fila Orgânicos · EPA emitido",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Orgânicos · EPA emitido",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.004456/2025-14"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.004456/2025-14"
      ]
     }
    ]
@@ -12394,47 +13022,6 @@
    ]
   },
   {
-   "id": "21016.009414/2024-81",
-   "processos": [
-    "21016.009414/2024-81"
-   ],
-   "registro": [],
-   "empresas": [
-    "TOTAL"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "DEF-MIC-059-23B"
-   ],
-   "agente": "Bacillus aryabhattai",
-   "situacaoAtual": "na fila Bioinsumos · EPA emitido",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Bioinsumos · EPA emitido",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.009414/2024-81"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.009414/2024-81"
-     ]
-    }
-   ]
-  },
-  {
    "id": "21016.009427/2025-31",
    "processos": [
     "21016.009427/2025-31"
@@ -12494,47 +13081,6 @@
      "data": "02/12/2026",
      "processos": [
       "21016.009428/2025-85"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21016.009440/2024-17",
-   "processos": [
-    "21016.009440/2024-17"
-   ],
-   "registro": [],
-   "empresas": [
-    "TOTAL"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "DEF-MIC-059-23C"
-   ],
-   "agente": "",
-   "situacaoAtual": "na fila Bioinsumos · EPA emitido",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Bioinsumos · EPA emitido",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.009440/2024-17"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.009440/2024-17"
      ]
     }
    ]
@@ -12706,6 +13252,7 @@
    ],
    "registro": "41426",
    "empresas": [
+    "Apoena",
     "Apoena Biosoluções do Brasil Ltda"
    ],
    "cnpj8": [
@@ -12718,15 +13265,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "28/10/2026",
    "registradoEm": "28/10/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21000.063959/2024-10"
+     ],
+     "registro": "41426"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "13/10/2026",
      "processos": [
       "21000.063959/2024-10"
      ],
@@ -12741,6 +13298,7 @@
    ],
    "registro": "44626",
    "empresas": [
+    "Biorisk",
     "Biorisk Assessoria e Comércio de Produtos Agrícolas Ltda."
    ],
    "cnpj8": [
@@ -12753,15 +13311,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "28/10/2026",
    "registradoEm": "28/10/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21000.090045/2023-32"
+     ],
+     "registro": "44626"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "22/10/2026",
      "processos": [
       "21000.090045/2023-32"
      ],
@@ -12776,6 +13344,7 @@
    ],
    "registro": "39726",
    "empresas": [
+    "Apoena",
     "Apoena Biosoluções do Brasil Ltda"
    ],
    "cnpj8": [
@@ -12791,13 +13360,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21016.001257/2025-46"
+     ],
+     "registro": "39726"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "21/09/2026",
      "processos": [
       "21016.001257/2025-46"
      ],
@@ -12820,6 +13399,7 @@
    ],
    "registro": "40026",
    "empresas": [
+    "Total",
     "Total Biotecnologia Indústria e Comércio S.A."
    ],
    "cnpj8": [
@@ -12835,13 +13415,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21016.002064/2025-11"
+     ],
+     "registro": "40026"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "22/09/2026",
      "processos": [
       "21016.002064/2025-11"
      ],
@@ -12899,6 +13489,7 @@
    ],
    "registro": "40126",
    "empresas": [
+    "Total",
     "Total Biotecnologia Indústria e Comércio S.A."
    ],
    "cnpj8": [
@@ -12914,13 +13505,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21016.002833/2025-72"
+     ],
+     "registro": "40126"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "22/09/2026",
      "processos": [
       "21016.002833/2025-72"
      ],
@@ -12978,13 +13579,15 @@
    ],
    "registro": "45026",
    "empresas": [
+    "Solubio",
     "Solubio Tecnologias Agrícolas S/A."
    ],
    "cnpj8": [
     "16952307"
    ],
    "marcas": [
-    "BAC"
+    "BAC",
+    "BAC J"
    ],
    "agente": "Bacillus amyloliquefaciens, cepa CCT 7995",
    "situacaoAtual": "registrado",
@@ -12993,13 +13596,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21016.004243/2025-84"
+     ],
+     "registro": "45026"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "22/10/2026",
      "processos": [
       "21016.004243/2025-84"
      ],
@@ -13022,6 +13635,7 @@
    ],
    "registro": "45126",
    "empresas": [
+    "Bio Controle",
     "Bio Controle - Métodos de Controle de Pragas Ltda."
    ],
    "cnpj8": [
@@ -13037,13 +13651,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21016.004384/2025-05"
+     ],
+     "registro": "45126"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "22/10/2026",
      "processos": [
       "21016.004384/2025-05"
      ],
@@ -13068,6 +13692,7 @@
    "registro": "44926",
    "empresas": [
     "SIMBIOSE BIOSIENCIAS S/A",
+    "Simbiose",
     "Simbiose Biociências S/A."
    ],
    "cnpj8": [
@@ -13083,7 +13708,8 @@
    "registradoEm": "28/10/2026",
    "nivel": "B",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
@@ -13102,6 +13728,15 @@
      "processos": [
       "21016.005158/2026-14"
      ]
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "22/10/2026",
+     "processos": [
+      "21016.005050/2025-41"
+     ],
+     "registro": "44926"
     }
    ]
   },
@@ -13112,6 +13747,7 @@
    ],
    "registro": "39826",
    "empresas": [
+    "Nave",
     "Nave Bio Science Ltda"
    ],
    "cnpj8": [
@@ -13127,13 +13763,23 @@
    "nivel": "A",
    "fontes": [
     "Agrofit",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21016.005675/2025-11"
+     ],
+     "registro": "39826"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "21/09/2026",
      "processos": [
       "21016.005675/2025-11"
      ],
@@ -13154,6 +13800,7 @@
    ],
    "registro": "44726",
    "empresas": [
+    "MB ENZYMAS",
     "MB ENZYMAS Ltda."
    ],
    "cnpj8": [
@@ -13166,15 +13813,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "28/10/2026",
    "registradoEm": "28/10/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21016.005974/2025-47"
+     ],
+     "registro": "44726"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "22/10/2026",
      "processos": [
       "21016.005974/2025-47"
      ],
@@ -13189,6 +13846,7 @@
    ],
    "registro": "45226",
    "empresas": [
+    "Provivi",
     "Provivi do Brasil Serviços Agrícolas Ltda."
    ],
    "cnpj8": [
@@ -13201,15 +13859,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "28/10/2026",
    "registradoEm": "28/10/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21016.006399/2025-08"
+     ],
+     "registro": "45226"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "22/10/2026",
      "processos": [
       "21016.006399/2025-08"
      ],
@@ -13224,6 +13892,7 @@
    ],
    "registro": "39926",
    "empresas": [
+    "Total",
     "Total Biotecnologia Industria e Comercio S/A - Curitiba/PR",
     "Total Biotecnologia Indústria e Comércio S.A."
    ],
@@ -13241,13 +13910,23 @@
    "fontes": [
     "Agrofit",
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21016.009274/2024-41"
+     ],
+     "registro": "39926"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "21/09/2026",
      "processos": [
       "21016.009274/2024-41"
      ],
@@ -13277,6 +13956,7 @@
    "registro": "44826",
    "empresas": [
     "TOTAL",
+    "Total",
     "Total Biotecnologia Indústria e Comércio S.A."
    ],
    "cnpj8": [
@@ -13293,13 +13973,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "28/10/2026",
+     "processos": [
+      "21016.009370/2024-99"
+     ],
+     "registro": "44826"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "22/10/2026",
      "processos": [
       "21016.009370/2024-99"
      ],
@@ -13362,6 +14052,7 @@
    ],
    "registro": "36126",
    "empresas": [
+    "Total",
     "Total Biotecnologia Industria e Comercio S/A"
    ],
    "cnpj8": [
@@ -13377,13 +14068,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.000444/2025-11"
+     ],
+     "registro": "36126"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "28/08/2026",
      "processos": [
       "21016.000444/2025-11"
      ],
@@ -13414,6 +14115,7 @@
    ],
    "registro": "37426",
    "empresas": [
+    "Total",
     "Total Biotecnologia Indústria e Comércio Ltda. - CNPJ: 07.483.401/0001-99"
    ],
    "cnpj8": [
@@ -13429,13 +14131,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.000779/2025-21"
+     ],
+     "registro": "37426"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "10/09/2026",
      "processos": [
       "21016.000779/2025-21"
      ],
@@ -13466,6 +14178,7 @@
    ],
    "registro": "34926",
    "empresas": [
+    "Sumitomo",
     "Sumitomo Chemical Brasil Indústria Química S.A."
    ],
    "cnpj8": [
@@ -13481,13 +14194,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.001213/2025-16"
+     ],
+     "registro": "34926"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "26/08/2026",
      "processos": [
       "21016.001213/2025-16"
      ],
@@ -13534,6 +14257,7 @@
    ],
    "registro": "35226",
    "empresas": [
+    "Inflora",
     "Inflora Biociência Ltda"
    ],
    "cnpj8": [
@@ -13551,13 +14275,23 @@
    "fontes": [
     "Agrofit",
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.001933/2025-81"
+     ],
+     "registro": "35226"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "26/08/2026",
      "processos": [
       "21016.001933/2025-81"
      ],
@@ -13587,6 +14321,7 @@
    ],
    "registro": "32626",
    "empresas": [
+    "UBY",
     "UBY AGROQUIMICA SA",
     "UBY Agroquímica S.A."
    ],
@@ -13605,13 +14340,23 @@
    "fontes": [
     "Distribuição de processos",
     "Diário Oficial",
-    "Filas conjuntas CGAA"
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.002509/2025-54"
+     ],
+     "registro": "32626"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "19/08/2026",
      "processos": [
       "21016.002509/2025-54"
      ],
@@ -13644,6 +14389,7 @@
    "registro": "34426",
    "empresas": [
     "BIONAT SOLUÇÕES BIOLÓGICAS LTDA",
+    "Bionat",
     "Bionat Soluções Biologicas Ltda",
     "Bionat Soluções Biológicas Ltda"
    ],
@@ -13661,7 +14407,8 @@
    "nivel": "A",
    "fontes": [
     "Agrofit",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
@@ -13682,6 +14429,15 @@
      ]
     },
     {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "25/08/2026",
+     "processos": [
+      "21016.002841/2025-19"
+     ],
+     "registro": "34426"
+    },
+    {
      "fonte": "Agrofit",
      "situacao": "em vigor no Agrofit",
      "data": "",
@@ -13696,6 +14452,7 @@
    ],
    "registro": "34726",
    "empresas": [
+    "Excellence",
     "Excellence Indústria e Comércio de Produtos Biológicos Ltda."
    ],
    "cnpj8": [
@@ -13711,13 +14468,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.003008/2025-95"
+     ],
+     "registro": "34726"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "26/08/2026",
      "processos": [
       "21016.003008/2025-95"
      ],
@@ -13748,6 +14515,7 @@
    ],
    "registro": "34826",
    "empresas": [
+    "Agrobiológica",
     "Agrobiológica Sustentabilidade S.A."
    ],
    "cnpj8": [
@@ -13763,13 +14531,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.003522/2025-21"
+     ],
+     "registro": "34826"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "26/08/2026",
      "processos": [
       "21016.003522/2025-21"
      ],
@@ -13792,6 +14570,7 @@
    ],
    "registro": "36626",
    "empresas": [
+    "LEMMA",
     "LEMMA Consultoria e Apoio Administrativo, Agronegócios, Importação e Exportação Ltda. - CNPJ: 11.351.422/0001-28"
    ],
    "cnpj8": [
@@ -13807,13 +14586,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.004703/2024-93"
+     ],
+     "registro": "36626"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "10/09/2026",
      "processos": [
       "21016.004703/2024-93"
      ],
@@ -13836,6 +14625,7 @@
    ],
    "registro": "36826",
    "empresas": [
+    "LEMMA",
     "LEMMA Consultoria e Apoio Administrativo, Agronegócios, Importação e Exportação Ltda. - CNPJ: 11.351.422/0001-28"
    ],
    "cnpj8": [
@@ -13851,13 +14641,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.005327/2024-54"
+     ],
+     "registro": "36826"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "10/09/2026",
      "processos": [
       "21016.005327/2024-54"
      ],
@@ -13880,6 +14680,7 @@
    ],
    "registro": "34126",
    "empresas": [
+    "Koppert",
     "Koppert do Brasil Holding S.A."
    ],
    "cnpj8": [
@@ -13895,13 +14696,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.005391/2025-16"
+     ],
+     "registro": "34126"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "25/08/2026",
      "processos": [
       "21016.005391/2025-16"
      ],
@@ -13924,6 +14735,7 @@
    ],
    "registro": "33726",
    "empresas": [
+    "Bem da Terra",
     "Bem da Terra Biológicos S.A"
    ],
    "cnpj8": [
@@ -13936,15 +14748,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "17/09/2026",
    "registradoEm": "17/09/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.005484/2025-41"
+     ],
+     "registro": "33726"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "20/08/2026",
      "processos": [
       "21016.005484/2025-41"
      ],
@@ -13959,6 +14781,7 @@
    ],
    "registro": "36726",
    "empresas": [
+    "LEMMA",
     "LEMMA Consultoria e Apoio Administrativo, Agronegócios, Importação e Exportação Ltda. - CNPJ: 11.351.422/0001-28"
    ],
    "cnpj8": [
@@ -13974,13 +14797,23 @@
    "nivel": "A",
    "fontes": [
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.005503/2024-58"
+     ],
+     "registro": "36726"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "10/09/2026",
      "processos": [
       "21016.005503/2024-58"
      ],
@@ -14003,6 +14836,7 @@
    ],
    "registro": "34526",
    "empresas": [
+    "Biopar",
     "Biopar Produtos Biológicos do Paraná Ltda"
    ],
    "cnpj8": [
@@ -14015,15 +14849,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "17/09/2026",
    "registradoEm": "17/09/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.007830/2025-25"
+     ],
+     "registro": "34526"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "25/08/2026",
      "processos": [
       "21016.007830/2025-25"
      ],
@@ -14038,6 +14882,7 @@
    ],
    "registro": "34626",
    "empresas": [
+    "Biopar",
     "Biopar Produtos Biológicos do Paraná Ltda"
    ],
    "cnpj8": [
@@ -14050,15 +14895,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "17/09/2026",
    "registradoEm": "17/09/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.007938/2025-18"
+     ],
+     "registro": "34626"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "25/08/2026",
      "processos": [
       "21016.007938/2025-18"
      ],
@@ -14073,6 +14928,7 @@
    ],
    "registro": "34326",
    "empresas": [
+    "Biopar",
     "Biopar Produtos Biológicos do Paraná Ltda"
    ],
    "cnpj8": [
@@ -14085,15 +14941,25 @@
    "situacaoAtual": "registrado",
    "dataSituacao": "17/09/2026",
    "registradoEm": "17/09/2026",
-   "nivel": "fonte única",
+   "nivel": "A",
    "fontes": [
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.008178/2025-66"
+     ],
+     "registro": "34326"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "25/08/2026",
      "processos": [
       "21016.008178/2025-66"
      ],
@@ -14108,6 +14974,7 @@
    ],
    "registro": "35026",
    "empresas": [
+    "Genoma",
     "Genoma Biotecnologia Ltda",
     "Genoma Biotecnologia Ltda - Apucarana/PR"
    ],
@@ -14126,13 +14993,23 @@
    "fontes": [
     "Agrofit",
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.009319/2024-87"
+     ],
+     "registro": "35026"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "26/08/2026",
      "processos": [
       "21016.009319/2024-87"
      ],
@@ -14161,6 +15038,7 @@
    ],
    "registro": "35126",
    "empresas": [
+    "Genoma",
     "Genoma Biotecnologia Ltda",
     "Genoma Biotecnologia Ltda - Apucarana/PR"
    ],
@@ -14179,13 +15057,23 @@
    "fontes": [
     "Agrofit",
     "Distribuição de processos",
-    "Diário Oficial"
+    "Diário Oficial",
+    "Planilha de registros do MAPA"
    ],
    "etapas": [
     {
      "fonte": "Diário Oficial · registro concedido",
      "situacao": "registrado",
      "data": "17/09/2026",
+     "processos": [
+      "21016.009320/2024-10"
+     ],
+     "registro": "35126"
+    },
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "26/08/2026",
      "processos": [
       "21016.009320/2024-10"
      ],
@@ -14204,6 +15092,47 @@
      "situacao": "em vigor no Agrofit",
      "data": "",
      "registro": "35126"
+    }
+   ]
+  },
+  {
+   "id": "21016.002224/2026-02",
+   "processos": [
+    "21016.002224/2026-02"
+   ],
+   "registro": "32426",
+   "empresas": [
+    "Koppert",
+    "Koppert do Brasil Holding S.A. - Piracicaba/SP"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "KV465-02"
+   ],
+   "agente": "Bacillus velezensis, isolado CECT8237",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "14/08/2026",
+   "registradoEm": "14/08/2026",
+   "nivel": "A",
+   "fontes": [
+    "Agrofit",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "14/08/2026",
+     "processos": [
+      "21016.002224/2026-02"
+     ],
+     "registro": "32426"
+    },
+    {
+     "fonte": "Agrofit",
+     "situacao": "em vigor no Agrofit",
+     "data": "",
+     "registro": "32426"
     }
    ]
   },
@@ -14530,6 +15459,58 @@
    ]
   },
   {
+   "id": "21016.008086/2023-14",
+   "processos": [
+    "21016.008086/2023-14"
+   ],
+   "registro": "28026",
+   "empresas": [
+    "Prophyto",
+    "Prophyto Comercio e Serviços Ltda. – São Paulo/SP",
+    "Prophyto Comércio e Serviços Ltda"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "THYMOX CONTROL",
+    "Thymox Control"
+   ],
+   "agente": "Óleo de Thymus vulgaris",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "14/07/2026",
+   "registradoEm": "14/07/2026",
+   "nivel": "A",
+   "fontes": [
+    "Agrofit",
+    "Filas conjuntas CGAA",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "14/07/2026",
+     "processos": [
+      "21016.008086/2023-14"
+     ],
+     "registro": "28026"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Bioinsumos · Em análise",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.008086/2023-14"
+     ]
+    },
+    {
+     "fonte": "Agrofit",
+     "situacao": "em vigor no Agrofit",
+     "data": "",
+     "registro": "28026"
+    }
+   ]
+  },
+  {
    "id": "21016.007159/2024-31",
    "processos": [
     "21016.007159/2024-31"
@@ -14568,6 +15549,48 @@
      "situacao": "em vigor no Agrofit",
      "data": "",
      "registro": "25926"
+    }
+   ]
+  },
+  {
+   "id": "21000.056009/2024-21",
+   "processos": [
+    "21000.056009/2024-21"
+   ],
+   "registro": "25226",
+   "empresas": [
+    "DVA",
+    "DVA Brasil Produtos Agrícolas Ltda - Indaiatuba/SP"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "GLABRANEEN",
+    "Glabraneen"
+   ],
+   "agente": "Extrato de Azadirachta indica; Extrato de Pongamia glabra",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "26/06/2026",
+   "registradoEm": "26/06/2026",
+   "nivel": "A",
+   "fontes": [
+    "Agrofit",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "26/06/2026",
+     "processos": [
+      "21000.056009/2024-21"
+     ],
+     "registro": "25226"
+    },
+    {
+     "fonte": "Agrofit",
+     "situacao": "em vigor no Agrofit",
+     "data": "",
+     "registro": "25226"
     }
    ]
   },
@@ -14690,8 +15713,8 @@
    ],
    "registro": "24426",
    "empresas": [
-    "Koppert do Brasil Holding S.A. - Piracicaba/SP",
-    "Koppert(i)"
+    "Koppert",
+    "Koppert do Brasil Holding S.A. - Piracicaba/SP"
    ],
    "cnpj8": [],
    "marcas": [
@@ -16136,6 +17159,107 @@
    ]
   },
   {
+   "id": "21016.008984/2024-53",
+   "processos": [
+    "21016.008984/2024-53"
+   ],
+   "registro": "14126",
+   "empresas": [
+    "Sumitomo",
+    "Sumitomo Chemical Brasil Indústria Química S.A. - Maracanaú/CE"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "TOPGRAIN",
+    "Topgrain"
+   ],
+   "agente": "Ácido abscísico",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "27/04/2026",
+   "registradoEm": "27/04/2026",
+   "nivel": "A",
+   "fontes": [
+    "Agrofit",
+    "Distribuição de processos",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "27/04/2026",
+     "processos": [
+      "21016.008984/2024-53"
+     ],
+     "registro": "14126"
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.008984/2024-53"
+     ]
+    },
+    {
+     "fonte": "Agrofit",
+     "situacao": "em vigor no Agrofit",
+     "data": "",
+     "registro": "14126"
+    }
+   ]
+  },
+  {
+   "id": "21016.009328/2024-78",
+   "processos": [
+    "21016.009328/2024-78"
+   ],
+   "registro": "14726",
+   "empresas": [
+    "Total",
+    "Total Biotecnologia Industria e Comercio S/A - Curitiba/PR"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "BTP 170-21A"
+   ],
+   "agente": "Extrato de Melaleuca alternifolia",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "27/04/2026",
+   "registradoEm": "27/04/2026",
+   "nivel": "A",
+   "fontes": [
+    "Agrofit",
+    "Distribuição de processos",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "27/04/2026",
+     "processos": [
+      "21016.009328/2024-78"
+     ],
+     "registro": "14726"
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.009328/2024-78"
+     ]
+    },
+    {
+     "fonte": "Agrofit",
+     "situacao": "em vigor no Agrofit",
+     "data": "",
+     "registro": "14726"
+    }
+   ]
+  },
+  {
    "id": "21016.003588/2024-30",
    "processos": [
     "21016.003588/2024-30"
@@ -16856,6 +17980,48 @@
      "situacao": "em vigor no Agrofit",
      "data": "",
      "registro": "4526"
+    }
+   ]
+  },
+  {
+   "id": "21016.007129/2023-44",
+   "processos": [
+    "21016.007129/2023-44"
+   ],
+   "registro": "3826",
+   "empresas": [
+    "Total",
+    "Total Biotecnologia Industria e Comercio S/A - Curitiba/PR"
+   ],
+   "cnpj8": [],
+   "marcas": [
+    "BIOHAKKA",
+    "Biohakka"
+   ],
+   "agente": "Extrato de Ocimum gratíssimum",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "29/01/2026",
+   "registradoEm": "29/01/2026",
+   "nivel": "A",
+   "fontes": [
+    "Agrofit",
+    "Planilha de registros do MAPA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Planilha de registros do MAPA",
+     "situacao": "registrado",
+     "data": "29/01/2026",
+     "processos": [
+      "21016.007129/2023-44"
+     ],
+     "registro": "3826"
+    },
+    {
+     "fonte": "Agrofit",
+     "situacao": "em vigor no Agrofit",
+     "data": "",
+     "registro": "3826"
     }
    ]
   },
@@ -59370,47 +60536,6 @@
    ]
   },
   {
-   "id": "21016.008086/2023-14",
-   "processos": [
-    "21016.008086/2023-14"
-   ],
-   "registro": "28026",
-   "empresas": [
-    "Prophyto Comercio e Serviços Ltda. – São Paulo/SP",
-    "Prophyto Comércio e Serviços Ltda"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "THYMOX CONTROL",
-    "Thymox Control"
-   ],
-   "agente": "Óleo de Tomilho",
-   "situacaoAtual": "em vigor no Agrofit",
-   "dataSituacao": "",
-   "registradoEm": "",
-   "nivel": "B",
-   "fontes": [
-    "Agrofit",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Bioinsumos · Em análise",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.008086/2023-14"
-     ]
-    },
-    {
-     "fonte": "Agrofit",
-     "situacao": "em vigor no Agrofit",
-     "data": "",
-     "registro": "28026"
-    }
-   ]
-  },
-  {
    "id": "21016.008310/2023-78",
    "processos": [
     "21016.008310/2023-78"
@@ -59462,62 +60587,6 @@
      "data": "",
      "processos": [
       "21016.008956/2021-93"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21016.008984/2024-53",
-   "processos": [
-    "21016.008984/2024-53"
-   ],
-   "registro": [],
-   "empresas": [],
-   "cnpj8": [],
-   "marcas": [],
-   "agente": "",
-   "situacaoAtual": "distribuído para análise",
-   "dataSituacao": "",
-   "registradoEm": "",
-   "nivel": "fonte única",
-   "fontes": [
-    "Distribuição de processos"
-   ],
-   "etapas": [
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.008984/2024-53"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21016.009328/2024-78",
-   "processos": [
-    "21016.009328/2024-78"
-   ],
-   "registro": [],
-   "empresas": [],
-   "cnpj8": [],
-   "marcas": [],
-   "agente": "",
-   "situacaoAtual": "distribuído para análise",
-   "dataSituacao": "",
-   "registradoEm": "",
-   "nivel": "fonte única",
-   "fontes": [
-    "Distribuição de processos"
-   ],
-   "etapas": [
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.009328/2024-78"
      ]
     }
    ]
@@ -59603,62 +60672,6 @@
      "processos": [
       "21016.009800/2021-20"
      ]
-    }
-   ]
-  },
-  {
-   "id": "REG 14126",
-   "processos": [],
-   "registro": "14126",
-   "empresas": [
-    "Sumitomo Chemical Brasil Indústria Química S.A. - Maracanaú/CE"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "Topgrain"
-   ],
-   "agente": "ácido Abscísico (Sesquiterpeno) (86 g/kg)",
-   "situacaoAtual": "em vigor no Agrofit",
-   "dataSituacao": "",
-   "registradoEm": "",
-   "nivel": "fonte única",
-   "fontes": [
-    "Agrofit"
-   ],
-   "etapas": [
-    {
-     "fonte": "Agrofit",
-     "situacao": "em vigor no Agrofit",
-     "data": "",
-     "registro": "14126"
-    }
-   ]
-  },
-  {
-   "id": "REG 14726",
-   "processos": [],
-   "registro": "14726",
-   "empresas": [
-    "Total Biotecnologia Industria e Comercio S/A - Curitiba/PR"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "BTP 170-21A"
-   ],
-   "agente": "Melaleuca alternifolia, Extrato de folhas (terpenos) (309.62 g/L)",
-   "situacaoAtual": "em vigor no Agrofit",
-   "dataSituacao": "",
-   "registradoEm": "",
-   "nivel": "fonte única",
-   "fontes": [
-    "Agrofit"
-   ],
-   "etapas": [
-    {
-     "fonte": "Agrofit",
-     "situacao": "em vigor no Agrofit",
-     "data": "",
-     "registro": "14726"
     }
    ]
   },
@@ -59999,34 +61012,6 @@
    ]
   },
   {
-   "id": "REG 25226",
-   "processos": [],
-   "registro": "25226",
-   "empresas": [
-    "DVA Brasil Produtos Agrícolas Ltda - Indaiatuba/SP"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "Glabraneen"
-   ],
-   "agente": "Extrato de Pongamia glabra (Biológico) (200 g/L) + Extrato hidroalcóolico de Azadirachta indica (Triterpenóide) (100 g/L",
-   "situacaoAtual": "em vigor no Agrofit",
-   "dataSituacao": "",
-   "registradoEm": "",
-   "nivel": "fonte única",
-   "fontes": [
-    "Agrofit"
-   ],
-   "etapas": [
-    {
-     "fonte": "Agrofit",
-     "situacao": "em vigor no Agrofit",
-     "data": "",
-     "registro": "25226"
-    }
-   ]
-  },
-  {
    "id": "REG 2596",
    "processos": [],
    "registro": "2596",
@@ -60107,62 +61092,6 @@
      "situacao": "em vigor no Agrofit",
      "data": "",
      "registro": "291"
-    }
-   ]
-  },
-  {
-   "id": "REG 32426",
-   "processos": [],
-   "registro": "32426",
-   "empresas": [
-    "Koppert do Brasil Holding S.A. - Piracicaba/SP"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "KV465-02"
-   ],
-   "agente": "Bacillus velezensis, isolado CECT8237 (Biológico) (968.99 g/L)",
-   "situacaoAtual": "em vigor no Agrofit",
-   "dataSituacao": "",
-   "registradoEm": "",
-   "nivel": "fonte única",
-   "fontes": [
-    "Agrofit"
-   ],
-   "etapas": [
-    {
-     "fonte": "Agrofit",
-     "situacao": "em vigor no Agrofit",
-     "data": "",
-     "registro": "32426"
-    }
-   ]
-  },
-  {
-   "id": "REG 3826",
-   "processos": [],
-   "registro": "3826",
-   "empresas": [
-    "Total Biotecnologia Industria e Comercio S/A - Curitiba/PR"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "Biohakka"
-   ],
-   "agente": "Extrato de Ocimum gratíssimum (Biológico) (309.7 g/L)",
-   "situacaoAtual": "em vigor no Agrofit",
-   "dataSituacao": "",
-   "registradoEm": "",
-   "nivel": "fonte única",
-   "fontes": [
-    "Agrofit"
-   ],
-   "etapas": [
-    {
-     "fonte": "Agrofit",
-     "situacao": "em vigor no Agrofit",
-     "data": "",
-     "registro": "3826"
     }
    ]
   },
