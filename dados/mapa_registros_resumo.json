@@ -1,8 +1,8 @@
 {
- "arquivo": "RegistrosConcedidos2000202613_08_2026.xlsx",
- "atualizadoEm": "13/08/2026",
- "lidoEm": "28/12/2026",
- "ultimoRegistro": "24/07/2026",
+ "arquivo": "RegistrosConcedidos20002026final.xlsx",
+ "atualizadoEm": "",
+ "lidoEm": "31/12/2026",
+ "ultimoRegistro": "29/12/2026",
  "bioAno": [
   [
    2014,
@@ -54,7 +54,7 @@
   ],
   [
    2026,
-   59
+   142
   ]
  ],
  "totalAno": [
@@ -108,16 +108,16 @@
   ],
   [
    2026,
-   574
+   1084
   ]
  ],
  "bio2026": {
-  "ate": "13/08/2026",
-  "bio": 18,
-  "bioOrg": 41,
-  "total": 59,
-  "pf": 323,
-  "pt": 251
+  "ate": "",
+  "bio": 82,
+  "bioOrg": 60,
+  "total": 142,
+  "pf": 0,
+  "pt": 0
  },
  "bio2025": {
   "bio": 87,
@@ -138,43 +138,48 @@
   15
  ],
  "mes2026": [
-  4,
+  5,
   11,
   4,
-  15,
+  17,
   4,
-  13,
-  8
+  14,
+  9,
+  15,
+  9,
+  12,
+  21,
+  21
  ],
  "linhasLidas": {
   "2024": 106,
   "2025": 162,
-  "2026": 59
+  "2026": 142
  },
  "grupos": [
   [
    "Fungos entomopatogênicos e nematófagos",
    51,
    55,
-   24
+   42
   ],
   [
    "Trichoderma",
    16,
    31,
-   12
+   19
   ],
   [
    "Bactérias (Bacillus e outras)",
    22,
    44,
-   9
+   50
   ],
   [
    "Macrobiológicos",
    0,
    7,
-   9
+   10
   ],
   [
    "Vírus",
@@ -186,86 +191,90 @@
    "Semioquímicos",
    3,
    3,
-   1
+   3
   ],
   [
    "Extratos e bioquímicos",
    8,
    9,
-   3
+   14
   ],
   [
    "Outros",
    3,
    5,
-   1
+   4
   ]
  ],
  "especies": [
   [
    "Beauveria bassiana",
-   47
+   56
   ],
   [
    "Metarhizium anisopliae",
-   36
+   48
   ],
   [
    "Trichoderma harzianum",
-   33
-  ],
-  [
-   "Bacillus subtilis",
-   19
+   37
   ],
   [
    "Bacillus velezensis",
-   18
+   31
   ],
   [
-   "Bacillus thuringiensis",
-   15
+   "Bacillus subtilis",
+   28
   ],
   [
    "Bacillus amyloliquefaciens",
-   14
+   22
+  ],
+  [
+   "Bacillus thuringiensis",
+   20
   ],
   [
    "Bacillus licheniformis",
-   9
+   15
   ],
   [
-   "Trichoderma viride",
-   7
+   "Bacillus pumilus",
+   11
   ]
  ],
  "empresas": [
   [
    "Total Biotecnologia",
-   10
+   33
   ],
   [
    "Gênica",
-   9
+   11
   ],
   [
    "Inflora",
-   9
+   10
   ],
   [
    "Biota",
-   8
+   9
   ],
   [
    "Superbac",
    8
   ],
   [
-   "Nitro Química",
-   6
+   "Koppert",
+   8
   ],
   [
-   "Koppert",
+   "Biopar",
+   7
+  ],
+  [
+   "Nitro Química",
    6
   ],
   [
@@ -277,12 +286,8 @@
    5
   ],
   [
-   "Solatus",
-   5
-  ],
-  [
    "Simbiose",
-   4
+   5
   ]
  ],
  "diasBio": [
@@ -336,111 +341,103 @@
   ],
   [
    2026,
-   421
+   490
   ]
  ],
  "diasGeral": [
   [
    "2025, todos os registros",
    1681
-  ],
-  [
-   "2026, produtos formulados",
-   1326
-  ],
-  [
-   "2026, produtos técnicos",
-   1479
   ]
  ],
- "beauveria": 105,
- "metarhizium": 96,
+ "beauveria": 114,
+ "metarhizium": 105,
  "recentes": [
   [
-   "24/07/2026",
-   "Bio",
-   "FRUGIPERDA PRO SPRAY · Acetato de (Z)-9-tetradecenila + 2 componentes",
-   "Prophyto",
-   "Semioquímicos"
-  ],
-  [
-   "24/07/2026",
+   "29/12/2026",
    "Bio/Org",
-   "CELITE 610 SA · Dióxido de silício (Terra de diatomácea)",
-   "Imerys",
-   "Outros"
-  ],
-  [
-   "23/07/2026",
-   "Bio",
-   "TEC-003-B · Bacillus licheniformis + B. subtilis + B. thuringiensis",
-   "Tecnomyl",
-   "Bactérias"
-  ],
-  [
-   "22/07/2026",
-   "Bio/Org",
-   "SLT-25 · Beauveria bassiana + Metarhizium anisopliae",
-   "Solatus",
+   "QUALYBIO BOLT VERIA · Beauveria bassiana IBCB 66",
+   "Nave",
    "Fungos entomopatogênicos"
   ],
   [
-   "15/07/2026",
+   "29/12/2026",
    "Bio/Org",
-   "BIOFLEX B.M · Beauveria bassiana + Metarhizium anisopliae",
-   "H.T.M",
-   "Fungos entomopatogênicos"
-  ],
-  [
-   "15/07/2026",
-   "Bio/Org",
-   "BPR TRICHO 10 / HARZITOP · Trichoderma harzianum IB 19/17",
-   "Biopar",
+   "AGP 7965 · Trichoderma harzianum IB 19/17",
+   "Excellence",
    "Trichoderma"
   ],
   [
-   "14/07/2026",
-   "Bio/Org",
-   "ANISO · Metarhizium anisopliae IBCB 425",
-   "Biota",
+   "29/12/2026",
+   "Bio",
+   "BEAUVERIA PLUS · Beauveria bassiana IBCB 66",
+   "Ophicina",
    "Fungos entomopatogênicos"
   ],
   [
-   "01/07/2026",
+   "29/12/2026",
    "Bio",
-   "METABOLIC PROTECTION · Pseudomonas fluorescens CCT 8242",
-   "Simbiose",
+   "TIMOREX ACT · Extrato de Melaleuca alternifolia",
+   "Stockton",
+   "Extratos e bioquímicos"
+  ],
+  [
+   "29/12/2026",
+   "Bio",
+   "BIOTRINSIC NEMATRIX 2.0 · Pseudomonas oryzihabitans SYM23945",
+   "Indigo",
    "Bactérias"
   ],
   [
-   "26/06/2026",
+   "29/12/2026",
    "Bio",
-   "KBR-BAH57WP-01 · Bacillus amyloliquefaciens UMAF6614",
-   "Koppert",
-   "Bactérias"
-  ],
-  [
-   "26/06/2026",
-   "Bio/Org",
-   "HARZIGEN · Trichoderma harzianum IB 19/17",
-   "Genoma",
-   "Trichoderma"
-  ],
-  [
-   "25/06/2026",
-   "Bio",
-   "KBR-MAWP · Metarhizium anisopliae E9",
-   "Koppert",
+   "DUOFORCE · Metarhizium anisopliae + Beauveria bassiana",
+   "Total Biotecnologia",
    "Fungos entomopatogênicos"
   ],
   [
-   "18/06/2026",
+   "28/12/2026",
    "Bio",
-   "PROVILAR® PLUS · Bacillus velezensis + B. subtilis",
-   "FMC",
+   "DEF-MIC-067-23A-1 · Pseudomonas fluorescens CCTB03",
+   "Total Biotecnologia",
    "Bactérias"
+  ],
+  [
+   "28/12/2026",
+   "Bio",
+   "GNC014B · Bacillus subtilis + B. velezensis",
+   "Gênica",
+   "Bactérias"
+  ],
+  [
+   "18/12/2026",
+   "Bio/Org",
+   "BT 02 · Bacillus thuringiensis",
+   "Bem da Terra",
+   "Bactérias"
+  ],
+  [
+   "18/12/2026",
+   "Bio/Org",
+   "METAGOLD · Metarhizium anisopliae IBCB 425",
+   "Ophicina",
+   "Fungos entomopatogênicos"
+  ],
+  [
+   "18/12/2026",
+   "Bio",
+   "DEF-MIC-057-23A-1 · Bacillus subtilis CMFMA009",
+   "Total Biotecnologia",
+   "Bactérias"
+  ],
+  [
+   "18/12/2026",
+   "Bio/Org",
+   "VITALEBIO CLAVIC · Metarhizium anisopliae IBCB 425",
+   "Vitale",
+   "Fungos entomopatogênicos"
   ]
  ],
  "notaInoc": "Inoculantes (Bradyrhizobium, Azospirillum) não aparecem nesta base: são registrados como insumos de nutrição no SIPEAGRO, não como defensivos no Agrofit.",
- "fonte": "MAPA · Registros concedidos 2000–2026, planilha atualizada em 13/08/2026 · lida por inteiro em 28/12/2026"
+ "fonte": "MAPA · Registros concedidos 2000–2026, planilha atualizada em  · lida por inteiro em 31/12/2026"
 }
