@@ -1,5 +1,5 @@
 {
- "geradoEm": "31/12/2026 13h19",
+ "geradoEm": "31/12/2026 14h18",
  "resumo": {
   "produtos": 1493,
   "registrosLidos": 2772,
@@ -46,8 +46,8 @@
   },
   {
    "fonte": "Agrofit",
-   "data": "30/12/2026",
-   "dias": 1,
+   "data": "31/12/2026",
+   "dias": 0,
    "limiteDias": 3,
    "alerta": false
   }
