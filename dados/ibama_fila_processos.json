@@ -1,7 +1,7 @@
 {
- "lidoEm": "30/12/2026",
+ "lidoEm": "31/12/2026",
  "fontes": [
-  "Ibama · planilha pública de andamento de processos (CConp), arquivo de 28/12/2026 15h30, lida em 30/12/2026",
+  "Ibama · planilha pública de andamento de processos (CConp), arquivo de 28/12/2026 15h30, lida em 31/12/2026",
   "MAPA · filas conjuntas CGAA de bioinsumos, orgânicos e pós-registro, lidas em 21/12/2026",
   "MAPA · listas de distribuição de processos, lidas em 21/12/2026"
  ],
@@ -6705,7 +6705,7 @@
  ],
  "nota": "Fila de bioinsumos do Ibama lida todo dia na planilha pública de andamento de processos (abas Biológicos e Fitorg) e ligada às filas e listas de distribuição do MAPA, um pedido por linha, por montar_fila_ibama.py.",
  "painel": {
-  "lidoEm": "30/12/2026",
+  "lidoEm": "31/12/2026",
   "arquivoDe": "28/12/2026 15h30",
   "filas": {
    "Biológicos": {
@@ -6838,8 +6838,8 @@
   "semMudancaDesde": "23/12/2026"
  },
  "mudancas": {
-  "lidoEm": "30/12/2026",
-  "comparadoCom": "29/12/2026",
+  "lidoEm": "31/12/2026",
+  "comparadoCom": "30/12/2026",
   "entraram": [],
   "mudaramSituacao": [],
   "concluidos": [],
@@ -6944,6 +6944,15 @@
   {
    "lidoEm": "30/12/2026",
    "comparadoCom": "29/12/2026",
+   "entraram": 0,
+   "mudaramSituacao": 0,
+   "concluidos": 0,
+   "encerrados": 0,
+   "sumiram": 0
+  },
+  {
+   "lidoEm": "31/12/2026",
+   "comparadoCom": "30/12/2026",
    "entraram": 0,
    "mudaramSituacao": 0,
    "concluidos": 0,
