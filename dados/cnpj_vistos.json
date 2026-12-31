@@ -1,6 +1,6 @@
 {
-"geradoEm": "31/12/2026 17h29",
-"raizes": 275,
+"geradoEm": "31/12/2026 17h31",
+"raizes": 278,
 "empresas": {
 "00266935": [
 {
@@ -214,6 +214,14 @@
 ]
 }
 ],
+"02657037": [
+{
+"nome": "ISK Biosciences do Brasil Defensivos Agrícolas Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
+]
+}
+],
 "02734023": [
 {
 "nome": "Fiagril Ltda",
@@ -352,7 +360,8 @@
 "nome": "CropChem Ltda.",
 "fontes": [
 "Diário Oficial 11/12/2026",
-"Diário Oficial 17/09/2026"
+"Diário Oficial 17/09/2026",
+"Diário Oficial 31/12/2026"
 ]
 },
 {
@@ -580,7 +589,8 @@
 {
 "nome": "Agrivalle Brasil Indústria e Comércio de Produtos Agrícolas S.A.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 31/12/2026"
 ]
 },
 {
@@ -614,7 +624,8 @@
 {
 "nome": "Proregistros Registros de Produtos Ltda.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -718,7 +729,8 @@
 {
 "nome": "Syncrom Assessoria e Comércio de Produtos Agropecuários Ltda.",
 "fontes": [
-"Diário Oficial 28/10/2026"
+"Diário Oficial 28/10/2026",
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -1175,6 +1187,12 @@
 ]
 },
 {
+"nome": "Lemma Agronegócios, Importação e Exportação Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
+]
+},
+{
 "nome": "Lemma Consultoria e Apoio Administrativo, Agronegócios, Importação e Exportação Ltda.",
 "fontes": [
 "Diário Oficial 17/09/2026"
@@ -1281,6 +1299,12 @@
 "nome": "VITALE QUIMICA LTDA",
 "fontes": [
 "SIPEAGRO"
+]
+},
+{
+"nome": "Vitale Quimica Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -1420,6 +1444,12 @@
 }
 ],
 "15434521": [
+{
+"nome": "Agro-Lead Brasil Assessoria em Produtos Agrícolas Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
+]
+},
 {
 "nome": "AgroLead Brasil Assessoria em Produtos Agrícolas Ltda",
 "fontes": [
@@ -1790,6 +1820,14 @@
 ]
 }
 ],
+"24941471": [
+{
+"nome": "Yonon Biociências e Defensivos Agrícolas Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
+]
+}
+],
 "25025324": [
 {
 "nome": "Chemical Solution Pará Ltda",
@@ -1996,7 +2034,8 @@
 {
 "nome": "Indigo Brazil Agricultura Ltda.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -2123,7 +2162,8 @@
 {
 "nome": "Toyobo do Brasil Produtos Biológicos Ltda.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -2177,7 +2217,8 @@
 {
 "nome": "Perterra Insumos Agropecuários S.A.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -2250,6 +2291,12 @@
 "nome": "HUBIO BIOPAR AGRO INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS E BIOLOGICOS LTDA",
 "fontes": [
 "SIPEAGRO"
+]
+},
+{
+"nome": "Hubio Biopar Agro Indústria e Comércio de Produtos Químicos e Biológicos Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -2455,6 +2502,14 @@
 "nome": "IMEVE-INDUSTRIA DE MEDICAMENTOS VETERINARIOS S/A",
 "fontes": [
 "SIPEAGRO"
+]
+}
+],
+"43741357": [
+{
+"nome": "Globachem Proteção de Cultivos do Brasil Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
 ]
 }
 ],

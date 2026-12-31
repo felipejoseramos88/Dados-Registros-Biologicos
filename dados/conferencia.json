@@ -1,12 +1,12 @@
 {
- "geradoEm": "31/12/2026 14h29",
+ "geradoEm": "31/12/2026 14h31",
  "resumo": {
   "produtos": 1493,
-  "registrosLidos": 2772,
-  "nivelA": 1046,
+  "registrosLidos": 2775,
+  "nivelA": 1048,
   "nivelB": 38,
-  "fonteUnica": 409,
-  "registradoAindaNaFila": 20,
+  "fonteUnica": 407,
+  "registradoAindaNaFila": 23,
   "registradoForaDoAgrofit": 60,
   "divergenciaDeEmpresa": 3,
   "pedidoAindaSemFila": 13,
@@ -18,8 +18,8 @@
  "frescor": [
   {
    "fonte": "Diário Oficial",
-   "data": "30/12/2026",
-   "dias": 1,
+   "data": "31/12/2026",
+   "dias": 0,
    "limiteDias": 5,
    "alerta": false
   },
@@ -53,6 +53,47 @@
   }
  ],
  "registradoAindaNaFila": [
+  {
+   "id": "21016.000894/2026-86",
+   "marcas": [
+    "BIOTRINSIC BEAUVERIA, BIOTRINSIC BEAU",
+    "Biotrinsic beauveria, biotrinsic beau"
+   ],
+   "empresas": [
+    "INDIGO BRAZIL AGRICULTURA LTDA",
+    "Indigo Brazil Agricultura Ltda. - CNPJ: 28.689.723/0001-69"
+   ],
+   "registro": "59826",
+   "registradoEm": "31/12/2026",
+   "fila": "na fila Orgânicos · EPA emitido"
+  },
+  {
+   "id": "21016.002290/2026-74",
+   "marcas": [
+    "VITALEBIO CLAVIC"
+   ],
+   "empresas": [
+    "VITALE QUIMICA LTDA",
+    "Vitale Quimica Ltda. - CNPJ: 11.839.969/0004-10"
+   ],
+   "registro": "59626",
+   "registradoEm": "31/12/2026",
+   "fila": "na fila Orgânicos · EPA emitido"
+  },
+  {
+   "id": "21016.003687/2025-01",
+   "marcas": [
+    "10.A.02.24.02",
+    "TWIXX 3.0"
+   ],
+   "empresas": [
+    "Agrivalle Brasil Indústria e Comércio de Produtos Agrícolas S.A.",
+    "Agrivalle Brasil Indústria e Comércio de Produtos Agrícolas S.A. - CNPJ: 05.470.581/0002-20"
+   ],
+   "registro": "59726",
+   "registradoEm": "31/12/2026",
+   "fila": "na fila Bioinsumos · Em análise"
+  },
   {
    "id": "21016.002774/2025-32",
    "marcas": [

@@ -1,13 +1,159 @@
 {
- "geradoEm": "31/12/2026 14h29",
+ "geradoEm": "31/12/2026 14h31",
  "fontes": {
-  "Diário Oficial": "30/12/2026",
+  "Diário Oficial": "31/12/2026",
   "Planilha de registros do MAPA": "13/08/2026",
   "Filas conjuntas CGAA": "02/12/2026",
   "Distribuição de processos": "21/12/2026",
   "Agrofit": "31/12/2026"
  },
  "produtos": [
+  {
+   "id": "21016.000894/2026-86",
+   "processos": [
+    "21016.000894/2026-86"
+   ],
+   "registro": "59826",
+   "empresas": [
+    "INDIGO BRAZIL AGRICULTURA LTDA",
+    "Indigo Brazil Agricultura Ltda. - CNPJ: 28.689.723/0001-69"
+   ],
+   "cnpj8": [
+    "28689723"
+   ],
+   "marcas": [
+    "BIOTRINSIC BEAUVERIA, BIOTRINSIC BEAU",
+    "Biotrinsic beauveria, biotrinsic beau"
+   ],
+   "agente": "Beauveria bassiana, isolado IBCB 66",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "31/12/2026",
+   "registradoEm": "31/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Diário Oficial",
+    "Filas conjuntas CGAA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Diário Oficial · registro concedido",
+     "situacao": "registrado",
+     "data": "31/12/2026",
+     "processos": [
+      "21016.000894/2026-86"
+     ],
+     "registro": "59826"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Orgânicos · EPA emitido",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.000894/2026-86"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.002290/2026-74",
+   "processos": [
+    "21016.002290/2026-74"
+   ],
+   "registro": "59626",
+   "empresas": [
+    "VITALE QUIMICA LTDA",
+    "Vitale Quimica Ltda. - CNPJ: 11.839.969/0004-10"
+   ],
+   "cnpj8": [
+    "11839969"
+   ],
+   "marcas": [
+    "VITALEBIO CLAVIC"
+   ],
+   "agente": "Metarhizium anisopliae, isolado IBCB 425",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "31/12/2026",
+   "registradoEm": "31/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Diário Oficial",
+    "Filas conjuntas CGAA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Diário Oficial · registro concedido",
+     "situacao": "registrado",
+     "data": "31/12/2026",
+     "processos": [
+      "21016.002290/2026-74"
+     ],
+     "registro": "59626"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Orgânicos · EPA emitido",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.002290/2026-74"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21016.003687/2025-01",
+   "processos": [
+    "21016.003687/2025-01"
+   ],
+   "registro": "59726",
+   "empresas": [
+    "Agrivalle Brasil Indústria e Comércio de Produtos Agrícolas S.A.",
+    "Agrivalle Brasil Indústria e Comércio de Produtos Agrícolas S.A. - CNPJ: 05.470.581/0002-20"
+   ],
+   "cnpj8": [
+    "05470581"
+   ],
+   "marcas": [
+    "10.A.02.24.02",
+    "TWIXX 3.0"
+   ],
+   "agente": "Bacillus velezensis, cepa CBMAI 1301; Bacillus velezensis, cepa CBMAI 1304",
+   "situacaoAtual": "registrado",
+   "dataSituacao": "31/12/2026",
+   "registradoEm": "31/12/2026",
+   "nivel": "A",
+   "fontes": [
+    "Distribuição de processos",
+    "Diário Oficial",
+    "Filas conjuntas CGAA"
+   ],
+   "etapas": [
+    {
+     "fonte": "Diário Oficial · registro concedido",
+     "situacao": "registrado",
+     "data": "31/12/2026",
+     "processos": [
+      "21016.003687/2025-01"
+     ],
+     "registro": "59726"
+    },
+    {
+     "fonte": "Filas conjuntas CGAA",
+     "situacao": "na fila Bioinsumos · Em análise",
+     "data": "02/12/2026",
+     "processos": [
+      "21016.003687/2025-01"
+     ]
+    },
+    {
+     "fonte": "Distribuição de processos",
+     "situacao": "distribuído para análise",
+     "data": "",
+     "processos": [
+      "21016.003687/2025-01"
+     ]
+    }
+   ]
+  },
   {
    "id": "21016.008730/2026-05",
    "processos": [
@@ -2801,38 +2947,6 @@
    ]
   },
   {
-   "id": "21016.000894/2026-86",
-   "processos": [
-    "21016.000894/2026-86"
-   ],
-   "registro": [],
-   "empresas": [
-    "INDIGO BRAZIL AGRICULTURA LTDA"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "Biotrinsic beauveria, biotrinsic beau"
-   ],
-   "agente": "Beauveria bassiana, isolado IBCB 66",
-   "situacaoAtual": "na fila Orgânicos · EPA emitido",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "fonte única",
-   "fontes": [
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Orgânicos · EPA emitido",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.000894/2026-86"
-     ]
-    }
-   ]
-  },
-  {
    "id": "21016.000939/2026-12",
    "processos": [
     "21016.000939/2026-12"
@@ -3601,38 +3715,6 @@
      "data": "02/12/2026",
      "processos": [
       "21016.002277/2026-15"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21016.002290/2026-74",
-   "processos": [
-    "21016.002290/2026-74"
-   ],
-   "registro": [],
-   "empresas": [
-    "VITALE QUIMICA LTDA"
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "VITALEBIO CLAVIC"
-   ],
-   "agente": "Metarhizium anisopliae, isolado IBCB 425",
-   "situacaoAtual": "na fila Orgânicos · EPA emitido",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "fonte única",
-   "fontes": [
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Orgânicos · EPA emitido",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.002290/2026-74"
      ]
     }
    ]
@@ -5728,47 +5810,6 @@
      "data": "02/12/2026",
      "processos": [
       "21016.003644/2026-06"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21016.003687/2025-01",
-   "processos": [
-    "21016.003687/2025-01"
-   ],
-   "registro": [],
-   "empresas": [
-    "Agrivalle Brasil Indústria e Comércio de Produtos Agrícolas S.A."
-   ],
-   "cnpj8": [],
-   "marcas": [
-    "10.A.02.24.02"
-   ],
-   "agente": "Bacillus velezensis",
-   "situacaoAtual": "na fila Bioinsumos · Em análise",
-   "dataSituacao": "02/12/2026",
-   "registradoEm": "",
-   "nivel": "A",
-   "fontes": [
-    "Distribuição de processos",
-    "Filas conjuntas CGAA"
-   ],
-   "etapas": [
-    {
-     "fonte": "Filas conjuntas CGAA",
-     "situacao": "na fila Bioinsumos · Em análise",
-     "data": "02/12/2026",
-     "processos": [
-      "21016.003687/2025-01"
-     ]
-    },
-    {
-     "fonte": "Distribuição de processos",
-     "situacao": "distribuído para análise",
-     "data": "",
-     "processos": [
-      "21016.003687/2025-01"
      ]
     }
    ]

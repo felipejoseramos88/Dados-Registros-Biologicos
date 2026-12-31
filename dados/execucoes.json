@@ -1,5 +1,5 @@
 {
- "geradoEm": "31/12/2026 14h29",
+ "geradoEm": "31/12/2026 14h31",
  "coletas": [
   {
    "coleta": "Cadastro CNPJ (Receita Federal)",
@@ -48,7 +48,7 @@
    "ultima": {
     "quando": "31/12/2026 14h29",
     "origem": "após outra coleta",
-    "resultado": "queued",
+    "resultado": "in_progress",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53008606986"
    },
    "ultimaComSucesso": {
@@ -66,16 +66,16 @@
     "nova tentativa às 12h47 (lê só os dias que faltam)"
    ],
    "ultima": {
-    "quando": "30/12/2026 18h41",
+    "quando": "31/12/2026 14h30",
     "origem": "agendada",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52845672177"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53008817192"
    },
    "ultimaComSucesso": {
-    "quando": "30/12/2026 18h41",
+    "quando": "31/12/2026 14h30",
     "origem": "agendada",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52845672177"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53008817192"
    },
    "falhasSeguidas": 0
   },
@@ -203,16 +203,16 @@
     " "
    ],
    "ultima": {
-    "quando": "31/12/2026 14h29",
+    "quando": "31/12/2026 14h31",
     "origem": "após outra coleta",
     "resultado": "in_progress",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53008606091"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53008908072"
    },
    "ultimaComSucesso": {
-    "quando": "31/12/2026 14h18",
+    "quando": "31/12/2026 14h29",
     "origem": "após outra coleta",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53007053136"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53008606091"
    },
    "falhasSeguidas": 0
   }

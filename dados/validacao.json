@@ -1,5 +1,5 @@
 {
- "geradoEm": "31/12/2026 14h29",
+ "geradoEm": "31/12/2026 14h31",
  "status": "alerta",
  "verificacoes": [
   {
@@ -10,7 +10,7 @@
   {
    "verificacao": "Volume · registros concedidos no Diário Oficial",
    "status": "ok",
-   "detalhe": "366 → 366"
+   "detalhe": "385 → 385"
   },
   {
    "verificacao": "Volume · pedidos de registro no Diário Oficial",
@@ -45,12 +45,12 @@
   {
    "verificacao": "Volume · vínculos do de-para pelo número do processo",
    "status": "ok",
-   "detalhe": "401 → 401"
+   "detalhe": "401 → 404"
   },
   {
    "verificacao": "Volume · empresas com CNPJ vistas nas fontes oficiais",
    "status": "ok",
-   "detalhe": "275 → 275"
+   "detalhe": "275 → 278"
   },
   {
    "verificacao": "Volume · petições de registro de biológicos na Anvisa",
@@ -60,7 +60,7 @@
   {
    "verificacao": "Leitura dos atos do Diário Oficial",
    "status": "ok",
-   "detalhe": "861 de 861 itens de registros e pedidos lidos; 26 tornados sem efeito por ato posterior e fora da conta"
+   "detalhe": "880 de 880 itens de registros e pedidos lidos; 26 tornados sem efeito por ato posterior e fora da conta"
   },
   {
    "verificacao": "Datas no formato dd/mm/aaaa",
@@ -90,7 +90,7 @@
   {
    "verificacao": "Registros do ano na lista",
    "status": "ok",
-   "detalhe": "123 registros de 2026"
+   "detalhe": "126 registros de 2026"
   },
   {
    "verificacao": "Inoculantes e Anvisa",
@@ -110,22 +110,22 @@
   {
    "verificacao": "Situação na Anvisa dos pedidos",
    "status": "ok",
-   "detalhe": "113 de 326 pedidos com situação, 33 deles pelo nome publicado no Diário Oficial; a regra das datas acerta 585 de 587 já registrados e 23 de 23 nomes publicados pela Anvisa"
+   "detalhe": "110 de 323 pedidos com situação, 31 deles pelo nome publicado no Diário Oficial; a regra das datas acerta 587 de 589 já registrados e 23 de 23 nomes publicados pela Anvisa"
   },
   {
    "verificacao": "Resoluções da Anvisa no Diário Oficial",
    "status": "ok",
-   "detalhe": "98 resoluções lidas até 2026-12-30, com 93 resultados de produtos biológicos"
+   "detalhe": "98 resoluções lidas até 2026-12-31, com 93 resultados de produtos biológicos"
   },
   {
    "verificacao": "Planilha do MAPA com o Diário Oficial",
    "status": "ok",
-   "detalhe": "2026: 59 da planilha e 64 do Diário Oficial; mediana de 475 dias em 103 registros"
+   "detalhe": "2026: 59 da planilha e 67 do Diário Oficial; mediana de 474 dias em 106 registros"
   },
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 31/12/2026 14h29"
+   "detalhe": "geradoEm 31/12/2026 14h31"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
