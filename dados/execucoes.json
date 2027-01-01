@@ -1,5 +1,5 @@
 {
- "geradoEm": "01/01/2027 14h55",
+ "geradoEm": "01/01/2027 14h57",
  "coletas": [
   {
    "coleta": "Cadastro CNPJ (Receita Federal)",
@@ -164,18 +164,18 @@
     "06h57 em Brasília, dias úteis"
    ],
    "ultima": {
-    "quando": "31/12/2026 14h42",
-    "origem": "agendada",
-    "resultado": "falhou",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53010565851"
-   },
-   "ultimaComSucesso": {
-    "quando": "30/12/2026 14h27",
+    "quando": "01/01/2027 14h56",
     "origem": "agendada",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/52802430550"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53176692118"
    },
-   "falhasSeguidas": 1
+   "ultimaComSucesso": {
+    "quando": "01/01/2027 14h56",
+    "origem": "agendada",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53176692118"
+   },
+   "falhasSeguidas": 0
   },
   {
    "coleta": "Coleta Território e Comex",
@@ -203,16 +203,16 @@
     " "
    ],
    "ultima": {
-    "quando": "01/01/2027 14h55",
+    "quando": "01/01/2027 14h57",
     "origem": "após outra coleta",
     "resultado": "in_progress",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53176549816"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53176807905"
    },
    "ultimaComSucesso": {
-    "quando": "01/01/2027 14h44",
+    "quando": "01/01/2027 14h55",
     "origem": "após outra coleta",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53175285307"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53176549816"
    },
    "falhasSeguidas": 0
   }
