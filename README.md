@@ -85,7 +85,9 @@ Segredos necessários: `INLABS_EMAIL` e `INLABS_SENHA`.
 4. `fila MAPA`: o processo está ou esteve na fila de bioinsumos ou de orgânicos da CGAA, ou nas listas de distribuição de biológicos e baixo impacto;
 5. `fila Ibama`: o produto está na fila de bioinsumos do Ibama, com a mesma empresa e o mesmo ano de processo.
 
-Assim, 2026 segue o mesmo critério dos anos anteriores, que vêm da planilha do MAPA. Produto técnico fica fora da contagem por ano.
+Assim, o ano segue o mesmo critério dos anteriores, que vêm da planilha do MAPA. Produto técnico fica fora da contagem por ano.
+
+**A classificação final é a do MAPA.** O Diário Oficial não traz o tipo do produto. Quando a planilha de registros alcança o registro, vale o tipo que ela informa: `naoBiologicos`, em `dados/mapa_registros_concedidos_bio.json`, lista os formulados que o MAPA classifica como PF, PFN ou PF/PTE, e eles saem da conta e da lista de biológicos (continuam como registrados na fila de pedidos). Na planilha de 31/12/2026 foram quatro: NEMATON, VACRES, SUGARMAX e BTP 171-21A EW.
 
 ## SIPEAGRO (semanal)
 `coleta_sipeagro.py` lê os estabelecimentos da área de fertilizantes, inoculantes e corretivos nos dados abertos do MAPA e grava `dados/sipeagro_bio.json`: fábricas e importadores de inoculante e biofertilizante por UF e empresa, e revendas (comerciantes) por UF e município.
@@ -181,7 +183,7 @@ A regra das datas é conferida a cada execução: nos produtos já registrados, 
 
 **Ranking e prazos com o Diário Oficial.** `resumo_registros.py` soma, a cada cruzamento, a planilha do MAPA e os registros do Diário Oficial que ainda não estão nela: espécies e empresas com mais registros nos dois últimos anos, registros por grupo e por mês, e a mediana de dias entre o protocolo no MAPA e o registro, por ano, com a quantidade de registros de cada fonte. Produto com mistura conta em cada espécie. A empresa é a que obteve o registro. Ato que não traz a data de protocolo fica fora da mediana e é contado à parte.
 
-**Alvos dos registros.** `alvos_registros.py` lê a indicação de uso de cada registro de biológico publicado no Diário Oficial e acha os nomes científicos por uma tabela de-para (com grafias variantes, nome comum de referência e classe do alvo). Nome científico fora da tabela entra como está, na classe "Outros", até ser incluído.
+**Alvos dos registros.** `alvos_registros.py` lê a indicação de uso de cada registro de biológico publicado no Diário Oficial, esteja ou não na planilha do MAPA (só o Diário Oficial traz os alvos), e acha os nomes científicos por uma tabela de-para (com grafias variantes, nome comum de referência e classe do alvo). Nome científico fora da tabela entra como está, na classe "Outros", até ser incluído.
 
 **Empresas por raiz de CNPJ.** `coleta_cnpj.py --vistos` (todo dia, no cruzamento) junta os pares nome × CNPJ publicados nos atos da CGAA no Diário Oficial e no SIPEAGRO (`dados/cnpj_vistos.json`). O workflow "Cadastro CNPJ (Receita Federal)" confere todo dia, às 05h11, se a Receita publicou um mês completo que ainda não está no repositório; sem novidade, termina em segundos. Havendo, lê os 20 arquivos em partes (até 4 por vez, com retomada do download); se alguma parte falhar, nada é gravado e a rodada do dia seguinte aproveita as partes já lidas. Ele baixa os arquivos abertos do CNPJ (Empresas e Estabelecimentos, pasta do mês mais recente do compartilhamento público da Receita) e guarda só as raízes vistas, com razão social, nomes fantasia, UF e situação cadastral (`dados/cnpj_receita.json`). No de-para, quando os dois nomes de empresa se resolvem no cadastro, a regra do nome exige a mesma raiz de CNPJ; um nome curto como "PLACE" só se resolve se as suas palavras estiverem nos nomes de uma única empresa do cadastro.
 
@@ -191,7 +193,7 @@ A regra das datas é conferida a cada execução: nos produtos já registrados, 
 
 **Testes de leitura.** A pasta `testes/` guarda um exemplo real de cada formato de ato do MAPA e de resolução da Anvisa, e linhas reais das bases para as regras do de-para, com o resultado esperado escrito a partir da leitura do texto. Os testes rodam no início das coletas do Diário Oficial e do cruzamento: se uma mudança no código deixar de ler algum formato, a execução para antes de gravar qualquer dado. Para rodar no computador: `python -m unittest discover -s testes -p "test_*.py"`. Formato novo que aparecer no Diário Oficial entra como mais um exemplo.
 
-**Intervalo sem fonte.** `dados/dou_registros_lacuna.json` guarda a conferência manual de 25/07 a 23/08/2026 (Ato CGAA nº 49), quando a planilha do MAPA já tinha terminado e a leitura do Diário Oficial ainda não tinha começado.
+**Intervalo sem fonte.** `dados/dou_registros_lacuna.json` guarda a conferência manual de 25/07 a 23/08/2026 (Ato CGAA nº 49), quando a planilha do MAPA já tinha terminado e a leitura do Diário Oficial ainda não tinha começado. A planilha de 31/12/2026 cobre esse intervalo, e a nota deixou de ir para a plataforma.
 
 ## Como os dados se cruzam
 Chaves usadas para ligar um mesmo produto entre as bases, da mais forte para a mais fraca:

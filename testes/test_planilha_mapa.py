@@ -34,5 +34,22 @@ class Planilha(unittest.TestCase):
         self.assertEqual(atualizado_em("Registros concedidos até 31 de dezembro de 2026"), "")
 
 
+    @unittest.skipUnless(TEM, "sem openpyxl e pypdf")
+    def test_tipo_da_planilha_decide_o_que_e_biologico(self):
+        import io, openpyxl
+        from coleta_mapa import registros_concedidos
+        cab = ["Nº Registro", "Processo N°", "Data de Protocolo", "Marca comercial", "Ingrediente Ativo", "Tipo", "Empresa", "Data de Aprovação", "Tempo Total de Tramitação (Dias)"]
+        linha = lambda reg, marca, tipo, ano: [reg, "21016.000001/2024-11", f"{ano - 2}-03-22 00:00:00", marca, "Beauveria bassiana", tipo, "X", f"{ano}-09-21 00:00:00", "913"]
+        wb = openpyxl.Workbook(); wb.remove(wb.active)
+        for ano, L in {2026: [("53626", "A", "Bio"), ("39226", "NEMATON", "PF"), ("TC00126", "T", "PTE"), ("54026", "BTP", "PFN")], 2025: [("12325", "B", "Bio/Org"), ("99925", "Q", "PF/PTE")], 2024: [("77724", "V", "PF")]}.items():
+            ws = wb.create_sheet(str(ano)); ws.append(cab)
+            for reg, marca, tipo in L: ws.append(linha(reg, marca, tipo, ano))
+        b = io.BytesIO(); wb.save(b)
+        r = registros_concedidos(b.getvalue(), "https://x/Registros_31_12_2026.xlsx")
+        self.assertEqual([p["registro"] for p in r["produtos"]], ["53626", "12325"])
+        self.assertEqual(r["naoBiologicos"], {"39226": "PF", "54026": "PFN", "99925": "PF/PTE"})   # só os dois últimos anos, sem produto técnico
+        self.assertEqual((r["arquivoDe"], r["ultimoRegistro"], r["porAno"]), ("31/12/2026", "21/09/2026", {"2025": 1, "2026": 1}))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -29,8 +29,12 @@ _lac_conc = [c for c in (lac or {}).get("concedidos", []) if c["biologico"] and 
 _regs_dou = {c["registro"].lstrip("0") for c in dou["concedidos"]}
 # quando a planilha do MAPA alcançar um registro já lido no Diário Oficial, ele conta uma vez só, pela planilha
 _regs_pl = {re.sub(r"\D", "", p["registro"]).lstrip("0") for p in pl["produtos"]}
-conc = sorted([c for c in dou["concedidos"] if c["biologico"] and not c.get("tecnico") and c["registro"].lstrip("0") not in _regs_pl]
-              + [c for c in _lac_conc if c["registro"].lstrip("0") not in _regs_dou | _regs_pl],
+# o Diário Oficial não traz o tipo do produto. Quando a planilha chega e classifica o registro como PF ou PFN, ele deixa de contar como biológico
+_nao_bio = pl.get("naoBiologicos") or {}
+# biológicos publicados no Diário Oficial, estejam ou não na planilha: base dos alvos, que só o Diário Oficial informa
+dou_bio = [c for c in dou["concedidos"] if c["biologico"] and not c.get("tecnico") and c["registro"].lstrip("0") not in _nao_bio]
+conc = sorted([c for c in dou_bio if c["registro"].lstrip("0") not in _regs_pl]
+              + [c for c in _lac_conc if c["registro"].lstrip("0") not in _regs_dou | _regs_pl | set(_nao_bio)],
               key=lambda c: (o(c["publicacao"]), c["item"]), reverse=True)
 ped = sorted([p for p in dou["pedidos"] if p["biologico"]], key=lambda p: (o(p["publicacao"]), p["item"]), reverse=True)
 # registros da planilha listados um a um: os do ano atual e os do anterior, a partir de 2026 (antes disso vai só a contagem por ano)
@@ -111,6 +115,16 @@ _com_anvisa()
 SOMA = registros(pl["produtos"], conc, L("agrofit_bio_produtos.json"), Empresas(D), br(per[-1]) if per else "")
 
 
+def _mapa():
+    """Resumo da planilha do MAPA com a soma do Diário Oficial. Na virada do ano, enquanto a planilha não traz a aba nova, completa o que a tela
+    lê do ano corrente e põe a média geral no ano anterior ao dele."""
+    m, ano = L("mapa_registros_resumo.json"), SOMA["ano"]
+    todos = m.pop("diasTodos", {}); m.pop("totaisDoMapa", None)   # só para a conferência
+    m.setdefault(f"bio{ano}", {"ate": m["atualizadoEm"], "bio": 0, "bioOrg": 0, "total": 0, "pf": 0, "pt": 0})
+    if todos.get(str(ano - 1)): m["diasGeral"] = [[f"{ano - 1}, todos os registros", todos[str(ano - 1)]]] + m["diasGeral"][1:]
+    return m | {"comDiario": SOMA}
+
+
 def _tramitacao():
     """Dias entre o protocolo no MAPA e o registro, no ano corrente, com o ano anterior para comparar. Recalculado a cada cruzamento."""
     p, ano = SOMA["prazo"], str(SOMA["ano"])
@@ -151,7 +165,7 @@ anv_linhas = anv.pop("linhas")
 
 snap = {
  "versao": 1, "geradoEm": conf["geradoEm"],
- "blocos": {"inoculantes": ino, "anvisa": anv, **({"mapa": {k: v for k, v in L("mapa_registros_resumo.json").items() if k != "totaisDoMapa"} | {"comDiario": SOMA}} if _os.path.exists(D + "mapa_registros_resumo.json") else {})},
+ "blocos": {"inoculantes": ino, "anvisa": anv, **({"mapa": _mapa()} if _os.path.exists(D + "mapa_registros_resumo.json") else {})},
  "dou": {"lidoAte": br(per[-1]) if per else "", "desde": br(per[0]) if per else "",
          "atos": [a for a in dou["atos"] if a["tipo"] in ("concessao", "pedido")],
          "concedidos": [[c["publicacao"], c["ato"], c["registro"], c["marca"], c["titular"], c["agente"], c["processo"]] for c in conc],
@@ -163,10 +177,11 @@ snap = {
  "filas": {"lidoEm": fi["lidoEm"], "resumo": fi["resumo"]},
  # atualizadoEm: data que o MAPA escreve na lista; lidoEm: dia em que o arquivo mudou; conferidoEm: última conferência da página
  "mapaFilas": mapa_filas(fi | {"atualizadoEm": _lista_mapa(), "conferidoEm": L("mapa_documentos.json").get("conferidoEm", "")[:10]}),
- "alvos": _alvos_compacto(conc),
+ "alvos": _alvos_compacto(dou_bio),
  "depara": ({k: dp.get(k) for k in ("lidoIbama", "regras", "resumo", "divergencias", "ambiguos", "parecidos", "colunas",
                                                "pedidosSemFila", "registrados", "colunasRegistrados", "manuais", "anvisa")} if dp else None),
- "lacuna": ({k: lac[k] for k in ("periodo", "conferidoEm", "metodo", "resultado")} | {"novos": len(_lac_conc)}) if lac else None,
+ # a conferência manual do intervalo só interessa enquanto a planilha do MAPA termina antes dele
+ "lacuna": ({k: lac[k] for k in ("periodo", "conferidoEm", "metodo", "resultado")} | {"novos": len(_lac_conc)}) if lac and o(pl["ultimoRegistro"]) < o(lac["periodo"][-10:]) else None,
  "conferencia": {k: conf[k] for k in ("resumo", "frescor", "registradoAindaNaFila", "registradoForaDoAgrofit", "pedidoAindaSemFila", "biocaz", "regras")},
  "situacoes": sits, "indice": idx,
  "posRegistro": pos_reg(),

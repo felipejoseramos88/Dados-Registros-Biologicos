@@ -156,14 +156,17 @@ if pi and base and fila:
 # 4c2. registros do ano atual e do anterior (a partir de 2026): todos os da planilha do MAPA e do Diário Oficial na lista da plataforma
 if base:
     num, plan = (lambda v: re.sub(r"\D", "", str(v)).lstrip("0")), base.get("planilha") or {}
+    nao_bio = (atual("mapa_registros_concedidos_bio.json") or {}).get("naoBiologicos") or {}   # a planilha do MAPA classifica como PF ou PFN
     anos = {str(a) for a in range(max(2026, int(base["geradoEm"][6:10]) - 1), int(base["geradoEm"][6:10]) + 1)}
     lista = {num(x[1]) for k, L in plan.items() if re.fullmatch(r"ano\d{4}", k) for x in L} | {num(x[2]) for x in (base.get("dou") or {}).get("concedidos", [])}
     esperados = {num(p["registro"]): p["marca"] for p in (atual("mapa_registros_concedidos_bio.json") or {}).get("produtos", []) if p["aprovacao"][-4:] in anos} \
         | {num(c["registro"]): c["marca"] for c in dou.get("concedidos", []) + (atual("dou_registros_lacuna.json") or {}).get("concedidos", [])
-           if c["biologico"] and not c.get("tecnico") and c["publicacao"][-4:] in anos}
+           if c["biologico"] and not c.get("tecnico") and c["publicacao"][-4:] in anos and num(c["registro"]) not in nao_bio}
     falta = [f"{m} ({r})" for r, m in esperados.items() if r not in lista]
-    if falta: falha("Registros do ano na lista", f"{len(falta)} fora da plataforma: {', '.join(falta[:6])}")
-    else: ok("Registros do ano na lista", f"{len(esperados)} registros de {' e '.join(sorted(anos))}")
+    demais = sorted({f"{c['marca']} ({nao_bio[num(c['registro'])]})" for c in dou.get("concedidos", []) if c["biologico"] and not c.get("tecnico") and num(c["registro"]) in nao_bio})
+    sobra = sorted(lista & set(nao_bio))
+    if falta or sobra: falha("Registros do ano na lista", "; ".join(([f"{len(falta)} fora da plataforma: {', '.join(falta[:6])}"] if falta else []) + ([f"na lista de biológicos, mas de outro tipo na planilha do MAPA: {', '.join(sobra[:6])}"] if sobra else [])))
+    else: ok("Registros do ano na lista", f"{len(esperados)} registros de {' e '.join(sorted(anos))}" + (f"; fora da conta de biológicos pelo tipo na planilha do MAPA: {', '.join(demais)}" if demais else ""))
 
 # 4d. inoculantes, biofertilizantes e Anvisa: nada fica de fora entre a fonte e a plataforma
 sip, anv = atual("sipeagro_produtos_bio.json"), atual("anvisa_toxicologia_bio.json")
@@ -237,7 +240,8 @@ if base and soma:
     import statistics
     num, prods, probs = (lambda v: re.sub(r"\D", "", str(v)).lstrip("0")), (atual("mapa_registros_concedidos_bio.json") or {}).get("produtos", []), []
     ja = {num(p["registro"]) for p in prods}
-    novos = {num(x["registro"]): x for x in dou.get("concedidos", []) + (atual("dou_registros_lacuna.json") or {}).get("concedidos", []) if x["biologico"] and not x.get("tecnico") and num(x["registro"]) not in ja}
+    fora_bio = (atual("mapa_registros_concedidos_bio.json") or {}).get("naoBiologicos") or {}
+    novos = {num(x["registro"]): x for x in dou.get("concedidos", []) + (atual("dou_registros_lacuna.json") or {}).get("concedidos", []) if x["biologico"] and not x.get("tecnico") and num(x["registro"]) not in ja | set(fora_bio)}
     ano = str(soma["ano"])
     esp = [sum(p["aprovacao"].endswith("/" + ano) for p in prods), sum(x["publicacao"].endswith("/" + ano) for x in novos.values())]
     if soma["porAno"][ano] != esp: probs.append(f"{ano}: {soma['porAno'][ano]} no quadro e {esp} nas fontes")

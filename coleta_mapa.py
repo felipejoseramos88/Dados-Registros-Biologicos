@@ -15,6 +15,8 @@ from datetime import datetime, timezone, timedelta
 import openpyxl
 from pypdf import PdfReader
 
+from resumo_mapa import produto_tecnico
+
 UA = {"User-Agent": "BioCAZ-inteligencia-de-mercado/1.0 (dados abertos)"}
 BRT = timezone(timedelta(hours=-3))
 BASE = "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/agrotoxicos/"
@@ -22,7 +24,7 @@ PAG_INFO = BASE + "informacoes-tecnicas"
 PAG_FILAS = BASE + "filas-de-registro-de-agrotoxicos"
 CONTROLE = "dados/mapa_documentos.json"
 FORCAR = "--forcar" in sys.argv
-LEITOR = 2   # muda quando a leitura dos documentos muda: os arquivos já vistos são lidos de novo
+LEITOR = 3   # muda quando a leitura dos documentos muda: os arquivos já vistos são lidos de novo
 AGORA = datetime.now(BRT)
 HOJE = AGORA.strftime("%d/%m/%Y")
 
@@ -94,7 +96,7 @@ def processo(s):
 # ---------------------------------------------------------------- planilha de registros concedidos
 def registros_concedidos(b, url):
     wb = openpyxl.load_workbook(io.BytesIO(b), read_only=True, data_only=True)
-    itens = []
+    itens, nao_bio = [], {}
     for ws in wb.worksheets:
         if not re.match(r"^(19|20)\d{2}", ws.title.strip()):
             continue
@@ -112,6 +114,9 @@ def registros_concedidos(b, url):
                 return None
             tipo = limpa(col("Tipo"))
             if not tipo or "bio" not in tipo.lower():
+                # produto formulado que o MAPA não classifica como biológico: o Diário Oficial publica sem o tipo, e a planilha decide
+                n = re.sub(r"\D", "", limpa(col("Nº Registro"))).lstrip("0")
+                if tipo and n and not produto_tecnico(tipo): nao_bio.setdefault(ws.title.strip()[:4], {})[n] = tipo
                 continue
             aprov = data_br(col("Data de Aprova"))
             itens.append({"registro": limpa(col("Nº Registro")), "processo": processo(col("Processo")) or limpa(col("Processo")),
@@ -135,7 +140,7 @@ def registros_concedidos(b, url):
     de = PUBLICADO.get(url) or (f"{m.group(1)}/{m.group(2)}/{m.group(3)}" if m else "") or (gravado.replace(tzinfo=timezone.utc).astimezone(BRT).strftime("%d/%m/%Y") if gravado else "")
     return {"fonte": "MAPA · planilha de registros concedidos", "arquivo": nome, "url": url, "arquivoDe": de, "lidoEm": HOJE,
             "ultimoRegistro": datas[-1][1] if datas else "", "total": len(unicos),
-            "porAno": dict(sorted(por_ano.items())), "produtos": unicos}
+            "porAno": dict(sorted(por_ano.items())), "naoBiologicos": {n: t for a in sorted(nao_bio)[-2:] for n, t in nao_bio[a].items()}, "produtos": unicos}
 
 
 # ---------------------------------------------------------------- filas conjuntas CGAA

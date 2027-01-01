@@ -125,7 +125,7 @@ def montar(b, regs, hoje):
         "diasBio": [[int(a), round(statistics.median(dias(de(a))))] for a in anos if dias(de(a))],
         "diasGeral": [x for x in ([f"{ant}, todos os registros", media((ant, "pf"), (ant, "pt"))],
                                   [f"{ano}, produtos formulados", media((ano, "pf"))], [f"{ano}, produtos técnicos", media((ano, "pt"))]) if x[1] is not None],
-        "totaisDoMapa": totais_do_mapa(wb),
+        "diasTodos": {a: media((a, "pf"), (a, "pt")) for a in (ant, ano)}, "totaisDoMapa": totais_do_mapa(wb),
         "beauveria": sum("beauveria" in _ascii(p["ingrediente"]).lower() for p in P if p["aba"][:4] >= "2022"),
         "metarhizium": sum("metarhizium" in _ascii(p["ingrediente"]).lower() for p in P if p["aba"][:4] >= "2022"),
         "recentes": [[p["aprovacao"], p["tipo"], f"{p['marca']} · {_agente_curto(p['ingrediente'])}", emp(p["empresa"]), _grupo(p["ingrediente"])[1]]
