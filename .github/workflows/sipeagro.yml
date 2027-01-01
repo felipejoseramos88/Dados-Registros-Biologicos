@@ -1,37 +1,28 @@
 name: Coleta SIPEAGRO
-
 on:
   schedule:
     - cron: "37 9 * * 1"   # toda segunda às 06h37 (Brasília); a fonte é semanal
-  workflow_dispatch: {}
+  workflow_dispatch:   # a Vigia das coletas dispara de novo no mesmo dia se a leitura de segunda falhar
   push:
     branches: [main]
-    paths: [coleta_sipeagro.py]
-
+    paths: [coleta_sipeagro.py, .github/workflows/sipeagro.yml]
 permissions:
   contents: write
-
 jobs:
   coleta:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
+    continue-on-error: true   # fonte ou GitHub fora do ar não gera e-mail: o motivo vai para o log da plataforma, e a Vigia das coletas avisa se o atraso passar do prazo
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Baixar e processar o SIPEAGRO
-        run: python coleta_sipeagro.py
+        id: ler
+        run: python -u executar_coleta.py sipeagro --limite 2100 -- "python -u coleta_sipeagro.py"
       - name: Gravar o resultado no repositório
+        env:
+          LEU: ${{ steps.ler.outputs.leu }}
         run: |
-          git config user.name "coleta-sipeagro"
-          git config user.email "coleta-sipeagro@users.noreply.github.com"
-          git add dados/
-          git diff --cached --quiet && exit 0
-          git commit -m "SIPEAGRO: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
-          for i in 1 2 3; do
-            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
-            git rebase --abort 2>/dev/null || true
-            sleep 10
-          done
-          exit 1
+          bash gravar.sh coleta-sipeagro "SIPEAGRO: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)" dados/sipeagro_bio.json

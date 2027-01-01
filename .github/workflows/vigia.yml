@@ -1,0 +1,47 @@
+name: Vigia das coletas
+# A única execução deste repositório que gera e-mail, e só quando uma fonte passa do prazo normal ou os testes de qualidade reprovam o cruzamento.
+on:
+  schedule:
+    - cron: "37 19 * * 1-5"   # 16h37 em Brasília, dias úteis, depois das coletas do dia
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write   # disparar de novo as coletas semanais e mensais que ficaram sem leitura
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    outputs:
+      avisar: ${{ steps.vigia.outputs.avisar }}
+      titulo: ${{ steps.vigia.outputs.titulo }}
+      texto: ${{ steps.vigia.outputs.texto }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Conferir o prazo de cada fonte e os testes de qualidade
+        id: vigia
+        run: python -u vigiar_coletas.py
+      - name: Disparar de novo as coletas semanais e mensais que ficaram sem leitura
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for w in ${{ steps.vigia.outputs.repetir }}; do gh workflow run "$w" --ref main || echo "::warning::não foi possível disparar $w agora"; done
+      - name: Gravar os avisos já dados
+        run: |
+          bash gravar.sh vigia "Vigia das coletas: avisos de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+  avisar:
+    needs: conferir
+    if: needs.conferir.outputs.avisar == 'sim'
+    name: ${{ needs.conferir.outputs.titulo }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Terminar com erro de propósito, para o GitHub mandar o e-mail
+        env:
+          TEXTO: ${{ needs.conferir.outputs.texto }}
+        run: |
+          echo "::error title=Precisa de atenção::$TEXTO"
+          exit 1

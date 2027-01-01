@@ -61,7 +61,7 @@ def main():
     import requests
     EMAIL, SENHA = os.environ.get("INLABS_EMAIL", ""), os.environ.get("INLABS_SENHA", "")
     if not EMAIL or not SENHA:
-        print("Segredos INLABS_EMAIL e INLABS_SENHA não configurados no repositório."); sys.exit(1)
+        sys.exit("segredos INLABS_EMAIL e INLABS_SENHA não configurados no repositório")
     anterior = abrir(ARQ, {"periodo": [], "atos": [], "diasLidos": []})
     anvisa = abrir(ARQ_ANVISA, {"periodo": [], "diasLidos": [], "diasSemArquivo": [], "resolucoes": []})
     lidos, lidos_anv, sem = set(anterior.get("diasLidos", [])), set(anvisa["diasLidos"]), set(anvisa.get("diasSemArquivo", []))
@@ -77,7 +77,7 @@ def main():
     cookie = s.cookies.get("inlabs_session_cookie")
     out = {"login": bool(cookie), "periodo": [INICIO.isoformat(), FIM.isoformat()], "dias": {}, "atos": [], "catMapa": {}}
     if not cookie:
-        print("RESULTADO_JSON_INICIO"); print(json.dumps(out)); print("RESULTADO_JSON_FIM"); sys.exit(1)
+        sys.exit("o INLABS não aceitou o login")
 
     novas = []
     d = min(INICIO, date.fromisoformat(INICIO_ANVISA))

@@ -1,43 +1,35 @@
 name: Coleta Território e Comex
-
 on:
   schedule:
     - cron: "53 10 8,22 * *"   # dias 8 e 22 às 07h53 (Brasília): crédito e importação saem mensalmente
-  workflow_dispatch:
+  workflow_dispatch:   # a Vigia das coletas dispara de novo no dia útil seguinte se uma das leituras falhar
     inputs:
       so_comex:
         description: "Coletar só a importação de fertilizantes"
         type: boolean
         default: false
-
 permissions:
   contents: write
-
 jobs:
   coleta:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 300
+    continue-on-error: true   # fonte ou GitHub fora do ar não gera e-mail: o motivo vai para o log da plataforma, e a Vigia das coletas avisa se o atraso passar do prazo
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Importação de fertilizantes (Comex Stat)
-        run: python coleta_comex.py
+        id: comex
+        run: python -u executar_coleta.py comex --limite 2400 -- "python -u coleta_comex.py"
       - name: Território (IBGE, Banco Central, SIPEAGRO)
+        id: territorio
         if: ${{ !inputs.so_comex }}
-        run: python coleta_territorio.py
+        run: python -u executar_coleta.py territorio --tentativas 2 --limite 14400 -- "python -u coleta_territorio.py"
       - name: Gravar o resultado no repositório
-        if: always()
+        env:
+          LEU: ${{ (steps.comex.outputs.leu == 'sim' || steps.territorio.outputs.leu == 'sim') && 'sim' || 'nao' }}
+          SEMPRE: dados/cache_sicor   # meses de crédito já fechados: a próxima tentativa continua daqui
         run: |
-          git config user.name "coleta-territorio"
-          git config user.email "coleta-territorio@users.noreply.github.com"
-          git add dados/
-          git diff --cached --quiet && exit 0
-          git commit -m "Território e Comex: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
-          for i in 1 2 3; do
-            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
-            git rebase --abort 2>/dev/null || true
-            sleep 10
-          done
-          exit 1
+          bash gravar.sh coleta-territorio "Território e Comex: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)" ${{ steps.comex.outputs.leu == 'sim' && 'dados/comex_fertilizantes.json' || '' }} ${{ steps.territorio.outputs.leu == 'sim' && 'dados/territorio.json dados/territorio_municipios.csv' || '' }}

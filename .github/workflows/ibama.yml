@@ -16,25 +16,19 @@ permissions:
 jobs:
   coleta:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
+    continue-on-error: true   # fonte ou GitHub fora do ar não gera e-mail: o motivo vai para o log da plataforma, e a Vigia das coletas avisa se o atraso passar do prazo
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install openpyxl
+      - run: pip install -q openpyxl
       - name: Baixar e ler a planilha do Ibama
-        run: python -u coleta_ibama.py
+        id: ler
+        run: python -u executar_coleta.py ibama -- "python -u coleta_ibama.py"
       - name: Gravar o resultado no repositório
+        env:
+          LEU: ${{ steps.ler.outputs.leu }}
         run: |
-          git config user.name "coleta-ibama"
-          git config user.email "coleta-ibama@users.noreply.github.com"
-          git add dados/ibama_planilha.json
-          git diff --cached --quiet && exit 0
-          git commit -m "Ibama: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
-          for i in 1 2 3 4; do
-            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
-            git rebase --abort 2>/dev/null || true
-            sleep 15
-          done
-          exit 1
+          bash gravar.sh coleta-ibama "Ibama: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)" dados/ibama_planilha.json

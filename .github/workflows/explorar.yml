@@ -10,6 +10,7 @@ jobs:
   explorar:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    continue-on-error: true   # exploração pontual: o resultado é o que ela imprime, e uma falha não gera e-mail
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6

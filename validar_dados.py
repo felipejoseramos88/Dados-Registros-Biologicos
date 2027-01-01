@@ -188,8 +188,12 @@ if base and sip and anv:
         pares = {str(a): v for a, v in rm["bioAno"]}
         dif = [a for a, v in pares.items() if v != reg_mapa["porAno"].get(a)]
         tot = {str(a): v for a, v in rm["totalAno"]}
+        # os totais por ano que o MAPA escreve na aba Resumo da própria planilha têm de ser os da leitura linha a linha
+        oficial, lidos_ano = (atual("mapa_registros_resumo.json") or {}).get("totaisDoMapa") or {}, {"total": tot, "bio": reg_mapa["porAno"]}
+        fora = [f"{k} de {a}: {v} no MAPA e {lidos_ano[k][a]} lidos" for k in lidos_ano for a, v in oficial.get(k, {}).items() if a in lidos_ano[k] and lidos_ano[k][a] != v]
         if rm["arquivo"] != reg_mapa["arquivo"] or dif or any(pares[a] > tot.get(a, 0) for a in pares): falha("Resumo da planilha do MAPA", f"não bate com a lista de registros ({', '.join(dif) or rm['arquivo']})")
-        else: ok("Resumo da planilha do MAPA", f"{rm['arquivo']}, {sum(pares.values())} biológicos de {sum(tot.values())} registros desde {rm['bioAno'][0][0]}")
+        elif fora: alerta("Resumo da planilha do MAPA", f"{rm['arquivo']}: totais diferentes dos da aba Resumo: {'; '.join(fora[:5])}")
+        else: ok("Resumo da planilha do MAPA", f"{rm['arquivo']}, {sum(pares.values())} biológicos de {sum(tot.values())} registros desde {rm['bioAno'][0][0]}" + (", iguais aos totais que o MAPA publica na planilha" if oficial else ""))
     novos = bl["inoculantes"].get("aClassificar") or []
     if novos: alerta("Componentes do SIPEAGRO sem classificação", f"{len(novos)} fora das tabelas de blocos_sipeagro_anvisa.py: {', '.join(novos[:6])}")
 elif base: falha("Inoculantes e Anvisa", "sipeagro_produtos_bio.json ou anvisa_toxicologia_bio.json ausente")

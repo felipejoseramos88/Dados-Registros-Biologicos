@@ -151,7 +151,7 @@ anv_linhas = anv.pop("linhas")
 
 snap = {
  "versao": 1, "geradoEm": conf["geradoEm"],
- "blocos": {"inoculantes": ino, "anvisa": anv, **({"mapa": L("mapa_registros_resumo.json") | {"comDiario": SOMA}} if _os.path.exists(D + "mapa_registros_resumo.json") else {})},
+ "blocos": {"inoculantes": ino, "anvisa": anv, **({"mapa": {k: v for k, v in L("mapa_registros_resumo.json").items() if k != "totaisDoMapa"} | {"comDiario": SOMA}} if _os.path.exists(D + "mapa_registros_resumo.json") else {})},
  "dou": {"lidoAte": br(per[-1]) if per else "", "desde": br(per[0]) if per else "",
          "atos": [a for a in dou["atos"] if a["tipo"] in ("concessao", "pedido")],
          "concedidos": [[c["publicacao"], c["ato"], c["registro"], c["marca"], c["titular"], c["agente"], c["processo"]] for c in conc],

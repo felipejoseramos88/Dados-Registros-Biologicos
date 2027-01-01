@@ -12,25 +12,21 @@ permissions:
 jobs:
   coleta:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
+    continue-on-error: true   # fonte ou GitHub fora do ar não gera e-mail: o motivo vai para o log da plataforma, e a Vigia das coletas avisa se o atraso passar do prazo
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install openpyxl pypdf
+      - run: pip install -q openpyxl pypdf
+      - name: Testes da leitura da planilha de registros
+        run: python -m unittest discover -s testes -p "test_planilha_mapa.py"
       - name: Vigiar e processar os documentos do MAPA
-        run: python -u coleta_mapa.py
+        id: ler
+        run: python -u executar_coleta.py mapa --limite 3000 -- "python -u coleta_mapa.py"
       - name: Gravar o resultado no repositório
+        env:
+          LEU: ${{ steps.ler.outputs.leu }}
         run: |
-          git config user.name "coleta-mapa"
-          git config user.email "coleta-mapa@users.noreply.github.com"
-          git add dados/mapa_*.json
-          git diff --cached --quiet && exit 0
-          git commit -m "MAPA: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
-          for i in 1 2 3 4; do
-            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
-            git rebase --abort 2>/dev/null || true
-            sleep 15
-          done
-          exit 1
+          bash gravar.sh coleta-mapa "MAPA: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)" dados/mapa_documentos.json dados/mapa_registros_concedidos_bio.json dados/mapa_registros_resumo.json dados/mapa_filas_cgaa.json dados/mapa_distribuicao.json

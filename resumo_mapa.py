@@ -60,11 +60,31 @@ def _agente_curto(ing, lim=62):
     return t if len(t) <= lim + 12 else t[:lim].rsplit(" ", 1)[0] + "…"
 
 
+def produto_tecnico(tipo):
+    """PT, PTN, PTE e pré-mistura são produtos técnicos; PF, PFN, PF/PTE, Bio e Bio/Org são formulados (soma da aba Resumo da planilha)."""
+    return bool(re.match(r"PT|pr[ée][- ]?mistura", limpa(tipo), re.I))
+
+
+def totais_do_mapa(wb):
+    """Os totais por ano que o próprio MAPA escreve na aba Resumo da planilha, para conferir a leitura linha a linha."""
+    ws = next((w for w in wb.worksheets if w.title.strip().lower() == "resumo"), None)
+    anos, out = [], {}
+    for row in (ws.iter_rows(values_only=True) if ws else ()):
+        cel = [limpa(c) for c in row]
+        if sum(bool(re.fullmatch(r"20\d{2}", c)) for c in cel) >= 10: anos = cel
+        rot = next((c for c in cel if c), "").lower()
+        nome = "total" if rot.startswith("total geral de registros") else "bio" if rot.startswith("total de produtos formulados de baixo risco") else \
+            "tecnicos" if rot.startswith("total produtos técnicos") else ""
+        if anos and nome: out[nome] = {a: int(float(v)) for a, v in zip(anos, cel) if re.fullmatch(r"20\d{2}", a) and re.fullmatch(r"\d+(\.\d+)?", v)}
+    return out
+
+
 def montar(b, regs, hoje):
     """b: bytes da planilha; regs: saída de registros_concedidos() (só biológicos)."""
     import openpyxl   # só a coleta do MAPA lê a planilha; o cruzamento usa as outras funções deste arquivo, sem instalar nada
-    total, abas, tempos = collections.Counter(), collections.Counter(), collections.defaultdict(list)
-    for ws in openpyxl.load_workbook(io.BytesIO(b), read_only=True, data_only=True).worksheets:
+    wb = openpyxl.load_workbook(io.BytesIO(b), read_only=True, data_only=True)
+    total, classe, tempos = collections.Counter(), collections.Counter(), collections.defaultdict(list)
+    for ws in wb.worksheets:
         m = re.match(r"^((?:19|20)\d{2})", ws.title.strip())
         if not m: continue
         cab = None
@@ -75,8 +95,9 @@ def montar(b, regs, hoje):
                 continue
             g = lambda nome: next((cel[i] for k, i in cab.items() if k.startswith(nome) and i < len(cel)), "")
             if not g("nº registro") or not g("tipo") or re.search("anulad", g("tipo") + g("data de aprova"), re.I): continue
-            total[m.group(1)] += 1; abas[ws.title.strip()] += 1
-            if re.fullmatch(r"\d+(\.0)?", g("tempo total")): tempos[ws.title.strip()].append(int(float(g("tempo total"))))
+            k = (m.group(1), "pt" if produto_tecnico(g("tipo")) else "pf")
+            total[m.group(1)] += 1; classe[k] += 1
+            if re.fullmatch(r"\d+(\.0)?", g("tempo total")): tempos[k].append(int(float(g("tempo total"))))
     P, ano = regs["produtos"], max(total)
     ant = str(int(ano) - 1)
     de = lambda a: [p for p in P if p["aba"][:4] == a]
@@ -90,22 +111,21 @@ def montar(b, regs, hoje):
     sem_forma = lambda e: re.sub(r"\s+(ltda|s\.?/?a\.?|eireli)\b.*$", "", limpa(e), flags=re.I).strip(" .,-")
     emp = lambda e: APELIDO.get(sem_forma(e), re.sub(r"\(\w+\)$", "", sem_forma(e)).strip())
     dias = lambda L: [int(p["dias"]) for p in L if str(p["dias"]).isdigit()]
-    abas_ano = {s: k for k in abas if k.startswith(ano) for s in ("PF", "PT") if k.upper().endswith(s)}
-    media = lambda ks: round(statistics.mean(x for k in ks for x in tempos[k])) if any(tempos[k] for k in ks) else None
+    media = lambda *ks: round(statistics.mean(x for k in ks for x in tempos[k])) if any(tempos[k] for k in ks) else None
     anos = [a for a in sorted(total) if int(a) >= 2014]
     return {
         "arquivo": regs["arquivo"], "atualizadoEm": regs["arquivoDe"], "lidoEm": hoje, "ultimoRegistro": regs["ultimoRegistro"],
         "bioAno": [[int(a), len(de(a))] for a in anos], "totalAno": [[int(a), total[a]] for a in anos],
-        f"bio{ano}": {"ate": regs["arquivoDe"], **tipo(de(ano)), "total": len(de(ano)), "pf": abas.get(abas_ano.get("PF"), 0), "pt": abas.get(abas_ano.get("PT"), 0)},
+        f"bio{ano}": {"ate": regs["arquivoDe"], **tipo(de(ano)), "total": len(de(ano)), "pf": classe[ano, "pf"], "pt": classe[ano, "pt"]},
         f"bio{ant}": tipo(de(ant)), f"mes{ant}": mes(ant), f"mes{ano}": mes(ano)[:ult],
         "linhasLidas": {a: len(de(a)) for a in (str(int(ano) - 2), ant, ano)},
         "grupos": [[g, *v] for g, v in grupos.items()],
         "especies": [list(x) for x in collections.Counter(e for p in rec for e in _especies(p["ingrediente"])).most_common(9)],
         "empresas": [list(x) for x in collections.Counter(emp(p["empresa"]) for p in rec).most_common(11)],
         "diasBio": [[int(a), round(statistics.median(dias(de(a))))] for a in anos if dias(de(a))],
-        "diasGeral": [x for x in ([f"{ant}, todos os registros", media([k for k in abas if k.startswith(ant)])],
-                                  [f"{ano}, produtos formulados", media([abas_ano[s] for s in ("PF",) if s in abas_ano])],
-                                  [f"{ano}, produtos técnicos", media([abas_ano[s] for s in ("PT",) if s in abas_ano])]) if x[1] is not None],
+        "diasGeral": [x for x in ([f"{ant}, todos os registros", media((ant, "pf"), (ant, "pt"))],
+                                  [f"{ano}, produtos formulados", media((ano, "pf"))], [f"{ano}, produtos técnicos", media((ano, "pt"))]) if x[1] is not None],
+        "totaisDoMapa": totais_do_mapa(wb),
         "beauveria": sum("beauveria" in _ascii(p["ingrediente"]).lower() for p in P if p["aba"][:4] >= "2022"),
         "metarhizium": sum("metarhizium" in _ascii(p["ingrediente"]).lower() for p in P if p["aba"][:4] >= "2022"),
         "recentes": [[p["aprovacao"], p["tipo"], f"{p['marca']} · {_agente_curto(p['ingrediente'])}", emp(p["empresa"]), _grupo(p["ingrediente"])[1]]

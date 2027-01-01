@@ -22,6 +22,7 @@ PAG_INFO = BASE + "informacoes-tecnicas"
 PAG_FILAS = BASE + "filas-de-registro-de-agrotoxicos"
 CONTROLE = "dados/mapa_documentos.json"
 FORCAR = "--forcar" in sys.argv
+LEITOR = 2   # muda quando a leitura dos documentos muda: os arquivos já vistos são lidos de novo
 AGORA = datetime.now(BRT)
 HOJE = AGORA.strftime("%d/%m/%Y")
 
@@ -40,6 +41,14 @@ def baixar(url, tentativas=4):
 
 
 PUBLICADO = {}   # endereço do arquivo -> data escrita ao lado do link na página
+MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
+
+
+def atualizado_em(texto):
+    """Data que o MAPA escreve ao lado do link: "atualizada em 02/12/2026" ou "Atualizado em 31 de dezembro de 2026"."""
+    m = re.search(r"atualizad[ao] em\s*(?:(\d{2}/\d{2}/\d{4})|(\d{1,2})º? de (" + "|".join(MESES) + r") de (\d{4}))", texto, re.I)
+    if not m: return ""
+    return m.group(1) or f"{int(m.group(2)):02d}/{MESES.index(m.group(3).lower()) + 1:02d}/{m.group(4)}"
 
 
 def links(url):
@@ -52,9 +61,8 @@ def links(url):
         h = re.sub(r"/view$", "", h)
         if h.startswith(BASE):
             achados.append((t, h))
-            # data que o MAPA escreve ao lado do link: "(atualizada em dd/mm/aaaa)"
-            d = re.search(r"atualizad[ao] em\s*(\d{2}/\d{2}/\d{4})", t + " " + re.sub(r"(?:<[^>]+>|\s)+", " ", html.unescape(depois.split("<a")[0])), re.I)
-            if d: PUBLICADO[h] = d.group(1)
+            d = atualizado_em(t + " " + re.sub(r"(?:<[^>]+>|\s)+", " ", html.unescape(depois.split("<a")[0])))
+            if d: PUBLICADO[h] = d
     return achados, (m.group(1) if m else "")
 
 
@@ -122,9 +130,10 @@ def registros_concedidos(b, url):
             por_ano[ano] = por_ano.get(ano, 0) + 1
     datas = sorted((it["aprovacao"][6:] + it["aprovacao"][3:5] + it["aprovacao"][:2], it["aprovacao"]) for it in unicos if len(it["aprovacao"]) == 10)
     nome = url.rsplit("/", 1)[-1]
-    m = re.search(r"(\d{2})_(\d{2})_(\d{4})", nome)
-    return {"fonte": "MAPA · planilha de registros concedidos", "arquivo": nome, "url": url,
-            "arquivoDe": f"{m.group(1)}/{m.group(2)}/{m.group(3)}" if m else "", "lidoEm": HOJE,
+    # data da planilha: a que o MAPA escreve na página; sem ela, a do nome do arquivo; sem as duas, a da última gravação do próprio arquivo
+    m, gravado = re.search(r"(\d{2})_(\d{2})_(\d{4})", nome), wb.properties.modified
+    de = PUBLICADO.get(url) or (f"{m.group(1)}/{m.group(2)}/{m.group(3)}" if m else "") or (gravado.replace(tzinfo=timezone.utc).astimezone(BRT).strftime("%d/%m/%Y") if gravado else "")
+    return {"fonte": "MAPA · planilha de registros concedidos", "arquivo": nome, "url": url, "arquivoDe": de, "lidoEm": HOJE,
             "ultimoRegistro": datas[-1][1] if datas else "", "total": len(unicos),
             "porAno": dict(sorted(por_ano.items())), "produtos": unicos}
 
@@ -209,7 +218,7 @@ def distribuicao(b, url, titulo):
 def main():
     os.makedirs("dados", exist_ok=True)
     controle = json.load(open(CONTROLE)) if os.path.exists(CONTROLE) else {"documentos": {}}
-    docs = controle["documentos"]
+    docs, reler = controle["documentos"], FORCAR or controle.get("leitor") != LEITOR
     info, atual_info = links(PAG_INFO)
     filas_l, atual_filas = links(PAG_FILAS)
     alvos = []
@@ -236,16 +245,17 @@ def main():
         if d is None:
             d = docs[url] = {"tipo": tipo, "titulo": titulo, "vistoEm": HOJE}
         d.update({"titulo": titulo or d.get("titulo", ""), "bytes": len(b), "lidoEm": HOJE})
+        data_nova = bool(PUBLICADO.get(url)) and d.get("publicadoEm") != PUBLICADO[url]
         if PUBLICADO.get(url): d["publicadoEm"] = PUBLICADO[url]
         elif novo: d.pop("publicadoEm", None)   # arquivo novo sem data na página: não herda a data do anterior
         if novo:
             rotulo = "alterado" if d.get("sha256") else "novo"
             d.update({"sha256": h, "alteradoEm": HOJE})
             print(f"{rotulo}: {tipo} · {url.rsplit('/', 1)[-1]}", flush=True)
-        if novo or FORCAR:
+        if novo or reler or data_nova:
             mudou[tipo] = True
         conteudo.setdefault(tipo, []).append((titulo, url, b))
-    controle.update({"paginas": {PAG_INFO: atual_info, PAG_FILAS: atual_filas}, "conferidoEm": AGORA.strftime("%d/%m/%Y %Hh%M")})
+    controle.update({"leitor": LEITOR, "paginas": {PAG_INFO: atual_info, PAG_FILAS: atual_filas}, "conferidoEm": AGORA.strftime("%d/%m/%Y %Hh%M")})
 
     if mudou["registros"] or not os.path.exists("dados/mapa_registros_concedidos_bio.json"):
         for titulo, url, b in conteudo.get("registros", [])[-1:]:
