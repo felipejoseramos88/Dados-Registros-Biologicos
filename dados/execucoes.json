@@ -48,17 +48,16 @@
    "ultima": {
     "quando": "01/01/2027 18h50",
     "origem": "manual",
-    "resultado": "em andamento",
+    "resultado": "concluída",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53204987533"
    },
    "ultimaComSucesso": {
-    "quando": "01/01/2027 18h31",
-    "origem": "após outra coleta",
+    "quando": "01/01/2027 18h50",
+    "origem": "manual",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53202746249"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53204987533"
    },
-   "falhasSeguidas": 1,
-   "motivo": "o site não respondeu a tempo"
+   "falhasSeguidas": 0
   },
   {
    "coleta": "Coleta Diário Oficial (atos de registro da CGAA/MAPA via INLABS)",
@@ -67,10 +66,10 @@
     "nova tentativa às 12h47 (lê só os dias que faltam)"
    ],
    "ultima": {
-    "quando": "01/01/2027 18h31",
-    "origem": "após alteração",
-    "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53202717140"
+    "quando": "01/01/2027 18h51",
+    "origem": "agendada",
+    "resultado": "em andamento",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53205024359"
    },
    "ultimaComSucesso": {
     "quando": "01/01/2027 18h31",
@@ -204,16 +203,16 @@
     "07h29 em Brasília, dias úteis, antes da leitura da plataforma (07h44)"
    ],
    "ultima": {
-    "quando": "01/01/2027 18h50",
-    "origem": "após alteração",
-    "resultado": "na fila",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53204988595"
-   },
-   "ultimaComSucesso": {
-    "quando": "01/01/2027 18h50",
+    "quando": "01/01/2027 18h51",
     "origem": "após outra coleta",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53204950694"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53205031161"
+   },
+   "ultimaComSucesso": {
+    "quando": "01/01/2027 18h51",
+    "origem": "após outra coleta",
+    "resultado": "concluída",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53205031161"
    },
    "falhasSeguidas": 0
   }
