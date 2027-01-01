@@ -1,0 +1,544 @@
+{
+ "arquivo": "RegistrosConcedidos20002026final.xlsx",
+ "atualizadoEm": "31/12/2026",
+ "lidoEm": "01/01/2027",
+ "ultimoRegistro": "29/12/2026",
+ "bioAno": [
+  [
+   2014,
+   8
+  ],
+  [
+   2015,
+   31
+  ],
+  [
+   2016,
+   39
+  ],
+  [
+   2017,
+   42
+  ],
+  [
+   2018,
+   52
+  ],
+  [
+   2019,
+   43
+  ],
+  [
+   2020,
+   95
+  ],
+  [
+   2021,
+   92
+  ],
+  [
+   2022,
+   136
+  ],
+  [
+   2023,
+   90
+  ],
+  [
+   2024,
+   106
+  ],
+  [
+   2025,
+   162
+  ],
+  [
+   2026,
+   142
+  ]
+ ],
+ "totalAno": [
+  [
+   2014,
+   148
+  ],
+  [
+   2015,
+   139
+  ],
+  [
+   2016,
+   277
+  ],
+  [
+   2017,
+   404
+  ],
+  [
+   2018,
+   449
+  ],
+  [
+   2019,
+   475
+  ],
+  [
+   2020,
+   493
+  ],
+  [
+   2021,
+   562
+  ],
+  [
+   2022,
+   652
+  ],
+  [
+   2023,
+   555
+  ],
+  [
+   2024,
+   663
+  ],
+  [
+   2025,
+   912
+  ],
+  [
+   2026,
+   1084
+  ]
+ ],
+ "bio2026": {
+  "ate": "31/12/2026",
+  "bio": 82,
+  "bioOrg": 60,
+  "total": 142,
+  "pf": 664,
+  "pt": 420
+ },
+ "bio2025": {
+  "bio": 87,
+  "bioOrg": 75
+ },
+ "mes2025": [
+  8,
+  16,
+  2,
+  7,
+  37,
+  10,
+  20,
+  17,
+  17,
+  3,
+  10,
+  15
+ ],
+ "mes2026": [
+  5,
+  11,
+  4,
+  17,
+  4,
+  14,
+  9,
+  15,
+  9,
+  12,
+  21,
+  21
+ ],
+ "linhasLidas": {
+  "2024": 106,
+  "2025": 162,
+  "2026": 142
+ },
+ "grupos": [
+  [
+   "Fungos entomopatogênicos e nematófagos",
+   51,
+   55,
+   42
+  ],
+  [
+   "Trichoderma",
+   16,
+   31,
+   19
+  ],
+  [
+   "Bactérias (Bacillus e outras)",
+   22,
+   44,
+   50
+  ],
+  [
+   "Macrobiológicos",
+   0,
+   7,
+   10
+  ],
+  [
+   "Vírus",
+   3,
+   8,
+   0
+  ],
+  [
+   "Semioquímicos",
+   3,
+   3,
+   3
+  ],
+  [
+   "Extratos e bioquímicos",
+   8,
+   9,
+   14
+  ],
+  [
+   "Outros",
+   3,
+   5,
+   4
+  ]
+ ],
+ "especies": [
+  [
+   "Beauveria bassiana",
+   56
+  ],
+  [
+   "Metarhizium anisopliae",
+   48
+  ],
+  [
+   "Trichoderma harzianum",
+   37
+  ],
+  [
+   "Bacillus velezensis",
+   31
+  ],
+  [
+   "Bacillus subtilis",
+   28
+  ],
+  [
+   "Bacillus amyloliquefaciens",
+   22
+  ],
+  [
+   "Bacillus thuringiensis",
+   20
+  ],
+  [
+   "Bacillus licheniformis",
+   15
+  ],
+  [
+   "Bacillus pumilus",
+   11
+  ]
+ ],
+ "empresas": [
+  [
+   "Total Biotecnologia",
+   33
+  ],
+  [
+   "Gênica",
+   11
+  ],
+  [
+   "Inflora",
+   10
+  ],
+  [
+   "Biota",
+   9
+  ],
+  [
+   "Superbac",
+   8
+  ],
+  [
+   "Koppert",
+   8
+  ],
+  [
+   "Biopar",
+   7
+  ],
+  [
+   "Nitro Química",
+   6
+  ],
+  [
+   "Coopavel",
+   5
+  ],
+  [
+   "Serquibio",
+   5
+  ],
+  [
+   "Simbiose",
+   5
+  ]
+ ],
+ "diasBio": [
+  [
+   2014,
+   463
+  ],
+  [
+   2015,
+   461
+  ],
+  [
+   2016,
+   527
+  ],
+  [
+   2017,
+   429
+  ],
+  [
+   2018,
+   266
+  ],
+  [
+   2019,
+   287
+  ],
+  [
+   2020,
+   222
+  ],
+  [
+   2021,
+   180
+  ],
+  [
+   2022,
+   223
+  ],
+  [
+   2023,
+   291
+  ],
+  [
+   2024,
+   371
+  ],
+  [
+   2025,
+   373
+  ],
+  [
+   2026,
+   490
+  ]
+ ],
+ "diasGeral": [
+  [
+   "2025, todos os registros",
+   1681
+  ],
+  [
+   "2026, produtos formulados",
+   1535
+  ],
+  [
+   "2026, produtos técnicos",
+   1518
+  ]
+ ],
+ "diasTodos": {
+  "2025": 1681,
+  "2026": 1529
+ },
+ "totaisDoMapa": {
+  "tecnicos": {
+   "2000": 29,
+   "2001": 36,
+   "2002": 18,
+   "2003": 29,
+   "2004": 26,
+   "2005": 29,
+   "2006": 39,
+   "2007": 54,
+   "2008": 54,
+   "2009": 36,
+   "2010": 39,
+   "2011": 61,
+   "2012": 65,
+   "2013": 48,
+   "2014": 84,
+   "2015": 48,
+   "2016": 163,
+   "2017": 186,
+   "2018": 197,
+   "2019": 273,
+   "2020": 172,
+   "2021": 191,
+   "2022": 279,
+   "2023": 190,
+   "2024": 199,
+   "2025": 323,
+   "2026": 420
+  },
+  "bio": {
+   "2000": 2,
+   "2001": 11,
+   "2002": 6,
+   "2003": 5,
+   "2004": 6,
+   "2005": 10,
+   "2006": 7,
+   "2007": 7,
+   "2008": 3,
+   "2009": 2,
+   "2010": 4,
+   "2011": 16,
+   "2012": 17,
+   "2013": 11,
+   "2014": 8,
+   "2015": 31,
+   "2016": 39,
+   "2017": 42,
+   "2018": 52,
+   "2019": 43,
+   "2020": 95,
+   "2021": 92,
+   "2022": 136,
+   "2023": 90,
+   "2024": 106,
+   "2025": 162,
+   "2026": 142
+  },
+  "total": {
+   "2000": 82,
+   "2001": 115,
+   "2002": 53,
+   "2003": 77,
+   "2004": 84,
+   "2005": 89,
+   "2006": 109,
+   "2007": 202,
+   "2008": 191,
+   "2009": 137,
+   "2010": 104,
+   "2011": 146,
+   "2012": 168,
+   "2013": 110,
+   "2014": 148,
+   "2015": 139,
+   "2016": 277,
+   "2017": 404,
+   "2018": 449,
+   "2019": 475,
+   "2020": 493,
+   "2021": 562,
+   "2022": 652,
+   "2023": 555,
+   "2024": 663,
+   "2025": 912,
+   "2026": 1084
+  }
+ },
+ "beauveria": 114,
+ "metarhizium": 105,
+ "recentes": [
+  [
+   "29/12/2026",
+   "Bio/Org",
+   "QUALYBIO BOLT VERIA · Beauveria bassiana IBCB 66",
+   "Nave",
+   "Fungos entomopatogênicos"
+  ],
+  [
+   "29/12/2026",
+   "Bio/Org",
+   "AGP 7965 · Trichoderma harzianum IB 19/17",
+   "Excellence",
+   "Trichoderma"
+  ],
+  [
+   "29/12/2026",
+   "Bio",
+   "BEAUVERIA PLUS · Beauveria bassiana IBCB 66",
+   "Ophicina",
+   "Fungos entomopatogênicos"
+  ],
+  [
+   "29/12/2026",
+   "Bio",
+   "TIMOREX ACT · Extrato de Melaleuca alternifolia",
+   "Stockton",
+   "Extratos e bioquímicos"
+  ],
+  [
+   "29/12/2026",
+   "Bio",
+   "BIOTRINSIC NEMATRIX 2.0 · Pseudomonas oryzihabitans SYM23945",
+   "Indigo",
+   "Bactérias"
+  ],
+  [
+   "29/12/2026",
+   "Bio",
+   "DUOFORCE · Metarhizium anisopliae + Beauveria bassiana",
+   "Total Biotecnologia",
+   "Fungos entomopatogênicos"
+  ],
+  [
+   "28/12/2026",
+   "Bio",
+   "DEF-MIC-067-23A-1 · Pseudomonas fluorescens CCTB03",
+   "Total Biotecnologia",
+   "Bactérias"
+  ],
+  [
+   "28/12/2026",
+   "Bio",
+   "GNC014B · Bacillus subtilis + B. velezensis",
+   "Gênica",
+   "Bactérias"
+  ],
+  [
+   "18/12/2026",
+   "Bio/Org",
+   "BT 02 · Bacillus thuringiensis",
+   "Bem da Terra",
+   "Bactérias"
+  ],
+  [
+   "18/12/2026",
+   "Bio/Org",
+   "METAGOLD · Metarhizium anisopliae IBCB 425",
+   "Ophicina",
+   "Fungos entomopatogênicos"
+  ],
+  [
+   "18/12/2026",
+   "Bio",
+   "DEF-MIC-057-23A-1 · Bacillus subtilis CMFMA009",
+   "Total Biotecnologia",
+   "Bactérias"
+  ],
+  [
+   "18/12/2026",
+   "Bio/Org",
+   "VITALEBIO CLAVIC · Metarhizium anisopliae IBCB 425",
+   "Vitale",
+   "Fungos entomopatogênicos"
+  ]
+ ],
+ "notaInoc": "Inoculantes (Bradyrhizobium, Azospirillum) não aparecem nesta base: são registrados como insumos de nutrição no SIPEAGRO, não como defensivos no Agrofit.",
+ "fonte": "MAPA · Registros concedidos 2000–2026, planilha atualizada em 31/12/2026 · lida por inteiro em 01/01/2027"
+}

@@ -1,6 +1,6 @@
 {
-"geradoEm": "28/12/2026 18h56",
-"raizes": 275,
+"geradoEm": "01/01/2027 21h52",
+"raizes": 278,
 "empresas": {
 "00266935": [
 {
@@ -214,6 +214,14 @@
 ]
 }
 ],
+"02657037": [
+{
+"nome": "ISK Biosciences do Brasil Defensivos Agrícolas Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
+]
+}
+],
 "02734023": [
 {
 "nome": "Fiagril Ltda",
@@ -253,6 +261,12 @@
 "nome": "RB DANTAS LTDA (COAGRO)",
 "fontes": [
 "Diário Oficial 03/09/2026"
+]
+},
+{
+"nome": "RB Dantas Ltda",
+"fontes": [
+"Diário Oficial 30/12/2026"
 ]
 },
 {
@@ -346,7 +360,8 @@
 "nome": "CropChem Ltda.",
 "fontes": [
 "Diário Oficial 11/12/2026",
-"Diário Oficial 17/09/2026"
+"Diário Oficial 17/09/2026",
+"Diário Oficial 31/12/2026"
 ]
 },
 {
@@ -574,7 +589,8 @@
 {
 "nome": "Agrivalle Brasil Indústria e Comércio de Produtos Agrícolas S.A.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 31/12/2026"
 ]
 },
 {
@@ -608,7 +624,8 @@
 {
 "nome": "Proregistros Registros de Produtos Ltda.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -633,7 +650,8 @@
 "nome": "s Agro Import do Brasil Ltda",
 "fontes": [
 "Diário Oficial 14/12/2026",
-"Diário Oficial 18/11/2026"
+"Diário Oficial 18/11/2026",
+"Diário Oficial 30/12/2026"
 ]
 }
 ],
@@ -711,7 +729,8 @@
 {
 "nome": "Syncrom Assessoria e Comércio de Produtos Agropecuários Ltda.",
 "fontes": [
-"Diário Oficial 28/10/2026"
+"Diário Oficial 28/10/2026",
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -1168,6 +1187,12 @@
 ]
 },
 {
+"nome": "Lemma Agronegócios, Importação e Exportação Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
+]
+},
+{
 "nome": "Lemma Consultoria e Apoio Administrativo, Agronegócios, Importação e Exportação Ltda.",
 "fontes": [
 "Diário Oficial 17/09/2026"
@@ -1275,9 +1300,21 @@
 "fontes": [
 "SIPEAGRO"
 ]
+},
+{
+"nome": "Vitale Quimica Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
+]
 }
 ],
 "12306235": [
+{
+"nome": "BEM DA TERRA BIOLÓGICOS S.A",
+"fontes": [
+"SIPEAGRO"
+]
+},
 {
 "nome": "Bem da Terra Biológicos Ltda.",
 "fontes": [
@@ -1414,6 +1451,12 @@
 ],
 "15434521": [
 {
+"nome": "Agro-Lead Brasil Assessoria em Produtos Agrícolas Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
+]
+},
+{
 "nome": "AgroLead Brasil Assessoria em Produtos Agrícolas Ltda",
 "fontes": [
 "Diário Oficial 18/11/2026"
@@ -1480,6 +1523,12 @@
 "nome": "INNOVA LTDA",
 "fontes": [
 "SIPEAGRO"
+]
+},
+{
+"nome": "Innova Ltda",
+"fontes": [
+"Diário Oficial 30/12/2026"
 ]
 },
 {
@@ -1777,6 +1826,14 @@
 ]
 }
 ],
+"24941471": [
+{
+"nome": "Yonon Biociências e Defensivos Agrícolas Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
+]
+}
+],
 "25025324": [
 {
 "nome": "Chemical Solution Pará Ltda",
@@ -1983,7 +2040,8 @@
 {
 "nome": "Indigo Brazil Agricultura Ltda.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -2110,7 +2168,8 @@
 {
 "nome": "Toyobo do Brasil Produtos Biológicos Ltda.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -2164,7 +2223,8 @@
 {
 "nome": "Perterra Insumos Agropecuários S.A.",
 "fontes": [
-"Diário Oficial 11/12/2026"
+"Diário Oficial 11/12/2026",
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -2237,6 +2297,12 @@
 "nome": "HUBIO BIOPAR AGRO INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS E BIOLOGICOS LTDA",
 "fontes": [
 "SIPEAGRO"
+]
+},
+{
+"nome": "Hubio Biopar Agro Indústria e Comércio de Produtos Químicos e Biológicos Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -2313,7 +2379,8 @@
 {
 "nome": "s Agriconnection Importadora e Exportadora de Insumos Agrícolas Ltda",
 "fontes": [
-"Diário Oficial 20/10/2026"
+"Diário Oficial 20/10/2026",
+"Diário Oficial 30/12/2026"
 ]
 }
 ],
@@ -2441,6 +2508,14 @@
 "nome": "IMEVE-INDUSTRIA DE MEDICAMENTOS VETERINARIOS S/A",
 "fontes": [
 "SIPEAGRO"
+]
+}
+],
+"43741357": [
+{
+"nome": "Globachem Proteção de Cultivos do Brasil Ltda.",
+"fontes": [
+"Diário Oficial 31/12/2026"
 ]
 }
 ],
@@ -2670,6 +2745,12 @@
 "Diário Oficial 10/11/2026",
 "Diário Oficial 28/10/2026"
 ]
+},
+{
+"nome": "s Iasa do Brasil Ltda",
+"fontes": [
+"Diário Oficial 30/12/2026"
+]
 }
 ],
 "47948960": [
@@ -2822,7 +2903,8 @@
 {
 "nome": "Kesai Eagrow do Brasil Ltda",
 "fontes": [
-"Diário Oficial 18/11/2026"
+"Diário Oficial 18/11/2026",
+"Diário Oficial 30/12/2026"
 ]
 }
 ],
@@ -3146,6 +3228,12 @@
 "Diário Oficial 21/12/2026",
 "Diário Oficial 26/11/2026"
 ]
+},
+{
+"nome": "s Iasa do Brasil Ltda",
+"fontes": [
+"Diário Oficial 30/12/2026"
+]
 }
 ],
 "61139697": [
@@ -3240,7 +3328,8 @@
 {
 "nome": "Agrobeats Agronegócio Ltda",
 "fontes": [
-"Diário Oficial 04/12/2026"
+"Diário Oficial 04/12/2026",
+"Diário Oficial 30/12/2026"
 ]
 }
 ],
@@ -3448,6 +3537,12 @@
 "nome": "C. Vaccaro & Cia Ltda",
 "fontes": [
 "Diário Oficial 26/11/2026"
+]
+},
+{
+"nome": "s Iasa do Brasil Ltda",
+"fontes": [
+"Diário Oficial 30/12/2026"
 ]
 }
 ]

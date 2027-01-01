@@ -1,35 +1,35 @@
 {
  "fonte": "MAPA · SIPEAGRO, dados abertos (estabelecimentos de fertilizantes, inoculantes e corretivos)",
  "url": "https://dados.agricultura.gov.br/dataset/52a01565-72d6-410e-b21b-64035831a7be/resource/e0bbc9d5-f161-448b-a6d4-c7beb312ec33/download/sipeagrofertilizante.csv",
- "arquivoAtualizadoEm": "20/12/2026",
- "lidoEm": "22/12/2026 08h12",
- "lidoIso": "2026-12-22T08:12:44-03:00",
- "linhas": 16171,
- "registrosAtivos": 10747,
+ "arquivoAtualizadoEm": "28/12/2026",
+ "lidoEm": "01/01/2027 18h31",
+ "lidoIso": "2027-01-01T18:31:43-03:00",
+ "linhas": 16210,
+ "registrosAtivos": 10760,
  "porAtividade": [
   [
    "Comerciante",
-   7862
+   7868
   ],
   [
    "Produtor",
-   2322
+   2328
   ],
   [
    "Importador",
-   1091
+   1094
   ],
   [
    "Exportador",
-   206
+   207
   ]
  ],
  "inoculante": {
-  "estabelecimentos": 111,
+  "estabelecimentos": 112,
   "uf": [
    [
     "SP",
-    39
+    40
    ],
    [
     "PR",
@@ -90,6 +90,10 @@
     3
    ],
    [
+    "Lallemand Soluções",
+    2
+   ],
+   [
     "Inocular Soluções",
     2
    ],
@@ -102,19 +106,11 @@
     2
    ],
    [
-    "Lallemand",
-    2
-   ],
-   [
     "Imeve- Medicamentos",
     1
    ],
    [
     "Bioagro Agropecuario",
-    1
-   ],
-   [
-    "Lallemand Soluções",
     1
    ],
    [
@@ -144,15 +140,19 @@
    [
     "Bom Futuro",
     1
+   ],
+   [
+    "Scheffer Biodefensivos",
+    1
    ]
   ]
  },
  "biofertilizante": {
-  "estabelecimentos": 107,
+  "estabelecimentos": 108,
   "uf": [
    [
     "SP",
-    42
+    43
    ],
    [
     "MG",
@@ -275,11 +275,11 @@
   ]
  },
  "comerciantes": {
-  "total": 7862,
+  "total": 7868,
   "uf": [
    [
     "SP",
-    1669
+    1670
    ],
    [
     "MG",
@@ -291,7 +291,7 @@
    ],
    [
     "RS",
-    623
+    625
    ],
    [
     "SC",
@@ -299,15 +299,15 @@
    ],
    [
     "BA",
-    500
+    502
    ],
    [
     "GO",
-    482
+    481
    ],
    [
     "ES",
-    328
+    329
    ],
    [
     "RO",
@@ -327,7 +327,7 @@
    ],
    [
     "PA",
-    153
+    154
    ],
    [
     "PB",
@@ -400,7 +400,7 @@
    [
     "MG",
     "Uberaba",
-    67
+    68
    ],
    [
     "MT",
@@ -458,13 +458,13 @@
     41
    ],
    [
-    "MT",
-    "Lucas do Rio Verde",
-    35
-   ],
-   [
     "GO",
     "Jataí",
+    34
+   ],
+   [
+    "MT",
+    "Lucas do Rio Verde",
     34
    ],
    [
@@ -483,6 +483,11 @@
     29
    ],
    [
+    "MT",
+    "Querência",
+    29
+   ],
+   [
     "BA",
     "Juazeiro",
     28
@@ -490,11 +495,6 @@
    [
     "MA",
     "Balsas",
-    28
-   ],
-   [
-    "MT",
-    "Querência",
     28
    ],
    [
@@ -518,8 +518,8 @@
     25
    ],
    [
-    "MT",
-    "Canarana",
+    "TO",
+    "Palmas",
     25
    ],
    [
@@ -528,8 +528,8 @@
     24
    ],
    [
-    "TO",
-    "Palmas",
+    "MT",
+    "Canarana",
     24
    ],
    [
@@ -579,12 +579,12 @@
    ],
    [
     "BA",
-    "Feira de Santana",
+    "Paripiranga",
     17
    ],
    [
-    "MT",
-    "Matupá",
+    "BA",
+    "Feira de Santana",
     17
    ]
   ]

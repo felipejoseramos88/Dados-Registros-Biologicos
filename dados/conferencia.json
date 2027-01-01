@@ -1,64 +1,186 @@
 {
- "geradoEm": "28/12/2026 15h56",
+ "geradoEm": "01/01/2027 18h52",
  "resumo": {
-  "produtos": 1482,
-  "registrosLidos": 2762,
-  "nivelA": 1046,
-  "nivelB": 38,
-  "fonteUnica": 398,
-  "registradoAindaNaFila": 20,
-  "registradoForaDoAgrofit": 60,
+  "produtos": 1493,
+  "registrosLidos": 2858,
+  "nivelA": 1069,
+  "nivelB": 37,
+  "fonteUnica": 387,
+  "registradoAindaNaFila": 37,
+  "registradoForaDoAgrofit": 77,
   "divergenciaDeEmpresa": 3,
-  "pedidoAindaSemFila": 2,
+  "pedidoAindaSemFila": 13,
   "possiveisMesmaMarca": 10,
-  "fontesComAlerta": [
-   "Planilha de registros do MAPA"
-  ]
+  "fontesComAlerta": []
  },
  "frescor": [
   {
    "fonte": "Diário Oficial",
-   "data": "28/12/2026",
-   "dias": 0,
+   "data": "31/12/2026",
+   "dias": 1,
    "limiteDias": 5,
    "alerta": false
   },
   {
    "fonte": "Planilha de registros do MAPA",
-   "data": "13/08/2026",
-   "dias": 137,
+   "data": "31/12/2026",
+   "dias": 1,
    "limiteDias": 90,
-   "alerta": true
+   "alerta": false
   },
   {
    "fonte": "Filas conjuntas CGAA",
-   "data": "21/12/2026",
-   "dias": 7,
+   "data": "02/12/2026",
+   "dias": 30,
    "limiteDias": 45,
    "alerta": false
   },
   {
    "fonte": "Distribuição de processos",
-   "data": "21/12/2026",
-   "dias": 7,
+   "data": "01/01/2027",
+   "dias": 0,
    "limiteDias": 180,
    "alerta": false
   },
   {
    "fonte": "Agrofit",
-   "data": "27/12/2026",
-   "dias": 1,
+   "data": "01/01/2027",
+   "dias": 0,
    "limiteDias": 3,
    "alerta": false
   }
  ],
  "registradoAindaNaFila": [
   {
+   "id": "21016.000894/2026-86",
+   "marcas": [
+    "BIOTRINSIC BEAUVERIA, BIOTRINSIC BEAU",
+    "Biotrinsic beauveria, biotrinsic beau"
+   ],
+   "empresas": [
+    "INDIGO BRAZIL AGRICULTURA LTDA",
+    "Indigo",
+    "Indigo Brazil Agricultura Ltda. - CNPJ: 28.689.723/0001-69"
+   ],
+   "registro": "59826",
+   "registradoEm": "31/12/2026",
+   "fila": "na fila Orgânicos · EPA emitido"
+  },
+  {
+   "id": "21016.002290/2026-74",
+   "marcas": [
+    "VITALEBIO CLAVIC"
+   ],
+   "empresas": [
+    "VITALE QUIMICA LTDA",
+    "Vitale",
+    "Vitale Quimica Ltda. - CNPJ: 11.839.969/0004-10"
+   ],
+   "registro": "59626",
+   "registradoEm": "31/12/2026",
+   "fila": "na fila Orgânicos · EPA emitido"
+  },
+  {
+   "id": "21016.003687/2025-01",
+   "marcas": [
+    "10.A.02.24.02",
+    "TWIXX 3.0"
+   ],
+   "empresas": [
+    "Agrivalle",
+    "Agrivalle Brasil Indústria e Comércio de Produtos Agrícolas S.A.",
+    "Agrivalle Brasil Indústria e Comércio de Produtos Agrícolas S.A. - CNPJ: 05.470.581/0002-20"
+   ],
+   "registro": "59726",
+   "registradoEm": "31/12/2026",
+   "fila": "na fila Bioinsumos · Em análise"
+  },
+  {
+   "id": "21016.002511/2025-23",
+   "marcas": [
+    "DUOFORCE"
+   ],
+   "empresas": [
+    "Total",
+    "Total Biotecnologia Industria E Comercio S/A"
+   ],
+   "registro": "65926",
+   "registradoEm": "29/12/2026",
+   "fila": "na fila Bioinsumos · Em análise"
+  },
+  {
+   "id": "21016.003559/2025-59",
+   "marcas": [
+    "BEAUVERIA PLUS"
+   ],
+   "empresas": [
+    "Ophicina",
+    "Ophicina Orgânica Fertilizantes Ltda"
+   ],
+   "registro": "64526",
+   "registradoEm": "29/12/2026",
+   "fila": "na fila Orgânicos · Em análise"
+  },
+  {
+   "id": "21016.003699/2025-27",
+   "marcas": [
+    "BIOTRINSIC NEMATRIX 2.0",
+    "Biotrinsic Nematrix 2.0"
+   ],
+   "empresas": [
+    "Indigo",
+    "Indigo Brazil Agricultura Ltda."
+   ],
+   "registro": "65226",
+   "registradoEm": "29/12/2026",
+   "fila": "na fila Bioinsumos · EPA emitido"
+  },
+  {
+   "id": "21016.004060/2025-69",
+   "marcas": [
+    "QUALYBIO BOLT VERIA"
+   ],
+   "empresas": [
+    "Nave",
+    "Nave Bio Science Ltda"
+   ],
+   "registro": "63326",
+   "registradoEm": "29/12/2026",
+   "fila": "na fila Orgânicos · EPA emitido"
+  },
+  {
+   "id": "21016.004456/2025-14",
+   "marcas": [
+    "AGP 7965"
+   ],
+   "empresas": [
+    "Excellence",
+    "Excellence Indústria e Comércio de Produto de Biológicos Ltda."
+   ],
+   "registro": "64026",
+   "registradoEm": "29/12/2026",
+   "fila": "na fila Orgânicos · EPA emitido"
+  },
+  {
+   "id": "21016.002443/2025-01",
+   "marcas": [
+    "DEF-MIC-067-23A-1"
+   ],
+   "empresas": [
+    "Total",
+    "Total Biotecnologia Industria E Comercio S/A"
+   ],
+   "registro": "61826",
+   "registradoEm": "28/12/2026",
+   "fila": "na fila Bioinsumos · Em análise"
+  },
+  {
    "id": "21016.002774/2025-32",
    "marcas": [
     "SOLUBI-MAX"
    ],
    "empresas": [
+    "Total",
     "Total Biotecnologia Industria E Comercio S/A",
     "Total Biotecnologia Indústria e Comércio S.A. - CNPJ: 07.483.401/0001-99"
    ],
@@ -72,6 +194,7 @@
     "DEF-MIC-072-24A"
    ],
    "empresas": [
+    "UBY",
     "UBY Agroquímica S.A. - CNPJ: 21.320.221/0001-17",
     "Uby Agroquímica S.A."
    ],
@@ -85,6 +208,7 @@
     "KOUKEN"
    ],
    "empresas": [
+    "Iharabras",
     "Iharabras S.A. - Indústrias Químicas - CNPJ: 61.142.550/0001-30",
     "Iharabras S.A. Indústrias Químicas"
    ],
@@ -106,11 +230,51 @@
    "fila": "na fila Bioinsumos · Fila"
   },
   {
+   "id": "21016.001953/2026-33",
+   "marcas": [
+    "BT 02"
+   ],
+   "empresas": [
+    "BEM DA TERRA BIOLÓGICOS S.A.",
+    "Bem da Terra"
+   ],
+   "registro": "59226",
+   "registradoEm": "18/12/2026",
+   "fila": "na fila Orgânicos · EPA emitido"
+  },
+  {
+   "id": "21016.002947/2025-12",
+   "marcas": [
+    "METAGOLD"
+   ],
+   "empresas": [
+    "Ophicina",
+    "Ophicina Orgânica Fertilizantes Ltda"
+   ],
+   "registro": "59326",
+   "registradoEm": "18/12/2026",
+   "fila": "na fila Orgânicos · EPA emitido"
+  },
+  {
+   "id": "21016.004048/2025-54",
+   "marcas": [
+    "DEF-MIC-057-23A-1"
+   ],
+   "empresas": [
+    "Total",
+    "Total Biotecnologia Industria E Comercio S/A"
+   ],
+   "registro": "59426",
+   "registradoEm": "18/12/2026",
+   "fila": "na fila Bioinsumos · Em análise"
+  },
+  {
    "id": "21000.020931/2025-61",
    "marcas": [
     "BFN2022-06"
    ],
    "empresas": [
+    "Ballagro",
     "Ballagro Agro Tecnologia Ltda",
     "Ballagro Agro Tecnologia Ltda."
    ],
@@ -125,6 +289,7 @@
    ],
    "empresas": [
     "BIOTA INNOVATIONS INDUSTRIA E COMERCIO DE BIOPRODUTOS LTDA",
+    "Biota",
     "Biota Innovations Industria e Comércio de Bioprodutos Ltda",
     "Biota Innovations Indústria e Comércio de Bioprodutos Ltda."
    ],
@@ -138,6 +303,7 @@
     "BV0524 WP"
    ],
    "empresas": [
+    "VITTIA",
     "VITTIA S.A.",
     "Vittia S.A."
    ],
@@ -152,6 +318,7 @@
     "Giberry; Gibbelin; Agriborn; Grofit; Growall"
    ],
    "empresas": [
+    "Qilu",
     "Qilu Pharmaceutical Latin América Comércio de Medicamentos Ltda."
    ],
    "registro": "52026",
@@ -164,6 +331,7 @@
     "DEF-MIC-057-23A"
    ],
    "empresas": [
+    "Total",
     "Total Biotecnologia Industria E Comercio S/A",
     "Total Biotecnologia Indústria e Comércio Ltda."
    ],
@@ -177,6 +345,7 @@
     "FUNG 14"
    ],
    "empresas": [
+    "Solubio",
     "Solubio Tecnologias Agrícolas S.A.",
     "Solubio Tecnologias Agrícolas S/A"
    ],
@@ -190,6 +359,7 @@
     "AVALON PLUS"
    ],
    "empresas": [
+    "J. A. Moura",
     "J. A. Moura Goncalves Fertilizantes Eireli",
     "J. A. Moura Gonçalves Fertilizantes EIRELI"
    ],
@@ -235,6 +405,7 @@
     "GRANDIS"
    ],
    "empresas": [
+    "Total",
     "Total Biotecnologia Industria E Comercio S/A",
     "Total Biotecnologia Indústria e Comércio S/A"
    ],
@@ -249,6 +420,7 @@
     "V-BLOCK"
    ],
    "empresas": [
+    "Total",
     "Total Biotecnologia Industria E Comercio S/A",
     "Total Biotecnologia Indústria e Comércio Ltda."
    ],
@@ -263,6 +435,7 @@
    ],
    "empresas": [
     "MORSOLETTO CONTROLE BIOLOGICO LTDA",
+    "Morsoletto",
     "Morsoletto Controle Biológico Ltda."
    ],
    "registro": "51926",
@@ -275,10 +448,63 @@
     "ADA FM 267/21 BR"
    ],
    "empresas": [
+    "Adama",
     "Adama Brasil S/A"
    ],
    "registro": "49426",
    "registradoEm": "11/12/2026",
+   "fila": "na fila Bioinsumos · EPA emitido"
+  },
+  {
+   "id": "21016.002039/2025-29",
+   "marcas": [
+    "DEF-MIC-067-23A"
+   ],
+   "empresas": [
+    "Total",
+    "Total Biotecnologia Industria E Comercio S/A"
+   ],
+   "registro": "54626",
+   "registradoEm": "10/12/2026",
+   "fila": "na fila Bioinsumos · EPA emitido"
+  },
+  {
+   "id": "21016.004039/2025-63",
+   "marcas": [
+    "FUNG 04"
+   ],
+   "empresas": [
+    "Solubio",
+    "Solubio Tecnologias Agrícolas S/A"
+   ],
+   "registro": "55026",
+   "registradoEm": "10/12/2026",
+   "fila": "na fila Bioinsumos · Em análise"
+  },
+  {
+   "id": "21016.009414/2024-81",
+   "marcas": [
+    "DEF-MIC-059-23B"
+   ],
+   "empresas": [
+    "TOTAL",
+    "Total"
+   ],
+   "registro": "55626",
+   "registradoEm": "10/12/2026",
+   "fila": "na fila Bioinsumos · EPA emitido"
+  },
+  {
+   "id": "21016.009440/2024-17",
+   "marcas": [
+    "DEF-MIC-059-23C"
+   ],
+   "empresas": [
+    "TOTAL",
+    "Total"
+   ],
+   "registro": "55526",
+   "registradoEm": "10/12/2026",
    "fila": "na fila Bioinsumos · EPA emitido"
   },
   {
@@ -288,10 +514,26 @@
    ],
    "empresas": [
     "TOTAL",
+    "Total",
     "Total Biotecnologia Indústria e Comércio S.A."
    ],
    "registro": "44826",
    "registradoEm": "28/10/2026",
+   "fila": "na fila Bioinsumos · Em análise"
+  },
+  {
+   "id": "21016.008086/2023-14",
+   "marcas": [
+    "THYMOX CONTROL",
+    "Thymox Control"
+   ],
+   "empresas": [
+    "Prophyto",
+    "Prophyto Comercio e Serviços Ltda. – São Paulo/SP",
+    "Prophyto Comércio e Serviços Ltda"
+   ],
+   "registro": "28026",
+   "registradoEm": "14/07/2026",
    "fila": "na fila Bioinsumos · Em análise"
   },
   {
@@ -327,6 +569,97 @@
  ],
  "registradoForaDoAgrofit": [
   {
+   "id": "21016.000894/2026-86",
+   "marcas": [
+    "BIOTRINSIC BEAUVERIA, BIOTRINSIC BEAU",
+    "Biotrinsic beauveria, biotrinsic beau"
+   ],
+   "registro": "59826",
+   "registradoEm": "31/12/2026"
+  },
+  {
+   "id": "21016.002290/2026-74",
+   "marcas": [
+    "VITALEBIO CLAVIC"
+   ],
+   "registro": "59626",
+   "registradoEm": "31/12/2026"
+  },
+  {
+   "id": "21016.003687/2025-01",
+   "marcas": [
+    "10.A.02.24.02",
+    "TWIXX 3.0"
+   ],
+   "registro": "59726",
+   "registradoEm": "31/12/2026"
+  },
+  {
+   "id": "21016.001052/2022-18",
+   "marcas": [
+    "TIMOREX ACT"
+   ],
+   "registro": "65026",
+   "registradoEm": "29/12/2026"
+  },
+  {
+   "id": "21016.002511/2025-23",
+   "marcas": [
+    "DUOFORCE"
+   ],
+   "registro": "65926",
+   "registradoEm": "29/12/2026"
+  },
+  {
+   "id": "21016.003559/2025-59",
+   "marcas": [
+    "BEAUVERIA PLUS"
+   ],
+   "registro": "64526",
+   "registradoEm": "29/12/2026"
+  },
+  {
+   "id": "21016.003699/2025-27",
+   "marcas": [
+    "BIOTRINSIC NEMATRIX 2.0",
+    "Biotrinsic Nematrix 2.0"
+   ],
+   "registro": "65226",
+   "registradoEm": "29/12/2026"
+  },
+  {
+   "id": "21016.004060/2025-69",
+   "marcas": [
+    "QUALYBIO BOLT VERIA"
+   ],
+   "registro": "63326",
+   "registradoEm": "29/12/2026"
+  },
+  {
+   "id": "21016.004456/2025-14",
+   "marcas": [
+    "AGP 7965"
+   ],
+   "registro": "64026",
+   "registradoEm": "29/12/2026"
+  },
+  {
+   "id": "21016.002443/2025-01",
+   "marcas": [
+    "DEF-MIC-067-23A-1"
+   ],
+   "registro": "61826",
+   "registradoEm": "28/12/2026"
+  },
+  {
+   "id": "21016.008481/2025-69",
+   "marcas": [
+    "GNC014B"
+   ],
+   "registro": "62826",
+   "registradoEm": "28/12/2026"
+  },
+  {
    "id": "21016.002774/2025-32",
    "marcas": [
     "SOLUBI-MAX"
@@ -357,6 +690,30 @@
    ],
    "registro": "54026",
    "registradoEm": "23/12/2026"
+  },
+  {
+   "id": "21016.001953/2026-33",
+   "marcas": [
+    "BT 02"
+   ],
+   "registro": "59226",
+   "registradoEm": "18/12/2026"
+  },
+  {
+   "id": "21016.002947/2025-12",
+   "marcas": [
+    "METAGOLD"
+   ],
+   "registro": "59326",
+   "registradoEm": "18/12/2026"
+  },
+  {
+   "id": "21016.004048/2025-54",
+   "marcas": [
+    "DEF-MIC-057-23A-1"
+   ],
+   "registro": "59426",
+   "registradoEm": "18/12/2026"
   },
   {
    "id": "21000.020931/2025-61",
@@ -554,6 +911,38 @@
    "registradoEm": "11/12/2026"
   },
   {
+   "id": "21016.002039/2025-29",
+   "marcas": [
+    "DEF-MIC-067-23A"
+   ],
+   "registro": "54626",
+   "registradoEm": "10/12/2026"
+  },
+  {
+   "id": "21016.004039/2025-63",
+   "marcas": [
+    "FUNG 04"
+   ],
+   "registro": "55026",
+   "registradoEm": "10/12/2026"
+  },
+  {
+   "id": "21016.009414/2024-81",
+   "marcas": [
+    "DEF-MIC-059-23B"
+   ],
+   "registro": "55626",
+   "registradoEm": "10/12/2026"
+  },
+  {
+   "id": "21016.009440/2024-17",
+   "marcas": [
+    "DEF-MIC-059-23C"
+   ],
+   "registro": "55526",
+   "registradoEm": "10/12/2026"
+  },
+  {
    "id": "21000.063959/2024-10",
    "marcas": [
     "APN-BT"
@@ -612,7 +1001,8 @@
   {
    "id": "21016.004243/2025-84",
    "marcas": [
-    "BAC"
+    "BAC",
+    "BAC J"
    ],
    "registro": "45026",
    "registradoEm": "28/10/2026"
@@ -802,15 +1192,6 @@
    ],
    "registro": "58925",
    "registradoEm": "24/12/2025"
-  },
-  {
-   "id": "21016.005196/2023-24",
-   "marcas": [
-    "ATINGE",
-    "Atinge"
-   ],
-   "registro": "45625",
-   "registradoEm": "26/11/2025"
   }
  ],
  "divergenciaDeEmpresa": [
@@ -858,6 +1239,116 @@
   }
  ],
  "pedidoAindaSemFila": [
+  {
+   "id": "21016.008730/2026-05",
+   "marcas": [
+    "NEMATRIX"
+   ],
+   "empresas": [
+    "AGROBIOLÓGICA SOLUÇÕES NATURAIS LTDA"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.008835/2026-56",
+   "marcas": [
+    "CHROMOTRIX"
+   ],
+   "empresas": [
+    "AGROBIOLÓGICA SOLUÇÕES NATURAIS LTDA"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.008884/2026-99",
+   "marcas": [
+    "BVF9625 OD"
+   ],
+   "empresas": [
+    "VITTIA S.A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.008989/2026-48",
+   "marcas": [
+    "VO-NEM 2"
+   ],
+   "empresas": [
+    "VALEOURO BIOTEC S/A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009071/2026-16",
+   "marcas": [
+    "QuestBt Pro"
+   ],
+   "empresas": [
+    "F1RST AGBIOTECH LTDA"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009112/2026-74",
+   "marcas": [
+    "METAFORTE"
+   ],
+   "empresas": [
+    "BIOTECH TERRA FORTE BRASIL S.A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009114/2026-63",
+   "marcas": [
+    "TRICHOFORTE"
+   ],
+   "empresas": [
+    "BIOTECH TERRA FORTE BRASIL S.A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009115/2026-16",
+   "marcas": [
+    "BAUFORTE"
+   ],
+   "empresas": [
+    "BIOTECH TERRA FORTE BRASIL S.A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009127/2026-32",
+   "marcas": [
+    "BUVCONTROL"
+   ],
+   "empresas": [
+    "ERGON TECNOLOGIA AMBIENTAL LTDA"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009313/2026-71",
+   "marcas": [
+    "ADERIA"
+   ],
+   "empresas": [
+    "BIOCAZ LTDA"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
+  {
+   "id": "21016.009376/2026-28",
+   "marcas": [
+    "BT 010"
+   ],
+   "empresas": [
+    "BEM DA TERRA BIOLÓGICOS S.A"
+   ],
+   "pedidoEm": "30/12/2026"
+  },
   {
    "id": "21016.005283/2026-24",
    "marcas": [
@@ -1025,10 +1516,6 @@
    "marca": "BIOBVB"
   },
   {
-   "empresa": "PROPHYTO",
-   "marca": "THYMOXCONTROL"
-  },
-  {
    "empresa": "SOLUBIO",
    "marca": "TECBUG"
   },
@@ -1119,12 +1606,23 @@
  ],
  "biocaz": [
   {
+   "id": "21016.009313/2026-71",
+   "marcas": [
+    "ADERIA"
+   ],
+   "situacaoAtual": "pedido publicado",
+   "data": "30/12/2026",
+   "fontes": [
+    "Diário Oficial"
+   ]
+  },
+  {
    "id": "21016.006574/2026-30",
    "marcas": [
     "SOMA"
    ],
    "situacaoAtual": "na fila Orgânicos · Em análise",
-   "data": "21/12/2026",
+   "data": "02/12/2026",
    "fontes": [
     "Diário Oficial",
     "Filas conjuntas CGAA"
@@ -1136,7 +1634,7 @@
     "SPORAX"
    ],
    "situacaoAtual": "na fila Orgânicos · Fila",
-   "data": "21/12/2026",
+   "data": "02/12/2026",
    "fontes": [
     "Diário Oficial",
     "Filas conjuntas CGAA"
