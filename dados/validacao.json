@@ -1,5 +1,5 @@
 {
- "geradoEm": "01/01/2027 18h01",
+ "geradoEm": "01/01/2027 18h02",
  "status": "ok",
  "verificacoes": [
   {
@@ -125,7 +125,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 01/01/2027 18h01"
+   "detalhe": "geradoEm 01/01/2027 18h02"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
