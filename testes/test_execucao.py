@@ -67,6 +67,13 @@ class LogDaPlataforma(unittest.TestCase):
         e = registrar_execucoes.resumir("X", ["todo dia"], runs, sit)
         self.assertEqual((e["ultima"]["resultado"], e["ultimaComSucesso"]["url"], e["falhasSeguidas"], e["motivo"]), ("fonte sem resposta", "u1", 2, "o site não respondeu a tempo"))
 
+    def test_execucao_que_terminou_por_ultimo(self):
+        """Duas execuções juntas: a primeira a começar insiste 15 minutos, não consegue e termina depois da que leu."""
+        falhou, leu = {**self.run_(1), "updated_at": "2026-12-31T12:15:05Z"}, {**self.run_(2), "updated_at": "2026-12-31T12:01:00Z"}
+        sit = [{"falhasSeguidas": 1, "desdeIso": "2026-12-31T09:15:00-03:00", "execucao": "1", "motivo": "o site não respondeu a tempo"}]
+        e = registrar_execucoes.resumir("X", [], [leu, falhou], sit)
+        self.assertEqual((e["ultima"]["resultado"], e["ultimaComSucesso"]["url"], e["falhasSeguidas"]), ("fonte sem resposta", "u2", 1))
+
     def test_sem_falha_aberta(self):
         e = registrar_execucoes.resumir("X", [], [self.run_(2), self.run_(1, "failure", "30")], [{"falhasSeguidas": 0, "execucao": ""}])
         self.assertEqual((e["ultima"]["resultado"], e["ultimaComSucesso"]["url"], e["falhasSeguidas"]), ("concluída", "u2", 0)); self.assertNotIn("motivo", e)

@@ -43,9 +43,11 @@ def agendadas(pasta=".github/workflows"):
 
 
 def resumir(nome, agenda, runs, situacoes, falhou_por_dentro=lambda r: False):
-    """runs: execuções da mais nova para a mais antiga. situacoes: o que executar_coleta.py anotou das fontes desta coleta.
+    """runs: execuções desta coleta, em qualquer ordem. situacoes: o que executar_coleta.py anotou das fontes dela.
     falhou_por_dentro(run): a etapa terminou com erro, embora a execução conste como concluída (continue-on-error)."""
     abertas = [s for s in situacoes if s.get("falhasSeguidas")]
+    # a última é a que terminou por último (ou a que ainda roda): duas execuções ao mesmo tempo podem terminar fora da ordem em que começaram
+    runs = sorted(runs, key=lambda r: (not r.get("conclusion"), r.get("updated_at") or r["created_at"]), reverse=True)
 
     def item(r, primeira):
         res = RESULTADO.get(r.get("conclusion") or r.get("status") or "", r.get("conclusion") or r.get("status"))
