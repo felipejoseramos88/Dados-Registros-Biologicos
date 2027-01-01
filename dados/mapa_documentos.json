@@ -53,12 +53,14 @@
    "bytes": 1603488,
    "lidoEm": "01/01/2027",
    "sha256": "2f9e2f0832338ec5b6534d7a1ea3af29bae752c9dc4b9bdecb5fe3f7f74616ca",
-   "alteradoEm": "31/12/2026"
+   "alteradoEm": "31/12/2026",
+   "publicadoEm": "31/12/2026"
   }
  },
  "paginas": {
   "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/agrotoxicos/informacoes-tecnicas": "30/12/2026 22h34",
   "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-agricolas/agrotoxicos/filas-de-registro-de-agrotoxicos": "02/12/2026 14h07"
  },
- "conferidoEm": "01/01/2027 14h54"
+ "conferidoEm": "01/01/2027 18h31",
+ "leitor": 2
 }
