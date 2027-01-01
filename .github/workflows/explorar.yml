@@ -18,4 +18,4 @@ jobs:
       - name: Guardar a cópia neste ramo de teste
         run: |
           git config user.name "teste" && git config user.email "teste@users.noreply.github.com"
-          git add -f registros.xlsx && git commit -qm "Teste: cópia da planilha do Ibama" && git push origin HEAD:teste-ibama
+          git add -f registros.xlsx registros_antiga.xlsx pagina_info.html pagina_filas.html; git commit -qm "Teste: cópia das planilhas do MAPA" && git push origin HEAD:teste-ibama
