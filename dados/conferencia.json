@@ -1,5 +1,5 @@
 {
- "geradoEm": "01/01/2027 18h32",
+ "geradoEm": "01/01/2027 18h33",
  "resumo": {
   "produtos": 1493,
   "registrosLidos": 2858,
@@ -23,8 +23,8 @@
   },
   {
    "fonte": "Planilha de registros do MAPA",
-   "data": "",
-   "dias": null,
+   "data": "31/12/2026",
+   "dias": 1,
    "limiteDias": 90,
    "alerta": false
   },
@@ -37,8 +37,8 @@
   },
   {
    "fonte": "Distribuição de processos",
-   "data": "21/12/2026",
-   "dias": 11,
+   "data": "01/01/2027",
+   "dias": 0,
    "limiteDias": 180,
    "alerta": false
   },

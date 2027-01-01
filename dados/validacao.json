@@ -1,5 +1,5 @@
 {
- "geradoEm": "01/01/2027 18h32",
+ "geradoEm": "01/01/2027 18h33",
  "status": "ok",
  "verificacoes": [
   {
@@ -95,7 +95,7 @@
   {
    "verificacao": "Inoculantes e Anvisa",
    "status": "ok",
-   "detalhe": "1180 produtos do SIPEAGRO lidos em 01/01/2027 14h57 e 72 petições da Anvisa até 12/2026"
+   "detalhe": "1180 produtos do SIPEAGRO lidos em 01/01/2027 18h32 e 72 petições da Anvisa até 12/2026"
   },
   {
    "verificacao": "Empresas das petições da Anvisa",
@@ -105,7 +105,7 @@
   {
    "verificacao": "Resumo da planilha do MAPA",
    "status": "ok",
-   "detalhe": "RegistrosConcedidos20002026final.xlsx, 1038 biológicos de 6813 registros desde 2014"
+   "detalhe": "RegistrosConcedidos20002026final.xlsx, 1038 biológicos de 6813 registros desde 2014, iguais aos totais que o MAPA publica na planilha"
   },
   {
    "verificacao": "Situação na Anvisa dos pedidos",
@@ -125,7 +125,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 01/01/2027 18h32"
+   "detalhe": "geradoEm 01/01/2027 18h33"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
