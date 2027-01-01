@@ -1,5 +1,5 @@
 {
- "geradoEm": "31/12/2026 20h29",
+ "geradoEm": "01/01/2027 13h36",
  "resumo": {
   "produtos": 1493,
   "registrosLidos": 2858,
@@ -7,7 +7,7 @@
   "nivelB": 37,
   "fonteUnica": 387,
   "registradoAindaNaFila": 37,
-  "registradoForaDoAgrofit": 75,
+  "registradoForaDoAgrofit": 77,
   "divergenciaDeEmpresa": 3,
   "pedidoAindaSemFila": 13,
   "possiveisMesmaMarca": 10,
@@ -17,7 +17,7 @@
   {
    "fonte": "Diário Oficial",
    "data": "31/12/2026",
-   "dias": 0,
+   "dias": 1,
    "limiteDias": 5,
    "alerta": false
   },
@@ -31,21 +31,21 @@
   {
    "fonte": "Filas conjuntas CGAA",
    "data": "02/12/2026",
-   "dias": 29,
+   "dias": 30,
    "limiteDias": 45,
    "alerta": false
   },
   {
    "fonte": "Distribuição de processos",
    "data": "21/12/2026",
-   "dias": 10,
+   "dias": 11,
    "limiteDias": 180,
    "alerta": false
   },
   {
    "fonte": "Agrofit",
    "data": "31/12/2026",
-   "dias": 0,
+   "dias": 1,
    "limiteDias": 3,
    "alerta": false
   }
@@ -568,6 +568,32 @@
   }
  ],
  "registradoForaDoAgrofit": [
+  {
+   "id": "21016.000894/2026-86",
+   "marcas": [
+    "BIOTRINSIC BEAUVERIA, BIOTRINSIC BEAU",
+    "Biotrinsic beauveria, biotrinsic beau"
+   ],
+   "registro": "59826",
+   "registradoEm": "31/12/2026"
+  },
+  {
+   "id": "21016.002290/2026-74",
+   "marcas": [
+    "VITALEBIO CLAVIC"
+   ],
+   "registro": "59626",
+   "registradoEm": "31/12/2026"
+  },
+  {
+   "id": "21016.003687/2025-01",
+   "marcas": [
+    "10.A.02.24.02",
+    "TWIXX 3.0"
+   ],
+   "registro": "59726",
+   "registradoEm": "31/12/2026"
+  },
   {
    "id": "21016.001052/2022-18",
    "marcas": [
@@ -1166,15 +1192,6 @@
    ],
    "registro": "58925",
    "registradoEm": "24/12/2025"
-  },
-  {
-   "id": "21016.005196/2023-24",
-   "marcas": [
-    "ATINGE",
-    "Atinge"
-   ],
-   "registro": "45625",
-   "registradoEm": "26/11/2025"
   }
  ],
  "divergenciaDeEmpresa": [

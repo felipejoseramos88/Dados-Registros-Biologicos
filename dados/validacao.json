@@ -1,5 +1,5 @@
 {
- "geradoEm": "31/12/2026 20h29",
+ "geradoEm": "01/01/2027 13h37",
  "status": "ok",
  "verificacoes": [
   {
@@ -90,7 +90,7 @@
   {
    "verificacao": "Registros do ano na lista",
    "status": "ok",
-   "detalhe": "146 registros de 2026"
+   "detalhe": "146 registros de 2026 e 2027"
   },
   {
    "verificacao": "Inoculantes e Anvisa",
@@ -125,7 +125,7 @@
   {
    "verificacao": "Partes da aba Registros",
    "status": "ok",
-   "detalhe": "geradoEm 31/12/2026 20h29"
+   "detalhe": "geradoEm 01/01/2027 13h36"
   },
   {
    "verificacao": "Registros repetidos no Diário Oficial",
