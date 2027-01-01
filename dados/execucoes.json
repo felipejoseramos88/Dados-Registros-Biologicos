@@ -1,5 +1,5 @@
 {
- "geradoEm": "01/01/2027 18h35",
+ "geradoEm": "01/01/2027 18h47",
  "coletas": [
   {
    "coleta": "Cadastro CNPJ (Receita Federal)",
@@ -27,10 +27,10 @@
     "nova tentativa às 12h17, se a da manhã falhar ou atrasar"
    ],
    "ultima": {
-    "quando": "01/01/2027 18h31",
-    "origem": "após alteração",
-    "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53202717136"
+    "quando": "01/01/2027 18h43",
+    "origem": "agendada",
+    "resultado": "em andamento",
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53204106101"
    },
    "ultimaComSucesso": {
     "quando": "01/01/2027 18h31",
@@ -57,7 +57,8 @@
     "resultado": "concluída",
     "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53202746249"
    },
-   "falhasSeguidas": 0
+   "falhasSeguidas": 1,
+   "motivo": "o site não respondeu a tempo"
   },
   {
    "coleta": "Coleta Diário Oficial (atos de registro da CGAA/MAPA via INLABS)",
@@ -203,16 +204,16 @@
     "07h29 em Brasília, dias úteis, antes da leitura da plataforma (07h44)"
    ],
    "ultima": {
-    "quando": "01/01/2027 18h35",
+    "quando": "01/01/2027 18h46",
     "origem": "após outra coleta",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53203177400"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53204505890"
    },
    "ultimaComSucesso": {
-    "quando": "01/01/2027 18h35",
+    "quando": "01/01/2027 18h46",
     "origem": "após outra coleta",
     "resultado": "concluída",
-    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53203177400"
+    "url": "https://github.com/felipejoseramos88/Dados-Registros-Biologicos/actions/runs/53204505890"
    },
    "falhasSeguidas": 0
   }
