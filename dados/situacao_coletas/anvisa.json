@@ -1,0 +1,10 @@
+{
+ "coleta": "anvisa",
+ "falhasSeguidas": 1,
+ "desde": "01/01/2027 18h46",
+ "desdeIso": "2027-01-01T18:46:40-03:00",
+ "ultimaFalha": "01/01/2027 18h46",
+ "motivo": "o site não respondeu a tempo",
+ "erro": "urllib.error.URLError: <urlopen error [Errno 110] Connection timed out>",
+ "execucao": "53202717193"
+}
